@@ -1,12 +1,12 @@
 {
   "_id": "6b0d84c19301ced605ab062b",
   "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
+    "loc.in-world",
     "avatars.fbt",
+    "avatars.dynamics",
     "client.settings"
   ],
-  "aiTaggedAt": "2026-11-30T14:25:43.680303Z",
+  "aiTaggedAt": "2026-11-30T14:30:31.787463Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68098a4626271974ef4d2775",
@@ -38,7 +38,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "FBT locomotion animations are playing for the toes, even while the \"FBT locomotion animation\" setting is disabled. See the attached video for a demonstration of the issue.\n\nSteps to reproduce:\n\n1. Start VRChat.\n\n2. Power on 3 FBT trackers (hip, left foot, right foot).\n\n3. Calibrate FBT in VRChat.\n\n4. Set FBT locomotion animation to disabled in VRChat settings.\n\n5. Set Freeze tracking on disconnect to enabled in VRChat settings.\n\n6. Position yourself at a crouching height, possibly assisted with OVR Advanced Settings tool.\n\n7. Power off 3 FBT trackers and wait for VRChat to reset to half-body for having no trackers on. The QM button should switch to \"Stand/Sit\".\n\n8. Power on a 4th FBT tracker (chest). The QM button should switch to \"Calibrate\". Do not recalibrate!\n\n9. Start moving with locomotion.\n\nExpected result: The toes should stay frozen in place while \"FBT sliding\" without animations in the world, just like the feet stay frozen.\n\nActual result: The toes are bending upwards with locomotion animation while in locomotion, when they shouldn't.\n\nAdditional info: The avatar (Salt_Lite_Another by WubTheCaptain, `avtr_2f2d114e-4310-4bb1-8338-5af450dfdfa4`) depicted on the video has toe bones mapped in the FBX humanoid rig.\n\nLegal attribution: Salt 3D avatar by komado.\n\nDuplicate of: https://feedback.vrchat.com/bug-reports/p/fbt-locomotion-toe-bending - I've created this duplicate topic for steps to reproduce and video demonstration in my OP.",
+  "details": "FBT locomotion animations are playing for the toes in specific circumstances, even while the \"FBT locomotion animation\" setting is disabled. See the attached video for a demonstration of the issue.\n\nSteps to reproduce:\n\n1. Start VRChat.\n\n2. Power on 3 FBT trackers (hip, left foot, right foot).\n\n3. Calibrate FBT in VRChat.\n\n4. Set FBT locomotion animation to disabled in VRChat settings.\n\n5. Set Freeze tracking on disconnect to enabled in VRChat settings.\n\n6. Position yourself at a crouching height, possibly assisted with OVR Advanced Settings tool.\n\n7. Power off 3 FBT trackers and wait for VRChat to reset to half-body for having no trackers on. The QM button should switch to \"Stand/Sit\".\n\n8. Power on a 4th FBT tracker (chest). The QM button should switch to \"Calibrate\". Do not recalibrate!\n\n9. Start moving with locomotion.\n\nExpected result: The toes should stay frozen in place while \"FBT sliding\" without animations in the world, just like the feet stay frozen.\n\nActual result: The toes are bending upwards with locomotion animation while in locomotion, when they shouldn't.\n\nAdditional info: The avatar (Salt_Lite_Another by WubTheCaptain, `avtr_2f2d114e-4310-4bb1-8338-5af450dfdfa4`) depicted on the video has toe bones mapped in the FBX humanoid rig.\n\nLegal attribution: Salt 3D avatar by komado.\n\nDuplicate of: https://feedback.vrchat.com/bug-reports/p/fbt-locomotion-toe-bending - I've created this duplicate topic for steps to reproduce and video demonstration in my OP.",
   "error": null,
   "eta": null,
   "etaPublic": true,
