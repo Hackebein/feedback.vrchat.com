@@ -18,13 +18,13 @@ Scrape horizon: **2026-11-07 04:39 UTC (23d ago)**.
 | `creator-companion` | 291 / 291 (100.0%) |
 | `creator-economy` | 87 / 87 (100.0%) |
 | `example-central` | 7 / 7 (100.0%) |
-| `feature-requests` | 14,607 / 14,608 (99.99%) |
+| `feature-requests` | 14,608 / 14,609 (99.99%) |
 | `impostors` | 92 / 92 (100.0%) |
 | `ios-mobile-beta` | 275 / 275 (100.0%) |
 | `localization` | 668 / 668 (100.0%) |
 | `merch` | 37 / 37 (100.0%) |
 | `noise-beta` | 6 / 6 (100.0%) |
-| `open-beta` | 3,440 / 3,440 (100.0%) |
+| `open-beta` | 3,439 / 3,439 (100.0%) |
 | `persistence` | 74 / 74 (100.0%) |
 | `sdk-bug-reports` | 1,481 / 1,481 (100.0%) |
 | `third-person-view` | 85 / 85 (100.0%) |
