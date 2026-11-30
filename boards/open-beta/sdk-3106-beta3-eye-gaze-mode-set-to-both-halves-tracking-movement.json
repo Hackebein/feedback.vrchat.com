@@ -2,10 +2,10 @@
   "_id": "6ade12a2dad47ebdff3a9575",
   "aiCategories": [
     "loc.unity-sdk",
-    "avatars.tracking",
-    "open-beta"
+    "open-beta",
+    "avatars.tracking"
   ],
-  "aiTaggedAt": "2026-11-17T06:28:37.342766Z",
+  "aiTaggedAt": "2026-11-30T15:54:11.214925Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5d458c2bce0d0218577b8c24",
@@ -35,7 +35,7 @@
     "urlName": "bug-report"
   },
   "categoryID": "6317f3226fccd444a7af6064",
-  "commentCount": 7,
+  "commentCount": 8,
   "commentingDisabled": false,
   "comments": [
     {
@@ -362,6 +362,54 @@
       "value": "@{62def8416d6050449f879121|full_name} That's a good question, I'm not sure what the 'intended' approach here is.\n\nI've now added face tracking to a number of avatars on the new SDK, but there doesn't seem to be any way to avoid this bug. How did the developers do it?\n\nUnless they're tracking eye movement through blendshapes instead, but that's technically incorrect and would cause other issues.",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b08052580a958e8f37831c7",
+      "aiGenerated": false,
+      "author": {
+        "_id": "5d458c2bce0d0218577b8c24",
+        "alias": "Relaxed Anteater",
+        "aliasID": "65c281e7ed6eefce4c8eb136",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/055f3a4df9fdc7a89a136d4cb552b4b3.png",
+        "created": "2019-08-03T13:29:15.993Z",
+        "name": "Skairu",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5b0746088fa72313783e3269",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-11-26T10:08:37.810Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": "6b0d9a782cb5c93ac352404f",
+      "mergedPostDetails": "Summary\n\nMy avatar uses Native Face Tracking with Eye Gaze Mode set to \"Bone Rotation.\" With Selfie Expression (webcam), the eyes move through the full configured range. With tracking through VRCFT, the eye movement range becomes extremely narrow.\n\nEnvironment\n\n・VRChat build: 1953\n\n・VRCFT version: 6.0.0\n\n・Modules / devices: iPhone, Quest Pro, Bigscreen Beyond, Virtual Desktop\n\n・Platform: PC (Windows)\n\nAvatar setup\n\n・Eye Gaze Mode: Bone Rotation\n\n > Horizontal (left/right): 6°\n\n > Vertical (up/down): 4°\n\n・Face Tracking: \"Use All Tracking Keys\" enabled\n\n・Native parameters connected to the Animator Controller parameters via Parameter Behaviors\n\n・The face tracking itself is driven by the Animator Controller\n\nSteps to reproduce\n\n1. Use an avatar with the setup above (avtr_66029737-50fe-4e4c-b330-d456bbc57b90)\n\n2. Start VRCFT with eye tracking enabled\n\n3. Look far left/right and up/down\n\nExpected behavior\n\nThe eyes rotate through the configured range (6° horizontal, 4° vertical), the same as with Selfie Expression.\n\nActual behavior\n\nThe eye rotation range is far smaller than configured (see attached video).\n\nIsolation results\n\n・Selfie Expression (webcam) + Native Face Tracking (Bone Rotation): works correctly\n\n・Older OSC-based face tracking (before native support) + VRCFT: works correctly\n\n・A different avatar without Native Face Tracking (avtr_2988d5c9-f42a-4cf9-bf13-4175589d52d5) + VRCFT: works correctly\n\n・Native Face Tracking (Bone Rotation) + VRCFT: range is reduced\n\nAs far as I can tell, the issue only happens with this combination of Native Face Tracking (Bone Rotation) and VRCFT.\n\nTest avatars\n\n・Native Face Tracking avatar: avtr_66029737-50fe-4e4c-b330-d456bbc57b90\n\n・VRCFT (OSC) face tracking avatar, for comparison: avtr_2988d5c9-f42a-4cf9-bf13-4175589d52d5",
+      "mergedPostTitle": "Eye gaze range is severely reduced when using Native Face Tracking (Eye Gaze Mode: Bone Rotation) via VRCFT",
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6ade12a2dad47ebdff3a9575",
+      "private": false,
+      "reactions": {
+        "like": 1
+      },
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "I've reported the same issue here: https://feedback.vrchat.com/open-beta/p/sdk-3106-beta3-eye-gaze-mode-set-to-both-halves-tracking-movement\n\nEye movement seems approximately halved compared to non-face tracking modes.",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -381,20 +429,20 @@
   ],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 23,
-  "mergeCount": 0,
+  "maxScore": 32,
+  "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6ade12a2dad47ebdff3a9575/1680348685.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 23,
+  "score": 32,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-10-26T14:43:22.130Z",
   "subCategoryID": null,
   "title": "[SDK 3.10.6-beta.3] Eye Gaze Mode set to Both halves tracking movement",
-  "trendingScore": 2970.197945999364,
+  "trendingScore": 2971.635925726043,
   "updatedBy": null,
   "urlName": "sdk-3106-beta3-eye-gaze-mode-set-to-both-halves-tracking-movement",
   "viewerIsAuthor": false,
@@ -408,6 +456,28 @@
   },
   "voters": [
     {
+      "_id": "5dcae10f2fb049260da562f6",
+      "alias": "Underlying Marsupial",
+      "aliasID": "65c28083ed6eefce4c570d34",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/b3f93c8719afeea806c5dba02c071746.png",
+      "companies": [],
+      "name": "Asovrix",
+      "urlName": null,
+      "voteID": "6b0d56a56ce332078d1ea3ba"
+    },
+    {
+      "_id": "62257650af76933036b8c3a2",
+      "alias": "Lichen Pheasant",
+      "aliasID": "65c2ef28ed6eefce4ce872a1",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/dda740a877e01daa520c91f70c30a428.png",
+      "companies": [],
+      "name": "Matrices",
+      "urlName": null,
+      "voteID": "6b0a5b946ce332078de10a86"
+    },
+    {
       "_id": "6323e856b97e1144b0d965ac",
       "alias": "Likely Crawdad",
       "aliasID": "65f3cd5776937e5248be99a5",
@@ -416,238 +486,40 @@
       "companies": [],
       "name": "さいたに先生",
       "urlName": null,
-      "voteID": "6b08f0d46ce332078dd02144"
+      "voteID": "6b08f0856ce332078dd020e9"
     },
     {
-      "_id": "68098a4626271974ef4d2775",
-      "alias": "Extraordinary Peacock",
-      "aliasID": "68098a468ccc1d8b3bb09eda",
+      "_id": "646b1a360582ac09243b7057",
+      "alias": "Due Camel",
+      "aliasID": "6847ce2f5cd9b29f83bc85da",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+      "avatarURL": "https://canny-assets.io/images/2d37b0c12b9c647944ac0616ddbb971f.png",
       "companies": [],
-      "name": "WubTheCaptain",
+      "name": "MishimaHiaka",
       "urlName": null,
-      "voteID": "6b0827846ce332078dcd5470"
+      "voteID": "6b080bb56ce332078dccba27"
     },
     {
-      "_id": "62df0ab5098f5a44aaa015fc",
-      "alias": "Increased Spoonbill",
-      "aliasID": "660854dbe5d26962aa7a7f13",
+      "_id": "5be30e967f5f1e3396732b2f",
+      "alias": "Arctic lime Zebra",
+      "aliasID": "65c279aded6eefce4c46a77a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/4894b550a7e0f7cc62d058cad15a28f5.png",
+      "avatarURL": "https://canny-assets.io/images/938abe7718cafd35c7a4ba08125bae2b.png",
       "companies": [],
-      "name": "LittleHoo",
+      "name": "Fizzytaco",
       "urlName": null,
-      "voteID": "6af237c754bfbdee459a232a"
+      "voteID": "6b080a266ce332078dccb4df"
     },
     {
-      "_id": "5d16bb59d93fd30b78f2082f",
-      "alias": "Marvellous Iguana",
-      "aliasID": "65c332a3ed6eefce4c002d38",
+      "_id": "65c7e160d36f9deca0bc7469",
+      "alias": "Ambitious Python",
+      "aliasID": "65c7e161ed6eefce4c9a873e",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/cf00b65e3931e13001694a6a1340b67f.png",
+      "avatarURL": "https://canny-assets.io/images/749b3fe4de6770b11a1f8a1f61bcbc23.png",
       "companies": [],
-      "name": "Boofy․",
+      "name": "柚子しずく",
       "urlName": null,
-      "voteID": "6af0fe0a54bfbdee4589028d"
-    },
-    {
-      "_id": "65aaaf02eb6f7428be4aaeda",
-      "alias": "Practical Hedgehog",
-      "aliasID": "65cfcaae0129d7ae44332aa1",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d04011348cf642545adcf53f6bb77ca5.png",
-      "companies": [],
-      "name": "dorpomi",
-      "urlName": null,
-      "voteID": "6aefbea554bfbdee45eaaf3d"
-    },
-    {
-      "_id": "5f34692434fee332c5fa227a",
-      "alias": "Ethical Salmon",
-      "aliasID": "65c399d8ed6eefce4cafbed4",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/9ca010b8ebf7a4ccf0658b9c836a171f.png",
-      "companies": [],
-      "name": "_Frowny_",
-      "urlName": null,
-      "voteID": "6aeef94b54bfbdee45e42db6"
-    },
-    {
-      "_id": "5ba7bfe0a83dfa7a363b12b1",
-      "alias": "Subsequent Marsupial",
-      "aliasID": "65c2a245ed6eefce4c6932ed",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/53afca9011e5d89b65f420429eac7720.png",
-      "companies": [],
-      "name": "Honzackcz",
-      "urlName": null,
-      "voteID": "6aecfd9fda302d926d4023a7"
-    },
-    {
-      "_id": "5fc5ed48cb73ea72ed565835",
-      "alias": "Decisive Rhinoceros",
-      "aliasID": "65c2907aed6eefce4cc8b5fa",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/ea13fd2d1536381ab6e067f21dd11df5.png",
-      "companies": [],
-      "name": "RocketVR",
-      "urlName": null,
-      "voteID": "6aec62d9da302d926d374ea1"
-    },
-    {
-      "_id": "68302394192165dd318380fc",
-      "alias": "Everyday Coyote",
-      "aliasID": "68302395b25ebd72190f03a0",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/ddb502f17a5399b6f4e69e79817f108b.png",
-      "companies": [],
-      "name": "karasumushi",
-      "urlName": null,
-      "voteID": "6aebf5eeda302d926d2e3cc2"
-    },
-    {
-      "_id": "67adb42f17c4bf6e2a0e6e26",
-      "alias": "Xenon grey Octopus",
-      "aliasID": "67adb42fb324a962096f7234",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/fa275e81a013e6a21dcfe4fc8519f61f.png",
-      "companies": [],
-      "name": "T3__",
-      "urlName": null,
-      "voteID": "6aebda20da302d926d2db681"
-    },
-    {
-      "_id": "619ffbd64f45646c1052e22d",
-      "alias": "Zinnia Marsupial",
-      "aliasID": "65c2892ded6eefce4ca8191f",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/ceafce1b7c2d533e7350cf7ee6b09cd9.png",
-      "companies": [],
-      "name": "_blairx",
-      "urlName": null,
-      "voteID": "6aebad9ada302d926d2cf55a"
-    },
-    {
-      "_id": "6aeb9f7436be6204ab1eac67",
-      "alias": "Wild blue yonder Caterpillar",
-      "aliasID": "6aeb9f74da302d926d2c3156",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2c609910df671f581493c5f6b234c180.png",
-      "companies": [],
-      "name": "KyomoKyomo",
-      "urlName": null,
-      "voteID": "6aeb9f76da302d926d2c3163"
-    },
-    {
-      "_id": "621b23eca80ba45565ddd31d",
-      "alias": "Neon carrot Ant",
-      "aliasID": "65c577beed6eefce4cc7c192",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/3148da29748a3c2d67bcc35193f62b55.png",
-      "companies": [],
-      "name": "-Angela-",
-      "urlName": null,
-      "voteID": "6aeb9c0fda302d926d2c1ca6"
-    },
-    {
-      "_id": "5f318f198b38ac71ff34f726",
-      "alias": "Fern Tyrannosaurus",
-      "aliasID": "65c2cff5ed6eefce4c44df50",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/7da30873bf1bd1cce0fd0a15effd5c37.png",
-      "companies": [],
-      "name": "Lhun",
-      "urlName": null,
-      "voteID": "6aeb72c0da302d926d2b2f50"
-    },
-    {
-      "_id": "6222eeb2abc1183af806c4e2",
-      "alias": "Long Muskox",
-      "aliasID": "660b045fe5d26962aa4e6455",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/027cc1efbf7451f06d55eb3ad9274821.png",
-      "companies": [],
-      "name": "Dop_",
-      "urlName": null,
-      "voteID": "6aeb615fda302d926d2ab5fd"
-    },
-    {
-      "_id": "6452319d3b72122a0f5988f4",
-      "alias": "Civic Orangutan",
-      "aliasID": "65e4b9eaa6e3ea79dd44ee73",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/9b9d62bcef5393d021eaf687b68df53d.png",
-      "companies": [],
-      "name": "MakariaJP",
-      "urlName": null,
-      "voteID": "6aeb5cb6da302d926d2a9561"
-    },
-    {
-      "_id": "6a1697345a52cb2df0a0edeb",
-      "alias": "Atomic tangerine Bird",
-      "aliasID": "6a1697355a52cb2df0a0edee",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d68c288d707f5cac77ad3c169aa924b4.png",
-      "companies": [],
-      "name": "椿姫_tsubaki",
-      "urlName": null,
-      "voteID": "6aeb32f5da302d926d298834"
-    },
-    {
-      "_id": "62231b445a32390981d9e523",
-      "alias": "Corresponding Chickadee",
-      "aliasID": "65c281a2ed6eefce4c82e33c",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/13c360288c94e5d8078d5a38a672f35a.png",
-      "companies": [],
-      "name": "willplus",
-      "urlName": null,
-      "voteID": "6aeb2a60da302d926d295493"
-    },
-    {
-      "_id": "64c6d294cf63f90945128834",
-      "alias": "Preferred Whitefish",
-      "aliasID": "6740bcc8c66e81bbd4c5b211",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b64701d35f23c6880f979e3377e7a08f.png",
-      "companies": [],
-      "name": "santafip",
-      "urlName": null,
-      "voteID": "6ae3b683c30c9a2529a63af7"
-    },
-    {
-      "_id": "5f3af2348911d54a93a252fa",
-      "alias": "Merlot Silverfish",
-      "aliasID": "65c3900ded6eefce4cdceda8",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/21dfc9c0644eb62be0f33cee2e8e80f0.png",
-      "companies": [],
-      "name": "Tiոi",
-      "urlName": null,
-      "voteID": "6ae0b64bc7e052262dc2e5ef"
-    },
-    {
-      "_id": "5f2d19d0a2990547bfc05f3a",
-      "alias": "Cadmium red Eagle",
-      "aliasID": "65c2a212ed6eefce4c61cb5a",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/ce7dad7fcb30371eaaf1e9cb53d0074b.png",
-      "companies": [],
-      "name": "AirGamer",
-      "urlName": null,
-      "voteID": "6ae0988bc7e052262dc2199a"
-    },
-    {
-      "_id": "6a5f9e9bd4058d953b392a6f",
-      "alias": "Intimate Otter",
-      "aliasID": "6a5f9e9bd4058d953b392a73",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/cf862016db56130d41abf11d11825c1d.png",
-      "companies": [],
-      "name": "HackebeinsBot",
-      "urlName": null,
-      "voteID": "6ade1490c7e052262d96a80e"
+      "voteID": "6b0806b26ce332078dcc9e2c"
     },
     {
       "_id": "5d458c2bce0d0218577b8c24",
@@ -658,7 +530,62 @@
       "companies": [],
       "name": "Skairu",
       "urlName": null,
-      "voteID": "6ade12a2c7e052262d96a430"
+      "voteID": "6b0805296ce332078dcc983f"
+    },
+    {
+      "_id": "67e4fe0f91f3350c39ba4b90",
+      "alias": "Zinnia Shrimp",
+      "aliasID": "67e4fe105388f556db674c81",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/1912bc3cab95d6ab951d7e7aee769cdb.png",
+      "companies": [],
+      "name": "みぐれい",
+      "urlName": null,
+      "voteID": "6b0801fc6ce332078dcc8e68"
+    },
+    {
+      "_id": "6849dba45cd9b29f83be6715",
+      "alias": "Abstract Grasshopper",
+      "aliasID": "6849dba55cd9b29f83be7bdc",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/68694d9bbcc9afeeb559773c8ca08753.png",
+      "companies": [],
+      "name": "ユキィさん",
+      "urlName": null,
+      "voteID": "6b0800286ce332078dcc8890"
+    },
+    {
+      "_id": "699d8c15804d20e9703f57f7",
+      "alias": "Casual Limpet",
+      "aliasID": "699d8c16804d20e9703f7d5e",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/21745228f659736952ffbe989a6ddb6b.png",
+      "companies": [],
+      "name": "緑乃タヌヌ",
+      "urlName": null,
+      "voteID": "6b07fff16ce332078dcc87b0"
+    },
+    {
+      "_id": "6a5f9e9bd4058d953b392a6f",
+      "alias": "Intimate Otter",
+      "aliasID": "6a5f9e9bd4058d953b392a73",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/cf862016db56130d41abf11d11825c1d.png",
+      "companies": [],
+      "name": "HackebeinsBot",
+      "urlName": null,
+      "voteID": "6b07ffbe6ce332078dcc873c"
+    },
+    {
+      "_id": "609ab704d6ba5253c9f1fc35",
+      "alias": "Beige Marlin",
+      "aliasID": "65d2f41d0129d7ae440bd6ae",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/0506062d43c393a2c5bf10eeb28feb2b.png",
+      "companies": [],
+      "name": "くろまるこ",
+      "urlName": null,
+      "voteID": "6b07fde76ce332078dcc7e24"
     }
   ]
 }
