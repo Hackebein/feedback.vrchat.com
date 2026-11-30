@@ -2,7 +2,7 @@
 
 Collected: **39,801** posts.<br>
 Freshness: From **2026-07-21 15:34 UTC (132d ago)** to now.<br>
-Scrape horizon: **2026-11-06 23:59 UTC (23d ago)**.
+Scrape horizon: **2026-11-07 04:39 UTC (23d ago)**.
 
 ## Boards
 
@@ -13,7 +13,7 @@ Scrape horizon: **2026-11-06 23:59 UTC (23d ago)**.
 | `avatar-30` | 905 / 905 (100.0%) |
 | `avatar-accessories` | 12 / 12 (100.0%) |
 | `avatar-marketplace` | 82 / 82 (100.0%) |
-| `bug-reports` | 13,604 / 13,602 (100.0%) |
+| `bug-reports` | 13,609 / 13,607 (100.0%) |
 | `client-bug-reporting` | 179 |
 | `creator-companion` | 291 / 291 (100.0%) |
 | `creator-economy` | 87 / 87 (100.0%) |
@@ -24,7 +24,7 @@ Scrape horizon: **2026-11-06 23:59 UTC (23d ago)**.
 | `localization` | 668 / 668 (100.0%) |
 | `merch` | 37 / 37 (100.0%) |
 | `noise-beta` | 6 / 6 (100.0%) |
-| `open-beta` | 3,445 / 3,445 (100.0%) |
+| `open-beta` | 3,440 / 3,440 (100.0%) |
 | `persistence` | 74 / 74 (100.0%) |
 | `sdk-bug-reports` | 1,481 / 1,481 (100.0%) |
 | `third-person-view` | 85 / 85 (100.0%) |
