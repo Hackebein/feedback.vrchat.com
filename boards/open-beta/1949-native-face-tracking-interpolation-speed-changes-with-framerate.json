@@ -2,10 +2,12 @@
   "_id": "6af93d6f8e7aad93e94a923d",
   "aiCategories": [
     "loc.pc-client",
+    "loc.in-world",
     "platforms.pc.steam",
-    "avatars.tracking"
+    "avatars.tracking",
+    "client.osc"
   ],
-  "aiTaggedAt": "2026-11-16T16:13:36.925840Z",
+  "aiTaggedAt": "2026-12-01T05:25:47.465137Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "649b83fd8ca61609383735ec",
@@ -35,7 +37,7 @@
     "urlName": "bug-report"
   },
   "categoryID": "6317f3226fccd444a7af6064",
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -82,6 +84,50 @@
       "statusChangeID": "6afb2b0b4821636fefd569f2",
       "statusChangeNewStatus": "tracked",
       "value": "",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b0e55da59284370cab6f1f3",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6ac6326db987445a69dd9860",
+        "alias": "Neon blue Meadowlark",
+        "aliasID": "6ac6326eb987445a69dd9864",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/22efb83604a1d453f0c03ca6dafdb123.png",
+        "created": "2026-10-07T11:52:13.706Z",
+        "name": "星星想吃桃",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5b0746088fa72313783e3269",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-01T05:06:34.325Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6af93d6f8e7aad93e94a923d",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "Native face tracking can feel a beat behind at low FPS.\n\nVRChat PC client 2026.4.2 Build 1953\n\nI wanted to add something to the native face tracking report. With OSC Face Tracking Smoothing on, my avatar’s eyes and mouth can lag when FPS drops, even though the tracking app keeps sending as usual. A sudden drop can make an expression stick for a moment.\n\nWhy it’s worse when FPS drops\n\nLooking at the Build 1953 client, if several OSC packets arrive between game frames, only the latest one goes into smoothing. At low FPS, that can leave bigger gaps between the face tracking samples that make it into the buffer.\n\nThe smoother uses four samples to join up the motion. It shows a slightly older expression to give the later samples time to arrive. It estimates the gap from the packets that make it into the buffer, using 90% of the old estimate and 10% of the latest gap. Then it looks back by twice that amount.\n\nAt 90 samples a second going into the buffer, that’s about 22 ms. At a steady 30, it’s about 67 ms. If the delay jumps after a frame drop, playback can only move forward, so it has to wait for the new playback time to catch up.\n\n Possible improvements\n\n1. Could the game save each valid OSC packet with its arrival time in a small buffer, then use that buffer to pick what to show each frame?\n\n2. The delay could be a fixed number of milliseconds or follow how often OSC packets actually arrive. The current four-sample interpolation can still do the smoothing. I’d like it to feel about the same when my FPS drops.\n\nThis would help keep blink peaks from getting overwritten. A really quick blink can still fall between two frames. If the game skips over a peak it actually received, could it show that strongest closure for at least one frame?",
       "viewerReactions": null,
       "voteID": null
     }
