@@ -1,12 +1,12 @@
 {
   "_id": "6ae3c21f8cd804f45f16deba",
   "aiCategories": [
-    "loc.in-world",
     "loc.unity-sdk",
+    "sdk.vrcsdk",
     "avatars.tracking",
     "avatars.expressions"
   ],
-  "aiTaggedAt": "2026-12-01T16:36:45.727378Z",
+  "aiTaggedAt": "2026-12-01T23:57:18.422464Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5f2d19d0a2990547bfc05f3a",
@@ -36,7 +36,7 @@
     "urlName": "bug-report"
   },
   "categoryID": "6616d2d2a2e6663fc0beca36",
-  "commentCount": 6,
+  "commentCount": 7,
   "commentingDisabled": false,
   "comments": [
     {
@@ -262,6 +262,62 @@
       "statusChangeID": "6b0ef794c29793d6d1d590c2",
       "statusChangeNewStatus": "needs more information",
       "value": "This might be a duplicate of https://feedback.vrchat.com/bug-reports/p/animator-defaults-are-improperly-changed-only-on-remote-clients-when-native-ft-i. Does this issue still occur in the latest version of VRChat (2026.4.2)?",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b0f5ba9e44387eca01ffb85",
+      "aiGenerated": false,
+      "author": {
+        "_id": "5f2d19d0a2990547bfc05f3a",
+        "alias": "Cadmium red Eagle",
+        "aliasID": "65c2a212ed6eefce4c61cb5a",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/ce7dad7fcb30371eaaf1e9cb53d0074b.png",
+        "created": "2020-08-07T09:07:28.872Z",
+        "name": "AirGamer",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5d09629c3511d825c8e56214",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-01T23:43:37.258Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "62b61f8ec938a62475e4cd14",
+          "alias": "Zircon Canidae",
+          "aliasID": "65c26e06ed6eefce4c5e475a",
+          "anonymized": false,
+          "avatarURL": null,
+          "created": "2022-06-24T20:33:18.686Z",
+          "name": "_tau_",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b0ef794c29793d6d1d590c3",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6ae3c21f8cd804f45f16deba",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{62b61f8ec938a62475e4cd14|full_name} This got fixed in the same update that fixed intricate animators.\n\nI had assumed that fix was aimed at this issue (as much as nothing in this animator could be considered intricate).",
       "viewerReactions": null,
       "voteID": null
     }
