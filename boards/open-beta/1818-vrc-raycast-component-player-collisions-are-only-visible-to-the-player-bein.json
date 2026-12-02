@@ -1,11 +1,12 @@
 {
   "_id": "69cfe037d084c3d47bb98858",
   "aiCategories": [
-    "loc.in-world",
+    "loc.pc-client",
     "open-beta",
-    "sdk.vrcsdk"
+    "platforms.pc.steam",
+    "avatars.dynamics"
   ],
-  "aiTaggedAt": "2026-09-06T15:56:06.099483Z",
+  "aiTaggedAt": "2026-12-02T14:39:31.174594Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "612a02ff537735196f11ff83",
@@ -35,7 +36,7 @@
     "urlName": "bug-report"
   },
   "categoryID": "6317f3226fccd444a7af6064",
-  "commentCount": 6,
+  "commentCount": 7,
   "commentingDisabled": false,
   "comments": [
     {
@@ -342,6 +343,51 @@
       "value": "Seems to still be the case, the \"Player\" layer seems to not work at all\n\nPlayerLocal works, but can't target player's head (since it shouldn't even exist in this case)",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b102c74f179a0249e82250c",
+      "aiGenerated": false,
+      "author": {
+        "_id": "65f4b1a3d0a7a0c657a7d3a8",
+        "alias": "Deliberate Salamander",
+        "aliasID": "65f4b1a4a63714bcb30cf144",
+        "anonymized": false,
+        "avatarURL": "https://canny.io/images/4fed24a231f639b2d91d2974added056.png",
+        "created": "2024-03-15T20:37:55.984Z",
+        "name": "Dexvoid",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5b0746088fa72313783e3269",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-02T14:34:28.191Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "69cfe037d084c3d47bb98858",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": "6b102c74f179a0249e82250b",
+      "statusChangeNewStatus": "complete",
+      "value": "Changes were made to resolve this issue in client release 2026.4.1. Please note that raycast components on existing avatars must be set to version 1.1 or higher and reuploaded to be able to detect other players.\n\nSee the VRCRaycast Trigger Detection section from this developer update for more information: https://ask.vrchat.com/t/developer-update-8-october-2026/49095#p-91269-vrcraycast-trigger-detection-9",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -369,8 +415,8 @@
   "pinnedComment": null,
   "score": 87,
   "sourceFeatureExtractionItem": null,
-  "status": "tracked",
-  "statusChanged": "2026-04-07T14:55:26.684Z",
+  "status": "complete",
+  "statusChanged": "2026-12-02T14:34:28.160Z",
   "subCategoryID": null,
   "title": "[1818] VRC Raycast component player collisions are only visible to the player being collided with.",
   "trendingScore": 2959.821201656693,
