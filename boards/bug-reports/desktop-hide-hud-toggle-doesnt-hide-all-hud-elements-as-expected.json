@@ -6,7 +6,7 @@
     "platforms.pc.desktop",
     "client.settings"
   ],
-  "aiTaggedAt": "2026-12-02T22:02:55.006899Z",
+  "aiTaggedAt": "2026-12-02T22:21:47.020694Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6a7cece9c92bc8aa59e73914",
@@ -38,7 +38,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "Even after toggling \"Hide HUD\" in the Desktop HUD settings, part of it still remains visible when the small menu is open.\n\nI don't see a way to hide this non-essential HUD element without adjusting the opacity, which would also affect other important things like notifications.",
+  "details": "Even after toggling \"Hide HUD\" in the Desktop HUD settings, part of it still remains visible when the small menu is open.\n\nThe tooltip for this toggle says \"Hides the HUD panels. Notifications and Face Mirror are not affected.\" which would imply that this should be hidden with this setting.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -62,10 +62,10 @@
   "status": "open",
   "statusChanged": "2026-12-02T21:55:49.315Z",
   "subCategoryID": null,
-  "title": "Desktop \"Hide HUD\" toggle doesn't hide all non-essential Desktop HUD elements",
+  "title": "Desktop \"Hide HUD\" toggle doesn't hide all HUD elements as expected",
   "trendingScore": 2971.0865848657195,
-  "updatedBy": null,
-  "urlName": "desktop-hide-hud-toggle-doesnt-hide-all-non-essential-desktop-hud-elements",
+  "updatedBy": "6a7cece9c92bc8aa59e73914",
+  "urlName": "desktop-hide-hud-toggle-doesnt-hide-all-hud-elements-as-expected",
   "viewerIsAuthor": false,
   "viewerVote": 0,
   "voteSettings": {
