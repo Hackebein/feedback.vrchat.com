@@ -1,0 +1,93 @@
+{
+  "_id": "6b0f71f35c59566eb9799a4e",
+  "aiCategories": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
+  "aiTaggedAt": "2026-12-02T01:22:55.960451Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "5e4ca2145f9b3726b3b389e7",
+    "alias": "Wild strawberry Canidae",
+    "aliasID": "65c26ed9ed6eefce4c854f57",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/431c646bb6e39ad21ee4221521bb4e8c.png",
+    "created": "2020-02-19T02:48:52.222Z",
+    "name": "anatawa12",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "5e4ca2145f9b3726b3b389e7",
+  "board": {
+    "_id": "5d09629c3511d825c8e56214",
+    "name": "SDK Bug & Feature Requests",
+    "urlName": "sdk-bug-reports"
+  },
+  "boardID": "5d09629c3511d825c8e56214",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6616d2d2a2e6663fc0beca36",
+    "created": "2024-04-10T17:56:34.317Z",
+    "name": "Bug Report",
+    "parentID": null,
+    "urlName": "bug-report"
+  },
+  "categoryID": "6616d2d2a2e6663fc0beca36",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-02T01:18:43.895Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "This is the same as the following Canny post, recreated since it's old: https://feedback.vrchat.com/sdk-bug-reports/p/udonsharp-watchlog-causing-extreme-long-reloading-domain-time-and-editor-stutter\n\nThe watchlog feature in UdonSharp integrated to VRCSDK adds CleanupLogWatcher to beforeAssemblyReload in editor update event (every frame) without checking duplicates while `AppData/LocalLow/VRChat/VRChat` does not exist.\n\nAs a result, CleanupLogWatcher is called millions of times on domain reload.\n\nThis freezes domain reload for hours, which prevents updating udon scripts and SDKs without forcibly stopping Unity Editor.\n\nThere is one pull request intended to fix this issue. it has one downside: it stops polling VRChat directory existence. This would reduce editor loop lag, but it might be an unintended side effects.\n\nhttps://github.com/vrchat-community/UdonSharp/pull/170\n\nAnother possible fix for this freeze without disabling polling is inserting `AssemblyReloadEvents.beforeAssemblyReload -= CleanupLog` just before `+=`.\n\nThis is a known idiom for idempotent event subscription.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [],
+  "files": [],
+  "ideaID": "6b0f71f35c59566eb9799a4d",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b0f71f35c59566eb9799a4e/202315311.jpeg",
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-02T01:18:43.895Z",
+  "subCategoryID": null,
+  "title": "[3.4.x-3.11.0-beta] Watchlog causing freeze in Reload Domain",
+  "trendingScore": 2970.5581002311555,
+  "updatedBy": null,
+  "urlName": "34x-3110-beta-watchlog-causing-freeze-in-reload-domain",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "5e4ca2145f9b3726b3b389e7",
+      "alias": "Wild strawberry Canidae",
+      "aliasID": "65c26ed9ed6eefce4c854f57",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/431c646bb6e39ad21ee4221521bb4e8c.png",
+      "companies": [],
+      "name": "anatawa12",
+      "urlName": null,
+      "voteID": "6b0f71f36ce332078d6af624"
+    }
+  ]
+}
