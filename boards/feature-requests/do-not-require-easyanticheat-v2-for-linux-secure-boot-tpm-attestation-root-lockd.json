@@ -1,11 +1,9 @@
 {
   "_id": "6acfc2d6e62a468248bc2ca2",
   "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.settings"
+    "vrchat-meta"
   ],
-  "aiTaggedAt": "2026-12-03T14:26:02.430960Z",
+  "aiTaggedAt": "2026-12-03T14:43:53.249985Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62df117d465d5152bc5d38a8",
@@ -29,55 +27,9 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 75,
+  "commentCount": 76,
   "commentingDisabled": false,
   "comments": [
-    {
-      "_id": "6b115c6af644fc59cc9e78db",
-      "aiGenerated": false,
-      "author": {
-        "_id": "65201d0bf97ccaf6d6247ef0",
-        "alias": "Appropriate Catshark",
-        "aliasID": "65dbb4a10129d7ae4402e9f0",
-        "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d8fca330533942f5a23f5854c234394a.png",
-        "created": "2023-10-06T14:43:23.453Z",
-        "name": "Tarin Coyote",
-        "serviceAccount": false,
-        "urlName": null
-      },
-      "authorID": null,
-      "boardID": "58c62efae9868f3662e9d9a1",
-      "companyID": "58c62e995865713647a7115d",
-      "created": "2026-12-03T12:11:22.087Z",
-      "deleted": false,
-      "deletedAt": null,
-      "fileURLs": [],
-      "files": [],
-      "imageURLs": [],
-      "integrationSourceType": null,
-      "internal": false,
-      "itemSourceType": null,
-      "mentionedUserIDs": null,
-      "mentionedUsers": [],
-      "mergeID": null,
-      "parentID": null,
-      "pinned": false,
-      "postDeleted": false,
-      "postID": "6acfc2d6e62a468248bc2ca2",
-      "private": false,
-      "reactions": {
-        "like": 1
-      },
-      "restoredAt": null,
-      "sourceFeatureExtractionItemID": null,
-      "sourceLink": null,
-      "spam": false,
-      "statusChangeID": null,
-      "value": "I really hope VRChat doesn’t end up requiring this, seems like a massive overreach on the part of Epic Games. But, with VRC’s track record of completely ignoring everything their community wants, I won’t hold my breath.\n\nResonite is a bit too hard for me, but ChilloutVR exists and I will absolutely ditch VRChat for an alternative if this gets put into the game.",
-      "viewerReactions": null,
-      "voteID": null
-    },
     {
       "_id": "6b115ca6f644fc59cc9e7d6e",
       "aiGenerated": false,
@@ -309,7 +261,7 @@
       "postID": "6acfc2d6e62a468248bc2ca2",
       "private": false,
       "reactions": {
-        "like": 6
+        "like": 7
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -355,7 +307,7 @@
       "postID": "6acfc2d6e62a468248bc2ca2",
       "private": false,
       "reactions": {
-        "like": 5
+        "like": 6
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -401,7 +353,7 @@
       "postID": "6acfc2d6e62a468248bc2ca2",
       "private": false,
       "reactions": {
-        "like": 3
+        "like": 5
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -447,7 +399,7 @@
       "postID": "6acfc2d6e62a468248bc2ca2",
       "private": false,
       "reactions": {
-        "like": 2
+        "like": 3
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -605,6 +557,50 @@
       "value": "@{6b115c978897d632c100009a|full_name}Sadly I can't choose to bring my friends stuck on Quest, so pleading is my only option.",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b117e527ad11fa5c8763316",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b11781644b7698035e90e84",
+        "alias": "Normal Starfish",
+        "aliasID": "6b1178176ce332078d74f226",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/ed79ba5d4ce5f863d309068b0453d1db.png",
+        "created": "2026-12-03T14:09:26.694Z",
+        "name": "Jesper Cheetah",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-03T14:36:02.795Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6acfc2d6e62a468248bc2ca2",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "Seems like most Linux setups require things like custom kernel compilation options, kernel patches or DKMS for VR to function at all. For example nvidia-kernel-dkms on Debian. And if I understand correctly, EACv2 effectively bans that.\n\nSo, if VRChat requires EACv2 it would cease to be VR compatible, which kinda defeats the whole point of VRChat? Even desktop mode might become impossible?",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -622,20 +618,20 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 371,
+  "maxScore": 377,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6acfc2d6e62a468248bc2ca2/1869700405.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 371,
+  "score": 377,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-10-14T17:58:46.553Z",
   "subCategoryID": null,
   "title": "Do not require EasyAntiCheat v2 for Linux - Secure Boot/TPM attestation/root lockdown/etc",
-  "trendingScore": 2975.813233523856,
+  "trendingScore": 2975.832587258979,
   "updatedBy": null,
   "urlName": "do-not-require-easyanticheat-v2-for-linux-secure-boot-tpm-attestation-root-lockd",
   "viewerIsAuthor": false,
@@ -648,6 +644,61 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6b117f8a155d52bf29d31c0e",
+      "alias": "Square Chinchilla",
+      "aliasID": "6b117f8a6ce332078d751e1e",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/aeb4f84419a743a295f9c91480f7d55b.png",
+      "companies": [],
+      "name": "LamaSlayer",
+      "urlName": null,
+      "voteID": "6b117f8d6ce332078d751e27"
+    },
+    {
+      "_id": "6262b8b773c43d529b54cf68",
+      "alias": "Prepared Catshark",
+      "aliasID": "65c68875ed6eefce4cf6b5e8",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/7fc0dbb8efee34a4f941a36bf06b5ca9.png",
+      "companies": [],
+      "name": "Arsenicu",
+      "urlName": null,
+      "voteID": "6b117f246ce332078d751c01"
+    },
+    {
+      "_id": "6b117ef8ddafd70eee00113e",
+      "alias": "Alright Lark",
+      "aliasID": "6b117ef96ce332078d751b56",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/7d52e46d5422c990c1dceeeff0be2368.png",
+      "companies": [],
+      "name": "omicromn",
+      "urlName": null,
+      "voteID": "6b117efb6ce332078d751b62"
+    },
+    {
+      "_id": "6051ba310127dc2014bf1392",
+      "alias": "Net Dove",
+      "aliasID": "65cac66fed6eefce4c083d26",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/e2f31aa87e70ac098f868c7ffecf95db.png",
+      "companies": [],
+      "name": "1TheBlueWii1",
+      "urlName": null,
+      "voteID": "6b117e1b6ce332078d751714"
+    },
+    {
+      "_id": "67a46f13f0630b2e2a734311",
+      "alias": "Electronic Wolf",
+      "aliasID": "67a46f13afacf378f14e6058",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/31727e294c701f8ab56c4d90928e31bd.png",
+      "companies": [],
+      "name": "Necc86",
+      "urlName": null,
+      "voteID": "6b117d7a6ce332078d75143a"
+    },
     {
       "_id": "6285485c3eceb10b6309969b",
       "alias": "Established Pelican",
@@ -1142,61 +1193,6 @@
       "name": "KireSaku",
       "urlName": null,
       "voteID": "6b11608f6ce332078d748957"
-    },
-    {
-      "_id": "64d19b26dd0aad099c52b5ab",
-      "alias": "Alloy Aardvark",
-      "aliasID": "669c068d318f0a3252b87da0",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/9ed1a2a49d1bf8b70866ade372a36b52.png",
-      "companies": [],
-      "name": "Glenna128",
-      "urlName": null,
-      "voteID": "6b1160136ce332078d7487af"
-    },
-    {
-      "_id": "6b115fb7188b242baa22e9bf",
-      "alias": "Kumquat Orangutan",
-      "aliasID": "6b115fb86ce332078d748692",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1be1d3f60f6f97ec89b78d82ff10f65a.png",
-      "companies": [],
-      "name": "Felrin_The_Fluf",
-      "urlName": null,
-      "voteID": "6b115fbb6ce332078d7486a0"
-    },
-    {
-      "_id": "5f2d710dc1c881463f153789",
-      "alias": "Remarkable Grasshopper",
-      "aliasID": "65c4ab08ed6eefce4c1d7d7b",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/39cd2c21f8fbfd31a223946101b44b55.png",
-      "companies": [],
-      "name": "Fusl",
-      "urlName": null,
-      "voteID": "6b115f846ce332078d74860d"
-    },
-    {
-      "_id": "6b115f738897d632c1003d3f",
-      "alias": "Classical Warbler",
-      "aliasID": "6b115f746ce332078d7485e9",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/8a57076919f731955efd271682c16d81.png",
-      "companies": [],
-      "name": "yakuda_owo",
-      "urlName": null,
-      "voteID": "6b115f7b6ce332078d7485f1"
-    },
-    {
-      "_id": "6178f45410de3d3bc6a3748e",
-      "alias": "Clean Warbler",
-      "aliasID": "65c35766ed6eefce4c4ce69d",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/bc758053292d08a1106747cffe4e5b24.png",
-      "companies": [],
-      "name": "Philip6294",
-      "urlName": null,
-      "voteID": "6b115f5a6ce332078d7485b0"
     }
   ]
 }
