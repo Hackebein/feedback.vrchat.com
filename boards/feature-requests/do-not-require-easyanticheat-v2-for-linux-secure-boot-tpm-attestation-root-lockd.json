@@ -1,11 +1,9 @@
 {
   "_id": "6acfc2d6e62a468248bc2ca2",
   "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
+    "vrchat-meta"
   ],
-  "aiTaggedAt": "2026-12-03T15:42:22.077601Z",
+  "aiTaggedAt": "2026-12-03T15:55:41.920815Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62df117d465d5152bc5d38a8",
@@ -29,55 +27,9 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 86,
+  "commentCount": 87,
   "commentingDisabled": false,
   "comments": [
-    {
-      "_id": "6b117e527ad11fa5c8763316",
-      "aiGenerated": false,
-      "author": {
-        "_id": "6b11781644b7698035e90e84",
-        "alias": "Normal Starfish",
-        "aliasID": "6b1178176ce332078d74f226",
-        "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/ed79ba5d4ce5f863d309068b0453d1db.png",
-        "created": "2026-12-03T14:09:26.694Z",
-        "name": "Jesper Cheetah",
-        "serviceAccount": false,
-        "urlName": null
-      },
-      "authorID": null,
-      "boardID": "58c62efae9868f3662e9d9a1",
-      "companyID": "58c62e995865713647a7115d",
-      "created": "2026-12-03T14:36:02.795Z",
-      "deleted": false,
-      "deletedAt": null,
-      "fileURLs": [],
-      "files": [],
-      "imageURLs": [],
-      "integrationSourceType": null,
-      "internal": false,
-      "itemSourceType": null,
-      "mentionedUserIDs": null,
-      "mentionedUsers": [],
-      "mergeID": null,
-      "parentID": null,
-      "pinned": false,
-      "postDeleted": false,
-      "postID": "6acfc2d6e62a468248bc2ca2",
-      "private": false,
-      "reactions": {
-        "like": 2
-      },
-      "restoredAt": null,
-      "sourceFeatureExtractionItemID": null,
-      "sourceLink": null,
-      "spam": false,
-      "statusChangeID": null,
-      "value": "Seems like most Linux setups require things like custom kernel compilation options, kernel patches or DKMS for VR to function at all. For example nvidia-kernel-dkms on Debian. And if I understand correctly, EACv2 effectively bans that.\n\nSo, if VRChat requires EACv2 it would cease to be VR compatible, which kinda defeats the whole point of VRChat? Even desktop mode might become impossible?",
-      "viewerReactions": null,
-      "voteID": null
-    },
     {
       "_id": "6b117f6c7afa671b4f96e3ca",
       "aiGenerated": false,
@@ -481,6 +433,50 @@
       "value": "If this gets enforced I might go through the trouble to get all set up with this stuff just to use VR Chat. But I probably wouldn't bother.",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b118ef8cc4a0b6bdf4673a8",
+      "aiGenerated": false,
+      "author": {
+        "_id": "60651477fbe2815d2ba00967",
+        "alias": "Garnet Iguana",
+        "aliasID": "65d0361d0129d7ae44ff1125",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/75c1932257d160074aa95bd69d057bc4.png",
+        "created": "2021-04-01T00:31:51.554Z",
+        "name": "Skr3wd",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-03T15:47:04.727Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6acfc2d6e62a468248bc2ca2",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "I agree using EACv2 will massively hurt the Linux VR community. The BigScreen Beyond requires kernel patches that aren't available in the mainline kernel and there's even issues with Nvidia cards with VR as well that require kernel patches. Switching to EACv2 effectively locks us out of the game.",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -524,6 +520,50 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "693267144927a96e58d36aea",
+      "alias": "Yolk Mongoose",
+      "aliasID": "693267144927a96e58d38453",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/acf7e15f6158e86b7bc90b57c34b1d3a.png",
+      "companies": [],
+      "name": "nejikugi",
+      "urlName": null,
+      "voteID": "6b1190e06ce332078d758193"
+    },
+    {
+      "_id": "611a1502a166ce46bceaaf19",
+      "alias": "Adorable Chickadee",
+      "aliasID": "65d94e0b0129d7ae44ea9662",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/d0f5167e970f8398578c6c1a98fc60e0.png",
+      "companies": [],
+      "name": "Ames~",
+      "urlName": null,
+      "voteID": "6b1190c26ce332078d7580d5"
+    },
+    {
+      "_id": "60651477fbe2815d2ba00967",
+      "alias": "Garnet Iguana",
+      "aliasID": "65d0361d0129d7ae44ff1125",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/75c1932257d160074aa95bd69d057bc4.png",
+      "companies": [],
+      "name": "Skr3wd",
+      "urlName": null,
+      "voteID": "6b1190286ce332078d757d93"
+    },
+    {
+      "_id": "6b119007fc8f6f9e9763011d",
+      "alias": "Typical Locust",
+      "aliasID": "6b1190086ce332078d757cb9",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/12990ced70b72ef29eac2a64f82c23fa.png",
+      "companies": [],
+      "name": "ToBapNw9737",
+      "urlName": null,
+      "voteID": "6b11900e6ce332078d757cd9"
+    },
     {
       "_id": "6b118ddb6186cbd883b23adb",
       "alias": "Excellent Wren",
@@ -1029,50 +1069,6 @@
       "name": "LibreKitsune",
       "urlName": null,
       "voteID": "6b1173e86ce332078d74e1a5"
-    },
-    {
-      "_id": "6939e5814927a96e58b3b6ba",
-      "alias": "Celestial blue Sparrow",
-      "aliasID": "6939e5814927a96e58b3dc2b",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/aaffe4249237f055f73df9f7b83db5b8.png",
-      "companies": [],
-      "name": "dracogen",
-      "urlName": null,
-      "voteID": "6b11737d6ce332078d74df5f"
-    },
-    {
-      "_id": "6453fa542a9279f2f0e2da1d",
-      "alias": "Taupe Cod",
-      "aliasID": "65c2a2d2ed6eefce4c7e263b",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d056058eb130bdb52fb02e1dfb031dfd.png",
-      "companies": [],
-      "name": "JanSharp",
-      "urlName": null,
-      "voteID": "6b11726a6ce332078d74da33"
-    },
-    {
-      "_id": "6b116ec8f644fc59cca013f4",
-      "alias": "Medical Trout",
-      "aliasID": "6b116ec86ce332078d74c9e7",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/91a20539ef5e2abc720766da107190b9.png",
-      "companies": [],
-      "name": "lumakitty",
-      "urlName": null,
-      "voteID": "6b11702b6ce332078d74cf10"
-    },
-    {
-      "_id": "5a5ba89280188142863d3589",
-      "alias": "Empirical Falcon",
-      "aliasID": "65ba0203ed6eefce4c00a3e6",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/5105b402a92e7c74ef207cd1a951eceb.png",
-      "companies": [],
-      "name": "jasonw4331",
-      "urlName": null,
-      "voteID": "6b1170266ce332078d74ceec"
     }
   ]
 }
