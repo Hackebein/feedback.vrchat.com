@@ -1,0 +1,97 @@
+{
+  "_id": "6b1123e144b7698035e26eb5",
+  "aiCategories": [
+    "loc.website",
+    "web.docs"
+  ],
+  "aiTaggedAt": "2026-12-03T08:12:42.034829Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "68a3ab1ad2f94455f08df0be",
+    "alias": "Umber Condor",
+    "aliasID": "68a3ab1bd2f94455f08e1fc2",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/2d2117ea4812b1f949e7904bed48279f.png",
+    "created": "2025-08-18T22:37:14.401Z",
+    "name": "Tron_Creeper2",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "68a3ab1ad2f94455f08df0be",
+  "board": {
+    "_id": "5d142650329e7856f7f7b664",
+    "name": "Website",
+    "urlName": "website"
+  },
+  "boardID": "5d142650329e7856f7f7b664",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6307c3580b3d9b44b26d3fbf",
+    "created": "2022-08-25T18:45:44.822Z",
+    "name": "Bug Report",
+    "parentID": null,
+    "urlName": "bug-report"
+  },
+  "categoryID": "6307c3580b3d9b44b26d3fbf",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-03T08:10:09.270Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "Affected page:\n\nhttps://help.vrchat.com/hc/en-us/requests\n\nSteps to reproduce:\n\nSign in to the VRChat Help Desk.\n\nOpen the requests page.\n\nObserve the \"Search requests\" input field.\n\nActual behaviour:\n\nThe search icon overlaps the placeholder text.\n\nExpected behaviour:\n\nThe search icon and input text should be visually separated.\n\nTechnical diagnosis:\n\nThe search icon has two cumulative horizontal offsets:\n\nleft: 15px;\n\nmargin-left: 15px;\n\nThis positions the icon too far inside the input field.\n\nVerified CSS fix:\n\n.search .search-icon { margin-left: 0; }\n\nThe selector should be scoped appropriately to the affected search component.\n\nRemoving the additional margin resolves the overlap while preserving the existing transition animation.\n\nThe attached screenshots demonstrate the original issue and the corrected appearance.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [],
+  "files": [],
+  "ideaID": "6b1123e044b7698035e26ea8",
+  "imageURLs": [
+    "https://canny-assets.io/images/5ae47a2aa4c7e156305893e6f4b59661.png",
+    "https://canny-assets.io/images/782990de6c438c2c6c3c8ca0234ac8e4.png",
+    "https://canny-assets.io/images/d38e191c6b63f410f40f05b0551ed9ae.png"
+  ],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": null,
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-03T08:10:09.270Z",
+  "subCategoryID": null,
+  "title": "Help Desk – Search icon overlaps the input placeholder",
+  "trendingScore": 2970.7417731436885,
+  "updatedBy": null,
+  "urlName": "help-desk-search-icon-overlaps-the-input-placeholder",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "68a3ab1ad2f94455f08df0be",
+      "alias": "Umber Condor",
+      "aliasID": "68a3ab1bd2f94455f08e1fc2",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/2d2117ea4812b1f949e7904bed48279f.png",
+      "companies": [],
+      "name": "Tron_Creeper2",
+      "urlName": null,
+      "voteID": "6b1123e16ce332078d737ae1"
+    }
+  ]
+}
