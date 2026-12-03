@@ -3,7 +3,7 @@
   "aiCategories": [
     "vrchat-meta"
   ],
-  "aiTaggedAt": "2026-12-03T17:37:43.190471Z",
+  "aiTaggedAt": "2026-12-03T18:25:24.312635Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62df117d465d5152bc5d38a8",
@@ -27,55 +27,9 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 92,
+  "commentCount": 95,
   "commentingDisabled": false,
   "comments": [
-    {
-      "_id": "6b1186908897d632c103e86f",
-      "aiGenerated": false,
-      "author": {
-        "_id": "6b11863c155d52bf29d3e5ef",
-        "alias": "Zircon Heron",
-        "aliasID": "6b11863c6ce332078d754009",
-        "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/e2f9f87c9a4be8621c8a4686845863a4.png",
-        "created": "2026-12-03T15:09:48.263Z",
-        "name": "mega_gtr_wrath",
-        "serviceAccount": false,
-        "urlName": null
-      },
-      "authorID": null,
-      "boardID": "58c62efae9868f3662e9d9a1",
-      "companyID": "58c62e995865713647a7115d",
-      "created": "2026-12-03T15:11:12.535Z",
-      "deleted": false,
-      "deletedAt": null,
-      "fileURLs": [],
-      "files": [],
-      "imageURLs": [],
-      "integrationSourceType": null,
-      "internal": false,
-      "itemSourceType": null,
-      "mentionedUserIDs": null,
-      "mentionedUsers": [],
-      "mergeID": null,
-      "parentID": null,
-      "pinned": false,
-      "postDeleted": false,
-      "postID": "6acfc2d6e62a468248bc2ca2",
-      "private": false,
-      "reactions": {
-        "like": 5
-      },
-      "restoredAt": null,
-      "sourceFeatureExtractionItemID": null,
-      "sourceLink": null,
-      "spam": false,
-      "statusChangeID": null,
-      "value": "As there are many headsets that require dedicated patches (See Bigscreen Beyond 1/2/2e, Pimax, etc) and as EACV2 is far more intrusive compared to EACV1, I believe that this update would not be good idea to implement for VRChat, at least not with the full eBPF and signing requirements.\n\nIt also locks out many Distros that will not have the ability to sign up for the signing requirements. (Gentoo, NixOS, EndeavourOS, Manjaro and countless more)\n\nAs seen in the Linux VR Adventures community, there are many people who play VR across a wide variety of distros. Far more than the highly limited selection that have been granted access to the signing keys.\n\nThis would be detrimental to the continued ability for Linux VR users to keep playing and engaging with VRChat",
-      "viewerReactions": null,
-      "voteID": null
-    },
     {
       "_id": "6b1186a772d4964ff1b59097",
       "aiGenerated": false,
@@ -479,7 +433,7 @@
       "postID": "6acfc2d6e62a468248bc2ca2",
       "private": false,
       "reactions": {
-        "like": 1
+        "like": 2
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -487,6 +441,52 @@
       "spam": false,
       "statusChangeID": null,
       "value": "I know for a fact if EAC v2 is enforced as it exists now, that'll actually be the end of VRC for me.\n\nThe BigScreen Beyond needs kernel patches to even work properly on Linux, and I'm certainly not booting an OS where I can't load the out-of-tree driver that tells me if my GPU's 12VHPWR connection is melting.\n\nTo be transparent: I don't often use VRC on Linux myself, but my friend group *does*, and I know for a fact that if v2 is ever enforced in its current state, we're all out. Please do not eject us from the platform.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b11b152a1f197b604010d26",
+      "aiGenerated": false,
+      "author": {
+        "_id": "5f2a4df969e04460cfc5e29d",
+        "alias": "Ancient Deer",
+        "aliasID": "65c27b15ed6eefce4c7e566e",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/e9e2e3585f0365127946afb23e767f62.png",
+        "created": "2020-08-05T06:13:13.415Z",
+        "name": "xantoz・ザントス",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-03T18:13:38.713Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6acfc2d6e62a468248bc2ca2",
+      "private": false,
+      "reactions": {
+        "like": 1
+      },
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "Even Epic in their post introducing EACv2 seem to suggest that EACv2 is mainly for games that require a sophisticated anti-cheat, at the cost of compatibility, and that games for which compatibility is of greater concern (most?) should stay on the current EAC on Linux.\n\nI'm just hoping that VRC decides they are part of the latter group. Hopefully this means Epic will still continue supporting the old EAC as well.",
       "viewerReactions": null,
       "voteID": null
     }
@@ -506,20 +506,20 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 439,
+  "maxScore": 447,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6acfc2d6e62a468248bc2ca2/1869700405.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 439,
+  "score": 447,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-10-14T17:58:46.553Z",
   "subCategoryID": null,
   "title": "Do not require EasyAntiCheat v2 for Linux - Secure Boot/TPM attestation/root lockdown/etc",
-  "trendingScore": 2976.014819734131,
+  "trendingScore": 2976.0363502532714,
   "updatedBy": null,
   "urlName": "do-not-require-easyanticheat-v2-for-linux-secure-boot-tpm-attestation-root-lockd",
   "viewerIsAuthor": false,
@@ -532,6 +532,72 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6271f2f6535ad313fdafcc49",
+      "alias": "Violet Viper",
+      "aliasID": "660903eee5d26962aa5c38af",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/0af398a1bbec4d66a37d7fb78a6438c4.png",
+      "companies": [],
+      "name": "rusted_dreamer",
+      "urlName": null,
+      "voteID": "6b11b3806ce332078d789ccf"
+    },
+    {
+      "_id": "6b11b2d956b9ea79e71db602",
+      "alias": "Special Egret",
+      "aliasID": "6b11b2d96ce332078d77f354",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/789265741df93191c576fdc45988505e.png",
+      "companies": [],
+      "name": "NobleLynx",
+      "urlName": null,
+      "voteID": "6b11b2f66ce332078d780ed8"
+    },
+    {
+      "_id": "6938e5834927a96e58e3384e",
+      "alias": "Enchanting Mockingbird",
+      "aliasID": "6938e5844927a96e58e3867c",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/a1b052539c90553b9b16008d6f46dfa4.png",
+      "companies": [],
+      "name": "_Beanthing_",
+      "urlName": null,
+      "voteID": "6b11b14d6ce332078d7671d7"
+    },
+    {
+      "_id": "6b11b0eb0e0edb635fafd821",
+      "alias": "Deep taupe Amphibian",
+      "aliasID": "6b11b0ec6ce332078d7657ef",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/6fe70fac85304405c783c20dd0a2f0f8.png",
+      "companies": [],
+      "name": "CrypticCreator",
+      "urlName": null,
+      "voteID": "6b11b0ef6ce332078d765885"
+    },
+    {
+      "_id": "64957854e3a07d09595b3a61",
+      "alias": "Topaz Llama",
+      "aliasID": "65c3d035ed6eefce4ca927d2",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/48422c298b6aee94a42070b002076bcc.png",
+      "companies": [],
+      "name": "C0D3 M4513R",
+      "urlName": null,
+      "voteID": "6b11b01d6ce332078d76504c"
+    },
+    {
+      "_id": "62def255098f5a44aa8f30e4",
+      "alias": "Open Alpaca",
+      "aliasID": "65f2e18276937e52486031b3",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/1df8b6a49efca38f944665c013f4bce7.png",
+      "companies": [],
+      "name": "Cosmic Avali",
+      "urlName": null,
+      "voteID": "6b11af076ce332078d764a0b"
+    },
     {
       "_id": "67e1f0e6acf596003ef9d31b",
       "alias": "Elegant Antelope",
@@ -1015,72 +1081,6 @@
       "name": "Zarwolf",
       "urlName": null,
       "voteID": "6b118a7c6ce332078d755be1"
-    },
-    {
-      "_id": "64f7b12b24d9d209669fb90e",
-      "alias": "Thoughtful Chicken",
-      "aliasID": "665770adb9e8e8fe660d6a46",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1b0a91e6594a2a8bcd36d134b90cc8b2.png",
-      "companies": [],
-      "name": "phasmus",
-      "urlName": null,
-      "voteID": "6b118a796ce332078d755bda"
-    },
-    {
-      "_id": "6b118a0a3d18bcd4047629b5",
-      "alias": "Quince Gayal",
-      "aliasID": "6b118a0a6ce332078d755943",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e9d2f250ea701c135645d930f7b51182.png",
-      "companies": [],
-      "name": "Seyfert",
-      "urlName": null,
-      "voteID": "6b118a0d6ce332078d755952"
-    },
-    {
-      "_id": "61e320dd27f23d1724fd9daa",
-      "alias": "Modern Cobra",
-      "aliasID": "65c2a218ed6eefce4c62bf5d",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/5549df13a8dde2d1bf8b45adb92e763c.png",
-      "companies": [],
-      "name": "elіan",
-      "urlName": null,
-      "voteID": "6b1188cb6ce332078d755047"
-    },
-    {
-      "_id": "5f2e5a608c253106b02be61a",
-      "alias": "Aegean Marten",
-      "aliasID": "65c321b0ed6eefce4c45bc49",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/80ddc2f1febe068988e3d6a4ffb1e475.png",
-      "companies": [],
-      "name": "Iris_VRC",
-      "urlName": null,
-      "voteID": "6b1188386ce332078d754bfe"
-    },
-    {
-      "_id": "6b11878c8897d632c1040077",
-      "alias": "Adjacent Giraffe",
-      "aliasID": "6b11878d6ce332078d7547cc",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/89540db1db56a87ca40268c562233d02.png",
-      "companies": [],
-      "name": "FluffyPupyKasey",
-      "urlName": null,
-      "voteID": "6b1187906ce332078d7547ed"
-    },
-    {
-      "_id": "6b11874d72d4964ff1b59f50",
-      "alias": "Brass Swordtail",
-      "aliasID": "6b11874e6ce332078d75465d",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/5caa790ffda25d8d7a29969276bdb3bf.png",
-      "companies": [],
-      "name": "Enchanted_Ever",
-      "urlName": null,
-      "voteID": "6b1187586ce332078d754687"
     }
   ]
 }
