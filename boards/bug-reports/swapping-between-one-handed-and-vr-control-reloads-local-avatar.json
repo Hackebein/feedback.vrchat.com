@@ -2,11 +2,11 @@
   "_id": "6b10e7832d42424daba8635d",
   "aiCategories": [
     "loc.quick-menu",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
+    "loc.pc-client",
+    "platforms.pc.steam",
     "avatars.upload-performance"
   ],
-  "aiTaggedAt": "2026-12-03T05:23:01.455714Z",
+  "aiTaggedAt": "2026-12-03T05:48:34.182436Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "60ee9e81572cc51ad4e847e6",
@@ -83,7 +83,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "Sometimes when turning on/off hand controllers and opening the Quick Menu causes the local avatar to for forcibly reload.\n\nUnreliable repo:\n\n0. Launch VRChat with a headset with removable batteries (in my case Quest 2 x Steam Link).\n\n1. Open the Quick Menu (QM) with both hand controllers on.\n\n2. Disconnect one hand controller.\n\n3. Open the QM repeatedly until it opens with the one handed behavior (in front and not attached to hand).\n\n4. Reconnect hand controller and open QM again with that hand.",
+  "details": "Sometimes when turning on/off hand controllers and opening the Quick Menu causes the local avatar to forcibly reload.\n\nUnreliable repo:\n\n0. Launch VRChat with a headset with removable batteries (in my case Quest 2 x Steam Link).\n\n1. Open the Quick Menu (QM) with both hand controllers on.\n\n2. Disconnect one hand controller.\n\n3. Open the QM repeatedly until it opens with the one handed behavior (in front and not attached to hand).\n\n4. Reconnect hand controller and open QM again with that hand.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -107,7 +107,7 @@
   "subCategoryID": null,
   "title": "Swapping between One Handed and VR Control Reloads Local Avatar",
   "trendingScore": 2971.6339620173676,
-  "updatedBy": null,
+  "updatedBy": "60ee9e81572cc51ad4e847e6",
   "urlName": "swapping-between-one-handed-and-vr-control-reloads-local-avatar",
   "viewerIsAuthor": false,
   "viewerVote": 0,
