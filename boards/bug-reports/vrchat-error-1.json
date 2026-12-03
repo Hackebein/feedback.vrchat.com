@@ -1,10 +1,11 @@
 {
   "_id": "6b10cea6188b242baa1abb22",
   "aiCategories": [
-    "loc.quick-menu",
-    "monetization.vrc-plus"
+    "loc.main-menu",
+    "monetization.vrc-plus",
+    "monetization.credits"
   ],
-  "aiTaggedAt": "2026-12-03T15:42:22.078525Z",
+  "aiTaggedAt": "2026-12-03T23:48:27.910292Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b10cddf7ad11fa5c86a2e94",
@@ -28,7 +29,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 2,
+  "commentCount": 3,
   "commentingDisabled": false,
   "comments": [
     {
@@ -123,7 +124,9 @@
       "postDeleted": false,
       "postID": "6b10cea6188b242baa1abb22",
       "private": false,
-      "reactions": null,
+      "reactions": {
+        "like": 1
+      },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
       "sourceLink": null,
@@ -131,6 +134,62 @@
       "statusChangeID": "6b118d19fc8f6f9e9762b63a",
       "statusChangeNewStatus": "closed",
       "value": "The credits will be delivered at the end of the campaign in January.  Closing this out as not a bug",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b11fcb54726e76f91b0f8a2",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b10cddf7ad11fa5c86a2e94",
+        "alias": "Experienced Squirrel",
+        "aliasID": "6b10cddf6ce332078d715f8a",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/09fedb3198b92e1eef1e8b53ee2e95c0.png",
+        "created": "2026-12-03T02:03:11.465Z",
+        "name": "Nathepup",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-03T23:35:17.031Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "68098a4626271974ef4d2775",
+          "alias": "Extraordinary Peacock",
+          "aliasID": "68098a468ccc1d8b3bb09eda",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+          "created": "2025-04-24T00:48:06.176Z",
+          "name": "WubTheCaptain",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b10d65a7afa671b4f8b78cf",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b10cea6188b242baa1abb22",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{68098a4626271974ef4d2775|full_name} oh lol I'm blind I forgot Tooltips exist",
       "viewerReactions": null,
       "voteID": null
     }
