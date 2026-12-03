@@ -1,17 +1,19 @@
 {
   "_id": "6afbf8da70a15834e87c0888",
   "aiCategories": [
-    "loc.website",
-    "web.groups"
+    "loc.pc-client",
+    "loc.standalone-vr",
+    "social.friends",
+    "client.settings"
   ],
-  "aiTaggedAt": "2026-11-17T07:01:28.043264Z",
+  "aiTaggedAt": "2026-12-03T08:35:29.604056Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68a3ab1ad2f94455f08df0be",
     "alias": "Umber Condor",
     "aliasID": "68a3ab1bd2f94455f08e1fc2",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/2a0f29c2c792efee912d4ab6f4c1981e.png",
+    "avatarURL": "https://canny-assets.io/images/2d2117ea4812b1f949e7904bed48279f.png",
     "created": "2025-08-18T22:37:14.401Z",
     "name": "Tron_Creeper2",
     "serviceAccount": false,
@@ -28,7 +30,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -74,6 +76,62 @@
       "value": "The feature you're looking for already exists, it's called Groups. Manage them at https://vrchat.com/home/groups. It'll sync.",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b11286d3254c9b77422bc05",
+      "aiGenerated": false,
+      "author": {
+        "_id": "68a3ab1ad2f94455f08df0be",
+        "alias": "Umber Condor",
+        "aliasID": "68a3ab1bd2f94455f08e1fc2",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/2d2117ea4812b1f949e7904bed48279f.png",
+        "created": "2025-08-18T22:37:14.401Z",
+        "name": "Tron_Creeper2",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-03T08:29:33.621Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "68098a4626271974ef4d2775",
+          "alias": "Extraordinary Peacock",
+          "aliasID": "68098a468ccc1d8b3bb09eda",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+          "created": "2025-04-24T00:48:06.176Z",
+          "name": "WubTheCaptain",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6afbf9d23fdf19bbb794d289",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6afbf8da70a15834e87c0888",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{68098a4626271974ef4d2775|full_name}\n\nI'm aware of the existing VRChat Groups functionality. However, that is not what this proposal refers to.\n\nI'm referring to personal friend-list organization, essentially an expanded version of the existing Favorite Friends lists.\n\nI should be able to categorize my existing friends without requiring them to join a community, accept an invitation or take any action themselves.\n\nFor example, I could privately categorize friends into lists such as:\n\n- Staff\n\n- Avatar creators\n\n- People I have met\n\n- People I have yet to meet\n\n- Czech/Slovak friends\n\n- Close friends\n\nA single friend could belong to multiple categories, with those assignments being entirely independent of their actual VRChat Group memberships.\n\nVRCX already provides local friend organization functionality. The objective is to make equivalent functionality available natively within VRChat's Social menu, ideally with import/export and synchronization support.\n\nCreating separate VRChat community Groups for each personal friend category would not achieve the same result.",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -103,10 +161,10 @@
   "status": "open",
   "statusChanged": "2026-11-17T06:48:58.655Z",
   "subCategoryID": null,
-  "title": "[Feature Request] Custom Friend Groups, In-Game Filtering & VRCX Import Support",
+  "title": "Personal Friend Categories, In-Game Filtering & VRCX Import Support",
   "trendingScore": 2968.8536713532744,
   "updatedBy": "68a3ab1ad2f94455f08df0be",
-  "urlName": "feature-request-custom-friend-groups-in-game-filtering-vrcx-import-support",
+  "urlName": "personal-friend-categories-in-game-filtering-vrcx-import-support",
   "viewerIsAuthor": false,
   "viewerVote": 0,
   "voteSettings": {
@@ -133,7 +191,7 @@
       "alias": "Umber Condor",
       "aliasID": "68a3ab1bd2f94455f08e1fc2",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2a0f29c2c792efee912d4ab6f4c1981e.png",
+      "avatarURL": "https://canny-assets.io/images/2d2117ea4812b1f949e7904bed48279f.png",
       "companies": [],
       "name": "Tron_Creeper2",
       "urlName": null,
