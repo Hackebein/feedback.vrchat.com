@@ -1,0 +1,111 @@
+{
+  "_id": "6b1206b788a4afe81ac87f02",
+  "aiCategories": [
+    "loc.in-world",
+    "sdk.udon",
+    "worlds.persistence",
+    "platforms.cross-platform"
+  ],
+  "aiTaggedAt": "2026-12-04T00:22:29.214234Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "68098a4626271974ef4d2775",
+    "alias": "Extraordinary Peacock",
+    "aliasID": "68098a468ccc1d8b3bb09eda",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+    "created": "2025-04-24T00:48:06.176Z",
+    "name": "WubTheCaptain",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "68098a4626271974ef4d2775",
+  "board": {
+    "_id": "58c62f2b3cf8f8367753b2f0",
+    "name": "Bug Reports",
+    "urlName": "bug-reports"
+  },
+  "boardID": "58c62f2b3cf8f8367753b2f0",
+  "by": null,
+  "byID": null,
+  "category": null,
+  "categoryID": null,
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-04T00:17:59.758Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "Part 2 of: https://feedback.vrchat.com/bug-reports/p/1953-big-performance-regressions-after-updating-from-1939\n\n[VRChat 2026.4.2p1](https://docs.vrchat.com/docs/vrchat-202642p1) release notes claim \"a performance regression specifically affecting worlds with heavy Udon network usage or lots of pickups\" was fixed, but this does not appear to have solved the entire root cause in [FISH!](https://vrchat.com/home/world/wrld_ae001ea3-ed05-42f0-adf2-3d47efd10a77/info) reported in the previous topic.\n\n- Build 1936 gets 90+ FPS.\n\n- Build 1954 gets 70+ FPS.\n\nThere appears to be a small improvement in Build 1953, but it's not back to build 1939 performance expected.\n\nPerformance sampling data is in the attached logs from both Build 1939 and 1954. See @ 2026.12.04 00:10:35 and 2026.12.04 00:10:38 for FISH! performance.\n\n- **FPS** (mean / time-weighted) 106.0 / 103.3 vs 81.1 / 75.3 (**−23% / −27%**)\n\n- **CPU frame time** (mean / tw) 8.7 ms / 8.8 ms vs 12.3 ms / 13.2 ms (**+42% / +51%**)\n\n- **GPU frame time** (mean) 0.66 ms vs 0.68 ms ~unchanged (max spiked 1.4 → 21.2 ms once)\n\n- **Input latency** (mean / tw / max) 9.0 / 9.1 / 45.3 ms vs 12.6 / 13.4 / 57.4 ms (**+40–47%**)",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [
+    "https://canny-assets.io/files/f2f25da04cbed4a247f49d9772ed655e.txt",
+    "https://canny-assets.io/files/c0aa3d63bdb1df78ea5e989095ac86ff.txt"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/f2f25da04cbed4a247f49d9772ed655e.txt",
+      "mimeType": "text/plain",
+      "name": "output_log_2026-12-04_00-03-52",
+      "url": "https://canny-assets.io/files/f2f25da04cbed4a247f49d9772ed655e.txt"
+    },
+    {
+      "downloadURL": "/api/files/download/c0aa3d63bdb1df78ea5e989095ac86ff.txt",
+      "mimeType": "text/plain",
+      "name": "output_log_2026-12-04_00-03-57",
+      "url": "https://canny-assets.io/files/c0aa3d63bdb1df78ea5e989095ac86ff.txt"
+    }
+  ],
+  "ideaID": "6b1206b788a4afe81ac87eee",
+  "imageURLs": [
+    "https://canny-assets.io/images/5796910777f730fa27177bc4cf852fe1.png",
+    "https://canny-assets.io/images/f18d2bb9cd9287e1defb0df53c1358ec.png",
+    "https://canny-assets.io/images/b820ab4bf5d303c625df6dce195b552b.png",
+    "https://canny-assets.io/images/2a81181a8095971aaabb3b52827c8b09.png",
+    "https://canny-assets.io/images/d6d069924f3d3c8f1445a0cbf27b9d4a.png"
+  ],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": null,
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-04T00:17:59.758Z",
+  "subCategoryID": null,
+  "title": "[1954] Performance still remains regressed in FISH! compared to build 1939",
+  "trendingScore": 2970.8377893399515,
+  "updatedBy": null,
+  "urlName": "1954-performance-still-remains-regressed-in-fish-compared-to-build-1939",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "68098a4626271974ef4d2775",
+      "alias": "Extraordinary Peacock",
+      "aliasID": "68098a468ccc1d8b3bb09eda",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+      "companies": [],
+      "name": "WubTheCaptain",
+      "urlName": null,
+      "voteID": "6b1206b76ce332078d7e5d2c"
+    }
+  ]
+}
