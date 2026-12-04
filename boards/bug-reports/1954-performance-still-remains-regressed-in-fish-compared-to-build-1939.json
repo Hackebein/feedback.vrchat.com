@@ -2,10 +2,11 @@
   "_id": "6b1206b788a4afe81ac87f02",
   "aiCategories": [
     "loc.in-world",
-    "sdk.udon",
-    "worlds.persistence"
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "sdk.udon"
   ],
-  "aiTaggedAt": "2026-12-04T00:28:29.765655Z",
+  "aiTaggedAt": "2026-12-04T00:49:27.074252Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68098a4626271974ef4d2775",
@@ -37,7 +38,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "Part 2 of: https://feedback.vrchat.com/bug-reports/p/1953-big-performance-regressions-after-updating-from-1939\n\n[VRChat 2026.4.2p1](https://docs.vrchat.com/docs/vrchat-202642p1) release notes claim \"a performance regression specifically affecting worlds with heavy Udon network usage or lots of pickups\" was fixed, but this does not appear to have solved the entire root cause in [FISH!](https://vrchat.com/home/world/wrld_ae001ea3-ed05-42f0-adf2-3d47efd10a77/info) reported in the previous topic.\n\n- Build 1936 gets 100+ FPS.\n\n- Build 1954 gets 75+ FPS.\n\nPerformance sampling data is in the attached logs from both Build 1939 and 1954. See @ 2026.12.04 00:10:35 and 2026.12.04 00:10:38 for FISH! performance.\n\n- **FPS** (mean / time-weighted) 106.0 / 103.3 vs 81.1 / 75.3 (**−23% / −27%**)\n\n- **CPU frame time** (mean / tw) 8.7 ms / 8.8 ms vs 12.3 ms / 13.2 ms (**+42% / +51%**)\n\n- **GPU frame time** (mean) 0.66 ms vs 0.68 ms ~unchanged (max spiked 1.4 → 21.2 ms once)\n\n- **Input latency** (mean / tw / max) 9.0 / 9.1 / 45.3 ms vs 12.6 / 13.4 / 57.4 ms (**+40–47%**)",
+  "details": "Part 2 of: https://feedback.vrchat.com/bug-reports/p/1953-big-performance-regressions-after-updating-from-1939\n\n[VRChat 2026.4.2p1](https://docs.vrchat.com/docs/vrchat-202642p1) release notes claim \"a performance regression specifically affecting worlds with heavy Udon network usage or lots of pickups\" was fixed, but this does not appear to have solved the entire root cause in [FISH!](https://vrchat.com/home/world/wrld_ae001ea3-ed05-42f0-adf2-3d47efd10a77/info) reported in the previous topic.\n\n- Build 1936 gets 100+ FPS.\n\n- Build 1954 gets 75+ FPS.\n\nPerformance sampling data is in the attached logs from both Build 1939 and 1954. See @ 2026.12.04 00:10:35 and 2026.12.04 00:10:38 for FISH! performance.\n\nGLM-5.3-Flash summary, performance sampled for ~5 minutes in FISH!:\n\n- **FPS** (mean / time-weighted) 106.0 / 103.3 vs 81.1 / 75.3 (**−23% / −27%**)\n\n- **CPU frame time** (mean / tw) 8.7 ms / 8.8 ms vs 12.3 ms / 13.2 ms (**+42% / +51%**)\n\n- **GPU frame time** (mean) 0.66 ms vs 0.68 ms ~unchanged (max spiked 1.4 → 21.2 ms once)\n\n- **Input latency** (mean / tw / max) 9.0 / 9.1 / 45.3 ms vs 12.6 / 13.4 / 57.4 ms (**+40–47%**)",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -65,7 +66,8 @@
     "https://canny-assets.io/images/f18d2bb9cd9287e1defb0df53c1358ec.png",
     "https://canny-assets.io/images/b820ab4bf5d303c625df6dce195b552b.png",
     "https://canny-assets.io/images/2a81181a8095971aaabb3b52827c8b09.png",
-    "https://canny-assets.io/images/d6d069924f3d3c8f1445a0cbf27b9d4a.png"
+    "https://canny-assets.io/images/d6d069924f3d3c8f1445a0cbf27b9d4a.png",
+    "https://canny-assets.io/images/a7846387df9c12aeb62fd30a236593ce.png"
   ],
   "linkedEntry": null,
   "loading": false,
