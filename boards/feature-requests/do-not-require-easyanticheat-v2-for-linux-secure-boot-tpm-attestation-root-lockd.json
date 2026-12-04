@@ -1,9 +1,11 @@
 {
   "_id": "6acfc2d6e62a468248bc2ca2",
   "aiCategories": [
-    "vrchat-meta"
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.settings"
   ],
-  "aiTaggedAt": "2026-12-04T20:22:47.281592Z",
+  "aiTaggedAt": "2026-12-04T20:53:30.763008Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62df117d465d5152bc5d38a8",
@@ -27,7 +29,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 122,
+  "commentCount": 123,
   "commentingDisabled": false,
   "comments": [
     {
@@ -479,7 +481,7 @@
       "postID": "6acfc2d6e62a468248bc2ca2",
       "private": false,
       "reactions": {
-        "like": 2
+        "like": 3
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -487,6 +489,62 @@
       "spam": false,
       "statusChangeID": null,
       "value": "VRChat vibe coders (\"developers\") are gonna look at an over 500 people updooted concern and go \"lol nah\" while they implement Timmy's stinky malware anyway.\n\nVRChat+ pays for this by the way. :)",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b13258ed24862576ca19c3c",
+      "aiGenerated": false,
+      "author": {
+        "_id": "5fd2af43aeaa7e43857595a4",
+        "alias": "Illuminated Hedgehog",
+        "aliasID": "65c38bcced6eefce4c14fc09",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/c6587bb06bfb503aa3e7ae18c4fcf8a3.png",
+        "created": "2020-12-10T23:29:07.348Z",
+        "name": "Rokk",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-04T20:41:50.632Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "5c9e1964fdae3c762882d557",
+          "alias": "Sapphire Bass",
+          "aliasID": "65cd9740ed6eefce4c7e13d1",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/cb1d997698cb16782c5aa73adbdd9ff5.png",
+          "created": "2019-03-29T13:11:00.593Z",
+          "name": "ZarathustraDK",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b1304f57f77b09ab6e403cd",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6acfc2d6e62a468248bc2ca2",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{5c9e1964fdae3c762882d557|full_name} EAC Is meant to protect the game's monetization (as with literally any anticheat these days), it's not at all meant to stop cheaters. It's meant to protect the cash-cow shop. This is going to land on deaf ears.",
       "viewerReactions": null,
       "voteID": null
     }
@@ -506,20 +564,20 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 550,
+  "maxScore": 552,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6acfc2d6e62a468248bc2ca2/1869700405.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 550,
+  "score": 552,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-10-14T17:58:46.553Z",
   "subCategoryID": null,
   "title": "Do not require EasyAntiCheat v2 for Linux - Secure Boot/TPM attestation/root lockdown/etc",
-  "trendingScore": 2976.291291072888,
+  "trendingScore": 2976.29611451586,
   "updatedBy": null,
   "urlName": "do-not-require-easyanticheat-v2-for-linux-secure-boot-tpm-attestation-root-lockd",
   "viewerIsAuthor": false,
@@ -532,6 +590,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6b1326e86ee5601d6a2a4b0c",
+      "alias": "Whisper pink Stingray",
+      "aliasID": "6b1326e86ce332078d829ace",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/d69f8c121a9d1f7881f39e222fe0227e.png",
+      "companies": [],
+      "name": "ovump",
+      "urlName": null,
+      "voteID": "6b1326eb6ce332078d829ada"
+    },
     {
       "_id": "5fd2af43aeaa7e43857595a4",
       "alias": "Illuminated Hedgehog",
@@ -1070,17 +1139,6 @@
       "name": "Raine Desidia",
       "urlName": null,
       "voteID": "6b120cd76ce332078d7e6df5"
-    },
-    {
-      "_id": "5fd008f8ad77c72ef30fabb9",
-      "alias": "Stuck Loon",
-      "aliasID": "68c4bba7004e8728236e6b81",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/76dc97815ae862df9210f184f47d69dc.png",
-      "companies": [],
-      "name": "Alephmon",
-      "urlName": null,
-      "voteID": "6b120b7e6ce332078d7e69b0"
     }
   ]
 }
