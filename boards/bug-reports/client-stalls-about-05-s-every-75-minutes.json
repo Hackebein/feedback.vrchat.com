@@ -2,11 +2,10 @@
   "_id": "6ae4f325a133c21e0a52cdd7",
   "aiCategories": [
     "loc.pc-client",
-    "loc.in-world",
     "platforms.pc.steam",
-    "client.settings"
+    "platforms.pc.desktop"
   ],
-  "aiTaggedAt": "2026-11-21T20:52:15.808227Z",
+  "aiTaggedAt": "2026-12-04T03:22:44.711854Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6ae4f2618472b3151e7502b9",
@@ -30,7 +29,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -74,6 +73,50 @@
       "spam": false,
       "statusChangeID": null,
       "value": "i have been having the same freezing, on a similar setup.\n\nMy environment: Windows 11, Ryzen 9 9950X3d, RTX 5090, 64Gb ram.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b10f5ac72d4964ff1ab1364",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6ae4f2618472b3151e7502b9",
+        "alias": "Collective Piranha",
+        "aliasID": "6ae4f261d6c79204dc3e6301",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/1fe26379b22f779c57546a65d104294d.png",
+        "created": "2026-10-30T19:39:13.650Z",
+        "name": "Japhar",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-03T04:53:00.526Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6ae4f325a133c21e0a52cdd7",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "Update, 2 December 2026, client build 2026.4.2-1953.\n\n**Still happens on the original PC** (Windows 11, i9-14900K, RTX 5090, NVIDIA driver 32.0.16.1088, 2560x1440 at 99-100 Hz).\n\n- In VRChat Home, alone, nothing touched, the window recorded at 100 fps: one 533 ms gap 449 s after the client started and one 475 ms gap at 1,337 s. Nothing else was over 34 ms in 8 minutes of recordings (five windows in the first 26 minutes).\n\n- In our own test world with a 30 fps frame limit, its default video playing, untouched for 60 minutes: 7 frames over 250 ms, about 495 to 525 s apart.\n\n**Not reproduced on two other PCs**, same build, same way of launching into Home, same recorder tool, both on displays of about 60 Hz. In VRChat Home each was recorded over four times a stall was due (about 449, 893, 1,337 and 1,781 s after start).\n\n**i7-12700K, RTX 3080**\n\n- VRChat Home: one 125 ms gap at 964 s, not on the schedule; everything else 50 ms or less\n\n- Our test world, default video playing: no frame over 250 ms in 33 minutes (frame limit setting 30)\n\n**Laptop, i7-10750H, GTX 1650 Ti**\n\n- VRChat Home: no gap over 59 ms\n\n- Our test world, default video playing: no frame over 250 ms in 32 minutes (60 fps limit)\n\nThe four times come from the original PC: its stalls were recorded at the first and third, and the other two follow from the 444 s spacing.\n\nWhat this seems to rule out:\n\n- **The world.** In the same test world at the same 30 fps limit setting the RTX 5090 PC stalls and the RTX 3080 PC does not. It also stalls in VRChat Home.\n\n- **The frame limit.** It stalls at a 30 fps limit and with the limit set to 120.\n\n- **The driver version alone.** The RTX 3080 PC has the same NVIDIA driver version.\n\nNot ruled out: Steam (it was running in both runs above on the RTX 5090 PC; on the RTX 3080 PC the client was connected to Steam in one Home run and not in the other, and neither stalled), the 100 Hz display, the GPU itself, other software on that PC.\n\nSo far we see the stall only on the RTX 5090 machine, like the other report in the comments here.\n\nWe can run more tests or capture a trace if that helps.",
       "viewerReactions": null,
       "voteID": null
     }
