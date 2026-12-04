@@ -1,0 +1,12 @@
+services:
+  nginx:
+    image: nginx:1.30.8-trixie@sha256:5fa52b9493ccae58b850274d6dcd64e4ec8cf6ab3d2db3120a3ea28aa01aef2a
+    network_mode: host
+    entrypoint: ["/usr/sbin/nginx"]
+    command: ["-g", "daemon off;"]
+    volumes:
+      - /etc/nginx:/etc/nginx:ro
+      - /etc/ssl/cloudflare:/etc/ssl/cloudflare:ro
+      - /var/www/feedback-search:/var/www/feedback-search:ro
+    logging:
+      driver: local
