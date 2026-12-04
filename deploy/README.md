@@ -11,6 +11,53 @@ See [`credentials.local.md`](credentials.local.md) for required env vars.
 
 ## NGINX security updates
 
+The public origin runs the pinned Debian 13 nginx image defined in
+[`nginx/edge.compose.yml`](nginx/edge.compose.yml). The
+[`nginx/edge-runtime.conf`](nginx/edge-runtime.conf) drop-in keeps
+`systemctl reload nginx` working for origin certificate and configuration
+updates. It validates with the deployed image before reloading. The container
+uses host networking for the loopback upstreams and mounts the site,
+certificates, and NGINX configuration read-only. Read its request and error
+logs with `docker compose -p feedback-edge -f /etc/feedback-search/nginx-edge.compose.yml logs nginx`.
+
+From the checkout on the origin, stage an image or runtime change before
+restarting the service.
+
+```bash
+sudo install -m 0644 deploy/nginx/edge.compose.yml /etc/feedback-search/nginx-edge.compose.yml
+sudo docker compose -p feedback-edge -f /etc/feedback-search/nginx-edge.compose.yml pull nginx
+sudo docker compose -p feedback-edge -f /etc/feedback-search/nginx-edge.compose.yml run --rm --no-deps -T nginx -t
+```
+
+For the first cutover, stop the native service before installing the drop-in.
+Keep the packaged NGINX configuration available for rollback.
+
+```bash
+sudo systemctl stop nginx
+sudo install -D -m 0644 deploy/nginx/edge-runtime.conf /etc/systemd/system/nginx.service.d/edge-runtime.conf
+sudo systemctl daemon-reload
+sudo systemctl start nginx
+```
+
+For later image updates, restart the existing unit after the staged check
+passes. Check that the local origin negotiates the hybrid group.
+
+```bash
+sudo docker compose -p feedback-edge -f /etc/feedback-search/nginx-edge.compose.yml exec -T nginx \
+  openssl s_client -connect 127.0.0.1:443 -servername vrchat-canny.hackebein.dev \
+  -tls1_3 -groups X25519MLKEM768 -brief </dev/null
+```
+
+Expect `Negotiated TLS1.3 group: X25519MLKEM768`. Also verify the origin
+certificate matches the installed Cloudflare Origin CA certificate and run the
+public health and search checks below. If the first cutover fails, stop nginx,
+remove `/etc/systemd/system/nginx.service.d/edge-runtime.conf`, reload systemd,
+and start the native unit. On 4 December 2026 the public health endpoint
+returned HTTP 200 after cutover, search returned one hit, and three measured
+Cloudflare-to-origin handshakes selected `X25519MLKEM768`.
+
+### Native package updates
+
 Connect to the Ubuntu origin with root or sudo access. Allow for a brief NGINX
 restart. Refresh APT and check that the candidate for both packages includes the
 fix listed in Canonical’s advisory. [Ubuntu security notices](https://ubuntu.com/security/notices)
