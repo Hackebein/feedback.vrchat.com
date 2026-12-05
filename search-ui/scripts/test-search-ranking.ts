@@ -377,6 +377,14 @@ assert.ok(
   `adjacent band should sit between fuzzy and exact, got ${bands.join(",")}`,
 );
 
+assert.ok(
+  constantBoostsForMatch(
+    instantSearchStrictQuery("full body tracking", textSearchAttributes),
+    "tracking",
+  ).includes(1000),
+  "a recognized multiword synonym favors the literal phrase terms",
+);
+
 const quoted = instantSearchStrictQuery('"full body"', textSearchAttributes);
 const quotedBool = quoted as { bool?: { must?: unknown } };
 assert.ok(Array.isArray(quotedBool.bool?.must), "quoted text is a required phrase");
@@ -396,6 +404,36 @@ type Fixture = {
 };
 
 const docs: Fixture[] = [
+  {
+    post_id: "inventory-crash",
+    title: "Inventory crash",
+    details: "Opening the item list exits the game.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "inventory-crashes",
+    title: "The inventory crashes on open",
+    details: "Opening the item list exits the game.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "inventory-crashing",
+    title: "Inventory keeps crashing",
+    details: "Opening the item list exits the game.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "inventory-crashed",
+    title: "Opening the inventory crashed the game",
+    details: "Opening the item list exits the game.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "separate-inventory-and-crash",
+    title: "Community update",
+    details: "The inventory gained a new sorting option. A crash at startup was also addressed in a separate fix for an unrelated loading issue.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
   {
     post_id: "exact-groupids",
     title: "Add groupIds to the API",
@@ -950,6 +988,15 @@ async function main(): Promise<void> {
   assertBefore(avatarPerformance, "performance", "performence", "avatar performance");
   assertLacks(avatarPerformance, "avatar-only", "avatar performance");
   assertLacks(avatarPerformance, "merch", "avatar performance");
+
+  const crashForms = ["crash", "crashes", "crashing", "crashed"];
+  for (const form of crashForms) {
+    const query = "inventory " + form;
+    const hits = await plain(query);
+    for (const expected of crashForms) {
+      assertBefore(hits, "inventory-" + expected, "separate-inventory-and-crash", query);
+    }
+  }
 
   const phrase = await plain('"full body"');
   assertHas(phrase, "full-body", "quoted full body");
