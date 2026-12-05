@@ -855,6 +855,39 @@ const docs: Fixture[] = [
     created: "2024-01-02T00:00:00.000Z",
   },
   {
+    post_id: "question-when-login",
+    title: "App crashes when logging in",
+    details: "The crash closes the client every time.",
+    created: "2024-01-03T00:00:00.000Z",
+  },
+  {
+    post_id: "question-when-but-before-login",
+    title: "App crashes when logging in",
+    details: "The crash occurs after loading before login.",
+    created: "2024-01-04T00:00:00.000Z",
+  },
+  {
+    post_id: "question-android-microphone",
+    title: "Switching audio device breaks microphone",
+    details: "When switching your audio device mid-game, the app microphone stops working.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "question-other-platform-microphone",
+    title: "Switching audio device breaks microphone",
+    details: "When switching your audio device mid-game, the app microphone stops working.",
+    board: { name: "iOS", urlName: "ios-mobile-beta" },
+    created: "2024-01-02T00:00:00.000Z",
+  },
+  {
+    post_id: "question-android-mentioned",
+    title: "Android microphone breaks after switching audio devices",
+    details: "After switching audio devices, the microphone stops working.",
+    board: { name: "Bug Reports", urlName: "bug-reports" },
+    created: "2024-01-03T00:00:00.000Z",
+  },
+  {
     post_id: "distant-report-words",
     title: "Mirror changes after switching the camera calibration",
     details: "I can reproduce this in a clean project.",
@@ -1044,8 +1077,31 @@ async function main(): Promise<void> {
   assertFirst(await plain("Why can't I hear anyone even though the volume is up?"), "question-incoming-voice", "incoming voice question");
   assertFirst(await plain("Why couldn't I hear anyone even though the volume is up?"), "question-incoming-voice", "past-tense incoming voice question");
   assertFirst(await plain("Why can't other players hear me even though my microphone is working?"), "question-outgoing-voice", "outgoing voice question");
-  assertFirst(await plain("Why does VRChat crash before I can log in?"), "question-before-login", "before login question");
-  assertFirst(await plain("Why does VRChat crash after I log in?"), "question-after-login", "after login question");
+  const beforeLogin = await plain("Why does VRChat crash before I can log in?");
+  assertHas(beforeLogin, "question-before-login", "before login question");
+  assertHas(beforeLogin, "question-when-but-before-login", "explicit before resolves when");
+  assertLacks(beforeLogin, "question-after-login", "before excludes after");
+  assertLacks(beforeLogin, "question-when-login", "before requires explicit evidence");
+  const afterLogin = await plain("Why does VRChat crash after I log in?");
+  assertFirst(afterLogin, "question-after-login", "explicit after ranks ahead of when");
+  assertHas(afterLogin, "question-when-login", "after allows when");
+  assertLacks(afterLogin, "question-before-login", "after excludes before");
+  assertLacks(afterLogin, "question-when-but-before-login", "after cannot cross a conflicting before");
+
+  const androidMicrophone = "Why does my Android microphone stop working after switching audio devices?";
+  const androidResults = await plain(androidMicrophone);
+  assertHas(androidResults, "question-android-microphone", "the board supplies Android and the report supplies when");
+  assertHas(androidResults, "question-android-mentioned", "Android can still match text on another board");
+  assertLacks(androidResults, "question-other-platform-microphone", "an otherwise identical iOS report does not match");
+  const androidWithExtraWord = await plain(androidMicrophone.replace("microphone", "app microphone"));
+  assertHas(androidWithExtraWord, "question-android-microphone", "another subject word can match alongside platform");
+  assertLacks(androidWithExtraWord, "question-other-platform-microphone", "a question cannot skip the platform");
+  const iosResults = await plain("iOS microphone");
+  assertHas(iosResults, "question-other-platform-microphone", "iOS matches the board");
+  assertLacks(iosResults, "question-android-microphone", "iOS does not match the Android board");
+  assertLacks(await plain('"Android" microphone'), "question-android-microphone", "quoted Android still requires report text");
+  assert.deepEqual(plainQueryLimit(androidMicrophone).omittedTerms, []);
+  assert.ok(plainQueryLimit(androidMicrophone).clauses <= PLAIN_CLAUSE_BUDGET);
   assert.ok(plainQueryLimit(inventoryQuestion).clauses <= PLAIN_CLAUSE_BUDGET);
   const colliderQuestion = "Why do my PhysBone Colliders stop moving when the PhysBone chain animates?";
   const animatedCollider = await plain(colliderQuestion);
