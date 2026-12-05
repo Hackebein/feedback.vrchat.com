@@ -9,6 +9,7 @@ import { splitSearchIdentifier } from "../../shared/identifier-split";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX } from "../../shared/post-author-facet";
 import { buildLuceneQueryBody } from "./lucene-query";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
+import { readQuestion, type QuestionPart } from "./question-search";
 
 /** OpenSearch `terms.include` is anchored to the full bucket string. Searchkit's default regex prepends `([a-zA-Z]+ )+?` for queries longer than 2 chars, which never matches slug-like tokens without spaces. */
 function slugSafeFacetQuery(
@@ -400,12 +401,13 @@ function intervalGroup(
   parts: readonly string[],
   weight: number,
   maxGaps = 0,
+  ordered = false,
 ): ElasticsearchQuery {
   return {
     intervals: {
       [field]: {
         all_of: {
-          ordered: false,
+          ordered,
           max_gaps: maxGaps,
           intervals: parts.map((part) => ({ match: { query: part } })),
         },
@@ -1134,6 +1136,68 @@ function reportProximityBonus(
   return queries.length > 0 ? { dis_max: { queries } } : undefined;
 }
 
+/** Count a reported symptom once, with extra weight when it appears in the title. */
+function questionEvidence(patterns: string[], ordered = false): ElasticsearchQuery {
+  const fields = [["title", 4], ["details", 2]] as const;
+  return {
+    dis_max: {
+      queries: fields.map(([field, boost]) => ({
+        constant_score: {
+          filter: {
+            bool: {
+              should: patterns.map((pattern) => ordered
+                ? intervalGroup(`${field}.phrase`, pattern.split(" "), 1, 2, true)
+                : phraseQuery(pattern, [field], "strict")),
+              minimum_should_match: 1,
+            },
+          },
+          boost,
+        },
+      })),
+    },
+  };
+}
+
+function questionPartClauses(
+  part: QuestionPart,
+  searchAttributes: SearchAttribute[],
+  flexible: boolean,
+): ElasticsearchQuery[] {
+  const plans = collapsePlans(planUnquotedTerms(part.words));
+  const terms = plans.map((plan) => planClause(plan, searchAttributes, 0, 0, false));
+  // A descriptive question can contain an extra word. Named subjects and
+  // identifiers remain mandatory, as do terms in a separate condition.
+  const ordinary = plans.every((plan) => plan.kind === "term" && isOrdinaryWord(plan.term));
+  const qualifiers = /\b(?:only|always|inside|outside)\b/iu;
+  const subject = flexible && ordinary && terms.length >= 3 && !qualifiers.test(part.words)
+    ? [{ bool: { should: terms, minimum_should_match: terms.length - 1 } }]
+    : terms.map((clause, index) => {
+      const plan = plans[index];
+      return plan?.kind === "term" && plan.term === "login"
+        ? { dis_max: { queries: [clause, questionEvidence(["log in", "sign in"])] } }
+        : clause;
+    });
+  return [...subject, ...part.evidence.map((patterns) => questionEvidence(patterns))];
+}
+
+function questionAlternative(q: string, searchAttributes: SearchAttribute[]): ElasticsearchQuery | undefined {
+  const question = readQuestion(q);
+  if (!question) return undefined;
+  const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
+  if (!fields.has("title") || !fields.has("details")) return undefined;
+  const { subject, condition, connector } = question;
+  const topic = questionPartClauses(subject, searchAttributes, Boolean(condition || subject.evidence.length));
+  const context = condition ? questionPartClauses(condition, searchAttributes, false) : [];
+  if (topic.length === 0 || (condition && context.length === 0) || topic.length + context.length < 2) return undefined;
+  const must = [...topic, ...context];
+  const relation = connector?.toLowerCase();
+  if (condition?.words && (relation === "before" || relation === "after")) {
+    const actions = condition.words === "login" ? ["login", "log in", "sign in"] : [condition.words];
+    must.push(questionEvidence(actions.map((text) => `${relation} ${text}`), true));
+  }
+  return { bool: { must, should: [{ match_all: { boost: 64 } }] } };
+}
+
 function cappedExpansions(planned: readonly BudgetTerm[], fieldCount: number): number {
   const expansions = expansionFor(fuzzyWordCount(planned), fieldCount);
   return expansions < MIN_FUZZY_EXPANSIONS ? 0 : expansions;
@@ -1145,6 +1209,7 @@ function trimPlain(
   searchAttributes: SearchAttribute[],
   mode: PhraseMode,
   degraded: boolean,
+  clauseBudget = PLAIN_CLAUSE_BUDGET,
 ): { planned: BudgetTerm[]; phrases: string[]; omittedTerms: string[]; maxExpansions: number } {
   const fieldCount = exactFields(searchAttributes).length;
   let planned: BudgetTerm[] = collapsePlans(plans).map((plan) => ({
@@ -1180,7 +1245,7 @@ function trimPlain(
   }
   const overBudget = (): boolean =>
     countNestedClauses(assemblePlain(planned, phrases, maxExpansions, searchAttributes, mode)) >
-    PLAIN_CLAUSE_BUDGET;
+    clauseBudget;
   while (overBudget() && planned.length > 1) {
     if (planned.some((item) => item.scoreProximity)) {
       planned = planned.map((item) => ({ ...item, scoreProximity: false }));
@@ -1230,27 +1295,43 @@ function compilePlainQuery(
     return { query: { match_all: {} }, clauses: 1, omittedTerms: [], expansionSlots: 0 };
   }
   const { phrases, terms } = partitionPlainQuery(q);
-  const trimmed = trimPlain(
-    terms ? planUnquotedTerms(terms) : [],
-    phrases,
-    searchAttributes,
-    mode,
-    degraded,
-  );
-  const built = assemblePlain(
-    trimmed.planned,
-    trimmed.phrases,
-    trimmed.maxExpansions,
+  const plans = terms ? planUnquotedTerms(terms) : [];
+  const assemble = (selection: ReturnType<typeof trimPlain>): ElasticsearchQuery => assemblePlain(
+    selection.planned,
+    selection.phrases,
+    selection.maxExpansions,
     searchAttributes,
     mode,
   );
+  let trimmed = trimPlain(plans, phrases, searchAttributes, mode, degraded);
+  let built = assemble(trimmed);
   let clauses = countNestedClauses(built);
   if (!degraded && mode === "strict" && phrases.length === 0 && trimmed.omittedTerms.length === 0 && built.bool) {
+    const question = questionAlternative(q, searchAttributes);
+    const questionClauses = countNestedClauses(question);
+    if (question && questionClauses < PLAIN_CLAUSE_BUDGET && clauses + questionClauses > PLAIN_CLAUSE_BUDGET) {
+      // The question can use some of the typo budget if the original terms still fit.
+      const reserved = trimPlain(plans, phrases, searchAttributes, mode, false, PLAIN_CLAUSE_BUDGET - questionClauses);
+      const fallback = assemble(reserved);
+      const fallbackClauses = countNestedClauses(fallback);
+      if (reserved.omittedTerms.length === 0 && fallback.bool && fallbackClauses + questionClauses <= PLAIN_CLAUSE_BUDGET) {
+        trimmed = reserved;
+        built = fallback;
+        clauses = fallbackClauses;
+      }
+    }
+    const fitsQuestion = Boolean(question && clauses + questionClauses <= PLAIN_CLAUSE_BUDGET);
     const bonus = reportProximityBonus(trimmed.planned, searchAttributes);
     const extraClauses = countNestedClauses(bonus);
-    if (bonus && clauses + extraClauses <= PLAIN_CLAUSE_BUDGET) {
+    const reservedClauses = fitsQuestion ? questionClauses : 0;
+    if (built.bool && bonus && clauses + extraClauses + reservedClauses <= PLAIN_CLAUSE_BUDGET) {
       built.bool.should = [bonus];
       clauses += extraClauses;
+    }
+    if (question && fitsQuestion && built.bool) {
+      // Retain original matches and their relative order as a lower-scoring fallback.
+      built = { dis_max: { queries: [{ bool: { ...built.bool, boost: 0.01 } }, question] } };
+      clauses += questionClauses;
     }
   }
   return {

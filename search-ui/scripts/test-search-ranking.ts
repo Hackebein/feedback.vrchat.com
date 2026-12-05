@@ -419,7 +419,7 @@ const docs: Fixture[] = [
   {
     post_id: "collider-name-focused",
     title: "PhysBone Colliders on animated avatar branches stop moving when the root teleports",
-    details: "The collider remains stuck when its animated PhysBone moves to a new position.",
+    details: "The collider remains stuck when its animated PhysBone chain moves to a new position.",
     created: "2019-01-01T00:00:00.000Z",
   },
   {
@@ -831,6 +831,30 @@ const docs: Fixture[] = [
     created: "2024-01-01T00:00:00.000Z",
   },
   {
+    post_id: "question-incoming-voice",
+    title: "Can't hear anyone even though the volume is up",
+    details: "Other players can hear me. My microphone shows as working.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "question-outgoing-voice",
+    title: "No one can hear me even though my microphone is working",
+    details: "I can still hear all the other players and the volume is up.",
+    created: "2024-01-02T00:00:00.000Z",
+  },
+  {
+    post_id: "question-before-login",
+    title: "App crashes before logging in",
+    details: "The app closes on the initial screen.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "question-after-login",
+    title: "App crashes after logging in",
+    details: "The crash starts once the home world loads.",
+    created: "2024-01-02T00:00:00.000Z",
+  },
+  {
     post_id: "distant-report-words",
     title: "Mirror changes after switching the camera calibration",
     details: "I can reproduce this in a clean project.",
@@ -1014,6 +1038,21 @@ async function main(): Promise<void> {
 
   const plain = (q: string) => search(instantSearchStrictQuery(q, textSearchAttributes));
   const lucene = (q: string) => search(buildLuceneQueryBody(q));
+
+  const inventoryQuestion = "Why does VRChat crash when I open my inventory?";
+  assertHas(await plain(inventoryQuestion), "inventory-crashes", "inventory question keeps the opening condition");
+  assertFirst(await plain("Why can't I hear anyone even though the volume is up?"), "question-incoming-voice", "incoming voice question");
+  assertFirst(await plain("Why couldn't I hear anyone even though the volume is up?"), "question-incoming-voice", "past-tense incoming voice question");
+  assertFirst(await plain("Why can't other players hear me even though my microphone is working?"), "question-outgoing-voice", "outgoing voice question");
+  assertFirst(await plain("Why does VRChat crash before I can log in?"), "question-before-login", "before login question");
+  assertFirst(await plain("Why does VRChat crash after I log in?"), "question-after-login", "after login question");
+  assert.ok(plainQueryLimit(inventoryQuestion).clauses <= PLAIN_CLAUSE_BUDGET);
+  const colliderQuestion = "Why do my PhysBone Colliders stop moving when the PhysBone chain animates?";
+  const animatedCollider = await plain(colliderQuestion);
+  assertHas(animatedCollider, "collider-name-focused", "the component and symptom fit in a longer question");
+  assertLacks(animatedCollider, "generic-armature-bones", "a question still requires the whole component name");
+  assert.deepEqual(plainQueryLimit(colliderQuestion).omittedTerms, []);
+  assert.ok(plainQueryLimit(colliderQuestion).clauses <= PLAIN_CLAUSE_BUDGET);
 
   const mirrorCalibration = await plain("mirror calibration");
   assertBefore(mirrorCalibration, "nearby-report-words", "distant-report-words", "nearby report terms");
