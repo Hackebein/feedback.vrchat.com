@@ -4,7 +4,7 @@
     "loc.unity-sdk",
     "sdk.vrcsdk"
   ],
-  "aiTaggedAt": "2026-12-04T09:11:26.938656Z",
+  "aiTaggedAt": "2026-12-05T20:00:16.543696Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "58c6cbcffd04b1785f747b6c",
@@ -34,7 +34,7 @@
     "urlName": "feature-request"
   },
   "categoryID": "6616d2ceedd9a0e35fce972c",
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -71,7 +71,9 @@
       "postDeleted": false,
       "postID": "6b12237ce5f5e3396257074b",
       "private": false,
-      "reactions": null,
+      "reactions": {
+        "like": 1
+      },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
       "sourceLink": null,
@@ -79,6 +81,62 @@
       "statusChangeID": "6b1281b8ab8c19ad5c5c67b1",
       "statusChangeNewStatus": "tracked",
       "value": "The current system mimics Unity's native collider component which also requires setting the dimensions manually in the inspector, but this is now tracked for potentially adding resize handles similarly to how you can adjust built in contact shapes on an avatar.\n\nEdit: I stand corrected! There's a bounds edit volume system for Unity box colliders. The more you know.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b146c40eeb0ee24788150f2",
+      "aiGenerated": false,
+      "author": {
+        "_id": "60ee9e81572cc51ad4e847e6",
+        "alias": "Vervain Falcon",
+        "aliasID": "65c291bded6eefce4cf7d1c9",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/c490447619bb5b97eb56328b14d89423.png",
+        "created": "2021-07-14T08:21:21.138Z",
+        "name": "BobyStar",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5d09629c3511d825c8e56214",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-05T19:55:44.746Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "65f4b1a3d0a7a0c657a7d3a8",
+          "alias": "Deliberate Salamander",
+          "aliasID": "65f4b1a4a63714bcb30cf144",
+          "anonymized": false,
+          "avatarURL": "https://canny.io/images/4fed24a231f639b2d91d2974added056.png",
+          "created": "2024-03-15T20:37:55.984Z",
+          "name": "Dexvoid",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b1281b8ab8c19ad5c5c67b2",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b12237ce5f5e3396257074b",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{65f4b1a3d0a7a0c657a7d3a8|full_name} It is also seen on Skinned Mesh Renderers if you didn't know!",
       "viewerReactions": null,
       "voteID": null
     }
