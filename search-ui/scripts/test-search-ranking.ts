@@ -888,6 +888,20 @@ const docs: Fixture[] = [
     created: "2024-01-03T00:00:00.000Z",
   },
   {
+    post_id: "question-before-audio-change",
+    title: "Microphone breaks when switching audio devices",
+    details: "The microphone stops working before changing the audio input.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-04T00:00:00.000Z",
+  },
+  {
+    post_id: "question-controller-input-change",
+    title: "Microphone stops working when switching controller inputs",
+    details: "The audio device stays connected.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-05T00:00:00.000Z",
+  },
+  {
     post_id: "distant-report-words",
     title: "Mirror changes after switching the camera calibration",
     details: "I can reproduce this in a clean project.",
@@ -1093,6 +1107,26 @@ async function main(): Promise<void> {
   assertHas(androidResults, "question-android-microphone", "the board supplies Android and the report supplies when");
   assertHas(androidResults, "question-android-mentioned", "Android can still match text on another board");
   assertLacks(androidResults, "question-other-platform-microphone", "an otherwise identical iOS report does not match");
+  assertLacks(androidResults, "question-before-audio-change", "before changing the same device conflicts with after switching");
+  for (const phrasing of [
+    "after changing audio devices", "when changing audio devices", "once I switch audio devices",
+    "immediately after switching audio devices", "after switching inputs",
+  ]) {
+    const matches = await plain(androidMicrophone.replace("after switching audio devices", phrasing));
+    assertHas(matches, "question-android-microphone", phrasing);
+    assertLacks(matches, "question-other-platform-microphone", phrasing);
+    assertLacks(matches, "question-controller-input-change", phrasing);
+  }
+  const beforeAudioChange = await plain(androidMicrophone.replace("after switching", "before changing"));
+  assertHas(beforeAudioChange, "question-before-audio-change", "before changing audio inputs");
+  assertLacks(beforeAudioChange, "question-android-microphone", "when is still insufficient for before");
+  assertLacks(beforeAudioChange, "question-android-mentioned", "after switching conflicts with before changing");
+  const onceLoggedIn = await plain("Why does VRChat crash once I log in?");
+  assertHas(onceLoggedIn, "question-after-login", "once is an after question for another event");
+  assertLacks(onceLoggedIn, "question-before-login", "once does not admit a before report");
+  const rightBeforeLogin = await plain("Why does VRChat crash right before I can log in?");
+  assertHas(rightBeforeLogin, "question-before-login", "right before keeps the timing on login");
+  assertLacks(rightBeforeLogin, "question-after-login", "right before excludes after");
   const androidWithExtraWord = await plain(androidMicrophone.replace("microphone", "app microphone"));
   assertHas(androidWithExtraWord, "question-android-microphone", "another subject word can match alongside platform");
   assertLacks(androidWithExtraWord, "question-other-platform-microphone", "a question cannot skip the platform");
