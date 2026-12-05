@@ -1,39 +1,39 @@
 # VRChat Feedback Board Data
 
-Collected: **40,023** posts.<br>
+Collected: **40,024** posts.<br>
 Freshness: From **2026-07-21 15:34 UTC (136d ago)** to now.<br>
-Scrape horizon: **2026-11-15 18:07 UTC (19d ago)**.
+Scrape horizon: **2026-11-15 18:15 UTC (19d ago)**.
 
 ## Boards
 
 | Board | Posts |
 |-------|------:|
-| `age-verification` | 224 / 224 (100.0%) |
-| `android` | 362 / 362 (100.0%) |
-| `avatar-30` | 907 / 907 (100.0%) |
+| `age-verification` | 224 / 216 (100.0%) |
+| `android` | 362 / 227 (100.0%) |
+| `avatar-30` | 907 |
 | `avatar-accessories` | 12 / 12 (100.0%) |
-| `avatar-marketplace` | 82 / 82 (100.0%) |
-| `bug-reports` | 13,791 / 13,791 (100.0%) |
+| `avatar-marketplace` | 82 / 61 (100.0%) |
+| `bug-reports` | 13,792 |
 | `client-bug-reporting` | 179 |
-| `creator-companion` | 292 / 292 (100.0%) |
-| `creator-economy` | 87 / 87 (100.0%) |
-| `example-central` | 7 / 7 (100.0%) |
-| `feature-requests` | 14,636 / 14,637 (99.99%) |
-| `impostors` | 92 / 92 (100.0%) |
-| `ios-mobile-beta` | 276 / 276 (100.0%) |
-| `localization` | 668 / 668 (100.0%) |
-| `merch` | 37 / 37 (100.0%) |
+| `creator-companion` | 292 / 126 (100.0%) |
+| `creator-economy` | 87 / 58 (100.0%) |
+| `example-central` | 7 / 6 (100.0%) |
+| `feature-requests` | 14,636 |
+| `impostors` | 92 / 40 (100.0%) |
+| `ios-mobile-beta` | 276 / 190 (100.0%) |
+| `localization` | 668 / 291 (100.0%) |
+| `merch` | 37 / 36 (100.0%) |
 | `noise-beta` | 6 / 6 (100.0%) |
-| `open-beta` | 3,441 / 3,441 (100.0%) |
-| `persistence` | 74 / 74 (100.0%) |
-| `sdk-bug-reports` | 1,483 / 1,483 (100.0%) |
-| `third-person-view` | 85 / 85 (100.0%) |
-| `udon` | 1,904 / 1,904 (100.0%) |
-| `unity-6-sdk` | 15 / 23 (65.2%) |
-| `vrchat-ik-20` | 287 / 287 (100.0%) |
-| `vrchat-plus-feature-ideas` | 136 / 136 (100.0%) |
-| `website` | 940 / 940 (100.0%) |
-| **Total** | **40,023** / **39,853** (99.98%) |
+| `open-beta` | 3,441 |
+| `persistence` | 74 / 54 (100.0%) |
+| `sdk-bug-reports` | 1,483 |
+| `third-person-view` | 85 / 64 (100.0%) |
+| `udon` | 1,904 |
+| `unity-6-sdk` | 15 / 2 (100.0%) |
+| `vrchat-ik-20` | 287 / 207 (100.0%) |
+| `vrchat-plus-feature-ideas` | 136 / 134 (100.0%) |
+| `website` | 940 |
+| **Total** | **40,024** / **1,730** (100.0%) |
 
 ## OpenSearch
 
