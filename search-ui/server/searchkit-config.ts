@@ -59,6 +59,9 @@ export const textSearchAttributes: SearchAttribute[] = [
  * Exact identifier hits sit on a constant-score band above every other hit.
  * Adjacent split parts sit on a lower constant-score band, still above the
  * fuzzy band, so prose “group id” outranks a one-edit typo such as `gropIds`.
+ * For ordinary words, a literal spelling and a one-edit typo contribute
+ * small bonuses so a strong stemmed match can outrank an incidental
+ * literal occurrence. Registered aliases receive the strong exact score.
  * Fuzzy edit distance is 1 only for terms of length >= 5 (`AUTO:5,100` is 0
  * below 5, 1 until 100) and only against the unstemmed `.exact` subfield.
  * `AUTO` after the English stemmer is what made `groupIds` (stem `groupid`)
@@ -106,6 +109,9 @@ export const textSearchAttributes: SearchAttribute[] = [
 const EXACT_BAND_BOOST = 1000;
 const ADJACENT_BAND_BOOST = 50;
 const FUZZY_BAND_BOOST = 5;
+const WORD_EXACT_BONUS = 1;
+const WORD_FUZZY_BONUS = 0.1;
+const ORDINARY_WORD = /^[\p{Ll}\p{M}][\p{Ll}\p{M}'’]*$/u;
 
 const MAX_FUZZY_EXPANSIONS = 50;
 /** Below this, a fuzzy band is turned off and the remaining words keep the clauses. */
@@ -346,15 +352,17 @@ function termClause(
   term: string,
   searchAttributes: SearchAttribute[],
   maxExpansions: number,
+  ordinaryWord = false,
 ): ElasticsearchQuery {
+  const fields = exactFields(searchAttributes);
+  const exactBoost = ordinaryWord ? WORD_EXACT_BONUS : EXACT_BAND_BOOST;
   const should: ElasticsearchQuery[] = [
-    scoreBand(term, exactFields(searchAttributes), 0, EXACT_BAND_BOOST),
+    scoreBand(term, fields, 0, exactBoost),
     bestFields(term, fieldsWithBoost(searchAttributes, 1), 0),
   ];
   if (maxExpansions > 0 && fuzzyEligible(term)) {
-    should.push(
-      scoreBand(term, exactFields(searchAttributes), "AUTO:5,100", FUZZY_BAND_BOOST, maxExpansions),
-    );
+    const fuzzyBoost = ordinaryWord ? WORD_FUZZY_BONUS : FUZZY_BAND_BOOST;
+    should.push(scoreBand(term, fields, "AUTO:5,100", fuzzyBoost, maxExpansions));
   }
   return { bool: { should, minimum_should_match: 1 } };
 }
@@ -568,8 +576,10 @@ function planClause(
   scoreProximity: boolean,
 ): ElasticsearchQuery {
   switch (plan.kind) {
-    case "term":
-      return termClause(plan.term, searchAttributes, fuzzyWords > 0 ? maxExpansions : 0);
+    case "term": {
+      const ordinaryWord = ORDINARY_WORD.test(plan.term) && !SYNONYM_BY_SINGLE.has(plan.term);
+      return termClause(plan.term, searchAttributes, fuzzyWords > 0 ? maxExpansions : 0, ordinaryWord);
+    }
     case "identifier": {
       const identifier = identifierClause(
         plan.term,
