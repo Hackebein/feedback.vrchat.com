@@ -1,13 +1,16 @@
 {
   "_id": "6b132f49eeb0ee24787232b8",
   "aiCategories": [
-    "loc.standalone-vr",
+    "loc.quick-menu",
     "loc.pc-client",
+    "loc.standalone-vr",
+    "platforms.cross-platform",
     "platforms.standalone-vr.quest",
     "platforms.pc.steam",
+    "platforms.pc.desktop",
     "client.inventory"
   ],
-  "aiTaggedAt": "2026-12-05T04:04:45.045621Z",
+  "aiTaggedAt": "2026-12-05T04:19:32.481915Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b132f491afc46ab6511ee70",
@@ -31,7 +34,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 5,
+  "commentCount": 6,
   "commentingDisabled": false,
   "comments": [
     {
@@ -251,6 +254,52 @@
       "spam": false,
       "statusChangeID": null,
       "value": "Same here on Fedora using Proton Stable. The game freezes, and I have to force the process to terminate in the Task Manager.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b138ff02af439732b66b67f",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b138b64e02fff141601a901",
+        "alias": "Xenon Walrus",
+        "aliasID": "6b138b646ce332078d83ea4f",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/d9e66876241099a8af03881e6984d178.png",
+        "created": "2026-12-05T03:56:20.161Z",
+        "name": "Agent Xenial",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-05T04:15:44.501Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [
+        "https://canny-assets.io/images/919fc6083ac743db45ce0d1077e79a9e.png"
+      ],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": "6b138c03cc54755a269f6ecf",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b132f49eeb0ee24787232b8",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "You should probably close it ASAP if you're on PC. Leaving the frozen VRChat open will consume your RAM.",
       "viewerReactions": null,
       "voteID": null
     }
