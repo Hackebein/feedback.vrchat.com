@@ -189,7 +189,7 @@ for (const group of groupIdsProximity) {
   );
 }
 assert.equal(
-  proximityGroups(instantSearchStrictQuery("group ids", textSearchAttributes)).length,
+  proximityGroups(instantSearchStrictQuery("group ids", textSearchAttributes).bool?.must).length,
   0,
 );
 assert.deepEqual(
@@ -292,7 +292,7 @@ const luceneStamped = withOmittedTerms({ results: [{ hits: [] }] }, ["score:[10 
 };
 assert.deepEqual(luceneStamped.results[0]?.omittedTerms, []);
 assert.equal(
-  proximityGroups(instantSearchStrictQuery("ids group", textSearchAttributes)).length,
+  proximityGroups(instantSearchStrictQuery("ids group", textSearchAttributes).bool?.must).length,
   0,
 );
 const sdkProximity = proximityGroups(instantSearchStrictQuery("SDK3", textSearchAttributes));
@@ -737,6 +737,24 @@ const docs: Fixture[] = [
     board: { name: "Feature Requests", urlName: "feature-requests" },
   },
   {
+    post_id: "nearby-report-words",
+    title: "Mirror calibration changes after switching the camera",
+    details: "I can reproduce this in a clean project.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "distant-report-words",
+    title: "Mirror changes after switching the camera calibration",
+    details: "I can reproduce this in a clean project.",
+    created: "2024-01-02T00:00:00.000Z",
+  },
+  {
+    post_id: "cross-field-report-words",
+    title: "Mirror jitters on launch",
+    details: "Calibration makes the displayed image stable again.",
+    created: "2024-01-03T00:00:00.000Z",
+  },
+  {
     post_id: "status-open",
     title: "Open avatar idea",
     details: "An avatar idea still open",
@@ -908,6 +926,11 @@ async function main(): Promise<void> {
 
   const plain = (q: string) => search(instantSearchStrictQuery(q, textSearchAttributes));
   const lucene = (q: string) => search(buildLuceneQueryBody(q));
+
+  const mirrorCalibration = await plain("mirror calibration");
+  assertBefore(mirrorCalibration, "nearby-report-words", "distant-report-words", "nearby report terms");
+  assertHas(mirrorCalibration, "cross-field-report-words", "terms in different report fields remain eligible");
+  assert.deepEqual(await plain("calibration mirror"), mirrorCalibration, "ordinary proximity is unordered");
 
   const groupIds = await plain("groupIds");
   assertFirst(groupIds, "exact-groupids", "groupIds");

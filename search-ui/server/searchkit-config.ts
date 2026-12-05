@@ -399,13 +399,14 @@ function intervalGroup(
   field: string,
   parts: readonly string[],
   weight: number,
+  maxGaps = 0,
 ): ElasticsearchQuery {
   return {
     intervals: {
       [field]: {
         all_of: {
           ordered: false,
-          max_gaps: 0,
+          max_gaps: maxGaps,
           intervals: parts.map((part) => ({ match: { query: part } })),
         },
         boost: weight,
@@ -568,6 +569,10 @@ function planUnquotedTerms(terms: string): TermPlan[] {
   return plans;
 }
 
+function isOrdinaryWord(term: string): boolean {
+  return ORDINARY_WORD.test(term) && !SYNONYM_BY_SINGLE.has(term);
+}
+
 function planClause(
   plan: TermPlan,
   searchAttributes: SearchAttribute[],
@@ -577,7 +582,7 @@ function planClause(
 ): ElasticsearchQuery {
   switch (plan.kind) {
     case "term": {
-      const ordinaryWord = ORDINARY_WORD.test(plan.term) && !SYNONYM_BY_SINGLE.has(plan.term);
+      const ordinaryWord = isOrdinaryWord(plan.term);
       return termClause(plan.term, searchAttributes, fuzzyWords > 0 ? maxExpansions : 0, ordinaryWord);
     }
     case "identifier": {
@@ -978,6 +983,33 @@ function assemblePlain(
   return { bool: { must } };
 }
 
+/** Give short word queries a fixed boost when the whole group occurs nearby in one report field. */
+function reportProximityBonus(
+  planned: readonly BudgetTerm[],
+  searchAttributes: SearchAttribute[],
+): ElasticsearchQuery | undefined {
+  if (planned.length < 2 || planned.length > 4) {
+    return undefined;
+  }
+  const words: string[] = [];
+  for (const { plan } of planned) {
+    if (plan.kind !== "term" || !isOrdinaryWord(plan.term)) {
+      return undefined;
+    }
+    words.push(plan.term);
+  }
+
+  const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
+  const reportFields = [["title", 1], ["details", 0.5]] as const;
+  const queries = reportFields.filter(([field]) => fields.has(field)).map(([field, boost]) => ({
+    constant_score: {
+      filter: intervalGroup(`${field}.phrase`, words, 1, 2),
+      boost,
+    },
+  }));
+  return queries.length > 0 ? { dis_max: { queries } } : undefined;
+}
+
 function cappedExpansions(planned: readonly BudgetTerm[], fieldCount: number): number {
   const expansions = expansionFor(fuzzyWordCount(planned), fieldCount);
   return expansions < MIN_FUZZY_EXPANSIONS ? 0 : expansions;
@@ -1088,9 +1120,18 @@ function compilePlainQuery(
     searchAttributes,
     mode,
   );
+  let clauses = countNestedClauses(built);
+  if (!degraded && mode === "strict" && phrases.length === 0 && trimmed.omittedTerms.length === 0 && built.bool) {
+    const bonus = reportProximityBonus(trimmed.planned, searchAttributes);
+    const extraClauses = countNestedClauses(bonus);
+    if (bonus && clauses + extraClauses <= PLAIN_CLAUSE_BUDGET) {
+      built.bool.should = [bonus];
+      clauses += extraClauses;
+    }
+  }
   return {
     query: built,
-    clauses: countNestedClauses(built),
+    clauses,
     omittedTerms: trimmed.omittedTerms,
     expansionSlots: fuzzyWordCount(trimmed.planned) * trimmed.maxExpansions,
   };
