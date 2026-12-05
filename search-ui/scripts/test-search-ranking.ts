@@ -867,6 +867,30 @@ const docs: Fixture[] = [
     created: "2024-01-04T00:00:00.000Z",
   },
   {
+    post_id: "question-logged-in-once",
+    title: "App crashes signing in",
+    details: "Once I sign in, the client crashes.",
+    created: "2024-01-05T00:00:00.000Z",
+  },
+  {
+    post_id: "question-logged-in-as-soon-as",
+    title: "Client crashes",
+    details: "As soon as I log in, the client crashes.",
+    created: "2024-01-06T00:00:00.000Z",
+  },
+  {
+    post_id: "question-before-login-recovery",
+    title: "App crashes before logging in",
+    details: "Once I log in, everything works, so the crash occurs before login.",
+    created: "2024-01-07T00:00:00.000Z",
+  },
+  {
+    post_id: "question-login-frequency",
+    title: "App crashes once a day while logging in",
+    details: "The crash may happen once a day during login.",
+    created: "2024-01-08T00:00:00.000Z",
+  },
+  {
     post_id: "question-android-microphone",
     title: "Switching audio device breaks microphone",
     details: "When switching your audio device mid-game, the app microphone stops working.",
@@ -900,6 +924,27 @@ const docs: Fixture[] = [
     details: "The audio device stays connected.",
     board: { name: "Android", urlName: "android" },
     created: "2024-01-05T00:00:00.000Z",
+  },
+  {
+    post_id: "question-disconnected-audio-words",
+    title: "Android microphone stops working",
+    details: "I use an audio device. Changing the graphics settings will not help.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-06T00:00:00.000Z",
+  },
+  {
+    post_id: "question-audio-output-device-change",
+    title: "Microphone breaks when switching audio output",
+    details: "When switching the audio output device, the microphone stops working.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-07T00:00:00.000Z",
+  },
+  {
+    post_id: "question-different-audio-device",
+    title: "Android microphone breaks",
+    details: "When I switch to a different audio device, the microphone stops working.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-08T00:00:00.000Z",
   },
   {
     post_id: "distant-report-words",
@@ -1094,13 +1139,23 @@ async function main(): Promise<void> {
   const beforeLogin = await plain("Why does VRChat crash before I can log in?");
   assertHas(beforeLogin, "question-before-login", "before login question");
   assertHas(beforeLogin, "question-when-but-before-login", "explicit before resolves when");
+  assertHas(beforeLogin, "question-before-login-recovery", "the failure happens before login");
   assertLacks(beforeLogin, "question-after-login", "before excludes after");
   assertLacks(beforeLogin, "question-when-login", "before requires explicit evidence");
+  assertLacks(beforeLogin, "question-logged-in-once", "before excludes once");
+  assertLacks(beforeLogin, "question-logged-in-as-soon-as", "before excludes as soon as");
   const afterLogin = await plain("Why does VRChat crash after I log in?");
   assertFirst(afterLogin, "question-after-login", "explicit after ranks ahead of when");
   assertHas(afterLogin, "question-when-login", "after allows when");
+  assertHas(afterLogin, "question-logged-in-once", "once in the report is after evidence");
+  assertHas(afterLogin, "question-logged-in-as-soon-as", "as soon as in the report is after evidence");
   assertLacks(afterLogin, "question-before-login", "after excludes before");
   assertLacks(afterLogin, "question-when-but-before-login", "after cannot cross a conflicting before");
+  assertLacks(afterLogin, "question-before-login-recovery", "a report about recovery after a before-login crash");
+  assertLacks(afterLogin, "question-login-frequency", "once a day describes frequency");
+  const asSoonAsLogin = await plain("Why does VRChat crash as soon as I log in?");
+  assertHas(asSoonAsLogin, "question-logged-in-as-soon-as", "as soon as in the question is after");
+  assertLacks(asSoonAsLogin, "question-before-login-recovery", "as soon as cannot match a crash before login");
 
   const androidMicrophone = "Why does my Android microphone stop working after switching audio devices?";
   const androidResults = await plain(androidMicrophone);
@@ -1111,12 +1166,19 @@ async function main(): Promise<void> {
   for (const phrasing of [
     "after changing audio devices", "when changing audio devices", "once I switch audio devices",
     "immediately after switching audio devices", "after switching inputs",
+    "after switching to another audio device", "after changing to a different audio device",
   ]) {
     const matches = await plain(androidMicrophone.replace("after switching audio devices", phrasing));
     assertHas(matches, "question-android-microphone", phrasing);
     assertLacks(matches, "question-other-platform-microphone", phrasing);
     assertLacks(matches, "question-controller-input-change", phrasing);
   }
+  const whenChangingAudio = await plain(androidMicrophone.replace("after switching", "when changing"));
+  assertLacks(whenChangingAudio, "question-disconnected-audio-words", "when changing needs a complete audio event");
+  assertHas(androidResults, "question-audio-output-device-change", "generic audio devices include output devices");
+  assertHas(androidResults, "question-different-audio-device", "a report can describe switching to a different device");
+  const afterChangingInputs = await plain(androidMicrophone.replace("switching audio devices", "changing audio inputs"));
+  assertLacks(afterChangingInputs, "question-audio-output-device-change", "an output switch does not satisfy audio input timing");
   const beforeAudioChange = await plain(androidMicrophone.replace("after switching", "before changing"));
   assertHas(beforeAudioChange, "question-before-audio-change", "before changing audio inputs");
   assertLacks(beforeAudioChange, "question-android-microphone", "when is still insufficient for before");

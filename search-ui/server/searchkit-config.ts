@@ -9,7 +9,7 @@ import { splitSearchIdentifier } from "../../shared/identifier-split";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX } from "../../shared/post-author-facet";
 import { buildLuceneQueryBody } from "./lucene-query";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
-import { questionEventAlternatives, readQuestion, type QuestionPart } from "./question-search";
+import { questionEvent, readQuestion, type QuestionPart } from "./question-search";
 
 /** OpenSearch `terms.include` is anchored to the full bucket string. Searchkit's default regex prepends `([a-zA-Z]+ )+?` for queries longer than 2 chars, which never matches slug-like tokens without spaces. */
 function slugSafeFacetQuery(
@@ -401,13 +401,23 @@ function attributeField(attribute: SearchAttribute): { field: string; weight: nu
   return { field: attribute.field, weight: attribute.weight ?? 1 };
 }
 
+type IntervalPart = string | readonly string[];
+
+function intervalMatch(query: string) {
+  return { match: { query, ...(query.includes(" ") && { ordered: true, max_gaps: 0 }) } };
+}
+
+function intervalPart(part: IntervalPart) {
+  return typeof part === "string" ? intervalMatch(part) : { any_of: { intervals: part.map(intervalMatch) } };
+}
+
 function intervalGroup(
   field: string,
-  parts: readonly string[],
+  parts: readonly IntervalPart[],
   weight: number,
   maxGaps = 0,
   ordered = false,
-  excludedWord?: string,
+  excluded?: IntervalPart,
 ): ElasticsearchQuery {
   return {
     intervals: {
@@ -415,10 +425,8 @@ function intervalGroup(
         all_of: {
           ordered,
           max_gaps: maxGaps,
-          intervals: parts.map((part) => ({
-            match: { query: part, ...(part.includes(" ") && { ordered: true, max_gaps: 0 }) },
-          })),
-          ...(excludedWord && { filter: { not_containing: { match: { query: excludedWord } } } }),
+          intervals: parts.map(intervalPart),
+          ...(excluded && { filter: { not_containing: intervalPart(excluded) } }),
         },
         boost: weight,
       },
@@ -1165,9 +1173,8 @@ function reportProximityBonus(
 
 /** Count a reported symptom or event once, with extra weight when it appears in the title. */
 function questionEvidence(
-  patterns: readonly (string | readonly string[])[],
-  conflictingWord?: string,
-  weight = 1,
+  patterns: readonly (string | readonly IntervalPart[])[],
+  { excluded, weight = 1, maxGaps = 2 }: { excluded?: IntervalPart; weight?: number; maxGaps?: number } = {},
 ): ElasticsearchQuery {
   const fields = [["title", 4], ["details", 2]] as const;
   return {
@@ -1178,7 +1185,7 @@ function questionEvidence(
             bool: {
               should: patterns.map((pattern) => typeof pattern === "string"
                 ? phraseQuery(pattern, [field], "strict")
-                : intervalGroup(`${field}.phrase`, pattern, 1, 2, true, conflictingWord)),
+                : intervalGroup(`${field}.phrase`, pattern, 1, maxGaps, true, excluded)),
               minimum_should_match: 1,
             },
           },
@@ -1215,8 +1222,13 @@ function questionPartClauses(
 
 type QuestionAlternative = {
   query: ElasticsearchQuery;
-  timing?: { match: ElasticsearchQuery; conflict: ElasticsearchQuery };
+  condition?: { match: ElasticsearchQuery; conflict?: ElasticsearchQuery };
 };
+
+// A subject after "once" distinguishes an event from a frequency. Group only
+// equal-length alternatives within an interval to bound Lucene's rewrite.
+const ONCE_EVENT_PHRASES = ["once i", "once we", "once you", "once it", "once the", "once my", "once our", "once your"];
+const AFTER_EVENT_CUES = ["after", "as soon as", ...ONCE_EVENT_PHRASES];
 
 function questionAlternative(q: string, searchAttributes: SearchAttribute[]): QuestionAlternative | undefined {
   const question = readQuestion(q);
@@ -1227,30 +1239,34 @@ function questionAlternative(q: string, searchAttributes: SearchAttribute[]): Qu
   const topic = questionPartClauses(subject, searchAttributes, Boolean(condition || subject.evidence.length));
   const context = condition ? questionPartClauses(condition, searchAttributes, false) : [];
   if (topic.length === 0 || (condition && context.length === 0) || topic.length + context.length < 2) return undefined;
-  const event = questionEventAlternatives(question);
-  const eventContext: ElasticsearchQuery[] = event.length > 0
-    ? [{ dis_max: { queries: [{ bool: { must: context } }, questionEvidence(event)] } }]
-    : context;
-  const must = [...topic, ...eventContext];
-  const query = { bool: { must, should: [{ match_all: { boost: 64 } }] } };
-  const relation = connector;
-  if (condition?.words && (relation === "before" || relation === "after")) {
+  const event = questionEvent(question);
+  const must = event ? topic : [...topic, ...context];
+  const should: ElasticsearchQuery[] = [{ match_all: { boost: 64 } }];
+  if (event) should.push({ bool: { must: context } });
+  const query = { bool: { must, should } };
+  if (condition?.words && (connector === "before" || connector === "after")) {
     const literal = condition.words === "login" ? [["login"], ["log", "in"], ["sign", "in"]] : [condition.words.split(" ")];
-    const actions = event.length > 0 ? event : literal;
-    const opposite = relation === "after" ? "before" : "after";
-    const evidence = (word: string, conflictingWord: string, weight = 1): ElasticsearchQuery =>
-      questionEvidence(actions.map((action) => [word, ...action]), conflictingWord, weight);
-    const exact = evidence(relation, opposite);
-    // “When” leaves room for a failure immediately after the event. An
-    // explicit opposite timing anywhere in the report takes precedence.
-    const match: ElasticsearchQuery = relation === "after"
-      ? { dis_max: { queries: [exact, evidence("when", opposite, 0.25)] } }
-      : exact;
+    const actions = event ?? literal;
+    const evidence = (cues: readonly IntervalPart[], excluded: IntervalPart, weight = 1): ElasticsearchQuery =>
+      questionEvidence(cues.flatMap((cue) => actions.map((action) => [cue, ...action])), {
+        excluded,
+        weight,
+        maxGaps: event ? 4 : 2,
+      });
+    const before = evidence(["before"], AFTER_EVENT_CUES);
+    if (connector === "before") return { query, condition: { match: before } };
+    const after = evidence(["after"], "before");
+    const following = evidence(["when", "as soon as", ONCE_EVENT_PHRASES], "before", 0.25);
+    // Explicit before takes precedence over indirect after wording about the same event.
     return {
       query,
-      timing: { match, conflict: { bool: { filter: [evidence(opposite, relation)], must_not: [exact] } } },
+      condition: {
+        match: { dis_max: { queries: [after, following] } },
+        conflict: { bool: { filter: [before], must_not: [after] } },
+      },
     };
   }
+  if (event) return { query, condition: { match: questionEvidence(event, { maxGaps: 3 }) } };
   return { query };
 }
 
@@ -1364,8 +1380,8 @@ function compilePlainQuery(
   let clauses = countNestedClauses(built);
   if (!degraded && mode === "strict" && phrases.length === 0 && trimmed.omittedTerms.length === 0 && built.bool) {
     const question = questionAlternative(q, searchAttributes);
-    const questionClauses = countNestedClauses(question?.query) + countNestedClauses(question?.timing?.match)
-      + countNestedClauses(question?.timing?.conflict);
+    const questionClauses = countNestedClauses(question?.query) + countNestedClauses(question?.condition?.match)
+      + countNestedClauses(question?.condition?.conflict);
     if (question && questionClauses < PLAIN_CLAUSE_BUDGET && clauses + questionClauses > PLAIN_CLAUSE_BUDGET) {
       // The question can use some of the typo budget if the original terms still fit.
       const reserved = trimPlain(plans, phrases, searchAttributes, mode, false, PLAIN_CLAUSE_BUDGET - questionClauses);
@@ -1386,10 +1402,11 @@ function compilePlainQuery(
       clauses += extraClauses;
     }
     if (question && fitsQuestion && built.bool) {
-      // Retain original wording as a lower-scoring fallback, with the same timing constraints.
+      // Retain original wording as a lower-scoring fallback, with the same event constraints.
       built = { dis_max: { queries: [{ bool: { ...built.bool, boost: 0.01 } }, question.query] } };
-      if (question.timing) {
-        built = { bool: { must: [built, question.timing.match], must_not: [question.timing.conflict] } };
+      if (question.condition) {
+        const { match, conflict } = question.condition;
+        built = { bool: { must: [built, match], ...(conflict && { must_not: [conflict] }) } };
       }
       clauses += questionClauses;
     }
