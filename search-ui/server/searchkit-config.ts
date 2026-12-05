@@ -9,7 +9,7 @@ import { splitSearchIdentifier } from "../../shared/identifier-split";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX } from "../../shared/post-author-facet";
 import { buildLuceneQueryBody } from "./lucene-query";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
-import { questionEvent, readQuestion, type QuestionPart, type QuestionReading } from "./question-search";
+import { questionAudioDevicePair, questionEvent, readQuestion, type QuestionPart, type QuestionReading } from "./question-search";
 
 /** OpenSearch `terms.include` is anchored to the full bucket string. Searchkit's default regex prepends `([a-zA-Z]+ )+?` for queries longer than 2 chars, which never matches slug-like tokens without spaces. */
 function slugSafeFacetQuery(
@@ -1243,17 +1243,28 @@ function questionWithTrailingPlatform(question: QuestionReading): QuestionReadin
   };
 }
 
-function questionAlternative(q: string, searchAttributes: SearchAttribute[]): QuestionAlternative | undefined {
+function readSearchQuestion(q: string, searchAttributes: SearchAttribute[]): QuestionReading | undefined {
   const reading = readQuestion(q);
   if (!reading) return undefined;
   const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
   if (!fields.has("title") || !fields.has("details")) return undefined;
-  const question = fields.has("combined_text") ? questionWithTrailingPlatform(reading) : reading;
+  return fields.has("combined_text") ? questionWithTrailingPlatform(reading) : reading;
+}
+
+export function isAudioDevicePairQuestion(q: string): boolean {
+  const reading = readSearchQuestion(q, textSearchAttributes);
+  return reading !== undefined && questionAudioDevicePair(reading) !== undefined;
+}
+
+function questionAlternative(
+  question: QuestionReading,
+  searchAttributes: SearchAttribute[],
+  event: readonly (readonly IntervalPart[])[] | undefined = questionEvent(question),
+): QuestionAlternative | undefined {
   const { subject, condition, connector } = question;
   const topic = questionPartClauses(subject, searchAttributes, Boolean(condition || subject.evidence.length));
   const context = condition ? questionPartClauses(condition, searchAttributes, false) : [];
   if (topic.length === 0 || (condition && context.length === 0) || topic.length + context.length < 2) return undefined;
-  const event = questionEvent(question);
   const must = event ? topic : [...topic, ...context];
   const should: ElasticsearchQuery[] = [{ match_all: { boost: 64 } }];
   if (event) should.push({ bool: { must: context } });
@@ -1282,6 +1293,36 @@ function questionAlternative(q: string, searchAttributes: SearchAttribute[]): Qu
   }
   if (event) return { query, condition: { match: questionEvidence(event, { maxGaps: 3 }) } };
   return { query };
+}
+
+function audioDevicePairQuery(
+  question: QuestionReading,
+  pair: { from: string; to: string },
+  searchAttributes: SearchAttribute[],
+  mode: PhraseMode,
+  generalizePair: boolean,
+): ElasticsearchQuery {
+  // The legacy analyzer cannot prove direction and timing.
+  if (mode !== "strict") return { match_none: {} };
+  const { from, to } = pair;
+  const event = generalizePair
+    ? questionEvent({ ...question, condition: { words: "switching audio output devices", evidence: [] } })
+    : [["from", from, "to", to], [["switch", "change"], from, "to", to]];
+  const alternative = questionAlternative(question, searchAttributes, event);
+  if (!alternative?.condition) return { match_none: {} };
+  const { match, conflict } = alternative.condition;
+  const excluded = conflict ? [conflict] : [];
+  if (generalizePair) {
+    // A report describing either named direction is not a general report.
+    excluded.push(questionEvidence([[from, "to", to], [to, "to", from]], { maxGaps: 3 }));
+    excluded.push(questionEvidence([[["switch", "change"], "audio input"]], { maxGaps: 3 }));
+  }
+  return {
+    bool: {
+      must: [alternative.query, match],
+      ...(excluded.length > 0 && { must_not: excluded }),
+    },
+  };
 }
 
 function cappedExpansions(planned: readonly BudgetTerm[], fieldCount: number): number {
@@ -1375,10 +1416,21 @@ function compilePlainQuery(
   searchAttributes: SearchAttribute[],
   mode: PhraseMode,
   degraded = false,
+  generalizePair = false,
 ): CompiledPlainQuery {
   const q = query.trim();
   if (!q) {
     return { query: { match_all: {} }, clauses: 1, omittedTerms: [], expansionSlots: 0 };
+  }
+  const reading = readSearchQuestion(q, searchAttributes);
+  const pair = reading && questionAudioDevicePair(reading);
+  if (reading && pair) {
+    const query = audioDevicePairQuery(reading, pair, searchAttributes, mode, generalizePair);
+    const clauses = countNestedClauses(query);
+    if (clauses > PLAIN_CLAUSE_BUDGET) {
+      return { query: { match_none: {} }, clauses: 1, omittedTerms: [], expansionSlots: 0 };
+    }
+    return { query, clauses, omittedTerms: [], expansionSlots: 0 };
   }
   const { phrases, terms } = partitionPlainQuery(q);
   const plans = terms ? planUnquotedTerms(terms) : [];
@@ -1393,7 +1445,7 @@ function compilePlainQuery(
   let built = assemble(trimmed);
   let clauses = countNestedClauses(built);
   if (!degraded && mode === "strict" && phrases.length === 0 && trimmed.omittedTerms.length === 0 && built.bool) {
-    const question = questionAlternative(q, searchAttributes);
+    const question = reading && questionAlternative(reading, searchAttributes);
     const questionClauses = countNestedClauses(question?.query) + countNestedClauses(question?.condition?.match)
       + countNestedClauses(question?.condition?.conflict);
     if (question && questionClauses < PLAIN_CLAUSE_BUDGET && clauses + questionClauses > PLAIN_CLAUSE_BUDGET) {
@@ -1438,8 +1490,9 @@ export function instantSearchStrictQuery(
   searchAttributes: SearchAttribute[],
   _config?: SearchSettingsConfig,
   mode: PhraseMode = "strict",
+  generalizePair = false,
 ): ElasticsearchQuery {
-  return compilePlainQuery(query, searchAttributes, mode).query;
+  return compilePlainQuery(query, searchAttributes, mode, false, generalizePair).query;
 }
 
 /** Same plain query with the scoring proximity copy and fuzzy bands removed. */
@@ -1447,8 +1500,9 @@ export function degradedPlainQuery(
   query: string,
   searchAttributes: SearchAttribute[] = textSearchAttributes,
   mode: PhraseMode = "strict",
+  generalizePair = false,
 ): ElasticsearchQuery {
-  return compilePlainQuery(query, searchAttributes, mode, true).query;
+  return compilePlainQuery(query, searchAttributes, mode, true, generalizePair).query;
 }
 
 export function isTooManyNestedClauses(value: unknown): boolean {

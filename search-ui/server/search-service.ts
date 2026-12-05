@@ -5,7 +5,7 @@ import { AnalyticsError, withoutInnerHits } from "./analytics-api";
 import { applyExcludeFacets } from "./facet-exclusion";
 import { buildLuceneQueryBody } from "./lucene-query";
 import { type PhraseMode, withPhraseFallback } from "./phrase-mode";
-import { degradedPlainQuery, instantSearchStrictQuery, rejectTooManyNestedClauses, retryWithoutNestedClauses, searchkitConfig } from "./searchkit-config";
+import { degradedPlainQuery, instantSearchStrictQuery, isAudioDevicePairQuestion, rejectTooManyNestedClauses, retryWithoutNestedClauses, searchkitConfig } from "./searchkit-config";
 
 export function extractElasticsearchBadRequestDetail(err: unknown): string | undefined {
   if (!(err instanceof Error)) return undefined;
@@ -21,12 +21,20 @@ export function extractElasticsearchBadRequestDetail(err: unknown): string | und
   return /Elasticsearch request failed with status 400\b/.test(msg) ? msg : undefined;
 }
 
-export function createSearchService(target: OpenSearchTarget) {
+export function searchRequestText({ params }: MultipleQueriesQuery): string {
+  if (typeof params === "string") return new URLSearchParams(params).get("query") ?? "";
+  return params && typeof params === "object" && "query" in params && typeof params.query === "string" ? params.query : "";
+}
+
+export function createSearchService(target: OpenSearchTarget, resolveIndex = async () => target.index) {
   const apiClient = API(searchkitConfig(target.opensearchUrl, target.opensearchUser, target.opensearchPassword));
-  function options(lucene: boolean, mode: PhraseMode, degraded: boolean, transform?: (requests: SearchRequest[]) => SearchRequest[]) {
+  type Transform = (requests: SearchRequest[]) => SearchRequest[];
+  function options(lucene: boolean, mode: PhraseMode, degraded: boolean, generalizePair: boolean, transform?: Transform) {
     return {
       getQuery: lucene ? (query: string) => buildLuceneQueryBody(query.trim(), mode)
-        : (query: string, attributes: SearchAttribute[]) => degraded ? degradedPlainQuery(query, attributes, mode) : instantSearchStrictQuery(query, attributes, undefined, mode),
+        : (query: string, attributes: SearchAttribute[]) => degraded
+          ? degradedPlainQuery(query, attributes, mode, generalizePair)
+          : instantSearchStrictQuery(query, attributes, undefined, mode, generalizePair),
       hooks: {
         beforeSearch: async (requests: SearchRequest[]) => {
           // Full comments/voters are already retrieved from _source. Searchkit's
@@ -40,13 +48,36 @@ export function createSearchService(target: OpenSearchTarget) {
       },
     };
   }
-  async function search(lucene: boolean, requests: MultipleQueriesQuery[], transform?: (requests: SearchRequest[]) => SearchRequest[]) {
+  async function run(lucene: boolean, requests: MultipleQueriesQuery[], generalizePair: boolean, transform?: Transform) {
     let degraded = false;
     const body = await retryWithoutNestedClauses(lucene, (nextDegraded) => {
       degraded = nextDegraded;
-      return withPhraseFallback((mode) => apiClient.handleRequest(requests, options(lucene, mode, nextDegraded, transform)), extractElasticsearchBadRequestDetail);
+      return withPhraseFallback((mode) => apiClient.handleRequest(requests, options(lucene, mode, nextDegraded, generalizePair, transform)), extractElasticsearchBadRequestDetail);
     });
     return { body, degraded };
+  }
+  async function search(lucene: boolean, requests: MultipleQueriesQuery[], transform?: Transform) {
+    const paired = !lucene && requests.map((request) => isAudioDevicePairQuestion(searchRequestText(request)));
+    if (!paired || !paired.some(Boolean)) return run(lucene, requests, false, transform);
+
+    // Both passes need to see the same backing index even if ingest swaps the alias.
+    const pinned = transform ? undefined : await resolveIndex();
+    const pin = pinned === undefined ? transform : (parts: SearchRequest[]) => parts.map((part) =>
+      part.indexName === target.index ? { ...part, indexName: pinned } : part,
+    );
+    const exact = await run(false, requests, false, pin);
+    const pending = exact.body.results.flatMap((row, index) => {
+      const request = requests[index];
+      return request && paired[index] && "nbHits" in row && row.nbHits === 0 ? [{ request, index }] : [];
+    });
+    if (pending.length === 0) return exact;
+
+    const general = await run(false, pending.map(({ request }) => request), true, pin);
+    const results = [...exact.body.results];
+    pending.forEach(({ index }, position) => {
+      results[index] = general.body.results[position] ?? results[index]!;
+    });
+    return { body: { ...exact.body, results }, degraded: exact.degraded };
   }
   async function compile(params: Record<string, unknown>, lucene: boolean, index: string): Promise<ElasticsearchQuery> {
     let query: ElasticsearchQuery | undefined;

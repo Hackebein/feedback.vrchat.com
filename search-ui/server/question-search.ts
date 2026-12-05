@@ -14,11 +14,20 @@ const ABSENCE = /\bno\s+(?!longer\b|one\b)([\p{L}\p{M}]+)/iu;
 const FAILURES = ["break", "broken", "fail", "stuck", "stop working", "no longer work", "not working", "doesn't work"];
 const OUTGOING_VOICE = /^(?:can't|cannot|cant|couldn't)\s+(?:other\s+)?(?:players|people|users|friends)\s+hear\s+me\b/iu;
 const AUDIO_DEVICE_CHANGE = /^(?:switch(?:ed|es|ing)?|chang(?:e|ed|es|ing)) (?:to )?(?:(?:another|different) )?(audio (?:devices?|(?:inputs?|outputs?)(?: devices?)?)|inputs?)$/iu;
+const AUDIO_DEVICE_PAIR = /^(?:switch(?:ed|es|ing)?|chang(?:e|ed|es|ing)) (?:from )?(headphones?|speakers?) to (headphones?|speakers?)$/iu;
 const AUDIO_SUBJECT = /\b(?:audio|mics?|microphones?)\b/iu;
 
 export type QuestionPart = { words: string; evidence: string[][] };
 export type QuestionReading = { subject: QuestionPart; condition?: QuestionPart; connector?: string };
 type EventPattern = readonly (string | readonly string[])[];
+
+export function questionAudioDevicePair({ condition, connector }: QuestionReading) {
+  if (!condition || condition.evidence.length > 0 || connector === "even though") return undefined;
+  const pair = AUDIO_DEVICE_PAIR.exec(condition.words.toLowerCase());
+  const from = pair?.[1]?.replace(/s$/u, "");
+  const to = pair?.[2]?.replace(/s$/u, "");
+  return from && to && from !== to ? { from, to } : undefined;
+}
 
 export function questionEvent({ subject, condition, connector }: QuestionReading): EventPattern[] | undefined {
   if (!condition || condition.evidence.length > 0 || connector === "even though") return undefined;

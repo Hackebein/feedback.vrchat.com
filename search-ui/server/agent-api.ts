@@ -1,9 +1,11 @@
 import type { ElasticsearchQuery } from "searchkit";
 import { parseNonNegativeInt, parsePositiveInt } from "./http-params";
-import type { PhraseMode } from "./phrase-mode";
+import { type PhraseMode, withPhraseResultFallback } from "./phrase-mode";
 import {
   degradedPlainQuery,
   instantSearchStrictQuery,
+  isAudioDevicePairQuestion,
+  isTooManyNestedClauses,
   plainQueryLimit,
   textSearchAttributes,
 } from "./searchkit-config";
@@ -262,10 +264,11 @@ export function buildAgentSearchBody(
   params: AgentSearchParams,
   mode: PhraseMode = "strict",
   degraded = false,
+  generalizePair = false,
 ): Record<string, unknown> {
   const text = degraded
-    ? degradedPlainQuery(params.q, textSearchAttributes, mode)
-    : instantSearchStrictQuery(params.q, textSearchAttributes, undefined, mode);
+    ? degradedPlainQuery(params.q, textSearchAttributes, mode, generalizePair)
+    : instantSearchStrictQuery(params.q, textSearchAttributes, undefined, mode, generalizePair);
   const filter: ElasticsearchQuery[] = [];
   if (params.board) {
     filter.push({ term: { "board.urlName": params.board } });
@@ -340,6 +343,30 @@ export function mapAgentSearchResponse(
     hits,
     omittedTerms: plainQueryLimit(params.q, textSearchAttributes, degraded).omittedTerms,
   };
+}
+
+export async function searchAgent(
+  target: OpenSearchTarget,
+  params: AgentSearchParams,
+  resolveIndex = async () => target.index,
+): Promise<{ ok: true; body: AgentSearchResponse } | Extract<OpenSearchCall, { ok: false }>> {
+  const paired = isAudioDevicePairQuestion(params.q);
+  const pinned = paired ? { ...target, index: await resolveIndex() } : target;
+  const run = async (generalizePair: boolean) => {
+    const request = (degraded: boolean) => withPhraseResultFallback((mode) =>
+      queryOpenSearch(pinned, buildAgentSearchBody(params, mode, degraded, generalizePair)),
+    );
+    const result = await request(false);
+    if (!result.ok && isTooManyNestedClauses(result.detail)) {
+      return { result: await request(true), degraded: true };
+    }
+    return { result, degraded: false };
+  };
+  let { result, degraded } = await run(false);
+  if (paired && result.ok && readSearchHits(result.body).total === 0) {
+    ({ result, degraded } = await run(true));
+  }
+  return result.ok ? { ok: true, body: mapAgentSearchResponse(result.body, params, degraded) } : result;
 }
 
 function commentHidden(row: Record<string, unknown>): boolean {
