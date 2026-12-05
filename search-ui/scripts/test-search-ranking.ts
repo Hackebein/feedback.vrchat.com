@@ -417,6 +417,18 @@ const docs: Fixture[] = [
     created: "2019-01-01T00:00:00.000Z",
   },
   {
+    post_id: "collider-name-focused",
+    title: "PhysBone Colliders on animated avatar branches stop moving when the root teleports",
+    details: "The collider remains stuck when its animated PhysBone moves to a new position.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-sdk-mention",
+    title: "New overlay for VRCPhysBoneCollider",
+    details: "Add an option to hide the icon in the inspector.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
     post_id: "collider-name-comment",
     title: "Reproduction in the inspector",
     details: "The scene behaves differently after editing the attachment.",
@@ -1073,6 +1085,7 @@ async function main(): Promise<void> {
     assertHas(collider, id, "whole collider name");
   }
   assertBefore(collider, "collider-name-title", "collider-name-comment", "collider title and comment");
+  assertBefore(collider, "collider-name-focused", "collider-name-sdk-mention", "focused common collider spelling outranks a rare SDK mention");
   for (const spelling of [
     "Phys Bone Collider",
     "PhysBoneCollider",

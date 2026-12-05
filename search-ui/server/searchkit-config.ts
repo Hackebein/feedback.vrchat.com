@@ -500,13 +500,13 @@ const COMPONENT_NAME_SCAN = new RegExp(
   "giu",
 );
 
-function componentPhrases(component: ComponentName, fields: string[]): ElasticsearchQuery {
+function componentPhrases(component: ComponentName, field: string): ElasticsearchQuery {
   return {
     dis_max: {
       queries: component.spellings.map((spelling) => ({
         multi_match: {
           query: spelling,
-          fields,
+          fields: [field],
           type: "phrase",
           analyzer: "text_exact_search",
         },
@@ -515,22 +515,54 @@ function componentPhrases(component: ComponentName, fields: string[]): Elasticse
   };
 }
 
-/** A component name must occur in one report field or one comment. */
-function componentClause(component: ComponentName): ElasticsearchQuery {
+/** A complete name starting at the first or second token is likely the title's subject. */
+function earlyComponentTitle(component: ComponentName): ElasticsearchQuery {
   return {
-    dis_max: {
-      queries: [
-        componentPhrases(component, ["title.exact^4", "details.exact^2"]),
-        {
-          nested: {
-            path: "comments",
-            ignore_unmapped: true,
-            score_mode: "max",
-            boost: 0.25,
-            query: componentPhrases(component, ["comments.value.exact"]),
-          },
+    span_or: {
+      clauses: component.spellings.map((spelling) => {
+        const terms = spelling.split(" ").map((term) => ({ span_term: { "title.exact": term } }));
+        const match = terms.length === 1
+          ? terms[0]
+          : { span_near: { clauses: terms, slop: 0, in_order: true } };
+        return { span_first: { match, end: terms.length + 1 } };
+      }),
+    },
+  };
+}
+
+/** Require a complete name in one field, with fixed scores shared by all spellings. */
+function componentClause(component: ComponentName): ElasticsearchQuery {
+  const comments: ElasticsearchQuery = {
+    nested: {
+      path: "comments",
+      ignore_unmapped: true,
+      score_mode: "none",
+      query: componentPhrases(component, "comments.value.exact"),
+    },
+  };
+  const sources: [ElasticsearchQuery, number][] = [
+    [earlyComponentTitle(component), 1.5],
+    [componentPhrases(component, "title.exact"), 1],
+    [componentPhrases(component, "details.exact"), 0.5],
+    [comments, 0.125],
+  ];
+  return {
+    bool: {
+      must: [{
+        dis_max: {
+          queries: sources.map(([filter, boost]) => ({ constant_score: { filter, boost } })),
         },
-      ],
+      }],
+      // Canonical stems break ties with a small contribution, leaving symptom words
+      // room to rank and avoiding an extra reward for a rare alias in the report.
+      should: component.name.split(" ").map((word) => ({
+        multi_match: {
+          query: word,
+          fields: ["combined_text^3", "title^2", "details"],
+          analyzer: "text_phrase",
+          boost: 0.01,
+        },
+      })),
     },
   };
 }
@@ -979,8 +1011,15 @@ function countNestedClauses(query: unknown): number {
   if ("match_all" in record || "match_none" in record) {
     return 1;
   }
-  if ("term" in record || "terms" in record) {
+  if ("term" in record || "terms" in record || "span_term" in record) {
     return 1;
+  }
+  if (record.span_first && typeof record.span_first === "object") {
+    return countNestedClauses((record.span_first as { match?: unknown }).match);
+  }
+  const spans = record.span_near ?? record.span_or;
+  if (spans && typeof spans === "object") {
+    return countNestedClauses((spans as { clauses?: unknown }).clauses);
   }
   if (record.multi_match && typeof record.multi_match === "object") {
     return multiMatchLeaves(record.multi_match as Record<string, unknown>);
