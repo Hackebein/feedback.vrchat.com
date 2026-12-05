@@ -2,11 +2,9 @@
   "_id": "6b14553150b816b7590031aa",
   "aiCategories": [
     "loc.in-world",
-    "loc.unity-sdk",
-    "worlds.layers",
-    "sdk.vrcsdk"
+    "worlds.layers"
   ],
-  "aiTaggedAt": "2026-12-05T18:22:33.113299Z",
+  "aiTaggedAt": "2026-12-05T18:48:30.760693Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62dee0a55d81e144a77dbb81",
@@ -38,7 +36,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "Personal mirrors and VRC_MirrorReflection draw objects and players beyond the camera's far clip once you view the mirror a few degrees off its normal. Distance doesn't matter, and Show World off doesn't help. I found it because players in a private room 300 m away showed up in personal mirrors in my world.\n\nTo reproduce, join https://vrchat.com/home/world/wrld_58891ef2-0dfd-4c03-a180-b5a4e0bfeb0c. The far clip is 50 m and the panes around you are labelled with their distance.\n\n1. Open the personal mirror and look straight at it. The last pane you see is 45.\n\n2. Turn your head slightly. Panes out to 1200 m appear.\n\nThe mirror camera gets the correct far value, I checked with a shader inside the mirror. The far plane is lost when the oblique near plane is applied (Camera.CalculateObliqueMatrix). That call rewrites the projection row that also defines the far plane, and past about 2 degrees of tilt the far plane is out of the view, for rendering and for culling.\n\nTwo ways to fix it:\n\n1. Cull with the non-oblique projection. I tested this on the SDK mirror in the editor and the mirror then cuts at 45 m at every angle.\n\n```\n\nmirrorCam.cullingMatrix = eyeProjection * mirrorCam.worldToCameraMatrix;\n\n```\n\n2. Draw a depth-only quad at view depth = far in the mirror camera before opaques. This cuts per pixel. I tested it as a world shader in the client on desktop and in VR. In the test world the desk button FAR CLIP FIX switches it on.\n\nPictures: 1 is the repro in the client, 2 shows where the far plane ends up (computed), 3 is a second player at 55 m drawn in the mirror, 4 is the SDK mirror before and after fix 1.",
+  "details": "Personal mirrors and VRC_MirrorReflection draw objects and players beyond the camera's far clip once you view the mirror a few degrees off its normal. Distance doesn't matter, and Show World off doesn't help. I found it because players in a private room 300 m away showed up in personal mirrors in my world.\n\nClient build 2026.4.2p1-1954-15415d008d-Release.\n\nTo reproduce, join https://vrchat.com/home/world/wrld_58891ef2-0dfd-4c03-a180-b5a4e0bfeb0c. The far clip is 50 m and the panes around you are labelled with their distance.\n\n1. Open the personal mirror and look straight at it. The last pane you see is 45.\n\n2. Turn your head slightly. Panes out to 1200 m appear.\n\nThe mirror camera gets the correct far value, I checked with a shader inside the mirror. The far plane is lost when the oblique near plane is applied (Camera.CalculateObliqueMatrix). That call rewrites the projection row that also defines the far plane, and past about 2 degrees of tilt the far plane is out of the view, for rendering and for culling.\n\nTwo ways to fix it:\n\n1. Cull with the non-oblique projection. I tested this in the editor with a separate script that sets the culling matrix on the SDK mirror's camera (SDK unmodified), and the mirror then cuts at 45 m at every angle.\n\n```\n\nmirrorCam.cullingMatrix = eyeProjection * mirrorCam.worldToCameraMatrix;\n\n```\n\n2. Draw a depth-only quad at view depth = far in the mirror camera before opaques. This cuts per pixel. I tested it as a world shader in the client on desktop and in VR. In the test world the desk button FAR CLIP FIX switches it on.\n\nPictures: 1 is the repro in the client, 2 shows where the far plane ends up (computed), 3 is a second player at 55 m drawn in the mirror, 4 is the stock SDK mirror in the editor without and with the test script for fix 1.\n\nNothing here modifies the SDK or the client. Fix 1 is a proposal for VRChat to apply; I only demonstrated it with an editor script next to the unmodified SDK.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -53,21 +51,21 @@
   ],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 2,
+  "maxScore": 4,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b14553150b816b7590031aa/2145717060.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 2,
+  "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-12-05T18:17:21.956Z",
   "subCategoryID": null,
   "title": "Mirrors ignore the far clip plane (cause found, fix included)",
-  "trendingScore": 2971.4932993570505,
-  "updatedBy": null,
+  "trendingScore": 2972.005098962523,
+  "updatedBy": "62dee0a55d81e144a77dbb81",
   "urlName": "mirrors-ignore-the-far-clip-plane-cause-found-fix-included",
   "viewerIsAuthor": false,
   "viewerVote": 0,
@@ -79,6 +77,28 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "622532b047335c0452deacef",
+      "alias": "Granite Sheep",
+      "aliasID": "65c389caed6eefce4cb8c29a",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/d6b454809f2c835fab07224a6299c7b5.png",
+      "companies": [],
+      "name": "niaba",
+      "urlName": null,
+      "voteID": "6b145bc56ce332078db43ca6"
+    },
+    {
+      "_id": "5f0db2ff6314325d81da78c9",
+      "alias": "Estimated Sawfish",
+      "aliasID": "65c2cf63ed6eefce4c35bc6c",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/0bf6c047f78d1135ba8fcd4239e8e79e.png",
+      "companies": [],
+      "name": "Greendayle",
+      "urlName": null,
+      "voteID": "6b145a9f6ce332078db43a0c"
+    },
     {
       "_id": "5cb5e1a406edd7192153fa5b",
       "alias": "Traditional Capybara",
