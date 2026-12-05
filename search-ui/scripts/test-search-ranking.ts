@@ -6,8 +6,10 @@ import API from "@searchkit/api";
 import {
   buildAgentSearchBody,
   parseAgentSearchQuery,
+  searchAgent,
 } from "../server/agent-api";
 import { buildLuceneQueryBody } from "../server/lucene-query";
+import { createSearchService } from "../server/search-service";
 import {
   phraseAnalyzer,
   phraseSearchFields,
@@ -953,6 +955,21 @@ const docs: Fixture[] = [
     board: { name: "Android", urlName: "android" },
     created: "2024-01-08T00:00:00.000Z",
   },
+  ...([
+    ["pair-exact-after", "after switching from headphones to speakers", "closed"],
+    ["pair-exact-before", "before switching from headphones to speakers", "closed"],
+    ["pair-reverse", "after switching audio devices from speakers to headphones", "open"],
+    ["pair-general-after", "when switching audio devices", "open"],
+    ["pair-general-before", "before changing the audio output device", "open"],
+    ["pair-input-only", "when switching audio devices", "open"],
+  ] as const).map(([post_id, event, status]) => ({
+    post_id,
+    title: `Audio output crackles ${event}`,
+    details: post_id === "pair-input-only" ? "Changing the audio input causes the crackling." : "",
+    board: { name: "Android", urlName: "android" },
+    status,
+    created: "2024-01-01T00:00:00.000Z",
+  })),
   {
     post_id: "distant-report-words",
     title: "Mirror changes after switching the camera calibration",
@@ -1218,6 +1235,41 @@ async function main(): Promise<void> {
   assertLacks(await plain('"Android" microphone'), "question-android-microphone", "quoted Android still requires report text");
   assert.deepEqual(plainQueryLimit(androidMicrophone).omittedTerms, []);
   assert.ok(plainQueryLimit(androidMicrophone).clauses <= PLAIN_CLAUSE_BUDGET);
+  const pairQuestion = "Why does my Android audio output crackle after switching from headphones to speakers?";
+  const beforePairQuestion = pairQuestion.replace("after", "before");
+  const reversePairQuestion = pairQuestion.replace("from headphones to speakers", "from speakers to headphones");
+  const trailingPairQuestion = "Why does my audio output crackle once I switch from headphones to speakers on Android?";
+  const searchTarget = { index, opensearchUrl, opensearchUser: "test", opensearchPassword: "test" };
+  const pairSearch = createSearchService(searchTarget);
+  const pairCases = [
+    { query: pairQuestion, expected: ["pair-exact-after"], total: 1 },
+    { query: pairQuestion, facetFilters: ["status:open", "board_slug:android"], expected: ["pair-general-after"], total: 1 },
+    { query: pairQuestion.replace("switching from", "switching"), expected: ["pair-exact-after"], total: 1 },
+    { query: beforePairQuestion, expected: ["pair-exact-before"], total: 1 },
+    { query: beforePairQuestion, facetFilters: ["status:open"], expected: ["pair-general-before"], total: 1 },
+    { query: reversePairQuestion, expected: ["pair-reverse"], total: 1 },
+    { query: pairQuestion, page: 1, expected: [], total: 1 },
+    { query: pairQuestion, facetFilters: ["board_slug:ios-mobile-beta"], expected: [], total: 0 },
+    { query: trailingPairQuestion, facetFilters: ["status:open"], expected: ["pair-general-after"], total: 1 },
+  ];
+  const pairResponse = await pairSearch.search(false, pairCases.map(({ query, facetFilters, page }) => ({
+    indexName: index,
+    params: { query, ...(facetFilters && { facetFilters }), page: page ?? 0, hitsPerPage: 1, facets: [] },
+  })));
+  const pairResults = pairResponse.body.results as Array<{ hits: Array<{ post_id: string }>; nbHits: number }>;
+  assert.deepEqual(pairResults.map((row) => ({ total: row.nbHits, expected: row.hits.map((hit) => hit.post_id) })),
+    pairCases.map(({ expected, total }) => ({ total, expected })),
+    "website fallback respects exact totals, filters, direction, timing, and batch order");
+  const agentPair = { q: pairQuestion, board: "android", limit: 1, page: 0 };
+  const agentExact = await searchAgent(searchTarget, agentPair);
+  const agentGeneral = await searchAgent(searchTarget, { ...agentPair, status: "open" });
+  assert.ok(agentExact.ok && agentGeneral.ok);
+  assert.deepEqual(agentExact.body.hits.map((hit) => hit.post_id), ["pair-exact-after"]);
+  assert.deepEqual(agentGeneral.body.hits.map((hit) => hit.post_id), ["pair-general-after"]);
+  assert.equal(agentGeneral.body.q, pairQuestion, "the agent echoes the original wording");
+  assert.deepEqual(await search(await pairSearch.compile({ query: pairQuestion, facetFilters: ["status:open"] }, false, index)),
+    ["pair-general-after"], "analytics uses the selected fallback with the same filters");
+
   assert.ok(plainQueryLimit(inventoryQuestion).clauses <= PLAIN_CLAUSE_BUDGET);
   const colliderQuestion = "Why do my PhysBone Colliders stop moving when the PhysBone chain animates?";
   const animatedCollider = await plain(colliderQuestion);

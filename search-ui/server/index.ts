@@ -3,21 +3,18 @@ import type { MultipleQueriesQuery } from "searchkit";
 import { AnalyticsError, createAnalyticsService, parseAnalyticsParams } from "./analytics-api";
 import {
   buildAgentPostBody,
-  buildAgentSearchBody,
   mapAgentPost,
-  mapAgentSearchResponse,
   parseAgentSearchQuery,
   queryOpenSearch,
+  searchAgent,
   SERVICE_LINK,
 } from "./agent-api";
 import { createFileProxy } from "./file-proxy";
-import { createSearchService, extractElasticsearchBadRequestDetail } from "./search-service";
+import { createSearchService, extractElasticsearchBadRequestDetail, searchRequestText } from "./search-service";
 import { parseNonNegativeInt, parsePositiveInt } from "./http-params";
 import { createIndexGenerationResolver } from "./index-generation";
-import { withPhraseResultFallback } from "./phrase-mode";
 import {
   gatewayEnv,
-  isTooManyNestedClauses,
   withOmittedTerms,
 } from "./searchkit-config";
 
@@ -41,19 +38,6 @@ function parseMode(raw: unknown): string {
 
 function isLuceneMode(req: express.Request): boolean {
   return parseMode(req.query.mode) === "lucene";
-}
-
-function queryTexts(requests: MultipleQueriesQuery[]): string[] {
-  return requests.map((request) => {
-    const params = request.params;
-    if (typeof params === "string") {
-      return new URLSearchParams(params).get("query") ?? "";
-    }
-    if (params && typeof params === "object" && "query" in params && typeof params.query === "string") {
-      return params.query;
-    }
-    return "";
-  });
 }
 
 function getDiscoveryJson() {
@@ -86,7 +70,7 @@ const openSearchTarget = {
   index: INDEX_NAME,
 };
 
-const { search: searchWithRecovery, compile } = createSearchService(openSearchTarget);
+const { search: searchWithRecovery, compile } = createSearchService(openSearchTarget, resolveIndexGeneration);
 const analytics = createAnalyticsService({ target: openSearchTarget, resolveIndex: resolveIndexGeneration, compile });
 
 app.post("/api/analytics", async (req, res) => {
@@ -152,7 +136,7 @@ app.get("/api/search", async (req, res) => {
 
     const lucene = isLuceneMode(req);
     const results = await searchWithRecovery(lucene, instantsearchRequests);
-    res.json(withOmittedTerms(results.body, queryTexts(instantsearchRequests), lucene, results.degraded));
+    res.json(withOmittedTerms(results.body, instantsearchRequests.map(searchRequestText), lucene, results.degraded));
   } catch (err) {
     const detail = extractElasticsearchBadRequestDetail(err);
     if (detail !== undefined) {
@@ -178,7 +162,7 @@ app.post("/api/search", async (req, res) => {
     const lucene = isLuceneMode(req);
     const requests = req.body as MultipleQueriesQuery[];
     const results = await searchWithRecovery(lucene, requests);
-    res.json(withOmittedTerms(results.body, queryTexts(requests), lucene, results.degraded));
+    res.json(withOmittedTerms(results.body, requests.map(searchRequestText), lucene, results.degraded));
   } catch (err) {
     const detail = extractElasticsearchBadRequestDetail(err);
     if (detail !== undefined) {
@@ -213,21 +197,12 @@ app.get("/api/agent/search", async (req, res) => {
     return;
   }
   try {
-    let usedDegraded = false;
-    let result = await withPhraseResultFallback((mode) =>
-      queryOpenSearch(openSearchTarget, buildAgentSearchBody(parsed.params, mode)),
-    );
-    if (!result.ok && isTooManyNestedClauses(result.detail)) {
-      usedDegraded = true;
-      result = await withPhraseResultFallback((mode) =>
-        queryOpenSearch(openSearchTarget, buildAgentSearchBody(parsed.params, mode, true)),
-      );
-    }
+    const result = await searchAgent(openSearchTarget, parsed.params, resolveIndexGeneration);
     if (!result.ok) {
       sendAgentQueryError(res, result);
       return;
     }
-    res.json(mapAgentSearchResponse(result.body, parsed.params, usedDegraded));
+    res.json(result.body);
   } catch (err) {
     console.error("[search-gateway]", err);
     res.status(500).json({ message: "search failed" });
