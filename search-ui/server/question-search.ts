@@ -1,5 +1,5 @@
 const QUESTION_START = /^(?:why(?:\s+(?:do|does|did|is|are|was|were|has|have))?\s+|what\s+(?:causes|makes)\s+|how\s+(?:do|can)\s+(?:i|we)\s+(?:fix|stop)\s+|where\s+(?:has|have|did)\s+)/iu;
-const CONDITION = /\s+(even though|when|while|before|after)\s+/iu;
+const CONDITION = /\s+(even though|when|while|(?:(?:immediately|right|just)\s+)?(?:before|after)|once(?=\s+(?:i|we|it|the|my|our)\b))\s+/iu;
 const WORD = /[\p{L}\p{M}\p{N}]+(?:['\u2019-][\p{L}\p{M}\p{N}]+)*/gu;
 const FILLER = new Set([
   "a", "all", "am", "an", "are", "be", "been", "being", "can", "do", "does", "did",
@@ -13,9 +13,23 @@ const STOPPING = /\b(?:stop(?:s|ped)?|no longer)\s+([\p{L}\p{M}]+ing)\b/iu;
 const ABSENCE = /\bno\s+(?!longer\b|one\b)([\p{L}\p{M}]+)/iu;
 const FAILURES = ["break", "broken", "fail", "stuck", "stop working", "no longer work", "not working", "doesn't work"];
 const OUTGOING_VOICE = /^(?:can't|cannot|cant|couldn't)\s+(?:other\s+)?(?:players|people|users|friends)\s+hear\s+me\b/iu;
+const AUDIO_DEVICE_CHANGE = /^(?:switch(?:ed|es|ing)?|chang(?:e|ed|es|ing)) (audio (?:devices?|inputs?)|inputs?)$/iu;
+const AUDIO_SUBJECT = /\b(?:audio|mics?|microphones?)\b/iu;
+const AUDIO_DEVICE_ACTIONS = [
+  ["switch", "audio device"],
+  ["change", "audio device"],
+  ["switch", "audio input"],
+  ["change", "audio input"],
+] as const;
 
 export type QuestionPart = { words: string; evidence: string[][] };
 export type QuestionReading = { subject: QuestionPart; condition?: QuestionPart; connector?: string };
+
+export function questionEventAlternatives({ subject, condition, connector }: QuestionReading): readonly (readonly string[])[] {
+  if (!condition || condition.evidence.length > 0 || connector === "even though") return [];
+  const object = AUDIO_DEVICE_CHANGE.exec(condition.words)?.[1]?.toLowerCase();
+  return object && (object.startsWith("audio ") || AUDIO_SUBJECT.test(subject.words)) ? AUDIO_DEVICE_ACTIONS : [];
+}
 
 function parsePart(text: string, isCondition = false): QuestionPart | undefined {
   const evidence: string[][] = [];
@@ -72,7 +86,7 @@ export function readQuestion(input: string): QuestionReading | undefined {
   const intro = QUESTION_START.exec(question);
   if (!intro) return undefined;
   const remainder = question.slice(intro[0].length).replace(/[?.!]+$/u, "");
-  const [subjectText, connector, conditionText, ...rest] = remainder.split(CONDITION);
+  const [subjectText, separator, conditionText, ...rest] = remainder.split(CONDITION);
   if (rest.length) return undefined;
   // An event helps distinguish a reported loss from a broad request about the missing feature.
   if (conditionText === undefined && ABSENCE.test(subjectText)) return undefined;
@@ -82,5 +96,6 @@ export function readQuestion(input: string): QuestionReading | undefined {
   if (missing) subject.evidence.push(["missing", "disappear", "lost", "gone"]);
   const condition = conditionText === undefined ? undefined : parsePart(conditionText, true);
   if (conditionText !== undefined && !condition) return undefined;
-  return { subject, condition, connector };
+  const connector = separator?.toLowerCase().replace(/^(?:immediately|right|just)\s+/u, "");
+  return { subject, condition, connector: connector === "once" ? "after" : connector };
 }

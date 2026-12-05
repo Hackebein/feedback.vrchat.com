@@ -9,7 +9,7 @@ import { splitSearchIdentifier } from "../../shared/identifier-split";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX } from "../../shared/post-author-facet";
 import { buildLuceneQueryBody } from "./lucene-query";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
-import { readQuestion, type QuestionPart } from "./question-search";
+import { questionEventAlternatives, readQuestion, type QuestionPart } from "./question-search";
 
 /** OpenSearch `terms.include` is anchored to the full bucket string. Searchkit's default regex prepends `([a-zA-Z]+ )+?` for queries longer than 2 chars, which never matches slug-like tokens without spaces. */
 function slugSafeFacetQuery(
@@ -415,7 +415,9 @@ function intervalGroup(
         all_of: {
           ordered,
           max_gaps: maxGaps,
-          intervals: parts.map((part) => ({ match: { query: part } })),
+          intervals: parts.map((part) => ({
+            match: { query: part, ...(part.includes(" ") && { ordered: true, max_gaps: 0 }) },
+          })),
           ...(excludedWord && { filter: { not_containing: { match: { query: excludedWord } } } }),
         },
         boost: weight,
@@ -1162,7 +1164,11 @@ function reportProximityBonus(
 }
 
 /** Count a reported symptom or event once, with extra weight when it appears in the title. */
-function questionEvidence(patterns: string[], conflictingWord?: string, weight = 1): ElasticsearchQuery {
+function questionEvidence(
+  patterns: readonly (string | readonly string[])[],
+  conflictingWord?: string,
+  weight = 1,
+): ElasticsearchQuery {
   const fields = [["title", 4], ["details", 2]] as const;
   return {
     dis_max: {
@@ -1170,9 +1176,9 @@ function questionEvidence(patterns: string[], conflictingWord?: string, weight =
         constant_score: {
           filter: {
             bool: {
-              should: patterns.map((pattern) => conflictingWord
-                ? intervalGroup(`${field}.phrase`, pattern.split(" "), 1, 2, true, conflictingWord)
-                : phraseQuery(pattern, [field], "strict")),
+              should: patterns.map((pattern) => typeof pattern === "string"
+                ? phraseQuery(pattern, [field], "strict")
+                : intervalGroup(`${field}.phrase`, pattern, 1, 2, true, conflictingWord)),
               minimum_should_match: 1,
             },
           },
@@ -1207,7 +1213,10 @@ function questionPartClauses(
   return [...subject, ...part.evidence.map((patterns) => questionEvidence(patterns))];
 }
 
-type QuestionAlternative = { query: ElasticsearchQuery; conflictingTiming?: ElasticsearchQuery };
+type QuestionAlternative = {
+  query: ElasticsearchQuery;
+  timing?: { match: ElasticsearchQuery; conflict: ElasticsearchQuery };
+};
 
 function questionAlternative(q: string, searchAttributes: SearchAttribute[]): QuestionAlternative | undefined {
   const question = readQuestion(q);
@@ -1218,23 +1227,28 @@ function questionAlternative(q: string, searchAttributes: SearchAttribute[]): Qu
   const topic = questionPartClauses(subject, searchAttributes, Boolean(condition || subject.evidence.length));
   const context = condition ? questionPartClauses(condition, searchAttributes, false) : [];
   if (topic.length === 0 || (condition && context.length === 0) || topic.length + context.length < 2) return undefined;
-  const must = [...topic, ...context];
+  const event = questionEventAlternatives(question);
+  const eventContext: ElasticsearchQuery[] = event.length > 0
+    ? [{ dis_max: { queries: [{ bool: { must: context } }, questionEvidence(event)] } }]
+    : context;
+  const must = [...topic, ...eventContext];
   const query = { bool: { must, should: [{ match_all: { boost: 64 } }] } };
-  const relation = connector?.toLowerCase();
+  const relation = connector;
   if (condition?.words && (relation === "before" || relation === "after")) {
-    const actions = condition.words === "login" ? ["login", "log in", "sign in"] : [condition.words];
+    const literal = condition.words === "login" ? [["login"], ["log", "in"], ["sign", "in"]] : [condition.words.split(" ")];
+    const actions = event.length > 0 ? event : literal;
     const opposite = relation === "after" ? "before" : "after";
     const evidence = (word: string, conflictingWord: string, weight = 1): ElasticsearchQuery =>
-      questionEvidence(actions.map((action) => `${word} ${action}`), conflictingWord, weight);
+      questionEvidence(actions.map((action) => [word, ...action]), conflictingWord, weight);
     const exact = evidence(relation, opposite);
     // “When” leaves room for a failure immediately after the event. An
     // explicit opposite timing anywhere in the report takes precedence.
-    must.push(relation === "after"
+    const match: ElasticsearchQuery = relation === "after"
       ? { dis_max: { queries: [exact, evidence("when", opposite, 0.25)] } }
-      : exact);
+      : exact;
     return {
       query,
-      conflictingTiming: { bool: { filter: [evidence(opposite, relation)], must_not: [exact] } },
+      timing: { match, conflict: { bool: { filter: [evidence(opposite, relation)], must_not: [exact] } } },
     };
   }
   return { query };
@@ -1350,7 +1364,8 @@ function compilePlainQuery(
   let clauses = countNestedClauses(built);
   if (!degraded && mode === "strict" && phrases.length === 0 && trimmed.omittedTerms.length === 0 && built.bool) {
     const question = questionAlternative(q, searchAttributes);
-    const questionClauses = countNestedClauses(question?.query) + countNestedClauses(question?.conflictingTiming);
+    const questionClauses = countNestedClauses(question?.query) + countNestedClauses(question?.timing?.match)
+      + countNestedClauses(question?.timing?.conflict);
     if (question && questionClauses < PLAIN_CLAUSE_BUDGET && clauses + questionClauses > PLAIN_CLAUSE_BUDGET) {
       // The question can use some of the typo budget if the original terms still fit.
       const reserved = trimPlain(plans, phrases, searchAttributes, mode, false, PLAIN_CLAUSE_BUDGET - questionClauses);
@@ -1371,10 +1386,10 @@ function compilePlainQuery(
       clauses += extraClauses;
     }
     if (question && fitsQuestion && built.bool) {
-      // Retain original matches and their relative order as a lower-scoring fallback.
+      // Retain original wording as a lower-scoring fallback, with the same timing constraints.
       built = { dis_max: { queries: [{ bool: { ...built.bool, boost: 0.01 } }, question.query] } };
-      if (question.conflictingTiming) {
-        built = { bool: { must: [built], must_not: [question.conflictingTiming] } };
+      if (question.timing) {
+        built = { bool: { must: [built, question.timing.match], must_not: [question.timing.conflict] } };
       }
       clauses += questionClauses;
     }
