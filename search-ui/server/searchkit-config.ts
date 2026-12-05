@@ -56,6 +56,11 @@ export const textSearchAttributes: SearchAttribute[] = [
   "details",
 ];
 
+const PLATFORM_BOARDS = new Map([
+  ["android", "android"],
+  ["ios", "ios-mobile-beta"],
+]);
+
 /**
  * Exact identifier hits sit on a constant-score band above every other hit.
  * Adjacent split parts sit on a lower constant-score band, still above the
@@ -402,6 +407,7 @@ function intervalGroup(
   weight: number,
   maxGaps = 0,
   ordered = false,
+  excludedWord?: string,
 ): ElasticsearchQuery {
   return {
     intervals: {
@@ -410,6 +416,7 @@ function intervalGroup(
           ordered,
           max_gaps: maxGaps,
           intervals: parts.map((part) => ({ match: { query: part } })),
+          ...(excludedWord && { filter: { not_containing: { match: { query: excludedWord } } } }),
         },
         boost: weight,
       },
@@ -681,6 +688,22 @@ function isOrdinaryWord(term: string): boolean {
   return ORDINARY_WORD.test(term) && !SYNONYM_BY_SINGLE.has(term);
 }
 
+function withPlatformBoard(
+  term: string,
+  searchAttributes: SearchAttribute[],
+  lexical: ElasticsearchQuery,
+): ElasticsearchQuery {
+  const board = PLATFORM_BOARDS.get(term.toLowerCase());
+  if (!board || !searchAttributes.some((attribute) => attributeField(attribute).field === "combined_text")) {
+    return lexical;
+  }
+  return {
+    dis_max: {
+      queries: [lexical, { constant_score: { filter: { term: { "board.urlName": board } }, boost: 3 } }],
+    },
+  };
+}
+
 function planClause(
   plan: TermPlan,
   searchAttributes: SearchAttribute[],
@@ -693,7 +716,8 @@ function planClause(
       return componentClause(plan.component);
     case "term": {
       const ordinaryWord = isOrdinaryWord(plan.term);
-      return termClause(plan.term, searchAttributes, fuzzyWords > 0 ? maxExpansions : 0, ordinaryWord);
+      const lexical = termClause(plan.term, searchAttributes, fuzzyWords > 0 ? maxExpansions : 0, ordinaryWord);
+      return withPlatformBoard(plan.term, searchAttributes, lexical);
     }
     case "identifier": {
       const identifier = identifierClause(
@@ -705,7 +729,7 @@ function planClause(
         scoreProximity,
       );
       if (plan.singles.length === 0) {
-        return identifier;
+        return withPlatformBoard(plan.term, searchAttributes, identifier);
       }
       return {
         bool: {
@@ -967,7 +991,8 @@ function intervalSourceLeaves(source: unknown, field: string): number {
   }
   const allOf = record.all_of;
   if (allOf && typeof allOf === "object") {
-    return intervalListLeaves((allOf as { intervals?: unknown }).intervals, field);
+    const group = allOf as { intervals?: unknown; filter?: { not_containing?: unknown } };
+    return intervalListLeaves(group.intervals, field) + intervalSourceLeaves(group.filter?.not_containing, field);
   }
   const anyOf = record.any_of;
   if (anyOf && typeof anyOf === "object") {
@@ -1136,8 +1161,8 @@ function reportProximityBonus(
   return queries.length > 0 ? { dis_max: { queries } } : undefined;
 }
 
-/** Count a reported symptom once, with extra weight when it appears in the title. */
-function questionEvidence(patterns: string[], ordered = false): ElasticsearchQuery {
+/** Count a reported symptom or event once, with extra weight when it appears in the title. */
+function questionEvidence(patterns: string[], conflictingWord?: string, weight = 1): ElasticsearchQuery {
   const fields = [["title", 4], ["details", 2]] as const;
   return {
     dis_max: {
@@ -1145,13 +1170,13 @@ function questionEvidence(patterns: string[], ordered = false): ElasticsearchQue
         constant_score: {
           filter: {
             bool: {
-              should: patterns.map((pattern) => ordered
-                ? intervalGroup(`${field}.phrase`, pattern.split(" "), 1, 2, true)
+              should: patterns.map((pattern) => conflictingWord
+                ? intervalGroup(`${field}.phrase`, pattern.split(" "), 1, 2, true, conflictingWord)
                 : phraseQuery(pattern, [field], "strict")),
               minimum_should_match: 1,
             },
           },
-          boost,
+          boost: boost * weight,
         },
       })),
     },
@@ -1165,9 +1190,11 @@ function questionPartClauses(
 ): ElasticsearchQuery[] {
   const plans = collapsePlans(planUnquotedTerms(part.words));
   const terms = plans.map((plan) => planClause(plan, searchAttributes, 0, 0, false));
-  // A descriptive question can contain an extra word. Named subjects and
-  // identifiers remain mandatory, as do terms in a separate condition.
-  const ordinary = plans.every((plan) => plan.kind === "term" && isOrdinaryWord(plan.term));
+  // A descriptive question can contain an extra word. Named subjects,
+  // platforms, identifiers and terms in a separate condition remain mandatory.
+  const ordinary = plans.every((plan) =>
+    plan.kind === "term" && isOrdinaryWord(plan.term) && !PLATFORM_BOARDS.has(plan.term.toLowerCase()),
+  );
   const qualifiers = /\b(?:only|always|inside|outside)\b/iu;
   const subject = flexible && ordinary && terms.length >= 3 && !qualifiers.test(part.words)
     ? [{ bool: { should: terms, minimum_should_match: terms.length - 1 } }]
@@ -1180,7 +1207,9 @@ function questionPartClauses(
   return [...subject, ...part.evidence.map((patterns) => questionEvidence(patterns))];
 }
 
-function questionAlternative(q: string, searchAttributes: SearchAttribute[]): ElasticsearchQuery | undefined {
+type QuestionAlternative = { query: ElasticsearchQuery; conflictingTiming?: ElasticsearchQuery };
+
+function questionAlternative(q: string, searchAttributes: SearchAttribute[]): QuestionAlternative | undefined {
   const question = readQuestion(q);
   if (!question) return undefined;
   const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
@@ -1190,12 +1219,25 @@ function questionAlternative(q: string, searchAttributes: SearchAttribute[]): El
   const context = condition ? questionPartClauses(condition, searchAttributes, false) : [];
   if (topic.length === 0 || (condition && context.length === 0) || topic.length + context.length < 2) return undefined;
   const must = [...topic, ...context];
+  const query = { bool: { must, should: [{ match_all: { boost: 64 } }] } };
   const relation = connector?.toLowerCase();
   if (condition?.words && (relation === "before" || relation === "after")) {
     const actions = condition.words === "login" ? ["login", "log in", "sign in"] : [condition.words];
-    must.push(questionEvidence(actions.map((text) => `${relation} ${text}`), true));
+    const opposite = relation === "after" ? "before" : "after";
+    const evidence = (word: string, conflictingWord: string, weight = 1): ElasticsearchQuery =>
+      questionEvidence(actions.map((action) => `${word} ${action}`), conflictingWord, weight);
+    const exact = evidence(relation, opposite);
+    // “When” leaves room for a failure immediately after the event. An
+    // explicit opposite timing anywhere in the report takes precedence.
+    must.push(relation === "after"
+      ? { dis_max: { queries: [exact, evidence("when", opposite, 0.25)] } }
+      : exact);
+    return {
+      query,
+      conflictingTiming: { bool: { filter: [evidence(opposite, relation)], must_not: [exact] } },
+    };
   }
-  return { bool: { must, should: [{ match_all: { boost: 64 } }] } };
+  return { query };
 }
 
 function cappedExpansions(planned: readonly BudgetTerm[], fieldCount: number): number {
@@ -1308,7 +1350,7 @@ function compilePlainQuery(
   let clauses = countNestedClauses(built);
   if (!degraded && mode === "strict" && phrases.length === 0 && trimmed.omittedTerms.length === 0 && built.bool) {
     const question = questionAlternative(q, searchAttributes);
-    const questionClauses = countNestedClauses(question);
+    const questionClauses = countNestedClauses(question?.query) + countNestedClauses(question?.conflictingTiming);
     if (question && questionClauses < PLAIN_CLAUSE_BUDGET && clauses + questionClauses > PLAIN_CLAUSE_BUDGET) {
       // The question can use some of the typo budget if the original terms still fit.
       const reserved = trimPlain(plans, phrases, searchAttributes, mode, false, PLAIN_CLAUSE_BUDGET - questionClauses);
@@ -1330,7 +1372,10 @@ function compilePlainQuery(
     }
     if (question && fitsQuestion && built.bool) {
       // Retain original matches and their relative order as a lower-scoring fallback.
-      built = { dis_max: { queries: [{ bool: { ...built.bool, boost: 0.01 } }, question] } };
+      built = { dis_max: { queries: [{ bool: { ...built.bool, boost: 0.01 } }, question.query] } };
+      if (question.conflictingTiming) {
+        built = { bool: { must: [built], must_not: [question.conflictingTiming] } };
+      }
       clauses += questionClauses;
     }
   }
