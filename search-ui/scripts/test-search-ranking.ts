@@ -898,6 +898,13 @@ const docs: Fixture[] = [
     created: "2024-01-01T00:00:00.000Z",
   },
   {
+    post_id: "question-android-world",
+    title: "Game freezes",
+    details: "When joining a world, the game freezes.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
     post_id: "question-other-platform-microphone",
     title: "Switching audio device breaks microphone",
     details: "When switching your audio device mid-game, the app microphone stops working.",
@@ -1160,6 +1167,19 @@ async function main(): Promise<void> {
   const androidMicrophone = "Why does my Android microphone stop working after switching audio devices?";
   const androidResults = await plain(androidMicrophone);
   assertHas(androidResults, "question-android-microphone", "the board supplies Android and the report supplies when");
+  const platformAtEnd = "Why does my microphone stop working after changing audio devices on Android?";
+  const platformAtEndResults = await plain(platformAtEnd);
+  assertHas(platformAtEndResults, "question-android-microphone", "Android can scope the question from the end");
+  assertLacks(platformAtEndResults, "question-other-platform-microphone", "Android at the end stays mandatory");
+  const iosAtEndResults = await plain(platformAtEnd.replace("Android", "iOS"));
+  assertHas(iosAtEndResults, "question-other-platform-microphone", "iOS at the end can match the iOS board");
+  assertLacks(iosAtEndResults, "question-android-microphone", "iOS at the end excludes the Android board-only report");
+  const beforeOnAndroid = await plain(platformAtEnd.replace("after", "before"));
+  assertHas(beforeOnAndroid, "question-before-audio-change", "before followed by a platform scope");
+  assertLacks(beforeOnAndroid, "question-android-microphone", "platform scope preserves before timing");
+  assertLacks(await plain(platformAtEnd.replace("Android", "Android 13")), "question-android-microphone", "version remains a condition");
+  const joiningOnAndroid = await plain("Why does the game freeze after joining a world on Android?");
+  assertHas(joiningOnAndroid, "question-android-world", "platform scope also applies to an ordinary event");
   assertHas(androidResults, "question-android-mentioned", "Android can still match text on another board");
   assertLacks(androidResults, "question-other-platform-microphone", "an otherwise identical iOS report does not match");
   assertLacks(androidResults, "question-before-audio-change", "before changing the same device conflicts with after switching");
