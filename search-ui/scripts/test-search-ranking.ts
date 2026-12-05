@@ -405,6 +405,82 @@ type Fixture = {
 
 const docs: Fixture[] = [
   {
+    post_id: "collider-name-title",
+    title: "VRCPhysBoneCollider gizmo stays visible",
+    details: "The disabled component still renders its gizmo.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-details",
+    title: "New collider visualization",
+    details: "Disabled Phys Bone Colliders should hide their gizmos.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-comment",
+    title: "Reproduction in the inspector",
+    details: "The scene behaves differently after editing the attachment.",
+    comments: [{ value: "Confirmed with a PhysBone Collider on the attachment." }],
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-split",
+    title: "Exporting a PhysBone",
+    details: "Collider assignment is unrelated to the armature weights.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-legacy",
+    title: "Dynamic Bone to PhysBone conversion",
+    details: "Dynamic Bone Colliders must be removed after conversion.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "generic-armature-bones",
+    title: "Reassign bone weights",
+    details: "A skinned mesh with weighted armature bones and a capsule collider.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-title",
+    title: "ContactReceiver lost events",
+    details: "The local parameter fails when the root scales.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-details",
+    title: "Missing parameter output",
+    details: "VRC Contact-Receivers stop firing when the root scales.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-comment",
+    title: "Missing interaction signal",
+    details: "Test event registration on a separate attachment.",
+    comments: [{ value: "Confirmed with VRCContactReceiver in a second scene." }],
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-sender",
+    title: "Contact Sender height",
+    details: "A generic receiver was mentioned for an unrelated device.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-split",
+    title: "Two unrelated notes",
+    details: "Check each of these separately.",
+    comments: [{ value: "Contact" }, { value: "Receiver" }],
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-author",
+    title: "An unrelated rigging note",
+    details: "The clip needs another anchor.",
+    author: { name: "VRCContactReceiver" },
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
     post_id: "inventory-crash",
     title: "Inventory crash",
     details: "Opening the item list exits the game.",
@@ -988,6 +1064,56 @@ async function main(): Promise<void> {
   assertBefore(avatarPerformance, "performance", "performence", "avatar performance");
   assertLacks(avatarPerformance, "avatar-only", "avatar performance");
   assertLacks(avatarPerformance, "merch", "avatar performance");
+
+  const collider = await plain("physbone collider");
+  assertLacks(collider, "collider-name-legacy", "whole collider name");
+  assertLacks(collider, "collider-name-split", "collider name split across fields");
+  assertLacks(collider, "generic-armature-bones", "generic bone weights");
+  for (const id of ["collider-name-title", "collider-name-details", "collider-name-comment"]) {
+    assertHas(collider, id, "whole collider name");
+  }
+  assertBefore(collider, "collider-name-title", "collider-name-comment", "collider title and comment");
+  for (const spelling of [
+    "Phys Bone Collider",
+    "PhysBoneCollider",
+    "VRCPhysBoneCollider",
+    "VRC Phys Bone Colliders",
+    "(phys-bone collider)?",
+    "PhysBones Colliders",
+  ]) {
+    assert.deepEqual(await plain(spelling), collider, spelling);
+  }
+  const disabledCollider = await plain("physbone collider disabled");
+  assertHas(disabledCollider, "collider-name-title", "collider plus symptom");
+  assertLacks(disabledCollider, "collider-name-comment", "required collider symptom");
+
+  const receiver = await plain("contact receiver");
+  assertLacks(receiver, "receiver-name-sender", "separate sender and receiver mentions");
+  assertLacks(receiver, "receiver-name-split", "receiver name split across comments");
+  assertLacks(receiver, "receiver-name-author", "component name in author field");
+  for (const id of ["receiver-name-title", "receiver-name-details", "receiver-name-comment"]) {
+    assertHas(receiver, id, "whole receiver name");
+  }
+  assertBefore(receiver, "receiver-name-title", "receiver-name-comment", "receiver title and comment");
+  for (const spelling of ["ContactReceiver", "VRCContactReceiver", "VRC Contact Receivers", "contact-receiver"]) {
+    assert.deepEqual(await plain(spelling), receiver, spelling);
+  }
+  assertHas(await plain("contact receiver's parameter"), "receiver-name-title", "possessive component");
+  assertLacks(await plain("contact receiver scales"), "receiver-name-comment", "required receiver symptom");
+  assertHas(await plain("bone weights"), "generic-armature-bones", "ordinary bone weight query");
+  assert.deepEqual(
+    await plain("Contact Receiver contactreceiver"),
+    receiver,
+    "repeated spellings keep one component clause",
+  );
+
+  const componentStress = ["PhysBone Collider", "Contact Receiver", ...hundredTerms].join(" ");
+  const componentBudget = plainQueryLimit(componentStress);
+  assert.ok(componentBudget.clauses <= PLAIN_CLAUSE_BUDGET);
+  assert.ok(componentBudget.omittedTerms.length > 0);
+  assert.equal(componentBudget.omittedTerms.includes("physbone collider"), false);
+  assert.equal(componentBudget.omittedTerms.includes("contact receiver"), false);
+  await plain(componentStress);
 
   const crashForms = ["crash", "crashes", "crashing", "crashed"];
   for (const form of crashForms) {

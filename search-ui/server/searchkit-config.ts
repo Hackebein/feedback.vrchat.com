@@ -474,20 +474,93 @@ function identifierClause(
   return { bool: { should, minimum_should_match: 1 } };
 }
 
+const COMPONENT_NAMES = ([
+  ["physbone collider", "phys bone collider", "physbones collider", "phys bones collider", "physbonecollider"],
+  ["contact receiver", "contactreceiver"],
+] as const).map(([name, ...variants]) => ({
+  name,
+  spellings: [name, ...variants].flatMap((spelling) => [
+    spelling, spelling + "s", "vrc" + spelling, "vrc" + spelling + "s",
+  ]),
+}));
+
+type ComponentName = (typeof COMPONENT_NAMES)[number];
+
+const COMPONENT_BY_SPELLING = new Map(
+  COMPONENT_NAMES.flatMap((component) =>
+    component.spellings.map((spelling) => [spelling, component] as const),
+  ),
+);
+const COMPONENT_ALTERNATIVES = [...COMPONENT_BY_SPELLING.keys()]
+  .sort((a, b) => b.length - a.length)
+  .map((spelling) => spelling.replaceAll(" ", "[\\s\\p{Pd}]+"))
+  .join("|");
+const COMPONENT_NAME_SCAN = new RegExp(
+  String.raw`(?<![\p{L}\p{M}\p{N}_])[\[({]*(?:vrc[\s\p{Pd}]+)?(${COMPONENT_ALTERNATIVES})(?:['’]s?)?(?![\p{L}\p{M}\p{N}_])[\])},.!?;:]*`,
+  "giu",
+);
+
+function componentPhrases(component: ComponentName, fields: string[]): ElasticsearchQuery {
+  return {
+    dis_max: {
+      queries: component.spellings.map((spelling) => ({
+        multi_match: {
+          query: spelling,
+          fields,
+          type: "phrase",
+          analyzer: "text_exact_search",
+        },
+      })),
+    },
+  };
+}
+
+/** A component name must occur in one report field or one comment. */
+function componentClause(component: ComponentName): ElasticsearchQuery {
+  return {
+    dis_max: {
+      queries: [
+        componentPhrases(component, ["title.exact^4", "details.exact^2"]),
+        {
+          nested: {
+            path: "comments",
+            ignore_unmapped: true,
+            score_mode: "max",
+            boost: 0.25,
+            query: componentPhrases(component, ["comments.value.exact"]),
+          },
+        },
+      ],
+    },
+  };
+}
+
 type TermPlan =
+  | { kind: "component"; component: ComponentName }
   | { kind: "synonym"; words: string[]; singles: string[] }
   | { kind: "term"; term: string }
   | { kind: "identifier"; term: string; parts: string[]; phraseParts: string[]; singles: string[] };
 
 /**
- * Multi-word synonym phrases are taken from the token bag in any order.
+ * Recognize component names before looking for word-level synonyms.
+ * Multi-word synonym phrases are taken from the remaining token bag in any order.
  * Leftover copies of that group's single-token synonyms join the same OR,
  * so `fbt full body tracking` still matches a post that only has one form.
  */
 function planUnquotedTerms(terms: string): TermPlan[] {
+  const components = new Set<ComponentName>();
+  const remaining = terms.replace(COMPONENT_NAME_SCAN, (match: string, spelling: string) => {
+    const normalized = spelling.toLowerCase().replace(/[\s\p{Pd}]+/gu, " ");
+    const component = COMPONENT_BY_SPELLING.get(normalized);
+    if (!component) {
+      return match;
+    }
+    components.add(component);
+    return " ";
+  });
   const spellings = new Map<string, string>();
   const tokens: string[] = [];
-  for (const token of terms.split(/\s+/)) {
+  for (const token of remaining.split(/\s+/)) {
     if (!token) {
       continue;
     }
@@ -535,11 +608,12 @@ function planUnquotedTerms(terms: string): TermPlan[] {
     if (leftText > rightText) return 1;
     return 0;
   });
-  const plans: TermPlan[] = selected.map((group) => ({
-    kind: "synonym",
-    words: group.words,
-    singles: group.singles,
-  }));
+  const plans: TermPlan[] = COMPONENT_NAMES.filter((component) => components.has(component)).map(
+    (component) => ({ kind: "component", component }),
+  );
+  for (const group of selected) {
+    plans.push({ kind: "synonym", words: group.words, singles: group.singles });
+  }
   for (const term of [...available.keys()].sort()) {
     const count = available.get(term) ?? 0;
     const text = spellings.get(term) ?? term;
@@ -576,6 +650,8 @@ function planClause(
   scoreProximity: boolean,
 ): ElasticsearchQuery {
   switch (plan.kind) {
+    case "component":
+      return componentClause(plan.component);
     case "term": {
       const ordinaryWord = ORDINARY_WORD.test(plan.term) && !SYNONYM_BY_SINGLE.has(plan.term);
       return termClause(plan.term, searchAttributes, fuzzyWords > 0 ? maxExpansions : 0, ordinaryWord);
@@ -628,6 +704,8 @@ function planClause(
 
 function fuzzyUnits(plan: TermPlan): number {
   switch (plan.kind) {
+    case "component":
+      return 0;
     case "term":
       return fuzzyEligible(plan.term) ? 1 : 0;
     case "identifier":
@@ -647,6 +725,8 @@ function hasProximity(plan: TermPlan): boolean {
 
 function planKey(plan: TermPlan): string {
   switch (plan.kind) {
+    case "component":
+      return "component:" + plan.component.name;
     case "term":
       return `term:${plan.term.toLowerCase()}`;
     case "identifier":
@@ -676,6 +756,8 @@ function collapsePlans(plans: readonly TermPlan[]): TermPlan[] {
 
 function planTerms(plan: TermPlan): string[] {
   switch (plan.kind) {
+    case "component":
+      return [plan.component.name];
     case "term":
     case "identifier":
       return [plan.term];
@@ -912,6 +994,9 @@ function countNestedClauses(query: unknown): number {
   if (record.dis_max && typeof record.dis_max === "object") {
     return countNestedClauses((record.dis_max as { queries?: unknown }).queries);
   }
+  if (record.nested && typeof record.nested === "object") {
+    return 1 + countNestedClauses((record.nested as { query?: unknown }).query);
+  }
   if (record.bool && typeof record.bool === "object") {
     const body = record.bool as Record<string, unknown>;
     return (
@@ -928,7 +1013,7 @@ function dropIndex(planned: readonly BudgetTerm[], onlyProximity: boolean): numb
   let index = -1;
   for (let cursor = 0; cursor < planned.length; cursor += 1) {
     const item = planned[cursor];
-    if (!item || (onlyProximity && !hasProximity(item.plan))) {
+    if (!item || item.plan.kind === "component" || (onlyProximity && !hasProximity(item.plan))) {
       continue;
     }
     if (index < 0 || dropBefore(representative(item.plan), representative(planned[index]!.plan))) {
