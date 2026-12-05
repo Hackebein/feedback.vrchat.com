@@ -1,11 +1,13 @@
 {
   "_id": "6b134e9053aa53f587516065",
   "aiCategories": [
-    "loc.in-world",
+    "loc.website",
+    "web.docs",
     "client.settings",
-    "client.chatbox"
+    "client.chatbox",
+    "worlds.content-gating"
   ],
-  "aiTaggedAt": "2026-12-05T01:32:21.805829Z",
+  "aiTaggedAt": "2026-12-05T02:05:55.549218Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "61665e3e7448d57ed9eb49da",
@@ -29,7 +31,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -73,6 +75,62 @@
       "spam": false,
       "statusChangeID": null,
       "value": "I made a comment on this on the developer update this is originating from - but I'll summarize it here for better visibility:\n\nWorld creators should never be allowed to read or log chatbox messages. They should only be allowed to pipe them to different outputs using built-in API commands. This should be accompanied with a large visible icon, similar to what we have with the microphone icon. \n\nAn exception can be made for commands, and players should know when they are typing a command to prevent creators from bypassing reading/logging restrictions by treating regular words and phrases as invisible commands.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b136fdb929093862327398c",
+      "aiGenerated": false,
+      "author": {
+        "_id": "61665e3e7448d57ed9eb49da",
+        "alias": "Olive Vole",
+        "aliasID": "65c26da3ed6eefce4c4d091c",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/d0c445855175d6c48dc1b7aed55afb00.png",
+        "created": "2021-10-13T04:19:10.295Z",
+        "name": "4Bakers",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-05T01:58:51.212Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "67ad43caa208a6b8e7799a0e",
+          "alias": "Rear Canid",
+          "aliasID": "67ad43cab324a962094a6d49",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/f36e552f053ccc2887b2f33ac778b871.png",
+          "created": "2025-02-13T00:58:50.024Z",
+          "name": "rennelogue",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b1367e6af76563ff59f906f",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b134e9053aa53f587516065",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{67ad43caa208a6b8e7799a0e|full_name} yeah I edited my post to include this lol I got u\n\n\"(and also require a special prefix like > or / or ⌘ or smth)\"\n\nbut yes thank you for commenting <3",
       "viewerReactions": null,
       "voteID": null
     }
