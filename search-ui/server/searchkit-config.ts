@@ -9,7 +9,7 @@ import { splitSearchIdentifier } from "../../shared/identifier-split";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX } from "../../shared/post-author-facet";
 import { buildLuceneQueryBody } from "./lucene-query";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
-import { questionEvent, readQuestion, type QuestionPart } from "./question-search";
+import { questionEvent, readQuestion, type QuestionPart, type QuestionReading } from "./question-search";
 
 /** OpenSearch `terms.include` is anchored to the full bucket string. Searchkit's default regex prepends `([a-zA-Z]+ )+?` for queries longer than 2 chars, which never matches slug-like tokens without spaces. */
 function slugSafeFacetQuery(
@@ -1230,11 +1230,25 @@ type QuestionAlternative = {
 const ONCE_EVENT_PHRASES = ["once i", "once we", "once you", "once it", "once the", "once my", "once our", "once your"];
 const AFTER_EVENT_CUES = ["after", "as soon as", ...ONCE_EVENT_PHRASES];
 
+function questionWithTrailingPlatform(question: QuestionReading): QuestionReading {
+  const { condition, subject } = question;
+  if (!condition || condition.evidence.length > 0) return question;
+  const suffix = / on (\p{L}+)$/iu.exec(condition.words);
+  const platform = suffix?.[1];
+  if (!suffix || !platform || !PLATFORM_BOARDS.has(platform.toLowerCase())) return question;
+  return {
+    ...question,
+    subject: { ...subject, words: `${subject.words} ${platform}`.trim() },
+    condition: { ...condition, words: condition.words.slice(0, suffix.index) },
+  };
+}
+
 function questionAlternative(q: string, searchAttributes: SearchAttribute[]): QuestionAlternative | undefined {
-  const question = readQuestion(q);
-  if (!question) return undefined;
+  const reading = readQuestion(q);
+  if (!reading) return undefined;
   const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
   if (!fields.has("title") || !fields.has("details")) return undefined;
+  const question = fields.has("combined_text") ? questionWithTrailingPlatform(reading) : reading;
   const { subject, condition, connector } = question;
   const topic = questionPartClauses(subject, searchAttributes, Boolean(condition || subject.evidence.length));
   const context = condition ? questionPartClauses(condition, searchAttributes, false) : [];
