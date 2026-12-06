@@ -117,6 +117,14 @@ try {
     "Androidでヘッドホンからスピーカーに切り替える前と後、マイクが使えない", '"inventory crash"']) {
     assert.equal(bilingualQuery(q), undefined, q);
   }
+  const afterStatement = "After I switch from headphones to speakers on Android, my microphone does not work";
+  const afterResults = await website(afterStatement);
+  assert.deepEqual(new Set(afterResults.ids), new Set(["en-after-fails", "ja-after-fails", "ja-negated-positive"]));
+  assert.deepEqual(await agent(afterStatement), afterResults);
+  const beforeResults = await website(afterStatement.replace("After", "Before"));
+  assert.deepEqual(new Set(beforeResults.ids), new Set(["en-before-fails", "ja-before-fails"]));
+  const affirmative = await website(afterStatement.replace("does not work", "works"));
+  assert.deepEqual(new Set(affirmative.ids), new Set(["en-after-works", "ja-after-works"]));
   console.log("Bilingual search keeps native order, applies filters and paging, and preserves timing and polarity in both directions");
 } finally {
   await deleteIndex(index);

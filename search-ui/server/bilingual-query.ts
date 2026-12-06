@@ -1,4 +1,5 @@
 import type { ElasticsearchQuery } from "searchkit";
+import { moveLeadingCondition } from "./question-search";
 import { instantSearchStrictQuery, textSearchAttributes, withPlatformBoard } from "./searchkit-config";
 
 type Language = "en" | "ja";
@@ -42,14 +43,14 @@ const JP_FAILURE = ["使えない", "使えなくなる", "使えなくなった
 const JP_NEGATED_FAILURE = ["使えないわけではない", "使えなくなることはない", "動作しないわけではない"];
 
 function parseEnglishAudio(q: string): AudioIntent | undefined {
-  const parsed = /^(?:why (?:does|did) )?(?:(?:my|the) )?(?:(android|ios) )?(?:mic|microphone) (work(?:s|ed)?(?: fine)?|stop(?:s|ped)? working|no longer works?|does not work|doesn't work|did not work|didn't work|is not working)(?: on (android|ios))? (?:(?:right|immediately|just) )?(before|after|when|once i) (.+)$/u.exec(q);
+  const parsed = /^(?:why (?:does|did) )?(?:(?:my|the) )?(?:(android|ios) )?(?:mic|microphone) (work(?:s|ed)?(?: fine)?|stop(?:s|ped)? working|no longer works?|does not work|doesn't work|did not work|didn't work|is not working)(?: on (android|ios))? (?:(?:right|immediately|just) )?(before|after|when|every time|once i) (.+)$/u.exec(moveLeadingCondition(q));
   if (!parsed) return undefined;
   const [, leadingPlatform, state, subjectPlatform, time, eventWithPlatform] = parsed;
   const suffix = / on (android|ios)$/u.exec(eventWithPlatform);
   const platforms = new Set([leadingPlatform, subjectPlatform, suffix?.[1]].filter(Boolean));
   if (platforms.size > 1) return undefined;
   const platform = (leadingPlatform ?? subjectPlatform ?? suffix?.[1]) as AudioIntent["platform"];
-  const event = suffix ? eventWithPlatform.slice(0, suffix.index) : eventWithPlatform;
+  const event = (suffix ? eventWithPlatform.slice(0, suffix.index) : eventWithPlatform).replace(/^(?:i|we|you) /u, "");
   const pair = /^(?:switch(?:ed|es|ing)?|chang(?:e|ed|es|ing)) (?:from )?(headphone|speaker)s? to (headphone|speaker)s?$/u.exec(event);
   if (pair ? pair[1] === pair[2] : !/^(?:switch(?:ed|es|ing)?|chang(?:e|ed|es|ing)) (?:to )?(?:another |different )?audio (?:output )?devices?$/u.test(event)) return undefined;
   return {

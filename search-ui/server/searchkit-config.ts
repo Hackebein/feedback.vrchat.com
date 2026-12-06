@@ -359,12 +359,17 @@ function termClause(
   searchAttributes: SearchAttribute[],
   maxExpansions: number,
   ordinaryWord = false,
+  inflections: readonly string[] = [],
 ): ElasticsearchQuery {
   const fields = exactFields(searchAttributes);
+  const stemmedFields = fieldsWithBoost(searchAttributes, 1);
   const exactBoost = ordinaryWord ? WORD_EXACT_BONUS : EXACT_BAND_BOOST;
+  const stemmed = bestFields(term, stemmedFields, 0);
   const should: ElasticsearchQuery[] = [
     scoreBand(term, fields, 0, exactBoost),
-    bestFields(term, fieldsWithBoost(searchAttributes, 1), 0),
+    inflections.length === 0 ? stemmed : {
+      dis_max: { queries: [stemmed, ...inflections.map((form) => bestFields(form, stemmedFields, 0))] },
+    },
   ];
   if (maxExpansions > 0 && fuzzyEligible(term)) {
     const fuzzyBoost = ordinaryWord ? WORD_FUZZY_BONUS : FUZZY_BAND_BOOST;
@@ -497,6 +502,8 @@ function identifierClause(
 const COMPONENT_NAMES = ([
   ["physbone collider", "phys bone collider", "physbones collider", "phys bones collider", "physbonecollider"],
   ["contact receiver", "contactreceiver"],
+  ["head chop", "headchop"],
+  ["contact sender", "contactsender"],
 ] as const).map(([name, ...variants]) => ({
   name,
   spellings: [name, ...variants].flatMap((spelling) => [
@@ -590,8 +597,10 @@ function componentClause(component: ComponentName): ElasticsearchQuery {
 type TermPlan =
   | { kind: "component"; component: ComponentName }
   | { kind: "synonym"; words: string[]; singles: string[] }
-  | { kind: "term"; term: string }
+  | { kind: "term"; term: string; inflections?: readonly string[] }
   | { kind: "identifier"; term: string; parts: string[]; phraseParts: string[]; singles: string[] };
+
+const FREEZE_FORMS = ["freeze", "froze", "frozen"];
 
 /**
  * Recognize component names before looking for word-level synonyms.
@@ -687,7 +696,11 @@ function planUnquotedTerms(terms: string): TermPlan[] {
           });
         }
       } else {
-        plans.push({ kind: "term", term: text });
+        // The regular forms already share a stem. Recover them from the two
+        // irregular inputs without changing established freeze queries.
+        const inflections = term === "froze" || term === "frozen"
+          ? FREEZE_FORMS.filter((form) => form !== term) : undefined;
+        plans.push({ kind: "term", term: text, ...(inflections && { inflections }) });
       }
     }
   }
@@ -726,7 +739,7 @@ function planClause(
       return componentClause(plan.component);
     case "term": {
       const ordinaryWord = isOrdinaryWord(plan.term);
-      const lexical = termClause(plan.term, searchAttributes, fuzzyWords > 0 ? maxExpansions : 0, ordinaryWord);
+      const lexical = termClause(plan.term, searchAttributes, fuzzyWords > 0 ? maxExpansions : 0, ordinaryWord, plan.inflections);
       return withPlatformBoard(plan.term, searchAttributes, lexical);
     }
     case "identifier": {
@@ -1152,12 +1165,12 @@ function reportProximityBonus(
   if (planned.length < 2 || planned.length > 4) {
     return undefined;
   }
-  const words: string[] = [];
+  const words: IntervalPart[] = [];
   for (const { plan } of planned) {
     if (plan.kind !== "term" || !isOrdinaryWord(plan.term)) {
       return undefined;
     }
-    words.push(plan.term);
+    words.push(plan.inflections ? [plan.term, ...plan.inflections] : plan.term);
   }
 
   const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
@@ -1266,8 +1279,16 @@ function questionAlternative(
   const context = condition ? questionPartClauses(condition, searchAttributes, false) : [];
   if (topic.length === 0 || (condition && context.length === 0) || topic.length + context.length < 2) return undefined;
   const must = event ? topic : [...topic, ...context];
-  const should: ElasticsearchQuery[] = [{ match_all: { boost: 64 } }];
+  const should: ElasticsearchQuery[] = question.statement ? [] : [{ match_all: { boost: 64 } }];
   if (event) should.push({ bool: { must: context } });
+  if (question.statement && !event && connector === "when" && condition?.words && condition.evidence.length === 0) {
+    const action = condition.words.split(" ");
+    if (action.length >= 2 && action.length <= 4) {
+      // Reward a report that describes the same trigger in its own wording.
+      const cues = [["when", "while", "after"], "as soon as", ONCE_EVENT_PHRASES];
+      should.push(questionEvidence(cues.map((cue) => [cue, ...action]), { weight: 4, maxGaps: 3 }));
+    }
+  }
   const query = { bool: { must, should } };
   if (condition?.words && (connector === "before" || connector === "after")) {
     const literal = condition.words === "login" ? [["login"], ["log", "in"], ["sign", "in"]] : [condition.words.split(" ")];
@@ -1468,8 +1489,10 @@ function compilePlainQuery(
       clauses += extraClauses;
     }
     if (question && fitsQuestion && built.bool) {
-      // Retain original wording as a lower-scoring fallback, with the same event constraints.
-      built = { dis_max: { queries: [{ bool: { ...built.bool, boost: 0.01 } }, question.query] } };
+      // Statements keep their original lexical score alongside the parsed reading.
+      // Questions retain the existing lower-scoring original wording fallback.
+      const original = reading?.statement ? built : { bool: { ...built.bool, boost: 0.01 } };
+      built = { dis_max: { queries: [original, question.query] } };
       if (question.condition) {
         const { match, conflict } = question.condition;
         built = { bool: { must: [built, match], ...(conflict && { must_not: [conflict] }) } };
