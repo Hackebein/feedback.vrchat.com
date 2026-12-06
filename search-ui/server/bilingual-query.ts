@@ -1,5 +1,5 @@
 import type { ElasticsearchQuery } from "searchkit";
-import { instantSearchStrictQuery, textSearchAttributes } from "./searchkit-config";
+import { instantSearchStrictQuery, textSearchAttributes, withPlatformBoard } from "./searchkit-config";
 
 type Language = "en" | "ja";
 type Timing = "before" | "after";
@@ -134,10 +134,9 @@ function japaneseAudio(intent: AudioIntent, generalize: boolean): ElasticsearchQ
   return {
     bool: {
       must: [conditions],
-      ...(platform && { filter: [alternatives([
-        { term: { "board.urlName": platform } },
+      ...(platform && { filter: [withPlatformBoard(platform, textSearchAttributes,
         { multi_match: { query: platform, fields: ["title", "details"] } },
-      ])] }),
+      )] }),
       must_not: excluded,
     },
   };

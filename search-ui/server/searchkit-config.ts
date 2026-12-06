@@ -698,7 +698,7 @@ function isOrdinaryWord(term: string): boolean {
   return ORDINARY_WORD.test(term) && !SYNONYM_BY_SINGLE.has(term);
 }
 
-function withPlatformBoard(
+export function withPlatformBoard(
   term: string,
   searchAttributes: SearchAttribute[],
   lexical: ElasticsearchQuery,

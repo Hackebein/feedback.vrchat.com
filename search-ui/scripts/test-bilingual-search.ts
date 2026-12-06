@@ -54,7 +54,7 @@ try {
     report("ja-inventory-b", "インベントリで強制終了", "bug-reports", "open"),
     report("mixed-inventory", "Inventory crash インベントリがクラッシュする", "android", "open", "2025-01-01"),
     ...timingReports,
-    report("ja-other-platform", audioQuestion("ja", "after", false).replace("Android", "iOS"), "ios-mobile-beta"),
+    report("ja-other-platform", audioQuestion("ja", "after", false).replace("Androidで", ""), "ios-mobile-beta"),
     report("ja-reverse", "Androidでスピーカーからヘッドホンに切り替えた後、マイクが使えない"),
     report("ja-negated-positive", "Androidでヘッドホンからスピーカーに切り替えた後、マイクが使えるわけではない"),
     report("ja-negated-failure", "Androidでヘッドホンからスピーカーに切り替えた後、マイクが使えないわけではない"),
@@ -108,6 +108,9 @@ try {
     assert.deepEqual(new Set(fallback.ids), new Set(["en-general-failure", "ja-general-failure"]));
     assert.deepEqual(await agent(q, { status: "open" }), fallback);
     assert.deepEqual(await website(audioQuestion(language, "before", false), { filters: ["status:open"] }), { ids: [], total: 0 });
+    const ios = q.replace("Android", "iOS");
+    assert.deepEqual(await website(ios), { ids: ["ja-other-platform"], total: 1 });
+    assert.deepEqual(await agent(ios), { ids: ["ja-other-platform"], total: 1 });
   }
 
   for (const q of ["inventory does not crash", "インベントリがクラッシュしない", "avatar upload after changing worlds",
