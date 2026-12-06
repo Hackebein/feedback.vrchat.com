@@ -119,6 +119,9 @@ const FUZZY_BAND_BOOST = 5;
 const WORD_EXACT_BONUS = 1;
 const WORD_FUZZY_BONUS = 0.1;
 const ORDINARY_WORD = /^[\p{Ll}\p{M}][\p{Ll}\p{M}'’]*$/u;
+const PARTIAL_REPORT_WORD = /^\p{L}[\p{L}\p{M}]*(?:[’'-][\p{L}\p{M}]+)*$/u;
+const REQUIRED_QUERY_CUE = /\b(?:before|after|when|while|until|unless|no|not|never|without|cannot)\b|n['’]t\b|[前後](?=[にのでは、。\s]|$)|ない|なかった|ません|できず|てから|たら/iu;
+const PARTIAL_REPORT_SCORE_LIMIT = 127;
 
 const MAX_FUZZY_EXPANSIONS = 50;
 /** Below this, a fuzzy band is turned off and the remaining words keep the clauses. */
@@ -1086,6 +1089,9 @@ function countNestedClauses(query: unknown): number {
   if (record.constant_score && typeof record.constant_score === "object") {
     return countNestedClauses((record.constant_score as { filter?: unknown }).filter);
   }
+  if (record.function_score && typeof record.function_score === "object") {
+    return countNestedClauses((record.function_score as { query?: unknown }).query);
+  }
   if (record.dis_max && typeof record.dis_max === "object") {
     return countNestedClauses((record.dis_max as { queries?: unknown }).queries);
   }
@@ -1183,6 +1189,42 @@ function reportProximityBonus(
     },
   }));
   return queries.length > 0 ? { dis_max: { queries } } : undefined;
+}
+
+function partialReportMatch(
+  input: string,
+  planned: readonly BudgetTerm[],
+  phrases: readonly string[],
+  searchAttributes: SearchAttribute[],
+): ElasticsearchQuery | undefined {
+  if (planned.length < 4 || planned.length + phrases.length > 7 ||
+      isFullSearchQuestion(input) || REQUIRED_QUERY_CUE.test(input)) return undefined;
+  const reportFields = searchAttributes.filter((attribute) => {
+    const { field } = attributeField(attribute);
+    return field === "title" || field === "details";
+  });
+  if (reportFields.length !== 2) return undefined;
+
+  const fields = fieldsWithBoost(reportFields, 1.5);
+  const phraseFields = fieldsWithBoost(searchAttributes, 2);
+  const filter = phrases.map((phrase) => phraseQuery(phrase, phraseFields, "strict"));
+  const should: ElasticsearchQuery[] = [];
+  for (const { plan } of planned) {
+    if (plan.kind === "term" && PARTIAL_REPORT_WORD.test(plan.term) && !PLATFORM_BOARDS.has(plan.term.toLowerCase())) {
+      should.push(bestFields(plan.term, fields, 0));
+    } else {
+      filter.push(planClause(plan, searchAttributes, 0, 0, false));
+    }
+  }
+  if (should.length < 4) return undefined;
+
+  return {
+    function_score: {
+      query: { bool: { filter, should, minimum_should_match: should.length - 1 } },
+      functions: [{ weight: PARTIAL_REPORT_SCORE_LIMIT }],
+      boost_mode: "min",
+    },
+  };
 }
 
 /** Count a reported symptom or event once, with extra weight when it appears in the title. */
@@ -1520,6 +1562,20 @@ function compilePlainQuery(
         built = { bool: { must: [built, match], ...(conflict && { must_not: [conflict] }) } };
       }
       clauses += questionClauses;
+    }
+  }
+  if (!degraded && mode === "strict" && !reading && trimmed.omittedTerms.length === 0) {
+    const partial = partialReportMatch(q, trimmed.planned, trimmed.phrases, searchAttributes);
+    const extraClauses = countNestedClauses(partial) + 1;
+    if (partial && clauses + extraClauses <= PLAIN_CLAUSE_BUDGET) {
+      // Keep every all-keyword match ahead of the weaker matches without changing
+      // their relative score. Exact phrases and structured terms stay required.
+      const strict = { bool: {
+        must: [built],
+        should: [{ match_all: { boost: PARTIAL_REPORT_SCORE_LIMIT + 1 } }],
+      } };
+      built = { dis_max: { queries: [strict, partial] } };
+      clauses += extraClauses;
     }
   }
   return {
