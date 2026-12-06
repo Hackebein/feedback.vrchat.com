@@ -1,12 +1,12 @@
 {
   "_id": "6b13e36b1c40e55183182c5f",
   "aiCategories": [
-    "loc.main-menu",
     "loc.pc-client",
-    "platforms.pc.steam",
-    "client.inventory"
+    "loc.main-menu",
+    "client.inventory",
+    "platforms.pc.steam"
   ],
-  "aiTaggedAt": "2026-12-05T10:35:58.710217Z",
+  "aiTaggedAt": "2026-12-06T01:40:37.607055Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b13e36a2a9befa35576eff3",
@@ -30,7 +30,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 2,
+  "commentCount": 3,
   "commentingDisabled": false,
   "comments": [
     {
@@ -118,6 +118,50 @@
       "spam": false,
       "statusChangeID": null,
       "value": "1) I deleted every VRChat cache folder (32.5 GB in total) and relaunched. The freeze still occurs at exactly the same point.\n\nNew session log: output_log_2026-12-05_18-30-22.txt, and this is its last line:\n\n2026.12.05 18:31:24 Warning - VP MainMenuInventory OnPageAboutToShow()\n\nThis makes 8 sessions on 2026-12-05 with the same result. The report above says 7.\n\n2) The hung process was still alive after the freeze, so I measured it while it was frozen:\n\n- Windows: Responding = False\n\n- 216 threads, exactly 1 in state Running, consuming 87-97% of one CPU core; the other 215 were idle\n\n- No log output for more than 75 seconds\n\n- I closed it manually after 160 seconds of accumulated CPU time\n\nThis indicates an infinite loop in a single thread, not a wait on network or disk.\n\n3) The item I purchased is a loading screen background, and the action I was trying to perform was to equip it. Loading screens are inventory items with an inv_ id; the currently equipped one is logged as:\n\n[LoadingScreenManager] OnSkinEquipped: name=Feel the Drop, id=inv_33532872-5953-4a57-bd98-7f818a24c6a3\n\n4) Correction to item 4 of the original report: in the latest session the \"Item handler already contains item\" error did not appear at all, yet the freeze still happened. So that error is intermittent and is not required for the freeze.\n\n5) Every inventory fetch logs lines like this one, 5 times per fetch, both before and after the cache clear:\n\nApiInventoryItem: Model failed validation, returning anyway: Error writing the following fields: animated, fileId, imageUrl\n\nThe count was 5 in the fresh-cache session, the same as before the cache clear, so this data is coming from the server and not from local cache.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b14baa853aa53f587628903",
+      "aiGenerated": false,
+      "author": {
+        "_id": "68098a4626271974ef4d2775",
+        "alias": "Extraordinary Peacock",
+        "aliasID": "68098a468ccc1d8b3bb09eda",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+        "created": "2025-04-24T00:48:06.176Z",
+        "name": "WubTheCaptain",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-06T01:30:16.205Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b13e36b1c40e55183182c5f",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "Duplicate of: https://feedback.vrchat.com/bug-reports/p/inventory-crashing",
       "viewerReactions": null,
       "voteID": null
     }
