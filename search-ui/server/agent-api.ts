@@ -1,4 +1,6 @@
 import type { ElasticsearchQuery } from "searchkit";
+import { bilingualQuery } from "./bilingual-query";
+import { rankBilingualCandidates } from "./bilingual-ranking";
 import { parseNonNegativeInt, parsePositiveInt } from "./http-params";
 import { type PhraseMode, withPhraseResultFallback } from "./phrase-mode";
 import {
@@ -265,10 +267,11 @@ export function buildAgentSearchBody(
   mode: PhraseMode = "strict",
   degraded = false,
   generalizePair = false,
-): Record<string, unknown> {
-  const text = degraded
+  native?: ElasticsearchQuery,
+): Record<string, unknown> & { query: ElasticsearchQuery } {
+  const text = native ?? (degraded
     ? degradedPlainQuery(params.q, textSearchAttributes, mode, generalizePair)
-    : instantSearchStrictQuery(params.q, textSearchAttributes, undefined, mode, generalizePair);
+    : instantSearchStrictQuery(params.q, textSearchAttributes, undefined, mode, generalizePair));
   const filter: ElasticsearchQuery[] = [];
   if (params.board) {
     filter.push({ term: { "board.urlName": params.board } });
@@ -276,8 +279,7 @@ export function buildAgentSearchBody(
   if (params.status) {
     filter.push({ term: { status: params.status } });
   }
-  const query: ElasticsearchQuery =
-    filter.length === 0 ? text : { bool: { must: [text], filter } };
+  const query: ElasticsearchQuery = filter.length === 0 ? text : { bool: { must: [text], filter } };
   const sort =
     params.q.length === 0
       ? [{ created: "desc" }]
@@ -350,12 +352,26 @@ export async function searchAgent(
   params: AgentSearchParams,
   resolveIndex = async () => target.index,
 ): Promise<{ ok: true; body: AgentSearchResponse } | Extract<OpenSearchCall, { ok: false }>> {
-  const paired = isAudioDevicePairQuestion(params.q);
-  const pinned = paired ? { ...target, index: await resolveIndex() } : target;
+  const plan = bilingualQuery(params.q);
+  const paired = plan?.paired || isAudioDevicePairQuestion(params.q);
+  const pinned = paired || plan ? { ...target, index: await resolveIndex() } : target;
   const run = async (generalizePair: boolean) => {
-    const request = (degraded: boolean) => withPhraseResultFallback((mode) =>
-      queryOpenSearch(pinned, buildAgentSearchBody(params, mode, degraded, generalizePair)),
-    );
+    const active = generalizePair ? bilingualQuery(params.q, true) : plan;
+    const request = (degraded: boolean) => withPhraseResultFallback(async (mode) => {
+      const expand = mode === "strict" && !degraded;
+      const native = active?.native && (expand ? active.native : { match_none: {} });
+      const body = buildAgentSearchBody(params, mode, degraded, generalizePair, native);
+      if (expand && active) {
+        const [ranked] = await rankBilingualCandidates(pinned, [{
+          index: pinned.index,
+          query: body.query,
+          translated: active.translated,
+          filter: params.board || params.status ? body.query.bool?.filter : undefined,
+        }]);
+        body.query = ranked!;
+      }
+      return queryOpenSearch(pinned, body);
+    });
     const result = await request(false);
     if (!result.ok && isTooManyNestedClauses(result.detail)) {
       return { result: await request(true), degraded: true };
