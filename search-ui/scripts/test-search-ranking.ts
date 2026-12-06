@@ -407,6 +407,15 @@ type Fixture = {
 
 const docs: Fixture[] = [
   {
+    post_id: "keyword-no-audio-comment",
+    title: "Playback controls",
+    details: "Feedback on the listener settings.",
+    created: "2020-01-01T00:00:00.000Z",
+    comments: [{ value: "There is no audio when I join this world." }],
+  },
+  { post_id: "keyword-audio-working", title: "Audio plays normally", details: "Music plays in the world.",
+    created: "2020-01-01T00:00:00.000Z" },
+  {
     post_id: "collider-name-title",
     title: "VRCPhysBoneCollider gizmo stays visible",
     details: "The disabled component still renders its gizmo.",
@@ -1185,12 +1194,16 @@ async function main(): Promise<void> {
   const plain = (q: string) => search(instantSearchStrictQuery(q, textSearchAttributes));
   const lucene = (q: string) => search(buildLuceneQueryBody(q));
 
-  const inventoryQuestion = "Why does VRChat crash when I open my inventory?";
-  assertHas(await plain(inventoryQuestion), "inventory-crashes", "inventory question keeps the opening condition");
-  assertFirst(await plain("Why can't I hear anyone even though the volume is up?"), "question-incoming-voice", "incoming voice question");
-  assertFirst(await plain("Why couldn't I hear anyone even though the volume is up?"), "question-incoming-voice", "past-tense incoming voice question");
-  assertFirst(await plain("Why can't other players hear me even though my microphone is working?"), "question-outgoing-voice", "outgoing voice question");
+  const inventoryReport = "VRChat crashes when I open my inventory";
+  assertHas(await plain(inventoryReport), "inventory-crashes", "inventory report keeps the opening condition");
+  assertLacks(await plain("Why does VRChat crash when I open my inventory?"), "inventory-crashes", "full question uses its literal search terms");
+  assertFirst(await plain("I can't hear anyone even though the volume is up"), "question-incoming-voice", "incoming voice report");
+  assertFirst(await plain("I couldn't hear anyone even though the volume is up"), "question-incoming-voice", "past-tense incoming voice report");
   assertFirst(await plain("Nobody can hear me even though my microphone is working"), "question-outgoing-voice", "outgoing voice statement");
+  const noAudio = await plain("no audio");
+  assertHas(noAudio, "keyword-no-audio-comment", "explicit absence can match a comment");
+  assertLacks(noAudio, "keyword-audio-working", "explicit absence excludes a normal audio report");
+  assertHas(await plain("audio"), "keyword-audio-working", "the unqualified topic includes normal audio");
   assertHas(await plain("Every time I open my inventory, VRChat crashes"), "inventory-crashes", "event-first report statement");
   const beforeLoginStatement = await plain("Before I can log in, VRChat crashes");
   assertHas(beforeLoginStatement, "question-before-login", "event-first statement preserves before");
@@ -1218,15 +1231,15 @@ async function main(): Promise<void> {
   for (const variant of ["ContactSender", "VRCContactSender", "VRC Contact Senders", "contact-sender"]) {
     assert.deepEqual(await plain(variant), sender, `${variant} shares the whole name result set`);
   }
-  const beforeLogin = await plain("Why does VRChat crash before I can log in?");
-  assertHas(beforeLogin, "question-before-login", "before login question");
+  const beforeLogin = await plain("crash before login");
+  assertHas(beforeLogin, "question-before-login", "compact before-login phrase");
   assertHas(beforeLogin, "question-when-but-before-login", "explicit before resolves when");
   assertHas(beforeLogin, "question-before-login-recovery", "the failure happens before login");
   assertLacks(beforeLogin, "question-after-login", "before excludes after");
   assertLacks(beforeLogin, "question-when-login", "before requires explicit evidence");
   assertLacks(beforeLogin, "question-logged-in-once", "before excludes once");
   assertLacks(beforeLogin, "question-logged-in-as-soon-as", "before excludes as soon as");
-  const afterLogin = await plain("Why does VRChat crash after I log in?");
+  const afterLogin = await plain("crash after login");
   assertFirst(afterLogin, "question-after-login", "explicit after ranks ahead of when");
   assertHas(afterLogin, "question-when-login", "after allows when");
   assertHas(afterLogin, "question-logged-in-once", "once in the report is after evidence");
@@ -1235,16 +1248,16 @@ async function main(): Promise<void> {
   assertLacks(afterLogin, "question-when-but-before-login", "after cannot cross a conflicting before");
   assertLacks(afterLogin, "question-before-login-recovery", "a report about recovery after a before-login crash");
   assertLacks(afterLogin, "question-login-frequency", "once a day describes frequency");
-  const asSoonAsLogin = await plain("Why does VRChat crash as soon as I log in?");
-  assertHas(asSoonAsLogin, "question-logged-in-as-soon-as", "as soon as in the question is after");
+  const asSoonAsLogin = await plain("VRChat crashes as soon as I log in");
+  assertHas(asSoonAsLogin, "question-logged-in-as-soon-as", "as soon as in the search is after");
   assertLacks(asSoonAsLogin, "question-before-login-recovery", "as soon as cannot match a crash before login");
 
-  const androidMicrophone = "Why does my Android microphone stop working after switching audio devices?";
+  const androidMicrophone = "My Android microphone stops working after switching audio devices";
   const androidResults = await plain(androidMicrophone);
   assertHas(androidResults, "question-android-microphone", "the board supplies Android and the report supplies when");
-  const platformAtEnd = "Why does my microphone stop working after changing audio devices on Android?";
+  const platformAtEnd = "My microphone stops working after changing audio devices on Android";
   const platformAtEndResults = await plain(platformAtEnd);
-  assertHas(platformAtEndResults, "question-android-microphone", "Android can scope the question from the end");
+  assertHas(platformAtEndResults, "question-android-microphone", "Android can scope the report phrase from the end");
   assertLacks(platformAtEndResults, "question-other-platform-microphone", "Android at the end stays mandatory");
   const iosAtEndResults = await plain(platformAtEnd.replace("Android", "iOS"));
   assertHas(iosAtEndResults, "question-other-platform-microphone", "iOS at the end can match the iOS board");
@@ -1253,7 +1266,7 @@ async function main(): Promise<void> {
   assertHas(beforeOnAndroid, "question-before-audio-change", "before followed by a platform scope");
   assertLacks(beforeOnAndroid, "question-android-microphone", "platform scope preserves before timing");
   assertLacks(await plain(platformAtEnd.replace("Android", "Android 13")), "question-android-microphone", "version remains a condition");
-  const joiningOnAndroid = await plain("Why does the game freeze after joining a world on Android?");
+  const joiningOnAndroid = await plain("The game freezes after joining a world on Android");
   assertHas(joiningOnAndroid, "question-android-world", "platform scope also applies to an ordinary event");
   assertHas(androidResults, "question-android-mentioned", "Android can still match text on another board");
   assertLacks(androidResults, "question-other-platform-microphone", "an otherwise identical iOS report does not match");
@@ -1278,25 +1291,25 @@ async function main(): Promise<void> {
   assertHas(beforeAudioChange, "question-before-audio-change", "before changing audio inputs");
   assertLacks(beforeAudioChange, "question-android-microphone", "when is still insufficient for before");
   assertLacks(beforeAudioChange, "question-android-mentioned", "after switching conflicts with before changing");
-  const onceLoggedIn = await plain("Why does VRChat crash once I log in?");
-  assertHas(onceLoggedIn, "question-after-login", "once is an after question for another event");
+  const onceLoggedIn = await plain("VRChat crashes once I log in");
+  assertHas(onceLoggedIn, "question-after-login", "once supplies after timing for another event");
   assertLacks(onceLoggedIn, "question-before-login", "once does not admit a before report");
-  const rightBeforeLogin = await plain("Why does VRChat crash right before I can log in?");
+  const rightBeforeLogin = await plain("VRChat crashes right before I can log in");
   assertHas(rightBeforeLogin, "question-before-login", "right before keeps the timing on login");
   assertLacks(rightBeforeLogin, "question-after-login", "right before excludes after");
   const androidWithExtraWord = await plain(androidMicrophone.replace("microphone", "app microphone"));
   assertHas(androidWithExtraWord, "question-android-microphone", "another subject word can match alongside platform");
-  assertLacks(androidWithExtraWord, "question-other-platform-microphone", "a question cannot skip the platform");
+  assertLacks(androidWithExtraWord, "question-other-platform-microphone", "a report phrase requires the platform");
   const iosResults = await plain("iOS microphone");
   assertHas(iosResults, "question-other-platform-microphone", "iOS matches the board");
   assertLacks(iosResults, "question-android-microphone", "iOS does not match the Android board");
   assertLacks(await plain('"Android" microphone'), "question-android-microphone", "quoted Android still requires report text");
   assert.deepEqual(plainQueryLimit(androidMicrophone).omittedTerms, []);
   assert.ok(plainQueryLimit(androidMicrophone).clauses <= PLAIN_CLAUSE_BUDGET);
-  const pairQuestion = "Why does my Android audio output crackle after switching from headphones to speakers?";
+  const pairQuestion = "My Android audio output crackles after switching from headphones to speakers";
   const beforePairQuestion = pairQuestion.replace("after", "before");
   const reversePairQuestion = pairQuestion.replace("from headphones to speakers", "from speakers to headphones");
-  const trailingPairQuestion = "Why does my audio output crackle once I switch from headphones to speakers on Android?";
+  const trailingPairQuestion = "My audio output crackles once I switch from headphones to speakers on Android";
   const searchTarget = { index, opensearchUrl, opensearchUser: "test", opensearchPassword: "test" };
   const pairSearch = createSearchService(searchTarget);
   const pairCases = [
@@ -1328,11 +1341,11 @@ async function main(): Promise<void> {
   assert.deepEqual(await search(await pairSearch.compile({ query: pairQuestion, facetFilters: ["status:open"] }, false, index)),
     ["pair-general-after"], "analytics uses the selected fallback with the same filters");
 
-  assert.ok(plainQueryLimit(inventoryQuestion).clauses <= PLAIN_CLAUSE_BUDGET);
-  const colliderQuestion = "Why do my PhysBone Colliders stop moving when the PhysBone chain animates?";
+  assert.ok(plainQueryLimit(inventoryReport).clauses <= PLAIN_CLAUSE_BUDGET);
+  const colliderQuestion = "My PhysBone Colliders stop moving when the PhysBone chain animates";
   const animatedCollider = await plain(colliderQuestion);
-  assertHas(animatedCollider, "collider-name-focused", "the component and symptom fit in a longer question");
-  assertLacks(animatedCollider, "generic-armature-bones", "a question still requires the whole component name");
+  assertHas(animatedCollider, "collider-name-focused", "the component and symptom fit in a report phrase");
+  assertLacks(animatedCollider, "generic-armature-bones", "the report phrase requires the whole component name");
   assert.deepEqual(plainQueryLimit(colliderQuestion).omittedTerms, []);
   assert.ok(plainQueryLimit(colliderQuestion).clauses <= PLAIN_CLAUSE_BUDGET);
 

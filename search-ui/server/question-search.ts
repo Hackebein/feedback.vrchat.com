@@ -1,8 +1,9 @@
 const QUESTION_START = /^(?:why(?:\s+(?:do|does|did|is|are|was|were|has|have))?\s+|what\s+(?:causes|makes)\s+|how\s+(?:do|can)\s+(?:i|we)\s+(?:fix|stop)\s+|where\s+(?:has|have|did)\s+)/iu;
+const JAPANESE_QUESTION = /^(?:なぜ|どうして(?!も))|(?:のはなぜ|のはどうして|ですか|ますか|ませんか|しょうか)[。.!]*$/u;
 const CONDITION = /\s+(even though|when|while|every time|as soon as|(?:(?:immediately|right|just)\s+)?(?:before|after)|once(?=\s+(?:i|we|you|it|the|my|our|your)\b))\s+/iu;
 const LEADING_CONDITION = /^(before|after|when|while|every time|as soon as)\s+([^,]+),\s+([^,]+)$/iu;
 const REPORT_SUBJECT = /^(?:my|our|the|i|we|vrchat|nobody|no one)\b/iu;
-const REPORT_PREDICATE = /\b(?:crash(?:es|ed|ing)?|freez(?:e|es|ing)|froze|frozen|lags?|lagging|stops?|stopped|(?:is|are|was|were) not|appear(?:s|ed)?|works?|(?:can't|cannot|doesn't|don't|didn't|never)|stuck)\b/iu;
+const REPORT_PREDICATE = /\b(?:crash(?:es|ed|ing)?|crackl(?:e|es|ed|ing)|freez(?:e|es|ing)|froze|frozen|lags?|lagging|stops?|stopped|(?:is|are|was|were) not|appear(?:s|ed)?|works?|(?:can't|cannot|couldn't|doesn't|don't|didn't|never)|stuck)\b/iu;
 const WORD = /[\p{L}\p{M}\p{N}]+(?:['\u2019-][\p{L}\p{M}\p{N}]+)*/gu;
 const FILLER = new Set([
   "a", "all", "am", "an", "are", "be", "been", "being", "can", "do", "does", "did",
@@ -24,6 +25,11 @@ const AUDIO_SUBJECT = /\b(?:audio|mics?|microphones?)\b/iu;
 export type QuestionPart = { words: string; evidence: string[][] };
 export type QuestionReading = { subject: QuestionPart; condition?: QuestionPart; connector?: string; statement?: true };
 type EventPattern = readonly (string | readonly string[])[];
+
+export function isFullSearchQuestion(input: string): boolean {
+  const text = input.normalize("NFKC").trim();
+  return /\?[。.!]*$/u.test(text) || QUESTION_START.test(text) || JAPANESE_QUESTION.test(text);
+}
 
 export function moveLeadingCondition(input: string): string {
   const condition = LEADING_CONDITION.exec(input);
@@ -105,17 +111,22 @@ function parsePart(text: string, isCondition = false, statement = false): Questi
 
 export function readQuestion(input: string): QuestionReading | undefined {
   const question = input.trim().replaceAll("\u2019", "'");
-  if (question.length > 240 || /["“”:[\]{}\\]/u.test(question) || (question.match(WORD)?.length ?? 0) < 6) {
+  const words = question.match(WORD)?.length ?? 0;
+  if (question.length > 240 || /["“”:[\]{}\\]/u.test(question) || words < 3) {
     return undefined;
   }
   const intro = QUESTION_START.exec(question);
+  if (intro && words < 6) return undefined;
   const statement = intro === null;
   const body = question.slice(intro?.[0].length ?? 0).replace(/[?.!]+$/u, "");
   const remainder = statement ? moveLeadingCondition(body).replace(/\b(are|is|was|were)n't\b/giu, "$1 not") : body;
   const [subjectText, separator, conditionText, ...rest] = remainder.split(CONDITION);
   if (rest.length) return undefined;
-  if (statement && (!REPORT_SUBJECT.test(subjectText) || !(REPORT_PREDICATE.test(subjectText) || OUTGOING_VOICE.test(subjectText)))) {
-    return undefined;
+  if (statement) {
+    const report = words >= 6 && REPORT_SUBJECT.test(subjectText);
+    const timedPhrase = conditionText !== undefined && /(?:before|after)$/iu.test(separator ?? "");
+    const predicate = REPORT_PREDICATE.test(subjectText) || OUTGOING_VOICE.test(subjectText);
+    if ((!report && !timedPhrase) || !predicate) return undefined;
   }
   // An event helps distinguish a reported loss from a broad request about the missing feature.
   if (conditionText === undefined && ABSENCE.test(subjectText)) return undefined;
