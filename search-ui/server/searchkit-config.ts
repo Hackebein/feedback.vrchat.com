@@ -8,6 +8,7 @@ import { ENGLISH_STOP } from "../../shared/english-stop";
 import { splitSearchIdentifier } from "../../shared/identifier-split";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX } from "../../shared/post-author-facet";
 import { buildLuceneQueryBody } from "./lucene-query";
+import { japaneseQuestionQuery } from "./japanese-question";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
 import { questionAudioDevicePair, questionEvent, readQuestion, type QuestionPart, type QuestionReading } from "./question-search";
 
@@ -1442,6 +1443,14 @@ function compilePlainQuery(
   const q = query.trim();
   if (!q) {
     return { query: { match_all: {} }, clauses: 1, omittedTerms: [], expansionSlots: 0 };
+  }
+  if (mode === "strict") {
+    const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
+    const japanese = fields.has("title") && fields.has("details") && japaneseQuestionQuery(q);
+    if (japanese) {
+      const clauses = countNestedClauses(japanese);
+      if (clauses <= PLAIN_CLAUSE_BUDGET) return { query: japanese, clauses, omittedTerms: [], expansionSlots: 0 };
+    }
   }
   const reading = readSearchQuestion(q, searchAttributes);
   const pair = reading && questionAudioDevicePair(reading);
