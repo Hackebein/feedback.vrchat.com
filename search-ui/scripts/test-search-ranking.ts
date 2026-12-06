@@ -851,6 +851,36 @@ const docs: Fixture[] = [
     created: "2024-01-01T00:00:00.000Z",
   },
   {
+    post_id: "statement-login-freezes",
+    title: "Game freezes when logging in",
+    details: "Opening the login screen freezes the app.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "statement-login-froze",
+    title: "Game froze at login",
+    details: "The app would not respond on the login screen.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "head-chop-component",
+    title: "HeadChop does nothing on a non-humanoid avatar",
+    details: "The head chop component is ignored by the avatar.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "contact-sender-component",
+    title: "Contact Sender parameter is ignored",
+    details: "A VRCContactSender sends the wrong tag.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "sender-secondary",
+    title: "Contact Receiver fails to trigger",
+    details: "A Contact Sender already overlaps the receiver.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
     post_id: "question-after-login",
     title: "App crashes after logging in",
     details: "The crash starts once the home world loads.",
@@ -1160,6 +1190,34 @@ async function main(): Promise<void> {
   assertFirst(await plain("Why can't I hear anyone even though the volume is up?"), "question-incoming-voice", "incoming voice question");
   assertFirst(await plain("Why couldn't I hear anyone even though the volume is up?"), "question-incoming-voice", "past-tense incoming voice question");
   assertFirst(await plain("Why can't other players hear me even though my microphone is working?"), "question-outgoing-voice", "outgoing voice question");
+  assertFirst(await plain("Nobody can hear me even though my microphone is working"), "question-outgoing-voice", "outgoing voice statement");
+  assertHas(await plain("Every time I open my inventory, VRChat crashes"), "inventory-crashes", "event-first report statement");
+  const beforeLoginStatement = await plain("Before I can log in, VRChat crashes");
+  assertHas(beforeLoginStatement, "question-before-login", "event-first statement preserves before");
+  assertLacks(beforeLoginStatement, "question-after-login", "before statement excludes after");
+  const afterLoginStatement = await plain("After I log in, VRChat crashes");
+  assertHas(afterLoginStatement, "question-after-login", "event-first statement preserves after");
+  assertLacks(afterLoginStatement, "question-before-login", "after statement excludes before");
+  for (const word of ["freeze", "freezes", "froze", "frozen"]) {
+    const matches = await plain(`login ${word}`);
+    assertHas(matches, "statement-login-freezes", `${word} finds freezes`);
+    if (word === "froze" || word === "frozen") {
+      assertHas(matches, "statement-login-froze", `${word} finds froze`);
+    }
+  }
+  assertLacks(await plain('"login frozen"'), "statement-login-freezes", "quoted queries skip irregular expansion");
+  const headChop = await plain("head chop");
+  assertHas(headChop, "head-chop-component", "head chop name");
+  assertLacks(headChop, "generic-armature-bones", "head chop excludes general rigging");
+  for (const variant of ["HeadChop", "VRCHeadChop", "VRC Head Chops", "head-chop"]) {
+    assert.deepEqual(await plain(variant), headChop, `${variant} shares the whole name result set`);
+  }
+  const sender = await plain("contact sender");
+  assertBefore(sender, "contact-sender-component", "sender-secondary", "primary sender ranks before nearby secondary mentions");
+  assertLacks(sender, "generic-armature-bones", "sender excludes general rigging");
+  for (const variant of ["ContactSender", "VRCContactSender", "VRC Contact Senders", "contact-sender"]) {
+    assert.deepEqual(await plain(variant), sender, `${variant} shares the whole name result set`);
+  }
   const beforeLogin = await plain("Why does VRChat crash before I can log in?");
   assertHas(beforeLogin, "question-before-login", "before login question");
   assertHas(beforeLogin, "question-when-but-before-login", "explicit before resolves when");
