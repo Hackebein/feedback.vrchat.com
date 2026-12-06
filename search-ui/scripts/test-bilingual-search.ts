@@ -64,7 +64,7 @@ try {
     report("en-general-failure", "Microphone does not work after switching audio devices", "android", "open"),
   ]);
 
-  for (const q of ["inventory crash", "インベントリ クラッシュ"]) {
+  for (const q of ["inventory crash", "inventory crash?", "インベントリ クラッシュ", "インベントリ クラッシュ？"]) {
     const native = await rawIds(buildAgentSearchBody({ q, page: 0, limit: 50 }));
     const expanded = await website(q);
     assert.deepEqual(expanded.ids.slice(0, Math.min(10, native.length)), native.slice(0, 10), `${q} native prefix`);
