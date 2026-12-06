@@ -212,7 +212,8 @@ for (const word of fiveWords) {
   assert.ok(fiveFuzzy.some((item) => item.text === word), `${word} keeps typo tolerance`);
 }
 assert.ok(fiveFuzzy.every((item) => item.expansions === fiveExpansions));
-assert.ok(plainQueryLimit(fiveWords.join(" ")).clauses <= FUZZY_CLAUSE_BUDGET);
+// Partial matching adds two report fields per word and one score preference.
+assert.ok(plainQueryLimit(fiveWords.join(" ")).clauses <= FUZZY_CLAUSE_BUDGET + fiveWords.length * 2 + 1);
 assert.equal(plainQueryLimit(fiveWords.join(" ")).omittedTerms.length, 0);
 const extraFields = [...textSearchAttributes, "notes"];
 assert.ok(
@@ -415,6 +416,14 @@ const docs: Fixture[] = [
   },
   { post_id: "keyword-audio-working", title: "Audio plays normally", details: "Music plays in the world.",
     created: "2020-01-01T00:00:00.000Z" },
+  { post_id: "keyword-calibration-exact", title: "Calibration wizard stalls on a profile", details: "The window stops responding.",
+    created: "2020-01-01T00:00:00.000Z" },
+  { post_id: "keyword-calibration-related", title: "Calibration wizard loading loop", details: "It happens with any saved profile.",
+    created: "2020-01-02T00:00:00.000Z", comments: [{ value: "A saved motion preset was imported." }] },
+  { post_id: "keyword-calibration-comment", title: "Input setup", details: "Tracking setup issue.",
+    created: "2020-01-03T00:00:00.000Z", comments: [{ value: "The calibration wizard profile stalls for me, too." }] },
+  { post_id: "keyword-calibration-generic", title: "Calibration profile options", details: "Save input settings.",
+    created: "2020-01-04T00:00:00.000Z" },
   {
     post_id: "collider-name-title",
     title: "VRCPhysBoneCollider gizmo stays visible",
@@ -1204,6 +1213,13 @@ async function main(): Promise<void> {
   assertHas(noAudio, "keyword-no-audio-comment", "explicit absence can match a comment");
   assertLacks(noAudio, "keyword-audio-working", "explicit absence excludes a normal audio report");
   assertHas(await plain("audio"), "keyword-audio-working", "the unqualified topic includes normal audio");
+  const calibration = await plain("calibration wizard profile stalled");
+  assertBefore(calibration, "keyword-calibration-exact", "keyword-calibration-related", "all keyword matches rank first");
+  assertBefore(calibration, "keyword-calibration-comment", "keyword-calibration-related", "all terms in comments keep their priority");
+  assertLacks(calibration, "keyword-calibration-generic", "partial results need three matching keyword groups");
+  assert.deepEqual(await plain('calibration wizard profile stalled "saved motion preset"'), ["keyword-calibration-related"]);
+  assert.deepEqual(await plain('calibration wizard profile stalled "motion saved preset"'), []);
+  assertLacks(await plain("calibration wizard profile not stalled"), "keyword-calibration-related", "explicit negation keeps all terms required");
   assertHas(await plain("Every time I open my inventory, VRChat crashes"), "inventory-crashes", "event-first report statement");
   const beforeLoginStatement = await plain("Before I can log in, VRChat crashes");
   assertHas(beforeLoginStatement, "question-before-login", "event-first statement preserves before");
