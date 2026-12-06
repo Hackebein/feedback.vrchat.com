@@ -1,4 +1,5 @@
 import type { ElasticsearchQuery } from "searchkit";
+import { isFullSearchQuestion } from "./question-search";
 
 const segmenter = new Intl.Segmenter("ja", { granularity: "word" });
 const KANA = /[\p{Script=Hiragana}\p{Script=Katakana}]/u;
@@ -112,8 +113,8 @@ function readPredicate(text: string, allowBareCrash = false): Predicate | undefi
 
 type Observation = { topics: string[]; predicate: Predicate };
 
-function readObservation(text: string, allowImpliedTopic: boolean): Observation | undefined {
-  const implied = allowImpliedTopic && readPredicate(text, true);
+function readObservation(text: string): Observation | undefined {
+  const implied = readPredicate(text, true);
   if (implied) return { topics: [], predicate: implied };
   for (const particle of text.matchAll(/[がはを]/gu)) {
     const predicate = readPredicate(text.slice(particle.index + 1));
@@ -206,12 +207,8 @@ function observationQuery(observation: Observation, trigger?: Trigger): Elastics
 
 export function japaneseQuestionQuery(input: string): ElasticsearchQuery | undefined {
   if (input.length > 160 || !KANA.test(input) || /["“”「」『』:[\]{}\\]/u.test(input)) return undefined;
-  const normalized = input.normalize("NFKC").trim();
-  const lead = /^(?:なぜ|どうして)[、, ]*/u;
-  const fullQuestion = lead.test(normalized) || /(?:\?|(?:です|ます|ません)か。?)$/u.test(normalized);
-  const sentence = normalized.replace(lead, "")
-    .replace(/[?!.。]+$/u, "")
-    .replace(/(?:のはなぜですか|のはどうしてですか|のでしょうか|のですか|でしょうか|ですか|か)$/u, "");
+  if (isFullSearchQuestion(input)) return undefined;
+  const sentence = input.normalize("NFKC").trim().replace(/[!.。]+$/u, "");
   for (const { timing, forms, pattern } of EVENT_READERS) {
     const match = pattern.exec(sentence);
     if (!match) continue;
@@ -219,10 +216,8 @@ export function japaneseQuestionQuery(input: string): ElasticsearchQuery | undef
     const words = topicWords(subject);
     if (words.length === 0 || words.length > 3 || hasUnparsedCue(subject, words)) continue;
     if (/^の?直?[前後]$/u.test(ending) && !BARE_EVENT.test(subject)) continue;
-    const observation = readObservation(text, true);
+    const observation = readObservation(text);
     if (observation) return observationQuery(observation, { subject, forms, timing });
   }
-  // Leave compact searches on their established keyword and bilingual paths.
-  const observation = fullQuestion && readObservation(sentence, false);
-  return observation ? observationQuery(observation) : undefined;
+  return undefined;
 }

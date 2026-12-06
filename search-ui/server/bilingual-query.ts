@@ -1,5 +1,5 @@
 import type { ElasticsearchQuery } from "searchkit";
-import { moveLeadingCondition } from "./question-search";
+import { isFullSearchQuestion, moveLeadingCondition } from "./question-search";
 import { instantSearchStrictQuery, textSearchAttributes, withPlatformBoard } from "./searchkit-config";
 
 type Language = "en" | "ja";
@@ -43,7 +43,7 @@ const JP_FAILURE = ["使えない", "使えなくなる", "使えなくなった
 const JP_NEGATED_FAILURE = ["使えないわけではない", "使えなくなることはない", "動作しないわけではない"];
 
 function parseEnglishAudio(q: string): AudioIntent | undefined {
-  const parsed = /^(?:why (?:does|did) )?(?:(?:my|the) )?(?:(android|ios) )?(?:mic|microphone) (work(?:s|ed)?(?: fine)?|stop(?:s|ped)? working|no longer works?|does not work|doesn't work|did not work|didn't work|is not working)(?: on (android|ios))? (?:(?:right|immediately|just) )?(before|after|when|every time|once i) (.+)$/u.exec(moveLeadingCondition(q));
+  const parsed = /^(?:(?:my|the) )?(?:(android|ios) )?(?:mic|microphone) (work(?:s|ed)?(?: fine)?|stop(?:s|ped)? working|no longer works?|does not work|doesn't work|did not work|didn't work|is not working)(?: on (android|ios))? (?:(?:right|immediately|just) )?(before|after|when|every time|once i) (.+)$/u.exec(moveLeadingCondition(q));
   if (!parsed) return undefined;
   const [, leadingPlatform, state, subjectPlatform, time, eventWithPlatform] = parsed;
   const suffix = / on (android|ios)$/u.exec(eventWithPlatform);
@@ -62,7 +62,7 @@ function parseEnglishAudio(q: string): AudioIntent | undefined {
 }
 
 function parseJapaneseAudio(q: string): AudioIntent | undefined {
-  const parsed = /^(?:(android|ios)(?:版)?(?:では|で|の)?\s*)?(.+?)(?:切り替え|切替え)(る前|た直後|た後|てから|たら)(?:には|に|は)?[、, ]*(?:マイク|マイクロフォン)(?:が|は|を)(.+?)(?:のはなぜ(?:ですか)?|のですが|です)?$/u.exec(q);
+  const parsed = /^(?:(android|ios)(?:版)?(?:では|で|の)?\s*)?(.+?)(?:切り替え|切替え)(る前|た直後|た後|てから|たら)(?:には|に|は)?[、, ]*(?:マイク|マイクロフォン)(?:が|は|を)(.+?)(?:のですが|です)?$/u.exec(q);
   if (!parsed) return undefined;
   const [, platform, device, time, state] = parsed;
   const works = JP_WORKS.includes(state);
@@ -146,8 +146,8 @@ function japaneseAudio(intent: AudioIntent, generalize: boolean): ElasticsearchQ
 function englishAudio(intent: AudioIntent, generalize: boolean): ElasticsearchQuery {
   const { platform, timing, works, pair } = intent;
   const event = pair ? `from ${pair[0]} to ${pair[1]}` : "audio devices";
-  const prefix = `Why does my${platform ? ` ${platform}` : ""} microphone`;
-  const query = `${prefix} ${works ? "work" : "stop working"} ${timing} switching ${event}?`;
+  const prefix = `My${platform ? ` ${platform}` : ""} microphone`;
+  const query = `${prefix} ${works ? "works" : "stops working"} ${timing} switching ${event}`;
   const opposite = timing === "before" ? "after" : "before";
   const eventParts = pair && !generalize ? [[pair[0]], ["to"], [pair[1]]] : [["audio device", "audio output device"]];
   const opposingTiming = reportFields((field) => closePhrases(field, [[opposite], ["switch", "change"], ...eventParts], 4, true));
@@ -163,7 +163,7 @@ function englishAudio(intent: AudioIntent, generalize: boolean): ElasticsearchQu
 export type BilingualQuery = { native?: ElasticsearchQuery; translated: ElasticsearchQuery; paired: boolean };
 
 export function bilingualQuery(input: string, generalize = false): BilingualQuery | undefined {
-  if (input.length > 240) return undefined;
+  if (input.length > 240 || isFullSearchQuestion(input)) return undefined;
   const q = input.normalize("NFKC").trim().toLowerCase().replaceAll("’", "'")
     .replace(/[?!。]+$/u, "").replace(/\s+/gu, " ");
   const language: Language = /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(q) ? "ja" : "en";

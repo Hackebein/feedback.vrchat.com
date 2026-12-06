@@ -35,7 +35,7 @@ async function rawIds(body: unknown) {
 function audioQuestion(language: "en" | "ja", timing: "before" | "after", works: boolean) {
   return language === "ja"
     ? `Androidでヘッドホンからスピーカーに切り替え${timing === "after" ? "た後" : "る前"}、マイクが${works ? "使える" : "使えない"}`
-    : `Why does my Android microphone ${works ? "work" : "stop working"} ${timing} switching from headphones to speakers?`;
+    : `Android microphone ${works ? "works" : "stops working"} ${timing} switching from headphones to speakers`;
 }
 
 const timingReports = (["before", "after"] as const).flatMap((timing) => [false, true].flatMap((works) => {
@@ -116,6 +116,15 @@ try {
   for (const q of ["inventory does not crash", "インベントリがクラッシュしない", "avatar upload after changing worlds",
     "Androidでヘッドホンからスピーカーに切り替える前と後、マイクが使えない", '"inventory crash"']) {
     assert.equal(bilingualQuery(q), undefined, q);
+  }
+  for (const q of [
+    "Why does my Android microphone stop working after switching from headphones to speakers?",
+    "Why does my Android microphone stop working after switching from headphones to speakers",
+    "Androidでヘッドホンからスピーカーに切り替えた後、マイクが使えないのはなぜですか？",
+  ]) {
+    assert.equal(bilingualQuery(q), undefined, q);
+    assert.deepEqual(await website(q), { ids: [], total: 0 }, q);
+    assert.deepEqual(await agent(q), { ids: [], total: 0 }, q);
   }
   const afterStatement = "After I switch from headphones to speakers on Android, my microphone does not work";
   const afterResults = await website(afterStatement);

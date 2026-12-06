@@ -46,33 +46,38 @@ try {
     report("opening-no-crash-topic", "インベントリを開いたらクラッシュはしない"),
     report("before-opening-crash", "インベントリを開く前にクラッシュした"),
     report("after-opening-crash", "インベントリを開いた後にクラッシュした"),
-    report("unity-upload-fails", "Unityからアバターがアップロード出来なくなりました"),
-    report("avatar-upload-works", "Unityからアバターがアップロードできました"),
-    report("unrelated-upload", "Blenderからアバターがアップロードできない"),
+    report("unity-upload-fails", "更新後、Unityからアバターがアップロード出来なくなりました"),
+    report("avatar-upload-works", "更新後、Unityからアバターがアップロードできました"),
+    report("unrelated-upload", "更新後、Blenderからアバターがアップロードできない"),
   ]);
 
   for (const [q, expected] of [
-    ["なぜログイン前にソーシャルが更新されないのですか？", ["before-fails"]],
-    ["なぜログイン後にソーシャルが更新されないのですか？", ["after-fails"]],
-    ["ログインする前にソーシャルが更新されるのはなぜですか？", ["before-works"]],
-    ["ログインしてからソーシャルが更新されますか？", ["after-works"]],
-    ["ワールドに入った後、ソーシャルが更新されないのはなぜですか？", ["different-trigger"]],
-    ["なぜインベントリを開こうとするとクラッシュするのですか？", ["opening-crash"]],
-    ["インベントリを開いたらクラッシュしなかったのはなぜですか？", ["opening-no-crash", "opening-no-crash-topic"]],
-    ["どうしてインベントリを開く前にクラッシュしたのですか？", ["before-opening-crash"]],
-    ["どうしてインベントリを開いた後にクラッシュしたのですか？", ["after-opening-crash"]],
-    ["なぜUnityからアバターがアップロードできないのですか？", ["unity-upload-fails"]],
-    ["Unityからアバターがアップロードできますか？", ["avatar-upload-works"]],
+    ["ログイン前にソーシャルが更新されない", ["before-fails"]],
+    ["ログイン後にソーシャルが更新されない", ["after-fails"]],
+    ["ログインする前にソーシャルが更新される", ["before-works"]],
+    ["ログインしてからソーシャルが更新されます", ["after-works"]],
+    ["ワールドに入った後、ソーシャルが更新されない", ["different-trigger"]],
+    ["インベントリを開こうとするとクラッシュする", ["opening-crash"]],
+    ["インベントリを開いたらクラッシュしなかった", ["opening-no-crash", "opening-no-crash-topic"]],
+    ["インベントリを開く前にクラッシュした", ["before-opening-crash"]],
+    ["インベントリを開いた後にクラッシュした", ["after-opening-crash"]],
+    ["更新後、Unityからアバターがアップロードできない", ["unity-upload-fails"]],
+    ["更新後、Unityからアバターがアップロードできます", ["avatar-upload-works"]],
   ] as const) {
     assert.ok(japaneseQuestionQuery(q), q);
     await results(q, [...expected]);
   }
 
+  for (const q of ["なぜログイン後にソーシャルが更新されないのですか？", "ログインしてからソーシャルが更新されますか",
+    "インベントリを開いたらクラッシュしなかったのはなぜ"]) {
+    assert.ok(!japaneseQuestionQuery(q), q);
+    await results(q, []);
+  }
   for (const q of ["マイクが使えない", "インベントリがクラッシュする", '"ログイン後にソーシャルが更新されない"',
-    "ログイン前後にソーシャルが更新されないのはなぜですか？", "ログイン後と再起動前にソーシャルが更新されないのはなぜですか？"]) {
+    "ログイン前後にソーシャルが更新されない", "ログイン後と再起動前にソーシャルが更新されない"]) {
     assert.ok(!japaneseQuestionQuery(q), q);
   }
-  console.log("Japanese questions preserve timing, polarity and subject in website and agent results");
+  console.log("Japanese report phrases preserve timing, polarity and subject in website and agent results");
 } finally {
   await deleteIndex(index);
 }

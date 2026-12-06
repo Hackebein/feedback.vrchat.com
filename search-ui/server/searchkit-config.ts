@@ -10,7 +10,7 @@ import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX } from "../
 import { buildLuceneQueryBody } from "./lucene-query";
 import { japaneseQuestionQuery } from "./japanese-question";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
-import { questionAudioDevicePair, questionEvent, readQuestion, type QuestionPart, type QuestionReading } from "./question-search";
+import { isFullSearchQuestion, questionAudioDevicePair, questionEvent, readQuestion, type QuestionPart, type QuestionReading } from "./question-search";
 
 /** OpenSearch `terms.include` is anchored to the full bucket string. Searchkit's default regex prepends `([a-zA-Z]+ )+?` for queries longer than 2 chars, which never matches slug-like tokens without spaces. */
 function slugSafeFacetQuery(
@@ -1258,6 +1258,7 @@ function questionWithTrailingPlatform(question: QuestionReading): QuestionReadin
 }
 
 function readSearchQuestion(q: string, searchAttributes: SearchAttribute[]): QuestionReading | undefined {
+  if (isFullSearchQuestion(q)) return undefined;
   const reading = readQuestion(q);
   if (!reading) return undefined;
   const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
@@ -1443,6 +1444,18 @@ function compilePlainQuery(
   const q = query.trim();
   if (!q) {
     return { query: { match_all: {} }, clauses: 1, omittedTerms: [], expansionSlots: 0 };
+  }
+  // The unquoted analyzer drops "no". Keep a compact absence phrase intact,
+  // including when the report only describes it in its comments.
+  const absent = /^no\s+([a-z][a-z0-9-]{1,39})$/iu.exec(q)?.[1]?.toLowerCase();
+  if (absent && absent !== "one" && absent !== "longer" && !ENGLISH_STOP.has(absent)) {
+    const fields = fieldsWithBoost(searchAttributes, 2);
+    const alternatives = [`no ${absent}`, `without ${absent}`, `missing ${absent}`, `${absent} missing`];
+    const query: ElasticsearchQuery = { dis_max: { queries: alternatives.map((phrase) => mode === "strict"
+      ? phraseQuery(phrase, fields, mode)
+      : { multi_match: { query: phrase, type: "phrase", fields: exactFields(searchAttributes) } }) } };
+    const clauses = countNestedClauses(query);
+    return { query, clauses, omittedTerms: [], expansionSlots: 0 };
   }
   if (mode === "strict") {
     const fields = new Set(searchAttributes.map((attribute) => attributeField(attribute).field));
