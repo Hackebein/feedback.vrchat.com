@@ -163,7 +163,7 @@ function englishAudio(intent: AudioIntent, generalize: boolean): ElasticsearchQu
 export type BilingualQuery = { native?: ElasticsearchQuery; translated: ElasticsearchQuery; paired: boolean };
 
 export function bilingualQuery(input: string, generalize = false): BilingualQuery | undefined {
-  if (input.length > 240 || isFullSearchQuestion(input)) return undefined;
+  if (input.length > 240) return undefined;
   const q = input.normalize("NFKC").trim().toLowerCase().replaceAll("’", "'")
     .replace(/[?!。]+$/u, "").replace(/\s+/gu, " ");
   const language: Language = /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(q) ? "ja" : "en";
@@ -171,6 +171,7 @@ export function bilingualQuery(input: string, generalize = false): BilingualQuer
   const otherLanguage = language === "ja" ? "en" : "ja";
   if (keyword) return { translated: keywordQuery(keyword.terms[otherLanguage], otherLanguage), paired: false };
 
+  if (isFullSearchQuestion(input)) return undefined;
   const audio = language === "ja" ? parseJapaneseAudio(q) : parseEnglishAudio(q);
   if (!audio) return undefined;
   const ja = japaneseAudio(audio, generalize);
