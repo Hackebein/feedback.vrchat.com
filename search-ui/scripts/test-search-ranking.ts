@@ -424,6 +424,18 @@ const docs: Fixture[] = [
     created: "2020-01-03T00:00:00.000Z", comments: [{ value: "The calibration wizard profile stalls for me, too." }] },
   { post_id: "keyword-calibration-generic", title: "Calibration profile options", details: "Save input settings.",
     created: "2020-01-04T00:00:00.000Z" },
+  { post_id: "keyword-japanese-exact", title: "遊泳中の姿勢補正でカクつきが発生する", details: "",
+    created: "2020-01-01T00:00:00.000Z", board: { name: "Bug Reports", urlName: "bug-reports" } },
+  { post_id: "keyword-japanese-related", title: "遊泳中に姿勢補正がずれる", details: "",
+    created: "2020-01-02T00:00:00.000Z", board: { name: "Android", urlName: "android" } },
+  { post_id: "keyword-japanese-other-platform", title: "遊泳時に姿勢補正がずれる", details: "",
+    created: "2020-01-03T00:00:00.000Z", board: { name: "iOS", urlName: "ios-mobile-beta" } },
+  { post_id: "keyword-japanese-split", title: "遊泳", details: "姿勢補正の設定",
+    created: "2020-01-04T00:00:00.000Z" },
+  { post_id: "keyword-japanese-distant", title: "別々の設定", details: `遊泳。${"追加説明。".repeat(12)}姿勢補正。`,
+    created: "2020-01-05T00:00:00.000Z" },
+  { post_id: "keyword-japanese-fragments", title: "遊泳の姿勢を設定すると補正イベントが表示されました", details: "",
+    created: "2020-01-06T00:00:00.000Z" },
   {
     post_id: "collider-name-title",
     title: "VRCPhysBoneCollider gizmo stays visible",
@@ -1220,6 +1232,16 @@ async function main(): Promise<void> {
   assert.deepEqual(await plain('calibration wizard profile stalled "saved motion preset"'), ["keyword-calibration-related"]);
   assert.deepEqual(await plain('calibration wizard profile stalled "motion saved preset"'), []);
   assertLacks(await plain("calibration wizard profile not stalled"), "keyword-calibration-related", "explicit negation keeps all terms required");
+  const japaneseKeywords = "遊泳 姿勢補正 カクつき";
+  const japaneseMatches = await plain(japaneseKeywords);
+  assertBefore(japaneseMatches, "keyword-japanese-exact", "keyword-japanese-related", "all Japanese keywords rank first");
+  assertLacks(japaneseMatches, "keyword-japanese-split", "two Japanese phrases must occur in the same report field");
+  assertLacks(japaneseMatches, "keyword-japanese-distant", "Japanese description phrases must be nearby");
+  assertLacks(japaneseMatches, "keyword-japanese-fragments", "each Japanese phrase must appear in order");
+  assert.deepEqual(await plain("Android " + japaneseKeywords), ["keyword-japanese-related"]);
+  assertLacks(await plain(japaneseKeywords + "？"), "keyword-japanese-related", "full questions skip the partial phrase query");
+  assertLacks(await plain('遊泳 姿勢補正 "カクつき"'), "keyword-japanese-related", "quoted Japanese text remains required");
+  assertLacks(await plain("遊泳 姿勢補正 できない"), "keyword-japanese-related", "negation keeps the strict keyword path");
   assertHas(await plain("Every time I open my inventory, VRChat crashes"), "inventory-crashes", "event-first report statement");
   const beforeLoginStatement = await plain("Before I can log in, VRChat crashes");
   assertHas(beforeLoginStatement, "question-before-login", "event-first statement preserves before");

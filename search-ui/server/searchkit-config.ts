@@ -121,6 +121,8 @@ const WORD_FUZZY_BONUS = 0.1;
 const ORDINARY_WORD = /^[\p{Ll}\p{M}][\p{Ll}\p{M}'’]*$/u;
 const PARTIAL_REPORT_WORD = /^\p{L}[\p{L}\p{M}]*(?:[’'-][\p{L}\p{M}]+)*$/u;
 const REQUIRED_QUERY_CUE = /\b(?:before|after|when|while|until|unless|no|not|never|without|cannot)\b|n['’]t\b|[前後](?=[にのでは、。\s]|$)|ない|なかった|ません|できず|てから|たら/iu;
+const JAPANESE_KANA = /[\p{Script=Hiragana}\p{Script=Katakana}]/u;
+const JAPANESE_LETTER = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/gu;
 const PARTIAL_REPORT_SCORE_LIMIT = 127;
 
 const MAX_FUZZY_EXPANSIONS = 50;
@@ -1191,13 +1193,29 @@ function reportProximityBonus(
   return queries.length > 0 ? { dis_max: { queries } } : undefined;
 }
 
+function japaneseReportPair(words: readonly string[]): ElasticsearchQuery | undefined {
+  const japanese = words.filter((word) => (word.match(JAPANESE_LETTER)?.length ?? 0) >= 2);
+  if (japanese.length < 2) return undefined;
+  const pairs = japanese.flatMap((first, index) => japanese.slice(index + 1).map((second) => [first, second]));
+  return { dis_max: { queries: ([["title.phrase", 3, -1], ["details.phrase", 1, 8]] as const).map(([field, boost, gaps]) => ({
+    intervals: { [field]: {
+      any_of: { intervals: pairs.map((pair) => ({ all_of: {
+        intervals: pair.map((query) => ({ match: { query, ordered: true, max_gaps: 0 } })),
+        ordered: false,
+        max_gaps: gaps,
+      } })) },
+      boost,
+    } },
+  })) } };
+}
+
 function partialReportMatch(
   input: string,
   planned: readonly BudgetTerm[],
   phrases: readonly string[],
   searchAttributes: SearchAttribute[],
 ): ElasticsearchQuery | undefined {
-  if (planned.length < 4 || planned.length + phrases.length > 7 ||
+  if (planned.length < 3 || planned.length + phrases.length > 7 ||
       isFullSearchQuestion(input) || REQUIRED_QUERY_CUE.test(input)) return undefined;
   const reportFields = searchAttributes.filter((attribute) => {
     const { field } = attributeField(attribute);
@@ -1208,19 +1226,32 @@ function partialReportMatch(
   const fields = fieldsWithBoost(reportFields, 1.5);
   const phraseFields = fieldsWithBoost(searchAttributes, 2);
   const filter = phrases.map((phrase) => phraseQuery(phrase, phraseFields, "strict"));
-  const should: ElasticsearchQuery[] = [];
+  const words: string[] = [];
   for (const { plan } of planned) {
     if (plan.kind === "term" && PARTIAL_REPORT_WORD.test(plan.term) && !PLATFORM_BOARDS.has(plan.term.toLowerCase())) {
-      should.push(bestFields(plan.term, fields, 0));
+      words.push(plan.term);
     } else {
       filter.push(planClause(plan, searchAttributes, 0, 0, false));
     }
   }
-  if (should.length < 4) return undefined;
+
+  let query: ElasticsearchQuery;
+  if (words.length >= 4) {
+    const should = words.map((word) => bestFields(word, fields, 0));
+    query = { bool: { filter, should, minimum_should_match: should.length - 1 } };
+  } else {
+    // Two complete phrases in one report field give a short Japanese search
+    // stronger evidence than two separate groups of matching characters.
+    if (words.length !== 3 || phrases.length > 0 || planned.length > 4 ||
+        !JAPANESE_KANA.test(input) || words.some((word) => word.length > 24)) return undefined;
+    const pair = japaneseReportPair(words);
+    if (!pair) return undefined;
+    query = { bool: { filter, must: [pair] } };
+  }
 
   return {
     function_score: {
-      query: { bool: { filter, should, minimum_should_match: should.length - 1 } },
+      query,
       functions: [{ weight: PARTIAL_REPORT_SCORE_LIMIT }],
       boost_mode: "min",
     },
