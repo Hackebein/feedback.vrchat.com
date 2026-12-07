@@ -3,9 +3,11 @@
   "_id": "677bebb007f767c51816e9bf",
   "aiCategories": [
     "loc.pc-client",
-    "avatars.upload-performance"
+    "platforms.pc.desktop",
+    "avatars.upload-performance",
+    "client.settings"
   ],
-  "aiTaggedAt": "2026-06-10T14:04:13.563890Z",
+  "aiTaggedAt": "2026-12-07T02:23:41.727765Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5ae9d03b710a630342fdf700",
@@ -35,7 +37,7 @@
     "urlName": "feature-requests"
   },
   "categoryID": "650db8783d561e5922d89ac4",
-  "commentCount": 5,
+  "commentCount": 6,
   "commentingDisabled": false,
   "comments": [
     {
@@ -286,6 +288,50 @@
       "spam": false,
       "statusChangeID": null,
       "value": "@{60e326bd050eff14d32b9976|full_name} Yes and no, the problem is for a \"meaningful\" rating, they would need to load and measure avatars on the fly. A \"good\" avatar can easily be worse than a very poor if you mess up the animator completely, which is not covered by the performance rank at all. The current ranking system gives you \"hints or rather a general direction\" towards what you can expect, but not what might truly be. (And before you ask, yes there are very poors outperforming good rated avatars - definetely not the standard though)\n\nYou would incentivize avatar creators to care more once the \"with 70.001 polys you are very poor - period - regardless if everything else is good or better\" is adjusted to reflect some sort of \"steps\" like the other ranking factors. \n\nBut anyways, thumbs up for the default \"hide very poor\", IF i can turn that setting back to \"show all\" without having to manually show everyone, just like Swingly suggested.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b16172473e892096219290e",
+      "aiGenerated": false,
+      "author": {
+        "_id": "689d760bd43d87f28041f16c",
+        "alias": "Cerise pink Bass",
+        "aliasID": "689d760bd43d87f280420a8e",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/b9848f8d7face2cdcffc2f956bcce194.png",
+        "created": "2025-08-14T05:37:15.242Z",
+        "name": "BlasterM5",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5ed571497ee72a2434704a15",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-07T02:17:08.416Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "677bebb007f767c51816e9bf",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "From what I understand, the 70k limit is due to the Unity rendering system subdividing and rendering in multiple passes any mesh above 70k. If we could get a measurement of what this costs in gpu / cpu time and compare to things such as multiple meshes and poly counts, we could take that limit and make it more granular in performance cost - I have doubts that a 70.1k-140k model with one render subdivide would hurt the render time the same as two dozen mesh render passes each consisting of a single triangle... perhaps a performance substat that adds the render subdivides to the meshes count? Like, a 4 mesh object with one overpoly render sub would be listed as 5 (4) / 1 on the stats? Or perhaps, if exceeding 70k, an additional metric is added that lists the number of render subs below the poly count?",
       "viewerReactions": null,
       "voteID": null
     }
