@@ -1,0 +1,101 @@
+{
+  "_id": "6b16bcedfdd4e5a0b0098fa7",
+  "aiCategories": [
+    "loc.loading-screen",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "platforms.standalone-vr.pico",
+    "platforms.pc.steam",
+    "platforms.pc.viveport",
+    "platforms.pc.desktop"
+  ],
+  "aiTaggedAt": "2026-12-07T14:06:55.068255Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "6078597a713ae019380ecc58",
+    "alias": "Raffia Catshark",
+    "aliasID": "65c27bd8ed6eefce4c9b5259",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/05e075aec389d2b0ec4c4971538f93f8.png",
+    "created": "2021-04-15T15:19:22.923Z",
+    "name": "Nidonocu",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "6078597a713ae019380ecc58",
+  "board": {
+    "_id": "58c62f2b3cf8f8367753b2f0",
+    "name": "Bug Reports",
+    "urlName": "bug-reports"
+  },
+  "boardID": "58c62f2b3cf8f8367753b2f0",
+  "by": null,
+  "byID": null,
+  "category": null,
+  "categoryID": null,
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-07T14:04:29.814Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "Previous paid VRChat screens all have a matching simple 2D backdrop displayed by the Steam VR Compositor that is displayed when VRChat has finished downloading a new world and Unity is busy loading and connecting to the instance.\n\nFor the new 'Alpine Refuge' loading screen, this appears to be missing or failing to load correctly when in VR.\n\nIn the (potato quality, had to really crush to the video to make it fit) video below, Alpine Refuge is set as the current loading screen from launch.\n\nWhen I transition from my active home world to the Default VRChat homeworld, you can see the 3D Alpine backdrop with the cabin appear for a moment and then it transitions to the old 'Teal Void' backdrop rather than something that matches.\n\nAfter this, I switch to the 'Tropical Breeze' backdrop I also have and set it as active.\n\nThen I move to another world and we see that 3D backdrop appear with the island, then it's matching 2D backdrop for a moment as the world loads with the sunset skybox.\n\nI then switch back to Alpine Refuge and move to another new world. We again see the cabin and the 3D background but then after that, we see Tropical Breeze's sunset on the compositor loading screen again, rather than the teal void or anything else.\n\nThis suggests to me that VRChat is using the 'last cached' backdrop because it couldn't load the matching one for Alpine Refuge, with the teal one being used as a final fallback if nothing else was present in the cache.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [
+    "https://canny-assets.io/files/bce26da31f1de51d4758db4052e98cc6.mp4"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/bce26da31f1de51d4758db4052e98cc6.mp4",
+      "mimeType": "video/mp4",
+      "name": "0001-3444",
+      "url": "https://canny-assets.io/files/bce26da31f1de51d4758db4052e98cc6.mp4"
+    }
+  ],
+  "ideaID": "6b16bcedfdd4e5a0b0098f5e",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b16bcedfdd4e5a0b0098fa7/2087696622.jpeg",
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-07T14:04:29.814Z",
+  "subCategoryID": null,
+  "title": "'Alpine Refuge' Loading Screen missing a 2D 'Compositor' backdrop",
+  "trendingScore": 2971.348354925269,
+  "updatedBy": null,
+  "urlName": "alpine-refuge-loading-screen-missing-a-2d-compositor-backdrop",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "6078597a713ae019380ecc58",
+      "alias": "Raffia Catshark",
+      "aliasID": "65c27bd8ed6eefce4c9b5259",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/05e075aec389d2b0ec4c4971538f93f8.png",
+      "companies": [],
+      "name": "Nidonocu",
+      "urlName": null,
+      "voteID": "6b16bced6ce332078d1931be"
+    }
+  ]
+}
