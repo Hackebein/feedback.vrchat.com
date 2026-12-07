@@ -1,6 +1,6 @@
 # VRChat Feedback Board Data
 
-Collected: **40,075** posts.<br>
+Collected: **40,076** posts.<br>
 Freshness: From **2026-07-21 15:34 UTC (139d ago)** to now.<br>
 Scrape horizon: **2026-11-16 20:21 UTC (21d ago)**.
 
@@ -18,7 +18,7 @@ Scrape horizon: **2026-11-16 20:21 UTC (21d ago)**.
 | `creator-companion` | 290 / 290 (100.0%) |
 | `creator-economy` | 87 / 87 (100.0%) |
 | `example-central` | 7 / 7 (100.0%) |
-| `feature-requests` | 14,649 / 14,650 (99.99%) |
+| `feature-requests` | 14,650 / 14,651 (99.99%) |
 | `impostors` | 92 / 92 (100.0%) |
 | `ios-mobile-beta` | 276 / 276 (100.0%) |
 | `localization` | 668 / 668 (100.0%) |
@@ -33,7 +33,7 @@ Scrape horizon: **2026-11-16 20:21 UTC (21d ago)**.
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 137 / 137 (100.0%) |
 | `website` | 941 / 941 (100.0%) |
-| **Total** | **40,075** / **39,904** (99.98%) |
+| **Total** | **40,076** / **39,905** (99.98%) |
 
 ## OpenSearch
 
