@@ -26,14 +26,14 @@ Scrape horizon: **2026-11-17 22:23 UTC (20d ago)**.
 | `noise-beta` | 6 / 6 (100.0%) |
 | `open-beta` | 3,445 / 3,445 (100.0%) |
 | `persistence` | 74 / 74 (100.0%) |
-| `sdk-bug-reports` | 1,484 / 1,484 (100.0%) |
+| `sdk-bug-reports` | 1,484 / 1,485 (99.9%) |
 | `third-person-view` | 85 / 85 (100.0%) |
 | `udon` | 1,906 / 1,906 (100.0%) |
 | `unity-6-sdk` | 17 / 24 (70.8%) |
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 137 / 137 (100.0%) |
 | `website` | 941 / 941 (100.0%) |
-| **Total** | **40,098** / **39,927** (99.98%) |
+| **Total** | **40,098** / **39,928** (99.98%) |
 
 ## OpenSearch
 
