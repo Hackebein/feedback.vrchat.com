@@ -2,9 +2,10 @@
   "_id": "6b12605ee5f5e3396259f455",
   "aiCategories": [
     "loc.unity-sdk",
-    "sdk.udon"
+    "sdk.udon",
+    "audio.voice"
   ],
-  "aiTaggedAt": "2026-12-08T07:44:16.108772Z",
+  "aiTaggedAt": "2026-12-08T08:02:12.028838Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6086e40cf54fe42106f55863",
@@ -28,7 +29,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -72,6 +73,62 @@
       "spam": false,
       "statusChangeID": null,
       "value": "I think what you asking for is exposure of GetSpectrumData() and GetOutputData() from voice AudioSource of player, so you can get voice audio data which is what AudioLink using.\n\nVRChat already announced that they will expose each player voice level value (VU) in recent dev blog",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b17b8549e7c1e364c9aaeca",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6086e40cf54fe42106f55863",
+        "alias": "Yellow green Firefly",
+        "aliasID": "65c288dbed6eefce4c9b51ee",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/b76c5298f0ef6e1047d03d6f39a14c27.png",
+        "created": "2021-04-26T16:02:20.131Z",
+        "name": "frou01",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-08T07:57:08.351Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "5ae4f9f6801fa451b10edafc",
+          "alias": "Jasper Whippet",
+          "aliasID": "65ba0a43ed6eefce4cd6588b",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/001b277dcc050cc240eacdaf3867a658.png",
+          "created": "2018-04-28T22:47:18.692Z",
+          "name": "Shadowriver",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b16182be02fff141620f20e",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b12605ee5f5e3396259f455",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{5ae4f9f6801fa451b10edafc|full_name} That’s not correct. What’s needed isn’t the final state, but a structure that allows multiple scripts to collaboratively control player audio.\n\nChanges to player audio volume and range shouldn’t be handled solely by a float value indicating “the current setting is this.”\n\nTo reiterate a point made earlier in the text, if the audio separation for each room, the loudspeakers, and the public address system were each written by different people, coordinating them effectively would be extremely difficult in the current environment.\n\nIf used effectively, URC-Redux can be utilized to implement layered audio control (and I have used it that way). However, will AI be able to properly carry out this kind of virtualization in the future? I’m pessimistic. Currently, there is no library that everyone relies on, and in this situation, we cannot expect AI to proactively bring in a virtualization library.\n\nTherefore, VRC-Runtime should take the initiative and establish a virtualization layer that can resolve interference with other scripts to some extent when writing scripts.\n\nTranslated with DeepL.com (free version)\n\n違います。必要なのは最終的な状態ではなく、プレイヤー音声を多数のスクリプトが共同して制御するための構造です。\n\nプレイヤー音声の音量や到達範囲の変更は、「現状の設定値はこう」というfloat値だけで扱われるべきではないのです。\n\n本文中の繰り返しになりますが、部屋ごとの音声分割と、拡声器、さらに公衆放送装置をそれぞれ別々の人間が書いたとしたら、それを上手く連携するのは現状の環境では至難です。\n\nURC-Reduxは上手く活用すれば音声制御を多数重ね合わせる実装に使えます（使いました）。しかし、これから先AIが果たしてこのような仮想化を適切に実施できるでしょうか？私は悲観的です。現在皆が依存先に選ぶようなライブラリはありませんし、こんな状況でAIが先回りして仮想化ライブラリを引っ張ってくるようなことは期待できません。\n\nですから、先んじてVRC-Runtimeがスクリプトを書く際に他のスクリプトとの干渉をある程度解決できる仮想化層を設けるべきなのです。",
       "viewerReactions": null,
       "voteID": null
     }
