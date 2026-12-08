@@ -8,32 +8,32 @@ Scrape horizon: **2026-11-17 20:37 UTC (20d ago)**.
 
 | Board | Posts |
 |-------|------:|
-| `age-verification` | 225 / 225 (100.0%) |
-| `android` | 362 / 362 (100.0%) |
-| `avatar-30` | 907 / 907 (100.0%) |
+| `age-verification` | 225 / 217 (100.0%) |
+| `android` | 362 / 227 (100.0%) |
+| `avatar-30` | 907 |
 | `avatar-accessories` | 12 / 12 (100.0%) |
-| `avatar-marketplace` | 82 / 82 (100.0%) |
-| `bug-reports` | 13,838 / 13,838 (100.0%) |
+| `avatar-marketplace` | 82 / 61 (100.0%) |
+| `bug-reports` | 13,838 |
 | `client-bug-reporting` | 179 |
-| `creator-companion` | 290 / 290 (100.0%) |
-| `creator-economy` | 87 / 87 (100.0%) |
-| `example-central` | 7 / 7 (100.0%) |
-| `feature-requests` | 14,651 / 14,652 (99.99%) |
-| `impostors` | 92 / 92 (100.0%) |
-| `ios-mobile-beta` | 277 / 277 (100.0%) |
-| `localization` | 669 / 669 (100.0%) |
-| `merch` | 37 / 37 (100.0%) |
+| `creator-companion` | 290 / 124 (100.0%) |
+| `creator-economy` | 87 / 58 (100.0%) |
+| `example-central` | 7 / 6 (100.0%) |
+| `feature-requests` | 14,651 |
+| `impostors` | 92 / 40 (100.0%) |
+| `ios-mobile-beta` | 277 / 191 (100.0%) |
+| `localization` | 669 / 292 (100.0%) |
+| `merch` | 37 / 36 (100.0%) |
 | `noise-beta` | 6 / 6 (100.0%) |
-| `open-beta` | 3,445 / 3,445 (100.0%) |
-| `persistence` | 74 / 74 (100.0%) |
-| `sdk-bug-reports` | 1,484 / 1,484 (100.0%) |
-| `third-person-view` | 85 / 85 (100.0%) |
-| `udon` | 1,906 / 1,906 (100.0%) |
-| `unity-6-sdk` | 17 / 24 (70.8%) |
-| `vrchat-ik-20` | 287 / 287 (100.0%) |
-| `vrchat-plus-feature-ideas` | 137 / 137 (100.0%) |
-| `website` | 941 / 941 (100.0%) |
-| **Total** | **40,097** / **39,926** (99.98%) |
+| `open-beta` | 3,445 |
+| `persistence` | 74 / 54 (100.0%) |
+| `sdk-bug-reports` | 1,484 |
+| `third-person-view` | 85 / 64 (100.0%) |
+| `udon` | 1,906 |
+| `unity-6-sdk` | 17 / 3 (100.0%) |
+| `vrchat-ik-20` | 287 / 207 (100.0%) |
+| `vrchat-plus-feature-ideas` | 137 / 135 (100.0%) |
+| `website` | 941 |
+| **Total** | **40,097** / **1,733** (100.0%) |
 
 ## OpenSearch
 
