@@ -1,0 +1,93 @@
+{
+  "_id": "6b18525c47ce304a7b01efd5",
+  "aiCategories": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
+  "aiTaggedAt": "2026-12-08T19:04:15.016354Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "603b04282fa90e5c53608eb6",
+    "alias": "Variable Turtle",
+    "aliasID": "65c27d10ed6eefce4cc8cf32",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/33ea6f23c557cd3ca340f260f7896409.png",
+    "created": "2021-02-28T02:47:04.064Z",
+    "name": "RavenWorks",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "603b04282fa90e5c53608eb6",
+  "board": {
+    "_id": "5d09629c3511d825c8e56214",
+    "name": "SDK Bug & Feature Requests",
+    "urlName": "sdk-bug-reports"
+  },
+  "boardID": "5d09629c3511d825c8e56214",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6616d2ceedd9a0e35fce972c",
+    "created": "2024-04-10T17:56:30.034Z",
+    "name": "Feature Request",
+    "parentID": null,
+    "urlName": "feature-request"
+  },
+  "categoryID": "6616d2ceedd9a0e35fce972c",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-08T18:54:20.227Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "The \"view position\" property in a VRC Avatar Descriptor allows you to set an avatar's viewpoint height (Y), but also how far *forwards* the viewpoint is (Z).  (There's also technically an X value but there doesn't seem to be much use for that.)\n\nEveryone agrees that setting the Z value \"wrong\" causes your avatar to move strangely when looking up and down, but nobody can seem to agree about where the \"right\" position is.  Some people say it should be close to the head bone's Z value (in the middle of the head), others say it should be at the front of the face where the pupils are.  Everyone agrees \"it depends on your avatar\".   But:  depending on *what*?\n\nIs it relative to your avatar's head size?  Your head size in real life?  Should it be the same distance forward from the head bone as your eyes are to your neck in real life?  Or, that distance but taking into account how much higher up the character's eyes are to its neck relative to your own eye-to-neck distance?  Does it have to do with the angle that the head bone is rigged at?   Basically:  how is this value actually *used*?   What should we keep in mind when trying to randomly narrow down possible positions for it until it \"stops looking bad\"?   This seems like a really universal thing for everyone to still just be guessing about; it would be good if the docs could help dispel any of these myths, or give concrete advice?",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [],
+  "files": [],
+  "ideaID": "6b18525b47ce304a7b01efc8",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": null,
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-08T18:54:20.227Z",
+  "subCategoryID": null,
+  "title": "Document what view position Z should be",
+  "trendingScore": 2971.5199660694493,
+  "updatedBy": null,
+  "urlName": "document-what-view-position-z-should-be",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "603b04282fa90e5c53608eb6",
+      "alias": "Variable Turtle",
+      "aliasID": "65c27d10ed6eefce4cc8cf32",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/33ea6f23c557cd3ca340f260f7896409.png",
+      "companies": [],
+      "name": "RavenWorks",
+      "urlName": null,
+      "voteID": "6b18525c6ce332078d3308c0"
+    }
+  ]
+}
