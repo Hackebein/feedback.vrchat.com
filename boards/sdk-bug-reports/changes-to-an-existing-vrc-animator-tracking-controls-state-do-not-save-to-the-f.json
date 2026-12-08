@@ -4,7 +4,7 @@
     "loc.unity-sdk",
     "avatars.tracking"
   ],
-  "aiTaggedAt": "2026-12-08T03:54:57.374989Z",
+  "aiTaggedAt": "2026-12-08T04:34:37.829180Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68098a4626271974ef4d2775",
@@ -34,7 +34,7 @@
     "urlName": "bug-report"
   },
   "categoryID": "6616d2d2a2e6663fc0beca36",
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -80,6 +80,62 @@
       "value": "To prepare a clean project for the bug:\n\n1. Create a new avatar project with SDK 3.10.6 or later, no curated/community packages.\n\n2. Edit a copy of `vrc_AvatarV3ActionLayer.controller` (from `Packages/com.vrchat.avatars/Samples/AV3 Demo Assets/Animation/Controllers/`). If using Git for version control, make an initial commit here including all files.\n\n3. Select the Blendout state, which has a VRC Animator Tracking Control component with \"Tracking\" on everything. Change one of the checkboxes from Tracking to No Control or Animated. Change the VRC Playable Layer Control blend duration from 0.5 to something else (0.4s). Save in the Unity Editor (Ctrl+S), saving a scene is optional and makes no difference.\n\n4. Revert back to Tracking, change the VRC Playable Layer Control blend duration back to 0.5s. Save in the Unity Editor (Ctrl+S), saving a scene is optional and makes no difference. If using Git, commit all files and changes. You now have a clean repro state to start from, without file diff noise.\n\nAfter setting up the repro case above, follow the steps to reproduce (this is what happens on the video):\n\n1. In the Blendout state, change a state from \"Tracking\" to \"Animated\" or \"No Change\". Save in Unity Editor (Ctrl+S).\n\n2. Restart Unity Editor, or check `git status`. The changes have not been saved to the file, Git observes no changes, and restarting will revert to the previous all \"Tracking\".\n\n3. In the Blendout state, change the Blend Duration in the above from 0.5s to 0.4s. Save.\n\n4. `git status` observes changes now, and changes persist with an Unity restart. `git commit -av` reveals both blend duration and tracking/animated changes are now observed to be staged, and the changes have been saved. Git commit if you want.\n\n5. In the Blendout state, change a state from \"Tracking\" to \"Animated\" or \"No Change\". Save in Unity Editor (Ctrl+S). Notice the changes are not saved again according to `git status` or an Unity Editor restart, without temporarily changing something else in the controller file first.",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b17862ed0ab15c0a86069dd",
+      "aiGenerated": false,
+      "author": {
+        "_id": "68098a4626271974ef4d2775",
+        "alias": "Extraordinary Peacock",
+        "aliasID": "68098a468ccc1d8b3bb09eda",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+        "created": "2025-04-24T00:48:06.176Z",
+        "name": "WubTheCaptain",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5d09629c3511d825c8e56214",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-08T04:23:10.512Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "5fa08ddb2644fb4c5a3dfe75",
+          "alias": "Toffee Coyote",
+          "aliasID": "65c2824ced6eefce4c9ed424",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/a4c4bf6d228a5156ff79081ddbfb626b.png",
+          "created": "2020-11-02T22:53:15.373Z",
+          "name": "SenkyDragon",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b17728359fdec1c0b7f23bc",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{5fa08ddb2644fb4c5a3dfe75|full_name} Any plausibility to get this harmony patched in VRCFury for the current/old VRChat SDK versions?",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -87,7 +143,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "Watch the attached repro video (SDK 3.10.6). Reposted as a duplicate of an older 2024 report for relevancy/recency (it's the same bug): https://feedback.vrchat.com/sdk-bug-reports/p/vrc-animator-tracking-control-does-not-save-and-reverts-on-unity-restart\n\nChanges to an existing VRC Animator Tracking Control in memory does not save its changed state to a file on Ctrl+S, unless other things were also changed in the controller. 100% repro conditionally.\n\nSteps to reproduce: Attached video, or comments in this topic.\n\nExpected result: Save changes to an existing VRC Animator Tracking Control component with Ctrl+S without requiring other things to be changed in the file first.\n\nActual result: Changes pending to an existing VRC Animator Tracking Control in Unity process memory are not saved to a file without other changes being pending to be saved too.\n\nAffected versions (both tested):\n\n- Unity 2022.3.22f1 with VRChat SDK - Avatars 3.10.6.\n\n- Unity 600.0.067f1 with VRChat SDK - Avatars 3.11.0-beta.1.",
+  "details": "Watch the attached repro video (SDK 3.10.6). Reposted as a duplicate of an older 2024 report for relevancy/recency (it's the same bug): https://feedback.vrchat.com/sdk-bug-reports/p/vrc-animator-tracking-control-does-not-save-and-reverts-on-unity-restart\n\nChanges to an existing VRC Animator Tracking Control in memory does not save its changed state to a file on Ctrl+S, unless other things were also changed in the controller. 100% repro conditionally.\n\nSteps to reproduce: Attached video, and comments in this topic.\n\nExpected result: Save changes to an existing VRC Animator Tracking Control component with Ctrl+S without requiring other things to be changed in the file first.\n\nActual result: Changes pending to an existing VRC Animator Tracking Control in Unity process memory are not saved to a file without other changes being pending to be saved too.\n\nAffected versions (both tested):\n\n- Unity 2022.3.22f1 with VRChat SDK - Avatars 3.10.6.\n\n- Unity 600.0.067f1 with VRChat SDK - Avatars 3.11.0-beta.1.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -110,7 +166,7 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": null,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b17728359fdec1c0b7f23bc/1317533233.jpeg",
   "opportunities": [],
   "pinnedComment": null,
   "score": 2,
