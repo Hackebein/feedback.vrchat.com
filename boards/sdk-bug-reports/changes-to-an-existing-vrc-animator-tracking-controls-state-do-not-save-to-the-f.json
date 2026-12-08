@@ -1,0 +1,102 @@
+{
+  "_id": "6b17728359fdec1c0b7f23bc",
+  "aiCategories": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
+  "aiTaggedAt": "2026-12-08T03:03:46.688670Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "68098a4626271974ef4d2775",
+    "alias": "Extraordinary Peacock",
+    "aliasID": "68098a468ccc1d8b3bb09eda",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+    "created": "2025-04-24T00:48:06.176Z",
+    "name": "WubTheCaptain",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "68098a4626271974ef4d2775",
+  "board": {
+    "_id": "5d09629c3511d825c8e56214",
+    "name": "SDK Bug & Feature Requests",
+    "urlName": "sdk-bug-reports"
+  },
+  "boardID": "5d09629c3511d825c8e56214",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6616d2d2a2e6663fc0beca36",
+    "created": "2024-04-10T17:56:34.317Z",
+    "name": "Bug Report",
+    "parentID": null,
+    "urlName": "bug-report"
+  },
+  "categoryID": "6616d2d2a2e6663fc0beca36",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-08T02:59:15.435Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "Watch the attached video. Reposted as a duplicate of an older 2024 report (it's the same bug): https://feedback.vrchat.com/bug-reports/p/vrc-animator-tracking-control-not-working-anymore\n\nChanges to an existing VRC Animator Tracking Control does not save its changed state to a file, unless other things were also changed in the controller.\n\nTo prepare a clean project for the bug:\n\n1. Create a new avatar project with SDK 3.10.6 or later, no curated/community packages.\n\n2. Edit a copy of `vrc_AvatarV3ActionLayer.controller` (from `Packages/com.vrchat.avatars/Samples/AV3 Demo Assets/Animation/Controllers/`). If using Git for version control, make an initial commit here including all files.\n\n3. Select the Blendout state, which has a VRC Animator Tracking Control component with \"Tracking\" on everything. Change one of the checkboxes from Tracking to No Control or Animated, and save in the Unity Editor; saving a scene or not makes no difference. (This will get rid of fileID diff noise in the file.) If using Git, commit changes.\n\n4. Revert back to Tracking, change the VRC Playable Layer Control from 0.5 to something else (0.4s). Save in the Unity Editor (Ctrl+S), saving a scene or not makes no difference.\n\n5. Change the VRC Playable Layer Control from 0.5s. You now have a clean repro state to start from. If using Git, commit all files and changes.\n\nAfter setting up the repro case above, follow the steps to reproduce (this is what happens on the video):\n\n1. In the Blendout state, change a state from \"Tracking\" to \"Animated\" or \"No Change\". Save in Unity Editor (Ctrl+S).\n\n2. Restart Unity Editor, or check `git status`. The changes have not been saved to the file, Git observes no changes, and restarting will revert to the previous all \"Tracking\".\n\n3. In the Blendout state, change the Blend Duration in the above from 0.5s to 0.4s.\n\n4. `git status` observes changes now. `git commit -av` reveals both blend duration and tracking/animated changes are now observed to be staged, and the changes have been saved. Git commit if you want.\n\n5. In the Blendout state, change a state from \"Tracking\" to \"Animated\" or \"No Change\". Save in Unity Editor (Ctrl+S). Notice the changes are not saved again, without temporarily changing something else in the controller file first.\n\nExpected result: Save changes to an existing VRC Animator Tracking Control component with Ctrl+S without requiring other things to be changed in the file first.\n\nActual result: Changes are not saved to a file without other changes.\n\nAffected versions (both tested):\n\n- Unity 2022.3.22f1 with VRChat SDK - Avatars 3.10.6.\n\n- Unity 600.0.067f1 with VRChat SDK - Avatars 3.11.0-beta.1.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [
+    "https://canny-assets.io/files/317f9d723ae7fe203e4b9c1fd14422a0.mp4"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/317f9d723ae7fe203e4b9c1fd14422a0.mp4",
+      "mimeType": "video/mp4",
+      "name": "2026-12-08 02-30-43",
+      "url": "https://canny-assets.io/files/317f9d723ae7fe203e4b9c1fd14422a0.mp4"
+    }
+  ],
+  "ideaID": "6b17728259fdec1c0b7f23bb",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": null,
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-08T02:59:15.435Z",
+  "subCategoryID": null,
+  "title": "Changes to an existing VRC Animator Tracking Control's state do not save to the file with Save (Ctrl+S), unless other changes have been observed in the file",
+  "trendingScore": 2971.4252159818166,
+  "updatedBy": "68098a4626271974ef4d2775",
+  "urlName": "changes-to-an-existing-vrc-animator-tracking-controls-state-do-not-save-to-the-f",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "68098a4626271974ef4d2775",
+      "alias": "Extraordinary Peacock",
+      "aliasID": "68098a468ccc1d8b3bb09eda",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+      "companies": [],
+      "name": "WubTheCaptain",
+      "urlName": null,
+      "voteID": "6b1772836ce332078d2fa46c"
+    }
+  ]
+}
