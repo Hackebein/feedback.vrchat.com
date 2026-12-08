@@ -2,10 +2,9 @@
   "_id": "6b12605ee5f5e3396259f455",
   "aiCategories": [
     "loc.unity-sdk",
-    "sdk.udon",
-    "audio.voice"
+    "sdk.udon"
   ],
-  "aiTaggedAt": "2026-12-07T02:36:38.652042Z",
+  "aiTaggedAt": "2026-12-08T07:44:16.108772Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6086e40cf54fe42106f55863",
@@ -40,7 +39,7 @@
         "alias": "Jasper Whippet",
         "aliasID": "65ba0a43ed6eefce4cd6588b",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/82ec22b0d740cf252943fa70418a00b3.png",
+        "avatarURL": "https://canny-assets.io/images/001b277dcc050cc240eacdaf3867a658.png",
         "created": "2018-04-28T22:47:18.692Z",
         "name": "Shadowriver",
         "serviceAccount": false,
@@ -82,7 +81,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "I believe the part that controls user voice commands requires a virtualization layer that allows changes to be layered, added, or subtracted, and that can be turned on or off at will.\n\nThe voice control currently used in Udon requires a system that centrally manages the start and end of voice commands. You might think such a system isn’t necessary for simple features, but without it, these features can easily interfere with one another—resulting in changes that remain in effect or, conversely, being canceled prematurely—which creates an unpleasant user experience.\n\nFurthermore, the difficulty of designing an appropriate system increases significantly when multiple player voice control processes overlap. For example, consider a situation where audio is split by room, and room-specific microphones and building-wide announcements are active simultaneously.\n\nOne framework that can handle such situations with a certain degree of stability is [UdonRadioCommunication](https://github.com/VirtualAviationJapan/UdonRadioCommunications-Redux). However, even this framework cannot necessarily coexist with interventions from other similar frameworks, so users still need to develop an audio control system that “supports everything” in advance.\n\nI would strongly like to see the SDK/VRC runtime side provide a virtualization layer that treats applied changes as structures and controls their enablement, disablement, and degree of modification through those structures.\n\nTranslated with DeepL.com (free version)\n\nユーザーの音声を制御する部分には、変更を重ね合わせたり足し引きしたり、任意にオン・オフできるような仮想化層が必要だと思います。\n\n現在のUdonで用いられている音声の制御では、音声操作の適用開始と終了を集中的に処理するシステムを必要とします。簡単なギミックであればそんな物は必要ないと考えるかもしれませんが、そういった物は容易に干渉して変更が加えられたままになったり、逆に早期に変更がキャンセルされたりして快適でない状況を引き起こします。\n\nさらに、プレイヤーボイスの操作処理が複数重なる状況では、適切な設計の難易度は大幅に上昇します。例えば、部屋ごとの音声分割と、部屋内用のマイク、館内放送が同時に存在するという状況です。\n\nこういった状況をある程度安定して扱えるフレームワークとして、例えば[UdonRadioCommunication](https://github.com/VirtualAviationJapan/UdonRadioCommunications-Redux)が存在します。しかしこれも、他の近しいフレームワークによる介入と共存できる訳ではなく、ユーザーは「すべてをサポートする」音声操作システムを時前で開発する必要が依然として存在します。\n\n加えている変更を構造体として扱い、構造体経由で有効・無効や変更度合いを制御するといった仮想化層を、ぜひSDK/VRCランタイム側に用意していただきたいです。",
+  "details": "I believe the part that controls user voice commands requires a virtualization layer that allows changes to be layered, added, or subtracted, and that can be turned on or off at will.\n\nThe voice control currently used in Udon requires a system that centrally manages the start and end of voice control. You might think such a system isn’t necessary for simple features, but without it, these features can easily interfere with one another—resulting in changes that remain in effect or, conversely, being canceled prematurely—which creates an unpleasant user experience.\n\nFurthermore, the difficulty of designing an appropriate system increases significantly when multiple player voice control processes overlap. For example, consider a situation where audio is split by room, and room-specific microphones and building-wide announcements are active simultaneously.\n\nOne framework that can handle such situations with a certain degree of stability is [UdonRadioCommunication](https://github.com/VirtualAviationJapan/UdonRadioCommunications-Redux). However, even this framework cannot necessarily coexist with interventions from other similar frameworks, so users still need to develop an audio control system that “supports everything” in advance.\n\nI would strongly like to see the SDK/VRC runtime side provide a virtualization layer that treats applied changes as structures and controls their enablement, disablement, and degree of modification through those structures.\n\nTranslated with DeepL.com (free version)\n\nユーザーの音声を制御する部分には、変更を重ね合わせたり足し引きしたり、任意にオン・オフできるような仮想化層が必要だと思います。\n\n現在のUdonで用いられている音声の制御では、音声操作の適用開始と終了を集中的に処理するシステムを必要とします。簡単なギミックであればそんな物は必要ないと考えるかもしれませんが、そういった物は容易に干渉して変更が加えられたままになったり、逆に早期に変更がキャンセルされたりして快適でない状況を引き起こします。\n\nさらに、プレイヤーボイスの操作処理が複数重なる状況では、適切な設計の難易度は大幅に上昇します。例えば、部屋ごとの音声分割と、部屋内用のマイク、館内放送が同時に存在するという状況です。\n\nこういった状況をある程度安定して扱えるフレームワークとして、例えば[UdonRadioCommunication](https://github.com/VirtualAviationJapan/UdonRadioCommunications-Redux)が存在します。しかしこれも、他の近しいフレームワークによる介入と共存できる訳ではなく、ユーザーは「すべてをサポートする」音声操作システムを時前で開発する必要が依然として存在します。\n\n加えている変更を構造体として扱い、構造体経由で有効・無効や変更度合いを制御するといった仮想化層を、ぜひSDK/VRCランタイム側に用意していただきたいです。",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -106,7 +105,7 @@
   "subCategoryID": null,
   "title": "Virtualization and Structuring of Voice Control Using Udon",
   "trendingScore": 2971.5695531813153,
-  "updatedBy": null,
+  "updatedBy": "6086e40cf54fe42106f55863",
   "urlName": "virtualization-and-structuring-of-voice-control-using-udon",
   "viewerIsAuthor": false,
   "viewerVote": 0,
