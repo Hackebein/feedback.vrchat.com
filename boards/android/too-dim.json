@@ -2,10 +2,10 @@
   "_id": "6b062bdf50630d06bee8cf35",
   "aiCategories": [
     "loc.mobile-app",
-    "platforms.mobile.android",
-    "web.home"
+    "loc.main-menu",
+    "platforms.mobile.android"
   ],
-  "aiTaggedAt": "2026-12-01T22:51:07.829324Z",
+  "aiTaggedAt": "2026-12-09T22:08:04.116590Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6803c76c9fd01c0ccdd2dd39",
@@ -35,7 +35,7 @@
     "urlName": "bug-report"
   },
   "categoryID": "649b325d67df6d7addaccd2f",
-  "commentCount": 2,
+  "commentCount": 3,
   "commentingDisabled": false,
   "comments": [
     {
@@ -72,7 +72,9 @@
       "postDeleted": false,
       "postID": "6b062bdf50630d06bee8cf35",
       "private": false,
-      "reactions": null,
+      "reactions": {
+        "like": 1
+      },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
       "sourceLink": null,
@@ -126,6 +128,50 @@
       "spam": false,
       "statusChangeID": null,
       "value": "Same on Samsung S25 Ultra model SM-938B/DS\n\nAll tabs with the exception of profile, shop, and world lists display like this also.\n\nGamebooster+ allowed me to remove the \"Game\" definition. Attempted that with no change.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b19d01d9e6b0c2e51a7c610",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b19cf94ffd7f33f66184664",
+        "alias": "Spontaneous Puffin",
+        "aliasID": "6b19cf956ce332078d39bea1",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/2b917a155151b966a728206f8499a67f.png",
+        "created": "2026-12-09T22:00:52.942Z",
+        "name": "牛牛E_ldon",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "6466ab9cd0071b0936f27dcd",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-09T22:03:09.078Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b062bdf50630d06bee8cf35",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "I reproduced this on a Redmi K80 running HyperOS OS4.0.3.0.XOKCNXM (Android 17), with the unmodified Google Play build 2026.4.2-1953 (versionCode 978910).\n\nSteps to reproduce: Enable full-screen gesture navigation, hide the system gesture indicator, and open VRChat full-screen. The top-level menus become very dim, but secondary screens still look normal. Showing the gesture indicator again restores normal brightness.\n\nWhat I found:\n\n1. With the gesture indicator hidden, Android does not supply a bottom navigationBars inset to the app. In adb shell dumpsys activity top, the affected window reports navigationBars=null and vis=false.\n\n2. RootLayoutFragment.w0() uses the inset to set the height of root_nav_bar_scrim. When the height is 0, ConstraintLayout interprets it as MATCH_CONSTRAINT, not a literal zero-height view. In the affected layout, the visible bottom scrim was measured at 1440 × 3200, covering the entire window. The top scrim was only 161 px tall, matching the status bar inset.\n\n3. The scrim uses #111111 at 92% opacity. That would reduce a white pixel from 255 to about 36 per RGB channel, matching the peak value measured in the dimmed screenshot.\n\nSuggested fix: In RootLayoutFragment, set the bottom scrim to GONE when the bottom navigation bar inset is missing or zero. For positive insets, keep the existing height and visibility behavior. That should preserve edge-to-edge layout and the normal navigation bar scrim without dimming the entire menu. Thanks!",
       "viewerReactions": null,
       "voteID": null
     }
