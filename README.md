@@ -2,7 +2,7 @@
 
 Collected: **40,113** posts.<br>
 Freshness: From **2026-07-21 15:34 UTC (140d ago)** to now.<br>
-Scrape horizon: **2026-11-18 07:39 UTC (20d ago)**.
+Scrape horizon: **2026-09-29 02:54 UTC (71d ago)**.
 
 ## Boards
 
@@ -11,7 +11,7 @@ Scrape horizon: **2026-11-18 07:39 UTC (20d ago)**.
 | `age-verification` | 225 / 225 (100.0%) |
 | `android` | 362 / 362 (100.0%) |
 | `avatar-30` | 907 / 907 (100.0%) |
-| `avatar-accessories` | 12 / 12 (100.0%) |
+| `avatar-accessories` | 12 |
 | `avatar-marketplace` | 82 / 82 (100.0%) |
 | `bug-reports` | 13,850 / 13,851 (99.99%) |
 | `client-bug-reporting` | 179 |
@@ -33,7 +33,7 @@ Scrape horizon: **2026-11-18 07:39 UTC (20d ago)**.
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 137 / 137 (100.0%) |
 | `website` | 941 / 941 (100.0%) |
-| **Total** | **40,113** / **39,943** (99.98%) |
+| **Total** | **40,113** / **39,931** (99.98%) |
 
 ## OpenSearch
 
