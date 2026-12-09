@@ -3,10 +3,9 @@
   "aiCategories": [
     "loc.action-menu",
     "loc.main-menu",
-    "client.inventory",
     "avatars.upload-performance"
   ],
-  "aiTaggedAt": "2026-12-09T06:57:32.897385Z",
+  "aiTaggedAt": "2026-12-09T08:01:56.156855Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68098a4626271974ef4d2775",
@@ -136,7 +135,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "There's a \"No Image Found\" in my list of Looks in Action Menu & Main Menu.\n\n```\n\n2026.12.09 05:52:24 Error      -  HTTP/1.1 404 Not Found\n\n{\"error\":{\"message\":\"The thumbnail for that image is not available\",\"status_code\":404}}\n\n```\n\nExpected result: A thumbnail of the avatar with looks applied.\n\nActual result: \"No Image Found\".\n\nReproduction steps: Unknown. The thumbnail got lost yesterday, after that look was left untouched for months. Reproducible across restarts and after waiting out a day. This may be an isolated issue.\n\nI don't have any other avatar/world/image loading issues.\n\nRelated: [Support ticket #759200](https://help.vrchat.com/hc/en-us/requests/759200)",
+  "details": "There's a \"No Image Found\" in my list of Looks in Action Menu & Main Menu.\n\n```\n\n2026.12.09 05:52:24 Error      -  HTTP/1.1 404 Not Found\n\n{\"error\":{\"message\":\"The thumbnail for that image is not available\",\"status_code\":404}}\n\n```\n\nExpected result: A thumbnail of the avatar with looks applied.\n\nActual result: \"No Image Found\".\n\nReproduction steps: Unknown. The thumbnail got lost yesterday, after that look was left untouched for months. Reproducible across restarts and after waiting out a day. This may be an isolated issue.\n\nI don't have any other avatar/world/image loading issues. It's only this one look, reproducibly.\n\nRelated: [Support ticket #759200](https://help.vrchat.com/hc/en-us/requests/759200)",
   "error": null,
   "eta": null,
   "etaPublic": true,
