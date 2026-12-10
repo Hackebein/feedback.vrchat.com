@@ -4,7 +4,7 @@
     "loc.unity-sdk",
     "sdk.udon"
   ],
-  "aiTaggedAt": "2026-12-10T18:45:12.498325Z",
+  "aiTaggedAt": "2026-12-10T20:07:20.129038Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "64f8e8d313b550392ac6b63b",
@@ -28,7 +28,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -85,6 +85,62 @@
       "statusChangeID": "6b1af22c8cfd501d382dede8",
       "statusChangeNewStatus": "needs more information",
       "value": "Hi @{64f8e8d313b550392ac6b63b|full_name}! Thank you for the report. Can you please provide reproduction steps that help us narrow down the issue? Or is the issue so broad that it visibly occurs in every world that uses object sync?\n\n(Having access to both world IDs you mentioned would be helpful)",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b1b0520c58707d18f0d98eb",
+      "aiGenerated": false,
+      "author": {
+        "_id": "64f8e8d313b550392ac6b63b",
+        "alias": "Daily Bear",
+        "aliasID": "65c29c85ed6eefce4c8cc730",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/e944c181edac24bf322d7a0eb6bf081f.png",
+        "created": "2023-09-06T21:02:11.010Z",
+        "name": "hdorriker",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-10T20:01:36.945Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "63691297469f06772579fe6f",
+          "alias": "Sage Meadowlark",
+          "aliasID": "65c28116ed6eefce4c6d7d2d",
+          "anonymized": false,
+          "avatarURL": "https://canny.io/images/0958f7577d869b58b8a4407e6b9fddab.png",
+          "created": "2022-11-07T14:13:43.431Z",
+          "name": "Fax",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b1af22c8cfd501d382dede9",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b1acf33c786cbbcccc5289e",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{63691297469f06772579fe6f|full_name}\n\nCurrent public version of the world updated on Jan 2026, not showing the issue when last seen this week on Tuesday evening:\n\nwrld_8ac2305e-6141-4eb4-b0e9-ea2c9d2b72a8\n\nTesting build of the world updated more recently (August or September) which started showing the Object Sync issue last night (wednesday) but did not previously (last test was probably September or October):\n\nwrld_6e038f35-3ed5-4b4a-a3ab-f8518161033a\n\nI’ve also seen this effect Object Synced pickups in other worlds for the last week or so. Sometimes it causes items to simply vanish from the world entirely",
       "viewerReactions": null,
       "voteID": null
     }
