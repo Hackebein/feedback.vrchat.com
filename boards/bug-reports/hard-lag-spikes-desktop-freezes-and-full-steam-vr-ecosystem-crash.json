@@ -1,12 +1,13 @@
 {
   "_id": "6b0ad59d0e83f600f604e70f",
   "aiCategories": [
-    "loc.in-world",
     "loc.pc-client",
+    "loc.in-world",
     "platforms.pc.steam",
-    "avatars.upload-performance"
+    "avatars.upload-performance",
+    "client.settings"
   ],
-  "aiTaggedAt": "2026-12-06T06:49:36.879832Z",
+  "aiTaggedAt": "2026-12-10T01:09:11.718000Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b0ad4d903c6a85e79b021ba",
@@ -30,7 +31,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 7,
+  "commentCount": 8,
   "commentingDisabled": false,
   "comments": [
     {
@@ -341,6 +342,50 @@
       "spam": false,
       "statusChangeID": null,
       "value": "Same my game runs horribly I had to find a way to change my steamvr version to 1.17 cause 1.18 and 1.19 make it laggy for some reason",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b19fa2d06b7843596206b66",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6201b9def3e7256494e900b9",
+        "alias": "Yolk Wolf",
+        "aliasID": "6621e4dbd36452c179f96a38",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/cad301ffd4d345696cb2483e8f5ba0e2.png",
+        "created": "2022-02-08T00:31:26.169Z",
+        "name": "SoraTsuin",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-10T01:02:37.789Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b0ad59d0e83f600f604e70f",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "I'm so glad to hear that it's not only me, basically same exact symptoms as the original post, I would be running an instance completely fine and one lag spike pushed my system to a complete crawl. \n\nI was running a Ryzen 5 3600 thought that this was the issue, upgraded to a Ryzen 7 5800X3D and still have it. My old 3600 never had this issue before to this extreme and so commonly (basically every 20-30 minutes in a big instance).\n\nMy GPU is a GeForce RTX 3080 Ti and I noticed I basically was maxing out my VRAM to around 95% but was still running fine in a big instance until one avatar loading basically freezes everything. Mouse and keyboard input unresponsive, sound looping ect.\n\nIssue is happening on the latest SteamVR and previous branch, haven't found a way to downgrade to 2.17 yet to check if that could help on my end as well (if someone know how I would be eternally grateful, navigating SteamDB depots is so confusing for me).",
       "viewerReactions": null,
       "voteID": null
     }
