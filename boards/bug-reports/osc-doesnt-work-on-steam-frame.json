@@ -2,10 +2,10 @@
   "_id": "6abea6508ecb0baa27265d90",
   "aiCategories": [
     "loc.standalone-vr",
-    "client.osc",
-    "client.chatbox"
+    "platforms.standalone-vr.quest",
+    "client.osc"
   ],
-  "aiTaggedAt": "2026-12-01T17:23:19.751492Z",
+  "aiTaggedAt": "2026-12-10T03:58:40.505202Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62df7cd83e007e467295c4e1",
@@ -29,7 +29,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 8,
+  "commentCount": 9,
   "commentingDisabled": false,
   "comments": [
     {
@@ -415,6 +415,62 @@
       "spam": false,
       "statusChangeID": null,
       "value": "@{6054ebfde3c42a495dae9e33|full_name} I created a fork of @{60e65f577ae9d0492b0f2a75|full_name}'s repo below that does the same thing but removes their eye tracking program so that Babble Frame Runtime can be used instead. I imagine this will only be needed until either Lepton is updated or VRChat gets patched to work with the bleeding-edge branch again. https://github.com/TirantRex/Steam-Frame-VRChat-OSC",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b1a20b79e6b0c2e51ac35a2",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6054ebfde3c42a495dae9e33",
+        "alias": "Fun Basilisk",
+        "aliasID": "65c2ee83ed6eefce4cd63790",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/0631a7cf2f37b7cfe0c62285d5787ae0.png",
+        "created": "2021-03-19T18:22:53.848Z",
+        "name": "KiyoNetcat",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-10T03:47:03.944Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "62def433f209dd5684e34d2f",
+          "alias": "Jolly Chinchilla",
+          "aliasID": "65f2e18176937e52486020d5",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/3ea28869907a1fff0445b2f69d21d183.png",
+          "created": "2022-07-25T19:51:15.037Z",
+          "name": "TirantRex",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b027d0238d04a2f6928ecf7",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6abea6508ecb0baa27265d90",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{62def433f209dd5684e34d2f|full_name} thx! used it for a while, and osc was working well while i had it installed!\n\nhowever, as of today's beta, it seems that vrchat launches successfully, so no more workarounds needed aside from using the current lepton beta!",
       "viewerReactions": null,
       "voteID": null
     }
