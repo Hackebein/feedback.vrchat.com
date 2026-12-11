@@ -2,9 +2,10 @@
   "_id": "6b1be326a829e6e916ea6ccd",
   "aiCategories": [
     "loc.in-world",
+    "worlds.persistence",
     "sdk.udon"
   ],
-  "aiTaggedAt": "2026-12-11T11:55:49.445968Z",
+  "aiTaggedAt": "2026-12-11T12:10:29.264728Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5f7d832c973d1a43e3983279",
@@ -42,7 +43,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "The first player can join the world normally. However, the second player is disconnected with \"Unusual Client Behaviour\" (Code 104) immediately after loading the world.\n\nThe issue is highly reproducible with different players, regardless of who joins first. On rare occasions, the second player may join successfully, but the issue can occur again when rejoining the same instance.\n\n**Affected world:**\n\nhttps://vrch.at/u9f509zk\n\n**Steps to reproduce:**\n\n1. Have the first player join a newly created instance.\n\n2. Have a second player join the same instance.\n\n3. If the second player joins successfully, have them leave and rejoin the same instance.\n\n**Additional findings:**\n\n- No empty UdonBehaviours, missing scripts, invalid prefabs or VRCPlayerObjects.\n\n- Comparing debug logs across multiple worlds shows that other worlds can successfully complete `Restored player` even after `forcing spawn`.\n\n- During failed join attempts in the affected world, `Restored player 2` does not appear in either client's logs before the second player is disconnected with Code 104.\n\nUnity version: 2022.3.22f1\n\nSDK version: 3.10.6\n\nA support ticket has already been submitted regarding this issue.\n\nPlease investigate the internal player restoration process and the server-side validation that triggers this disconnection.\n\nThank you.",
+  "details": "The first player can join the world normally. However, the second player is disconnected with \"Unusual Client Behaviour\" (Code 104) immediately after loading the world.\n\nThe issue is highly reproducible with different players, regardless of who joins first. On rare occasions, the second player may join successfully, but the issue can occur again when rejoining the same instance.\n\n**Affected world:**\n\nhttps://vrch.at/u9f509zk\n\n**Steps to reproduce:**\n\n1. Have the first player join a newly created instance.\n\n2. Have a second player join the same instance.\n\n3. If the second player joins successfully, have them leave and rejoin the same instance.\n\n**Additional findings:**\n\n- No empty UdonBehaviours, missing scripts, invalid prefabs or VRCPlayerObjects.\n\n- Comparing debug logs across multiple worlds shows that other worlds can successfully complete `Restored player` even after `forcing spawn`.\n\n- During failed join attempts in the affected world, `Restored player 2` does not appear in either client's logs before the second player is disconnected with Code 104.\n\nUnity version: 2022.3.22f1\n\nSDK version: 3.10.6\n\nPlease investigate the internal player restoration process and the server-side validation that triggers this disconnection.\n\nThank you.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -75,7 +76,7 @@
   "subCategoryID": null,
   "title": "Second player disconnected on join — Unusual Client Behaviour (Code 104)",
   "trendingScore": 2972.3121087737927,
-  "updatedBy": null,
+  "updatedBy": "5f7d832c973d1a43e3983279",
   "urlName": "second-player-disconnected-on-join-unusual-client-behaviour-code-104",
   "viewerIsAuthor": false,
   "viewerVote": 0,
