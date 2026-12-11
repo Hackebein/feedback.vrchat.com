@@ -1,0 +1,102 @@
+{
+  "_id": "6b1be326a829e6e916ea6ccd",
+  "aiCategories": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
+  "aiTaggedAt": "2026-12-11T11:55:49.445968Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "5f7d832c973d1a43e3983279",
+    "alias": "Papaya Sawfish",
+    "aliasID": "697a10a96cefe3c238e4bd61",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/d2fa116828ec9a0c57eee05af393c174.png",
+    "created": "2020-10-07T08:58:20.263Z",
+    "name": "J_Z_U",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "5f7d832c973d1a43e3983279",
+  "board": {
+    "_id": "5df404cc2072644ac4b5e385",
+    "name": "World/Udon Bugs & Feature Requests",
+    "urlName": "udon"
+  },
+  "boardID": "5df404cc2072644ac4b5e385",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6509f35642501809348ecb06",
+    "created": "2023-09-19T19:15:34.467Z",
+    "name": "Bug Reports",
+    "parentID": null,
+    "urlName": "bug-reports"
+  },
+  "categoryID": "6509f35642501809348ecb06",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-11T11:48:54.652Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "The first player can join the world normally. However, the second player is disconnected with \"Unusual Client Behaviour\" (Code 104) immediately after loading the world.\n\nThe issue is highly reproducible with different players, regardless of who joins first. On rare occasions, the second player may join successfully, but the issue can occur again when rejoining the same instance.\n\n**Affected world:**\n\nhttps://vrch.at/u9f509zk\n\n**Steps to reproduce:**\n\n1. Have the first player join a newly created instance.\n\n2. Have a second player join the same instance.\n\n3. If the second player joins successfully, have them leave and rejoin the same instance.\n\n**Additional findings:**\n\n- No empty UdonBehaviours, missing scripts, invalid prefabs or VRCPlayerObjects.\n\n- Comparing debug logs across multiple worlds shows that other worlds can successfully complete `Restored player` even after `forcing spawn`.\n\n- During failed join attempts in the affected world, `Restored player 2` does not appear in either client's logs before the second player is disconnected with Code 104.\n\nUnity version: 2022.3.22f1\n\nSDK version: 3.10.6\n\nA support ticket has already been submitted regarding this issue.\n\nPlease investigate the internal player restoration process and the server-side validation that triggers this disconnection.\n\nThank you.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [
+    "https://canny-assets.io/files/5e907f654f299043e86f438017beb4df.mp4"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/5e907f654f299043e86f438017beb4df.mp4",
+      "mimeType": "video/mp4",
+      "name": "world issue rec",
+      "url": "https://canny-assets.io/files/5e907f654f299043e86f438017beb4df.mp4"
+    }
+  ],
+  "ideaID": "6b1be326a829e6e916ea6ca9",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b1be326a829e6e916ea6ccd/995817524.jpeg",
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-11T11:48:54.652Z",
+  "subCategoryID": null,
+  "title": "Second player disconnected on join — Unusual Client Behaviour (Code 104)",
+  "trendingScore": 2971.906332479006,
+  "updatedBy": null,
+  "urlName": "second-player-disconnected-on-join-unusual-client-behaviour-code-104",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "5f7d832c973d1a43e3983279",
+      "alias": "Papaya Sawfish",
+      "aliasID": "697a10a96cefe3c238e4bd61",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/d2fa116828ec9a0c57eee05af393c174.png",
+      "companies": [],
+      "name": "J_Z_U",
+      "urlName": null,
+      "voteID": "6b1be3263f75b742412e8156"
+    }
+  ]
+}
