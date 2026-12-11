@@ -3,9 +3,10 @@
   "aiCategories": [
     "loc.website",
     "web.profiles",
+    "web.api",
     "avatars.upload-performance"
   ],
-  "aiTaggedAt": "2026-12-08T23:38:03.780440Z",
+  "aiTaggedAt": "2026-12-11T14:03:13.300608Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b1731926b30d87dcf72d60b",
@@ -35,7 +36,7 @@
     "urlName": "bug-report"
   },
   "categoryID": "6307c3580b3d9b44b26d3fbf",
-  "commentCount": 2,
+  "commentCount": 3,
   "commentingDisabled": false,
   "comments": [
     {
@@ -123,6 +124,50 @@
       "spam": false,
       "statusChangeID": null,
       "value": "Many avatars are just outright GONE on my page but in game their clearly there.. Very annoying when theres over 200+ uploaded and their all over the place. Edit: Been noticing this happening for about a week now -_-",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b1c00d7df74c3c383190b79",
+      "aiGenerated": false,
+      "author": {
+        "_id": "60f2456d51e24c10426cec7b",
+        "alias": "Characteristic Caribou",
+        "aliasID": "65c65c73ed6eefce4c190f37",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/ea14846ab3f7140ae2cdfb6310f29544.png",
+        "created": "2021-07-17T02:50:21.809Z",
+        "name": "だいすろーる",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5d142650329e7856f7f7b664",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-11T13:55:35.844Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b173225889b2ab3e2d906ed",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "I have observed an issue where the order of retrieved avatar data becomes incorrect, not only when accessing the website but also when retrieving uploaded avatar data through the API.\n\nFor example, when requesting data sorted by UpdatedAt (_updated_at) in descending order, the first few entries are returned in the correct order. However, the remaining entries are returned in an inconsistent and in an incorrect order.\n\nAdditionally, some entries appear to be duplicated, with the same data being returned two or three times.\n\nThe total number of returned entries remains unchanged, so there may be some missing entries due to these duplicates.\n\nI have confirmed that this issue occurs in both of the following cases:\n\n・Using JavaScript's fetch API.\n\n・Using a C# API client.\n\nTherefore, this does not appear to be specific to a particular programming language or client-side implementation, and the issue may be occurring on the API side.\n\n---\n\n（日本語訳）\n\nWebサイト上での取得だけでなく、APIを使用してアップロード済みのアバターデータを取得した場合にも、取得データの順序が正しくない現象を確認しています。\n\n例えば、UpdatedAt (_updated_at) の降順でソートを指定してデータを取得した場合、最初の数件は正しい順序で取得されますが、それ以降のデータは順不同で返されます。\n\nまた、一部のデータについては、同じデータが2～3件重複して取得されることも確認しています。\n\nなお、取得される総データ件数自体は変わっていないため、重複したデータが発生している一方で、本来取得されるべきデータの一部が欠落している可能性があります。\n\nこの現象は、JavaScript の fetch を使用した場合と、C# の API クライアントを使用した場合の両方で発生することを確認しています。\n\nそのため、特定の言語やクライアント側の実装に依存する問題ではなく、API側で発生している可能性があると考えています。",
       "viewerReactions": null,
       "voteID": null
     }
