@@ -1,0 +1,93 @@
+{
+  "_id": "6b1ca7493ba0e58a6935e1e3",
+  "aiCategories": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
+  "aiTaggedAt": "2026-12-12T01:47:52.540866Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "61665e3e7448d57ed9eb49da",
+    "alias": "Olive Vole",
+    "aliasID": "65c26da3ed6eefce4c4d091c",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/d0c445855175d6c48dc1b7aed55afb00.png",
+    "created": "2021-10-13T04:19:10.295Z",
+    "name": "4Bakers",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "61665e3e7448d57ed9eb49da",
+  "board": {
+    "_id": "5d09629c3511d825c8e56214",
+    "name": "SDK Bug & Feature Requests",
+    "urlName": "sdk-bug-reports"
+  },
+  "boardID": "5d09629c3511d825c8e56214",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6616d2d2a2e6663fc0beca36",
+    "created": "2024-04-10T17:56:34.317Z",
+    "name": "Bug Report",
+    "parentID": null,
+    "urlName": "bug-report"
+  },
+  "categoryID": "6616d2d2a2e6663fc0beca36",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-12T01:45:45.517Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "1. set LayerMask variable in UdonGraph\n\n2. attempt to set default value\n\n3. Reload graph\n\n4. error: default value resets\n\nnow I'm stuck with this big Reset To Default button that just erases the value and I don't know how to make it go away. I'd delete the variable and make a new one if not for the fact that you can't https://feedback.vrchat.com/feature-requests/p/reorder-variables-in-udon-graph so I would have to delete 10+ variables and I'm not doing that",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [],
+  "files": [],
+  "ideaID": "6b1ca7483ba0e58a6935e1e2",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": null,
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-12T01:45:45.517Z",
+  "subCategoryID": null,
+  "title": "[3.10.7] default value for public LayerMask keeps resetting to Nothing when I reload the graph",
+  "trendingScore": 2971.9893530701106,
+  "updatedBy": null,
+  "urlName": "3107-default-value-for-public-layermask-keeps-resetting-to-nothing-when-i-reload",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "61665e3e7448d57ed9eb49da",
+      "alias": "Olive Vole",
+      "aliasID": "65c26da3ed6eefce4c4d091c",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/d0c445855175d6c48dc1b7aed55afb00.png",
+      "companies": [],
+      "name": "4Bakers",
+      "urlName": null,
+      "voteID": "6b1ca7493f75b742413194e5"
+    }
+  ]
+}
