@@ -1,0 +1,114 @@
+{
+  "_id": "6b1d0ad8d114d9bf85af42f6",
+  "aiCategories": [
+    "loc.in-world",
+    "moderation.safety-system"
+  ],
+  "aiTaggedAt": "2026-12-12T08:55:42.876038Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "64c8c2d65162b70976f1034b",
+    "alias": "Brilliant Deer",
+    "aliasID": "69eb73524a48bed1897b1d60",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/38acfab3a10d5ad48f50c468d0c362cd.png",
+    "created": "2023-08-01T08:31:18.174Z",
+    "name": "phone2345",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "64c8c2d65162b70976f1034b",
+  "board": {
+    "_id": "58c62f2b3cf8f8367753b2f0",
+    "name": "Bug Reports",
+    "urlName": "bug-reports"
+  },
+  "boardID": "58c62f2b3cf8f8367753b2f0",
+  "by": null,
+  "byID": null,
+  "category": null,
+  "categoryID": null,
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-12T08:50:32.619Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "Steps to Reproduce:\n\n1. Prepare two accounts, A and B.\n\n2. Have account A block account B.\n\n3. Account A joins a public instance first, then account B joins.\n\n4. After entering the world, B can briefly see A (displayed as an error robot).\n\nvedio:\n\nhttps://x.com/phone23452/status/2131652469830857206\n\nAdditional Notes:\n\nThis issue only seems to occur when the user has already blocked the other person before joining the instance.\n\nThis issue only seems to occur when the user has already blocked the other person before joining the instance.\n\nIf both users are already in the same instance before the block is applied, blocking B from account A makes them mutually invisible, and the blocking feature works as expected.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [
+    "https://canny-assets.io/files/b65b999b56972b5dbc62d2e4ee9df70b.txt",
+    "https://canny-assets.io/files/c479704a75de689f9bd469a70d188055.txt"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/b65b999b56972b5dbc62d2e4ee9df70b.txt",
+      "mimeType": "text/plain",
+      "name": "output_log_2026-12-12_15-13-39",
+      "url": "https://canny-assets.io/files/b65b999b56972b5dbc62d2e4ee9df70b.txt"
+    },
+    {
+      "downloadURL": "/api/files/download/c479704a75de689f9bd469a70d188055.txt",
+      "mimeType": "text/plain",
+      "name": "output_log_2026-12-12_15-13-47",
+      "url": "https://canny-assets.io/files/c479704a75de689f9bd469a70d188055.txt"
+    }
+  ],
+  "ideaID": "6b1d0ad8d114d9bf85af42f5",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 2,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b1d0ad8d114d9bf85af42f6/131454318.jpeg",
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 2,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-12T08:50:32.619Z",
+  "subCategoryID": null,
+  "title": "[1956]Blocked users can still see the users who blocked them.",
+  "trendingScore": 2972.4370895586435,
+  "updatedBy": null,
+  "urlName": "1956blocked-users-can-still-see-the-users-who-blocked-them",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": false,
+    "moderateEngagement": true,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "62007eccab8bb70c90bccb23",
+      "alias": "Wide Antelope",
+      "aliasID": "65c28348ed6eefce4cc53e86",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/075d3b576ab24f85c6d86eb266c4eeaa.png",
+      "companies": [],
+      "name": "らぃむ（dimebag29）",
+      "urlName": null,
+      "voteID": "6b1d0bc43f75b7424160dfdd"
+    },
+    {
+      "_id": "64c8c2d65162b70976f1034b",
+      "alias": "Brilliant Deer",
+      "aliasID": "69eb73524a48bed1897b1d60",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/38acfab3a10d5ad48f50c468d0c362cd.png",
+      "companies": [],
+      "name": "phone2345",
+      "urlName": null,
+      "voteID": "6b1d0ad83f75b7424160def5"
+    }
+  ]
+}
