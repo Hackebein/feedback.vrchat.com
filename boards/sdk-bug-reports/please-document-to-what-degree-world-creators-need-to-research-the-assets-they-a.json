@@ -2,9 +2,10 @@
   "_id": "6b1ca65a3ba0e58a6935db1b",
   "aiCategories": [
     "loc.unity-sdk",
-    "sdk.world-building"
+    "sdk.vrcsdk",
+    "web.docs"
   ],
-  "aiTaggedAt": "2026-12-12T03:33:46.271242Z",
+  "aiTaggedAt": "2026-12-12T04:22:46.376247Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5c1475afb7ce126e9e0e3a39",
@@ -34,7 +35,7 @@
     "urlName": "feature-request"
   },
   "categoryID": "6616d2ceedd9a0e35fce972c",
-  "commentCount": 2,
+  "commentCount": 3,
   "commentingDisabled": false,
   "comments": [
     {
@@ -128,6 +129,50 @@
       "value": "If this feature is **really** meant to work in practice, I expect that the following questions will be answered.\n\n```\n\nWhat is the meaning of \"made with generative AI\"?\n\n- What about assets created with an AI-made editor tool?\n\n- What about the use of AI-powered features in a regular tool, such as Photoshop?\n\n- What about the use of background removal (for example!) by generative AI, for a tiny adjustment?\n\n- What about the use of photos that are corrected by generative AI already in the camera device or phone?\n\n```\n\n```\n\nWhat is the meaning of \"Scripts or shaders in this world\"?\n\n- What about UdonSharp scripts themselves? They aren't included in the asset bundle of the world.\n\n- What about shaders transpiled (by a human-made program) from AI-generated code?\n\n- What about AI-made editor tools?\n\n- What about the components made by VRChat or Unity?\n\n```\n\n```\n\nWhat is the meaning of \"use\" (of generative AI)?\n\n- What about code typed by a human while referencing AI-generated snippets?\n\n- What about the video that plays by default in the world? It might be the main content of the world.\n\n- What about ideas developed through conversations with AI?\n\n- What about referencing an AI-generated explanation, shown at the top of search results?\n\n- What about referencing an AI-generated article, on a web page found by a usual search?\n\n- What about referencing an article which used AI for typo correction internally?\n\n```\n\nI don't think anyone can find a reasonable and meaningful borderline between these. The meaning of the tags will inevitably diverge between creators (and users).\n\nEven an \"AI-assisted percentage\" slider would be better because it can represent the ambiguity of AI usage, and at least it is honest about the value being arbitrary. (I believe this is an essential topic for AI usage tagging!)\n\n(This text was written by a human, with assistance from AI.)",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b1cca71e381b810813a5200",
+      "aiGenerated": false,
+      "author": {
+        "_id": "5d65fbf6191d25575d63ee9d",
+        "alias": "Mauve Bovid",
+        "aliasID": "65c26dfded6eefce4c5cbbf3",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/5f425a6243edf057b25a98d5ef8a8e46.png",
+        "created": "2019-08-28T03:58:46.435Z",
+        "name": "meronmks ／ めろん",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5d09629c3511d825c8e56214",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-12T04:15:45.222Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b1ca65a3ba0e58a6935db1b",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "I have read the definition regarding the tags.\n\nFollowing that, I would like to ask how the official VRCSDK is intended to be treated under the \"Other AI\" classification.\n\nThis question arises because it is mentioned that some members receive AI assistance at\n\nhttps://ask.vrchat.com/t/regarding-ai-usage-on-vrchat/49058#p-91217-h-2\n\nand, regarding the development of Soba (though not yet publicly released), it is noted at\n\nhttps://ask.vrchat.com/t/developer-update-3-december-2026/49498?utm_source=chatgpt.com\n\nthat\n\n> We used LLMs for the breadth of that testing, generating and translating test cases at scale\n\nindicating that LLMs, or AI tools, are being utilized.\n\nAdditionally, there seems to be no mention of exceptions for official or required tools within these guidelines.\n\nAccordingly, my understanding is that using the official VRCSDK would mean it falls under \"Other AI\" in all cases going forward. I would like to confirm whether this aligns with your intention.\n\nP.S.\n\nThis is somewhat aside from the main topic, but the recent updates seem slightly rough.\n\nAlso, this text was prepared with the assistance of AI.\n\n===以下日本語原文===\n\nタグについてどのような定義なのか読ませていただきました。\n\n読んだうえでの疑問点ですが、Other AIの分類に正規のVRCSDKはどうのように扱えばいいのでしょうか？\n\nこの疑問は\n\nhttps://ask.vrchat.com/t/regarding-ai-usage-on-vrchat/49058#p-91217-h-2\n\nで一部メンバーがAIの支援を受けてると書いていた点と\n\nhttps://ask.vrchat.com/t/developer-update-3-december-2026/49498?utm_source=chatgpt.com\n\nでまだ一般リリースされていませんがSobaの開発にあたり\n\n> We used LLMs for the breadth of that testing, generating and translating test cases at scale\n\nとLLM、つまりAIツールを利用していると記載があります。\n\nそしてこの規定には公式のツールや必須となるツールについての例外事項が無いように見えます。\n\nつまり我々は今後正規品のVRCSDKを利用する限り100%Other AIに該当するという理解をしましたがこれはあなた方の想定通りの理解でしょうか？\n\n追伸：\n\n本題とは直接関係ないですが、ここ最近のアップデート内容、ちょっと雑すぎませんか？\n\nあとこの文章はAIの支援を受けて作成しています。",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -145,20 +190,20 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 70,
+  "maxScore": 71,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b1ca65a3ba0e58a6935db1b/253683136.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 70,
+  "score": 71,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-12-12T01:41:46.781Z",
   "subCategoryID": null,
   "title": "Please document to what degree world creators need to research the assets they are using",
-  "trendingScore": 2975.5782073718087,
+  "trendingScore": 2975.592136207399,
   "updatedBy": null,
   "urlName": "please-document-to-what-degree-world-creators-need-to-research-the-assets-they-a",
   "viewerIsAuthor": false,
@@ -171,6 +216,28 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "642c2840c69d4702c5a21913",
+      "alias": "Obliged Tyrannosaurus",
+      "aliasID": "65c28b1ded6eefce4cf1afa8",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/0d36cc888069046452d5d9ccf88cef20.png",
+      "companies": [],
+      "name": "pitoru",
+      "urlName": null,
+      "voteID": "6b1ccb883f75b7424131e6fc"
+    },
+    {
+      "_id": "6a16d9f95a52cb2df0a2b4d8",
+      "alias": "Dahlia Mink",
+      "aliasID": "6a16d9f95a52cb2df0a2b4de",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/ebdaffa6c3b21eb15a4e5a9e4656d1ca.png",
+      "companies": [],
+      "name": "めぷめぷ",
+      "urlName": null,
+      "voteID": "6b1ccb263f75b7424131e67f"
+    },
     {
       "_id": "62defb0627f09644b59ff2a3",
       "alias": "Eucalyptus Moth",
@@ -698,28 +765,6 @@
       "name": "＃かなたん",
       "urlName": null,
       "voteID": "6b1caaef3f75b74241319a4f"
-    },
-    {
-      "_id": "6b1ca91e8a2855c6e568a7c3",
-      "alias": "Ochre Albatross",
-      "aliasID": "6b1ca91e3f75b74241319747",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2454a585d66566dc97878259f0c4eed0.png",
-      "companies": [],
-      "name": "blackuro3",
-      "urlName": null,
-      "voteID": "6b1caadf3f75b74241319a2c"
-    },
-    {
-      "_id": "5b0907a98fa72313783e4ba6",
-      "alias": "Supposed Parrotfish",
-      "aliasID": "65c2b4abed6eefce4ce1caf2",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/9d63ad3ef99198b2babd859a1920929a.png",
-      "companies": [],
-      "name": "phi16",
-      "urlName": null,
-      "voteID": "6b1caa893f75b74241319973"
     }
   ]
 }
