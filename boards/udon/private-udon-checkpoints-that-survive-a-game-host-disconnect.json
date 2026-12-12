@@ -1,0 +1,93 @@
+{
+  "_id": "6b1cfbfac98d5da2dfe4890d",
+  "aiCategories": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
+  "aiTaggedAt": "2026-12-12T07:54:46.464948Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "6ab58c295a0588e09c2e69e6",
+    "alias": "Abundant Otter",
+    "aliasID": "6ab58c295a0588e09c2e69ea",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/390ac19e114b20ae339ad4a07263d920.png",
+    "created": "2026-09-24T20:46:33.047Z",
+    "name": "JusteRYT",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "6ab58c295a0588e09c2e69e6",
+  "board": {
+    "_id": "5df404cc2072644ac4b5e385",
+    "name": "World/Udon Bugs & Feature Requests",
+    "urlName": "udon"
+  },
+  "boardID": "5df404cc2072644ac4b5e385",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6509f35d0d1490098b820396",
+    "created": "2023-09-19T19:15:41.243Z",
+    "name": "Feature Requests",
+    "parentID": null,
+    "urlName": "feature-requests"
+  },
+  "categoryID": "6509f35d0d1490098b820396",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-12T07:47:06.779Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "Imagine a game of Mafia with 16 players and a room full of spectators. The host disconnects just after the detective learns another player's role. When the host returns, the group needs to resume with the same roles and the same investigation result. Replaying the turn would give the detective a second chance to gather information.\n\nI develop Mafia Classic, and we run games in Group, Group+ and Public instances. Our game host is a trusted participant selected in the world. The instance master can be someone else entirely.\n\nCould VRChat provide a small, server-managed checkpoint that Udon can save and restore privately within one live instance?\n\nProposed functionality:\n\n- The host saves a snapshot and gets confirmation of which version VRChat stored.\n\n- Only the authorized host can read or update it. VRChat keeps the contents off all other clients, including late joiners.\n\n- The same account can restore the latest confirmed version after restarting VRChat and rejoining that instance, even if several players disconnected together.\n\n- The host can explicitly transfer access to a successor. A change of instance master or object ownership never grants access. After handover, the previous host loses access to future updates.\n\n- The host can clear the checkpoint when the match ends. VRChat deletes it automatically when the instance closes.\n\nWhy this matters:\n\nThis would let creators keep game logic in Udon and recover a match without an external server, recovery codes typed in VR, or other players holding recovery secrets.\n\nThis feature would benefit many types of VRChat worlds:\n\n- Mafia and Werewolf\n\n- Social deduction games\n\n- Card games and Poker\n\n- Tabletop RPGs and Dungeons & Dragons\n\n- Competitive multiplayer games\n\n- Other worlds involving confidential game information\n\nEven a small storage allocation with reasonable rate limits would be extremely valuable for world creators.\n\nPlease consider adding this functionality to the VRChat SDK.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [],
+  "files": [],
+  "ideaID": "6b1cfbfac98d5da2dfe4890c",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": null,
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-12T07:47:06.779Z",
+  "subCategoryID": null,
+  "title": "Private Udon checkpoints that survive a game host disconnect",
+  "trendingScore": 2972.025201653113,
+  "updatedBy": null,
+  "urlName": "private-udon-checkpoints-that-survive-a-game-host-disconnect",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "6ab58c295a0588e09c2e69e6",
+      "alias": "Abundant Otter",
+      "aliasID": "6ab58c295a0588e09c2e69ea",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/390ac19e114b20ae339ad4a07263d920.png",
+      "companies": [],
+      "name": "JusteRYT",
+      "urlName": null,
+      "voteID": "6b1cfbfa3f75b74241322afb"
+    }
+  ]
+}
