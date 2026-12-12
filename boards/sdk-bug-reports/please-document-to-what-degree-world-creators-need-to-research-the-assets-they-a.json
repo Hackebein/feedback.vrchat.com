@@ -1,11 +1,12 @@
 {
   "_id": "6b1ca65a3ba0e58a6935db1b",
   "aiCategories": [
+    "loc.website",
     "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "web.docs"
+    "web.docs",
+    "sdk.vrcsdk"
   ],
-  "aiTaggedAt": "2026-12-12T04:22:46.376247Z",
+  "aiTaggedAt": "2026-12-12T10:00:35.971840Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5c1475afb7ce126e9e0e3a39",
@@ -35,7 +36,7 @@
     "urlName": "feature-request"
   },
   "categoryID": "6616d2ceedd9a0e35fce972c",
-  "commentCount": 3,
+  "commentCount": 5,
   "commentingDisabled": false,
   "comments": [
     {
@@ -119,7 +120,7 @@
       "postID": "6b1ca65a3ba0e58a6935db1b",
       "private": false,
       "reactions": {
-        "like": 5
+        "like": 6
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -173,6 +174,94 @@
       "spam": false,
       "statusChangeID": null,
       "value": "I have read the definition regarding the tags.\n\nFollowing that, I would like to ask how the official VRCSDK is intended to be treated under the \"Other AI\" classification.\n\nThis question arises because it is mentioned that some members receive AI assistance at\n\nhttps://ask.vrchat.com/t/regarding-ai-usage-on-vrchat/49058#p-91217-h-2\n\nand, regarding the development of Soba (though not yet publicly released), it is noted at\n\nhttps://ask.vrchat.com/t/developer-update-3-december-2026/49498?utm_source=chatgpt.com\n\nthat\n\n> We used LLMs for the breadth of that testing, generating and translating test cases at scale\n\nindicating that LLMs, or AI tools, are being utilized.\n\nAdditionally, there seems to be no mention of exceptions for official or required tools within these guidelines.\n\nAccordingly, my understanding is that using the official VRCSDK would mean it falls under \"Other AI\" in all cases going forward. I would like to confirm whether this aligns with your intention.\n\nP.S.\n\nThis is somewhat aside from the main topic, but the recent updates seem slightly rough.\n\nAlso, this text was prepared with the assistance of AI.\n\n===以下日本語原文===\n\nタグについてどのような定義なのか読ませていただきました。\n\n読んだうえでの疑問点ですが、Other AIの分類に正規のVRCSDKはどうのように扱えばいいのでしょうか？\n\nこの疑問は\n\nhttps://ask.vrchat.com/t/regarding-ai-usage-on-vrchat/49058#p-91217-h-2\n\nで一部メンバーがAIの支援を受けてると書いていた点と\n\nhttps://ask.vrchat.com/t/developer-update-3-december-2026/49498?utm_source=chatgpt.com\n\nでまだ一般リリースされていませんがSobaの開発にあたり\n\n> We used LLMs for the breadth of that testing, generating and translating test cases at scale\n\nとLLM、つまりAIツールを利用していると記載があります。\n\nそしてこの規定には公式のツールや必須となるツールについての例外事項が無いように見えます。\n\nつまり我々は今後正規品のVRCSDKを利用する限り100%Other AIに該当するという理解をしましたがこれはあなた方の想定通りの理解でしょうか？\n\n追伸：\n\n本題とは直接関係ないですが、ここ最近のアップデート内容、ちょっと雑すぎませんか？\n\nあとこの文章はAIの支援を受けて作成しています。",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b1d1948d114d9bf85afe609",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6ac4c300b987445a69d4f618",
+        "alias": "Colourful Parrot",
+        "aliasID": "6ac4c300b987445a69d4f61d",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/cf1a467c08f904393ca546b8dbe13825.png",
+        "created": "2026-10-06T09:44:32.473Z",
+        "name": "Long_Maguro",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5d09629c3511d825c8e56214",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-12T09:52:08.970Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b1ca65a3ba0e58a6935db1b",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "(1/2)\n\nAlthough the line between using generative AI directly (e.g., using an LLM to create VRChat content) and using it indirectly (e.g., using LLM-assisted tools) is already blurry, I am concerned about how broad a category like \"AI was used for something else\" would be.\n\nI think the idea of an \"AI Usage\" label itself is reasonable, but the definition of \"AI was used for something else\" needs to be considered carefully.\n\nMoreover, if \"AI\" is interpreted broadly to include learning-based models in general, technologies that do not involve generative AI (or LLMs) could also end up falling under the \"AI\" label.\n\nI understand that No-AI supporters have been concerned that \"Unauthorized AI training amounts to theft\" or that \"The rapid rise of AI slop worlds poses a challenge to creativity,\" etc. I can understand how they feel if their main concern is \"slop\" or low-effort production. They want \"soulful content\" or \"human-made content.\"\n\nHowever, what is the definition of \"soulful\"? Respect? Thoroughness? Commitment? Creators are also free to create as they wish, and realistically, no label or rule can completely stop low-effort \"AI slop\" from being made. Furthermore, even if \"soul\" is the standard we are talking about, can visitors actually feel a creator's commitment from a label? I believe that commitment is something we feel through the experience itself: the details, the atmosphere, and the care put into every corner of a world. A world made with AI assistance can still be crafted with great care, and a world made without AI can still be made with little effort. If we judge a world only by its label, we risk deciding its value before we have even experienced it.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b1d195007ae238ef7df0e48",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6ac4c300b987445a69d4f618",
+        "alias": "Colourful Parrot",
+        "aliasID": "6ac4c300b987445a69d4f61d",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/cf1a467c08f904393ca546b8dbe13825.png",
+        "created": "2026-10-06T09:44:32.473Z",
+        "name": "Long_Maguro",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "5d09629c3511d825c8e56214",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-12T09:52:16.152Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": "6b1d1948d114d9bf85afe609",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b1ca65a3ba0e58a6935db1b",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "(2/2)\n\nOf course, I cannot deny that generative AI has accelerated plagiarism, or that many AI tools have been trained on works against the will of their copyright holders. These concerns are real, and I take them seriously. That is exactly why I believe the \"AI Usage\" label itself is not the problem.\n\nThat said, I personally question whether we must also find \"soul\" in every tool behind a world, or in the shaders and assets that other creators have made. Almost every world is built on top of tools, libraries, and shared assets created by someone else, and AI is increasingly involved somewhere along that chain. If the label is expected to account for all of that, it stops being about the creator's own work.\n\nWhat truly matters, in my view, is commitment: the care and thought a creator puts into their world. In that respect, I am concerned that VRChat has only provided a vague definition of \"AI Usage\" so far. We need a clear framework for this decision, one that both No-AI supporters and creators who have been using AI thoughtfully can accept.\n\nFor example, breaking \"AI was used for something else\" into clearer categories, and clarifying how AI features within general tools are treated, would be a good first step.",
       "viewerReactions": null,
       "voteID": null
     }
