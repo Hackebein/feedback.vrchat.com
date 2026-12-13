@@ -4,7 +4,7 @@
     "loc.in-world",
     "worlds.video"
   ],
-  "aiTaggedAt": "2026-12-13T20:50:24.970024Z",
+  "aiTaggedAt": "2026-12-13T20:59:06.615154Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b1e9340ef3bafe23e69152e",
@@ -28,7 +28,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -74,6 +74,62 @@
       "value": "Duplicate of:\n\n- https://feedback.vrchat.com/bug-reports/p/update-bundled-yt-dlp-to-20261206\n\n- https://feedback.vrchat.com/bug-reports/p/youtube-resolution-fails-and-passes-the-watch-page-to-avpro",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b1f05cd510ac8d7626a8278",
+      "aiGenerated": false,
+      "author": {
+        "_id": "68098a4626271974ef4d2775",
+        "alias": "Extraordinary Peacock",
+        "aliasID": "68098a468ccc1d8b3bb09eda",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+        "created": "2025-04-24T00:48:06.176Z",
+        "name": "WubTheCaptain",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-13T20:53:33.967Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "6b1e9340ef3bafe23e69152e",
+          "alias": "Alternative Coyote",
+          "aliasID": "6b1e93413f75b74241645f8d",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/244b7a585711bd8fb350ae7c59bc4cb7.png",
+          "created": "2026-12-13T12:44:48.713Z",
+          "name": "MrDales",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b1e961e8f4332c39cf4c5d7",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{6b1e9340ef3bafe23e69152e|full_name}\n\n> \"Only images are available for download\" is the symptom upstream yt-dlp reports when YouTube forces SABR streaming / requires a PO token for the client in use.\n\nThat error is generic and not related. I reported a PO token experiment with `web_embedded` on 8 November 2026 (https://feedback.vrchat.com/bug-reports/p/yt-dlp-ie-youtube-web-embedded-extractor-may-require-po-tokens-in-the-near-futur) but I don't think it's related, and I never saw this experiment on my end in VRChat. There were also no continued bug reports about it in VRChat for the past month.\n\nThe `player_js_variant=main` broke earlier and this was worked around in yt-dlp `2026.11.23` by switching to `player_js_variant=tv`, see [yt-dlp#18124](https://github.com/yt-dlp/yt-dlp/pull/18124) / [commit fa9a871](https://github.com/yt-dlp/yt-dlp/commit/fa9a87158bc6c1b8ec3e720fcb1c41e1ba62055d).\n\nThe issue remains that VRChat uses yt-dlp `2026.08.19` with now broken `player_js_variant=main` instead of `player_js_variant=tv`, which breaks JS clients such as `web_embedded`. Specifically, VRChat relies on `web_embedded` to extract format 18 (a 360p video + audio premux) to AVPro. Because Deno (or in VRChat's case, vrcrustyscript) can't solve the n challenges from YouTube with `player_js_variant=main`, format extraction fails and you will receive \"Only images are available for download\".\n\nNonetheless, VRChat needs to push out an update to yt-dlp `2026.12.06` or later (the latest upstream version available is yt-dlp `2026.12.12`) to fix the JS clients it relies on.",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -91,20 +147,20 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 7,
+  "maxScore": 8,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b1e961e8f4332c39cf4c5d7/185695698.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 7,
+  "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-12-13T12:57:02.916Z",
   "subCategoryID": null,
   "title": "(December 2026) YouTube playback broken in all video players: yt-dlp \"Only images are available\" / \"Requested format is not available\"",
-  "trendingScore": 2973.589690111189,
+  "trendingScore": 2973.712343991538,
   "updatedBy": null,
   "urlName": "december-2026-youtube-playback-broken-in-all-video-players-yt-dlp-only-images-ar",
   "viewerIsAuthor": false,
@@ -117,6 +173,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "68098a4626271974ef4d2775",
+      "alias": "Extraordinary Peacock",
+      "aliasID": "68098a468ccc1d8b3bb09eda",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+      "companies": [],
+      "name": "WubTheCaptain",
+      "urlName": null,
+      "voteID": "6b1f06903f75b74241655161"
+    },
     {
       "_id": "682e19eb8d6da5f0f1fb5d12",
       "alias": "Capable Platypus",
