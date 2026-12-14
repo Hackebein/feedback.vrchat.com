@@ -2,11 +2,11 @@
   "_id": "6b065f0fc8e2fec388694b92",
   "aiCategories": [
     "loc.pc-client",
-    "platforms.pc.desktop",
+    "loc.hud",
     "client.chatbox",
     "localization"
   ],
-  "aiTaggedAt": "2026-11-30T16:11:37.043121Z",
+  "aiTaggedAt": "2026-12-14T13:46:51.486264Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b065d1c58ceaf0fc8653207",
@@ -86,7 +86,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "When typing Japanese in the VRChat chat input field on desktop, the Japanese IME's predictive conversion suggestions overlap the chat input area, making it difficult to see what I am typing.\n\nAs shown in the attached screenshot, the predictive text window appears directly over the chat input field. This makes typing Japanese very uncomfortable and difficult to use.\n\nExpected Behavior:\n\nThe predictive text window should be positioned somewhere that does not overlap the chat input field, or the chat interface should be adjusted to prevent this issue.\n\nActual Behavior:\n\nThe predictive text suggestions overlap the chat input field, making the text difficult to read while typing.\n\nPlatform: PC / Windows\n\nLanguage: Japanese",
+  "details": "When typing Japanese in the VRChat chat input field on desktop, the Japanese IME's predictive conversion suggestions overlap the chat input area, making it difficult to see what I am typing.\n\nAs shown in the attached screenshot, the predictive text window appears directly over the chat input field. This makes typing Japanese very uncomfortable and difficult to use.\n\nExpected Behavior:\n\nThe predictive text window should be positioned somewhere that does not overlap the chat input field, or the chat interface should be adjusted to prevent this issue.\n\nActual Behavior:\n\nThe predictive text suggestions overlap the chat input field, making the text difficult to read while typing.\n\nPlatform: PC / Windows\n\nLanguage: Japanese\n\nJapanese Translation 日本語訳 ↓↓\n\nチャット入力欄と日本語IMEの予測変換が重なってしまう\n\nデスクトップ版のVRChatでチャット入力欄に日本語を入力する際、日本語IMEの予測変換候補がチャット入力欄と重なってしまい、入力している内容が見えにくくなります。\n\n添付のスクリーンショットにあるように、予測変換ウィンドウがチャット入力欄の真上に表示されます。このため、日本語の入力は非常に使いづらく、操作が困難になります。\n\n期待される動作：\n\n予測変換ウィンドウは、チャット入力フィールドと重ならない位置に配置されるか、この問題が発生しないようチャットインターフェースが調整されるべきです。",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -112,7 +112,7 @@
   "subCategoryID": null,
   "title": "Chat Input Field Overlaps with Japanese IME Predictive Text",
   "trendingScore": 2971.807364403863,
-  "updatedBy": null,
+  "updatedBy": "6b065d1c58ceaf0fc8653207",
   "urlName": "chat-input-field-overlaps-with-japanese-ime-predictive-text",
   "viewerIsAuthor": false,
   "viewerVote": 0,
