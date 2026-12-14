@@ -13,7 +13,7 @@ Scrape horizon: **2026-11-25 21:56 UTC (18d ago)**.
 | `avatar-30` | 907 / 907 (100.0%) |
 | `avatar-accessories` | 12 / 12 (100.0%) |
 | `avatar-marketplace` | 82 / 82 (100.0%) |
-| `bug-reports` | 14,002 / 14,002 (100.0%) |
+| `bug-reports` | 14,002 / 14,003 (99.99%) |
 | `client-bug-reporting` | 179 |
 | `creator-companion` | 290 / 290 (100.0%) |
 | `creator-economy` | 87 / 87 (100.0%) |
@@ -26,14 +26,14 @@ Scrape horizon: **2026-11-25 21:56 UTC (18d ago)**.
 | `noise-beta` | 6 / 6 (100.0%) |
 | `open-beta` | 3,447 / 3,447 (100.0%) |
 | `persistence` | 74 / 74 (100.0%) |
-| `sdk-bug-reports` | 1,493 / 1,493 (100.0%) |
+| `sdk-bug-reports` | 1,493 / 1,492 (100.0%) |
 | `third-person-view` | 85 / 85 (100.0%) |
-| `udon` | 1,910 / 1,910 (100.0%) |
+| `udon` | 1,910 / 1,911 (99.9%) |
 | `unity-6-sdk` | 17 / 24 (70.8%) |
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 138 / 138 (100.0%) |
 | `website` | 943 / 943 (100.0%) |
-| **Total** | **40,332** / **40,161** (99.98%) |
+| **Total** | **40,332** / **40,162** (99.98%) |
 
 ## OpenSearch
 
