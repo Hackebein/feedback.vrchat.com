@@ -1,12 +1,12 @@
 {
   "_id": "6b1f510d5480b6c0123081b2",
   "aiCategories": [
+    "loc.in-world",
     "loc.unity-sdk",
-    "loc.pc-client",
     "sdk.udon",
-    "platforms.pc.steam"
+    "platforms.pc.desktop"
   ],
-  "aiTaggedAt": "2026-12-14T02:29:52.816554Z",
+  "aiTaggedAt": "2026-12-14T02:33:37.226732Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62df61d47ad24c46bc71ba24",
@@ -38,7 +38,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "After visiting any SDK3 world that uses `VRCMidiListener`, leaving that world (switching instances or visiting another world) and entering any `VRCMidiListener` world again in the same VRChat session causes MIDI input to fail permanently with `Error opening Default Device: Failed to open MIDI input device HostError` until `VRChat.exe` is completely restarted.\n\nThis breaks world-hopping for MIDI piano worlds, DJ/lighting worlds, heart-rate overlays, and karaoke pitch-scoring worlds.\n\n# Steps to Reproduce\n\n1. On Windows 11 (using either Windows 11 native MIDI Services loopback, `loopMIDI`, or a USB MIDI device), launch VRChat (Steam PC, SDK `com.vrchat.worlds 3.10.7`).\n\n2. Enter any world containing a `VRCMidiListener` component (`Visit #1`). Result: MIDI works normally (`MidiControlChange` / `MidiNoteOn` callbacks fire).\n\n3. Leave that world (switch to a new instance, rejoin, or visit any other world).\n\n4. Re-enter the same world or any other `VRCMidiListener` world (`Visit #2`) in the same `VRChat.exe` session.\n\n# Actual Result\n\nOn Visit #2+, `VRCPortMidiInput.OpenDevice()` throws and logs:\n\n`Error opening Default Device: Failed to open MIDI input device HostError`\n\nNo MIDI events arrive for the remainder of the VRChat session, even though the MIDI port itself is still healthy and multi-client accessible from other processes. Restarting `VRChat.exe` immediately restores MIDI for 1 more world visit.\n\n# Expected Result\n\nClosing/unloading a world with `VRCMidiListener` cleanly releases its `PortMidi` input stream so rejoining or hopping between MIDI worlds works repeatedly in the same VRChat session without restarting the client.\n\n# Client Log Evidence (`output_log`)\n\nVisit #1 — MIDI works cleanly:\n\n00:17:42 Debug - [KSTAGE_MIDI_OK]\n\n00:18:14 Debug - [KSTAGE_MIDI_OK]\n\n*** Leave to another world, then rejoin the same MIDI world: ***\n\n00:18:17 Debug - [Behaviour] Joining wrld_d02e5ecd-...\n\n00:40:59 Debug - [Behaviour] Joining wrld_23de0e22-...\n\n00:41:25 Debug - Error opening Default Device: Failed to open MIDI input device HostError\n\n# Technical Root Cause (from SDK `com.vrchat.worlds 3.10.7`)\n\n1. **Leaked `PortMidiStream` on world unload (`VRCPortMidi.cs` / `VRCMidiHandler`):**\n\n   - `VRCPortMidiInput.OpenDevice()` calls `MidiDeviceManager.OpenInput(_info.ID)` (`PortMidiMarshal.Pm_OpenInput`).\n\n   - On world unload, the underlying `PortMidiStream` is not cleanly closed/nulled (`VRCPortMidiInput.Close()` also does not null `_input` after calling `_input.Close()`), leaving `portmidi.dll`'s internal `descriptors[id].opened` flag stuck open inside `VRChat.exe`.\n\n   - On the next world load, `Pm_OpenInput` rejects the device with `PmError.HostError` (`-9999`), which `MidiDeviceManager.OpenInput()` wraps as `Failed to open MIDI input device HostError`.\n\n2. **Related limitation (`MidiDeviceManager.cs` lines 13–17):**\n\n   - `PortMidiMarshal.Pm_Initialize()` is only called once in the static constructor `static MidiDeviceManager()`. If a user plugs in a USB MIDI controller or launches a virtual MIDI bridge *after* starting VRChat, VRChat cannot detect the device without a full restart.\n\n# Suggested Fix\n\n- Ensure `VRCPortMidiInput.Close()` (calling `Pm_Close()` and setting `_input = null`) is reliably invoked on world unload/teardown, or keep a single persistent client-level `VRCPortMidiInput` stream across world transitions instead of re-opening per scene.\n\n- (Bonus) Allow re-enumerating MIDI devices (`Pm_Terminate` + `Pm_Initialize`) when no stream is open so hot-plugged or late-started MIDI devices work without restarting VRChat.\n\n# Environment\n\n- OS: Windows 11 (x64)\n\n- VRChat: Desktop & VR\n\n- World SDK: `com.vrchat.worlds 3.10.7` (Unity `2022.3.22f1`)\n\n- Reproducibility: every 2nd+ world visit in a session",
+  "details": "After visiting any SDK3 world that uses `VRCMidiListener`, leaving that world (switching instances or visiting another world) and entering any `VRCMidiListener` world again in the same VRChat session causes MIDI input to fail permanently with `Error opening Default Device: Failed to open MIDI input device HostError` until `VRChat.exe` is completely restarted.\n\nThis breaks world-hopping for MIDI piano worlds, DJ/lighting worlds, heart-rate overlays, and everything with MIDI.\n\n# Steps to Reproduce\n\n1. On Windows 11 (using either Windows 11 native MIDI Services loopback, `loopMIDI`, or a USB MIDI device), launch VRChat (Steam PC, SDK `com.vrchat.worlds 3.10.7`).\n\n2. Enter any world containing a `VRCMidiListener` component (`Visit #1`). Result: MIDI works normally (`MidiControlChange` / `MidiNoteOn` callbacks fire).\n\n3. Leave that world (switch to a new instance, rejoin, or visit any other world).\n\n4. Re-enter the same world or any other `VRCMidiListener` world (`Visit #2`) in the same `VRChat.exe` session.\n\n# Actual Result\n\nOn Visit #2+, `VRCPortMidiInput.OpenDevice()` throws and logs:\n\n`Error opening Default Device: Failed to open MIDI input device HostError`\n\nNo MIDI events arrive for the remainder of the VRChat session, even though the MIDI port itself is still healthy and multi-client accessible from other processes. Restarting `VRChat.exe` immediately restores MIDI for 1 more world visit.\n\n# Expected Result\n\nClosing/unloading a world with `VRCMidiListener` cleanly releases its `PortMidi` input stream so rejoining or hopping between MIDI worlds works repeatedly in the same VRChat session without restarting the client.\n\n# Client Log Evidence (`output_log`)\n\nVisit #1 — MIDI works cleanly:\n\n00:17:42 Debug - [KSTAGE_MIDI_OK]\n\n00:18:14 Debug - [KSTAGE_MIDI_OK]\n\n*** Leave to another world, then rejoin the same MIDI world: ***\n\n00:18:17 Debug - [Behaviour] Joining wrld_d02e5ecd-...\n\n00:40:59 Debug - [Behaviour] Joining wrld_23de0e22-...\n\n00:41:25 Debug - Error opening Default Device: Failed to open MIDI input device HostError\n\n# Technical Root Cause (from SDK `com.vrchat.worlds 3.10.7`)\n\n1. **Leaked `PortMidiStream` on world unload (`VRCPortMidi.cs` / `VRCMidiHandler`):**\n\n   - `VRCPortMidiInput.OpenDevice()` calls `MidiDeviceManager.OpenInput(_info.ID)` (`PortMidiMarshal.Pm_OpenInput`).\n\n   - On world unload, the underlying `PortMidiStream` is not cleanly closed/nulled (`VRCPortMidiInput.Close()` also does not null `_input` after calling `_input.Close()`), leaving `portmidi.dll`'s internal `descriptors[id].opened` flag stuck open inside `VRChat.exe`.\n\n   - On the next world load, `Pm_OpenInput` rejects the device with `PmError.HostError` (`-9999`), which `MidiDeviceManager.OpenInput()` wraps as `Failed to open MIDI input device HostError`.\n\n2. **Related limitation (`MidiDeviceManager.cs` lines 13–17):**\n\n   - `PortMidiMarshal.Pm_Initialize()` is only called once in the static constructor `static MidiDeviceManager()`. If a user plugs in a USB MIDI controller or launches a virtual MIDI bridge *after* starting VRChat, VRChat cannot detect the device without a full restart.\n\n# Suggested Fix\n\n- Ensure `VRCPortMidiInput.Close()` (calling `Pm_Close()` and setting `_input = null`) is reliably invoked on world unload/teardown, or keep a single persistent client-level `VRCPortMidiInput` stream across world transitions instead of re-opening per scene.\n\n- (Bonus) Allow re-enumerating MIDI devices (`Pm_Terminate` + `Pm_Initialize`) when no stream is open so hot-plugged or late-started MIDI devices work without restarting VRChat.\n\n# Environment\n\n- OS: Windows 11 (x64)\n\n- VRChat: Desktop & VR\n\n- World SDK: `com.vrchat.worlds 3.10.7` (Unity `2022.3.22f1`)\n\n- Reproducibility: every 2nd+ world visit in a session",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -48,20 +48,20 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 2,
+  "maxScore": 3,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b1f510d5480b6c0123081b2/844961898.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 2,
+  "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-12-14T02:14:37.758Z",
   "subCategoryID": null,
   "title": "VRCMidiListener fails with \"Failed to open MIDI input device HostError\" after leaving and re-entering any MIDI world (until VRChat restarts)",
-  "trendingScore": 2972.6836311294983,
+  "trendingScore": 2972.9716870535553,
   "updatedBy": "62df61d47ad24c46bc71ba24",
   "urlName": "vrcmidilistener-fails-with-failed-to-open-midi-input-device-hosterror-after-leav",
   "viewerIsAuthor": false,
@@ -74,6 +74,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6b1f5521ef3bafe23e73af65",
+      "alias": "Vanilla ice Anglerfish",
+      "aliasID": "6b1f55213f75b742416607b3",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/24707721df470fa5cbb78c21cf7d4306.png",
+      "companies": [],
+      "name": "Dreaminko",
+      "urlName": null,
+      "voteID": "6b1f55233f75b742416607b6"
+    },
     {
       "_id": "6a5f9e9bd4058d953b392a6f",
       "alias": "Intimate Otter",
