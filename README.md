@@ -2,7 +2,7 @@
 
 Collected: **40,370** posts.<br>
 Freshness: From **2026-07-21 15:34 UTC (147d ago)** to now.<br>
-Scrape horizon: **2026-11-26 10:47 UTC (19d ago)**.
+Scrape horizon: **2026-11-26 02:29 UTC (19d ago)**.
 
 ## Boards
 
