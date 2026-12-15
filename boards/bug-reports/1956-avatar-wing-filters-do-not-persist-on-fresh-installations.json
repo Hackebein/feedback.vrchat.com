@@ -1,12 +1,13 @@
 {
   "_id": "6b218c7d2d916b38a16dc44b",
   "aiCategories": [
+    "loc.main-menu",
     "loc.mobile-app",
     "loc.pc-client",
     "platforms.cross-platform",
-    "client.settings"
+    "client.inventory"
   ],
-  "aiTaggedAt": "2026-12-15T18:57:41.070613Z",
+  "aiTaggedAt": "2026-12-15T19:33:21.383475Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5fca5df4d58780532024a52b",
@@ -38,7 +39,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "# Issue:\n\nThe selected filter in the Avatar Wing is not saved or restored between client restarts on fresh installations of VRChat.\n\nI usually have my Avatar Wing set to only show my \"Main Avatars\" favourite list, but after restarting the game, it defaults back to my first favourite list (\"General\").\n\nI initially noticed this on mobile and am now experiencing the same issue on PC after resetting my Windows installation.\n\nThis seems to only affect systems without a previous installation of VRChat. The selected filter persisted correctly on my old Windows installation, but no longer does on my new one.\n\n# Expected Behaviour:\n\nThe selected Avatar Wing filter should be saved and restored between client restarts, including on fresh installations of VRChat.\n\n# Attachments:\n\nThe first screenshot shows the selected filter before restarting VRChat and the scond one after.",
+  "details": "# Issue:\n\nThe selected filter in the Avatar Wing is not saved or restored between client restarts on fresh installations of VRChat.\n\nI usually have my Avatar Wing set to only show my \"Main Avatars\" favourite list, but after restarting the game, it defaults back to my first favourite list (\"General\").\n\nI initially noticed this on mobile and am now experiencing the same issue on PC after resetting my Windows installation.\n\nThis seems to only affect systems without a previous installation of VRChat. The selected filter persisted correctly on my old Windows installation, but no longer does on my new one.\n\n# Expected Behaviour:\n\nThe selected Avatar Wing filter should be saved and restored between client restarts, including on fresh installations of VRChat.\n\n# Attachments:\n\nThe first screenshot shows the selected filter before restarting VRChat and the second one after.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -46,8 +47,8 @@
   "files": [],
   "ideaID": "6b218c7c2d916b38a16dc44a",
   "imageURLs": [
-    "https://canny-assets.io/images/a7408b4422c0ebeace0c41057cc76433.png",
-    "https://canny-assets.io/images/32d5983bed8a416abb3eedfa03aa5498.png"
+    "https://canny-assets.io/images/94da36c47cb214e0c64ba113c5ae7f36.png",
+    "https://canny-assets.io/images/58b7bd518c289244a44a55bf43d079a6.png"
   ],
   "linkedEntry": null,
   "loading": false,
@@ -65,7 +66,7 @@
   "subCategoryID": null,
   "title": "[1956] Avatar Wing filters do not persist on fresh installations",
   "trendingScore": 2973.61941327836,
-  "updatedBy": null,
+  "updatedBy": "5fca5df4d58780532024a52b",
   "urlName": "1956-avatar-wing-filters-do-not-persist-on-fresh-installations",
   "viewerIsAuthor": false,
   "viewerVote": 0,
