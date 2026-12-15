@@ -2,7 +2,7 @@
 
 Collected: **40,364** posts.<br>
 Freshness: From **2026-07-21 15:34 UTC (147d ago)** to now.<br>
-Scrape horizon: **2026-11-26 02:29 UTC (19d ago)**.
+Scrape horizon: **2026-11-26 00:00 UTC (19d ago)**.
 
 ## Boards
 
@@ -13,7 +13,7 @@ Scrape horizon: **2026-11-26 02:29 UTC (19d ago)**.
 | `avatar-30` | 908 / 908 (100.0%) |
 | `avatar-accessories` | 12 / 12 (100.0%) |
 | `avatar-marketplace` | 82 / 82 (100.0%) |
-| `bug-reports` | 14,018 / 14,018 (100.0%) |
+| `bug-reports` | 14,018 / 14,012 (100.0%) |
 | `client-bug-reporting` | 179 |
 | `creator-companion` | 290 / 290 (100.0%) |
 | `creator-economy` | 88 / 88 (100.0%) |
@@ -33,7 +33,7 @@ Scrape horizon: **2026-11-26 02:29 UTC (19d ago)**.
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 138 / 138 (100.0%) |
 | `website` | 944 / 944 (100.0%) |
-| **Total** | **40,364** / **40,193** (99.98%) |
+| **Total** | **40,364** / **40,187** (99.995%) |
 
 ## OpenSearch
 
