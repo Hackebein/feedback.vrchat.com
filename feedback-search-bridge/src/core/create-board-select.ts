@@ -4,21 +4,32 @@ import {
   currentSlug,
   isCreatePage,
   isCreatePickerLocation,
+  onCoverageChange,
   onRouteChange,
 } from "./coverage";
 
 const STYLE_ID = "vrcfb-board-picker-style";
 const PICKER_ID = "vrcfb-board-picker";
 const TOGGLE_ID = "vrcfb-create-toggle";
-const CREATE_HOST_ID = "vrcfb-create-host";
-const NATIVE_BOARD_LINK_SELECTOR = "ul.boardListContainer a";
+const NATIVE_BOARD_LINK_SELECTOR = ".boardListContainer a";
 
 // Reuse Canny's `.createPostFormSection` / `.descriptionLabel` wrappers; the board
 // picker uses the shared Canny-style searchable dropdown component.
 const PICKER_CSS = `
+.createPostFormV2 :has(> #${TOGGLE_ID}),
+.createPostForm :has(> #${TOGGLE_ID}) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
 #${TOGGLE_ID} {
-  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
   box-sizing: border-box;
+  margin-inline-end: auto;
   min-height: 32px;
   padding: 4px 12px;
   border: 1px solid var(--vrcfb-control-border);
@@ -27,6 +38,8 @@ const PICKER_CSS = `
   color: var(--vrcfb-text);
   font: inherit;
   font-size: 13px;
+  line-height: 1.25;
+  white-space: nowrap;
   cursor: pointer;
   text-transform: none;
 }
@@ -37,16 +50,11 @@ const PICKER_CSS = `
   outline: 2px solid var(--vrcfb-accent);
   outline-offset: 2px;
 }
-#${CREATE_HOST_ID} {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin: 0 0 16px;
-}
 #${PICKER_ID} {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  margin-block-end: 16px;
 }
 #${PICKER_ID} .descriptionLabel {
   margin: 0;
@@ -158,12 +166,9 @@ function isHistory(value: unknown): value is RouterHistory {
   );
 }
 
-function findCreateForm(doc: Document): HTMLElement | null {
-  return (
-    doc.querySelector<HTMLElement>(".createPostForm") ??
-    doc.querySelector<HTMLElement>(".subdomainCreatePost") ??
-    doc.querySelector<HTMLElement>(".createPostFormV2")
-  );
+function findDedicatedForm(doc: Document): HTMLElement | null {
+  const page = doc.querySelector<HTMLElement>(".subdomainCreatePost");
+  return page?.querySelector<HTMLElement>(".createPostForm, .createPostFormV2") ?? page;
 }
 
 function isElementDisplayed(el: HTMLElement): boolean {
@@ -175,11 +180,21 @@ function isElementDisplayed(el: HTMLElement): boolean {
 }
 
 function findListHost(doc: Document): HTMLElement | null {
-  const v2 = doc.querySelector<HTMLElement>(".createPostFormV2");
+  const v2 = doc.querySelector<HTMLElement>(
+    ".subdomainSidebarContainer .createPostFormV2, .boardContent .createPostFormV2",
+  );
   if (v2 && isElementDisplayed(v2)) {
     return v2;
   }
-  return doc.querySelector<HTMLElement>(".boardContent");
+  return doc.querySelector<HTMLElement>(".boardContent .createPostForm") ??
+    doc.querySelector<HTMLElement>(".boardContent");
+}
+
+function findSubmitFooter(form: HTMLElement): HTMLElement | null {
+  const submit = form.querySelector('button[type="submit"], input[type="submit"]');
+  // The current Canny footer wraps its right-aligned native actions in a group.
+  const footer = submit?.parentElement?.closest<HTMLElement>(".border-t");
+  return footer && form.contains(footer) ? footer : submit?.parentElement ?? null;
 }
 
 /**
@@ -194,7 +209,8 @@ function getRouterHistory(target: Window & typeof globalThis): RouterHistory | n
   }
   const doc = target.document;
   const start =
-    findCreateForm(doc) ??
+    findDedicatedForm(doc) ??
+    findListHost(doc) ??
     doc.querySelector('a[href^="/"]') ??
     doc.body;
   let fiber = fiberOf(start);
@@ -296,21 +312,12 @@ function buildPicker(target: Window & typeof globalThis): HTMLElement | null {
   return wrap;
 }
 
-function insertFirst(parent: HTMLElement, child: HTMLElement): void {
-  if (parent.firstChild) {
-    parent.insertBefore(child, parent.firstChild);
-  } else {
-    parent.appendChild(child);
-  }
-}
-
 export function installCreateBoardSelect(target: Window & typeof globalThis): void {
   ensureStyles(target);
 
   const removeExisting = (): void => {
     target.document.getElementById(PICKER_ID)?.remove();
     target.document.getElementById(TOGGLE_ID)?.remove();
-    target.document.getElementById(CREATE_HOST_ID)?.remove();
   };
 
   const wantsToggle = (): boolean =>
@@ -322,49 +329,21 @@ export function installCreateBoardSelect(target: Window & typeof globalThis): vo
       removeExisting();
       return;
     }
-    const pickerPresent = Boolean(doc.getElementById(PICKER_ID));
-    const togglePresent = Boolean(doc.getElementById(TOGGLE_ID));
-    if (pickerPresent && (!wantsToggle() || togglePresent)) {
-      return;
-    }
-    const picker = pickerPresent ? null : buildPicker(target);
-    if (!picker && !pickerPresent) {
+    // The URL can change before Canny replaces the previous route's form.
+    const form = isCreatePage(target) ? findDedicatedForm(doc) : findListHost(doc);
+    if (!form) {
       return;
     }
 
-    if (isCreatePage(target)) {
-      const form = findCreateForm(doc);
-      if (!form) {
-        return;
-      }
-      doc.getElementById(TOGGLE_ID)?.remove();
-      doc.getElementById(CREATE_HOST_ID)?.remove();
+    if (!doc.getElementById(PICKER_ID)) {
+      const picker = buildPicker(target);
       if (picker) {
-        insertFirst(form, picker);
+        form.prepend(picker);
       }
-      return;
     }
 
-    let host = doc.getElementById(CREATE_HOST_ID);
-    if (!host) {
-      const parent = findListHost(doc);
-      if (!parent) {
-        return;
-      }
-      host = doc.createElement("div");
-      host.id = CREATE_HOST_ID;
-      insertFirst(parent, host);
-    }
     if (wantsToggle() && !doc.getElementById(TOGGLE_ID)) {
-      insertFirst(host, buildToggle(target));
-    }
-    if (picker) {
-      const toggle = doc.getElementById(TOGGLE_ID);
-      if (toggle?.nextSibling) {
-        host.insertBefore(picker, toggle.nextSibling);
-      } else {
-        host.appendChild(picker);
-      }
+      findSubmitFooter(form)?.prepend(buildToggle(target));
     }
   };
 
@@ -393,6 +372,7 @@ export function installCreateBoardSelect(target: Window & typeof globalThis): vo
       removeExisting();
       mount();
     });
+    onCoverageChange(mount);
   };
 
   if (target.document.readyState === "complete") {
