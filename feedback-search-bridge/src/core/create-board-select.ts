@@ -1,3 +1,4 @@
+import { ensureBridgeTheme } from "./bridge-theme";
 import { createCannyDropdown } from "./canny-dropdown";
 import {
   currentSlug,
@@ -16,24 +17,24 @@ const NATIVE_BOARD_LINK_SELECTOR = "ul.boardListContainer a";
 // picker uses the shared Canny-style searchable dropdown component.
 const PICKER_CSS = `
 #${TOGGLE_ID} {
-  display: block;
-  width: 100%;
+  align-self: flex-start;
   box-sizing: border-box;
-  padding: 8px 16px;
-  border: none;
-  border-radius: 6px;
-  background: #2563eb;
-  color: #fff;
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 1px solid var(--vrcfb-control-border);
+  border-radius: 8px;
+  background: var(--vrcfb-surface);
+  color: var(--vrcfb-text);
   font: inherit;
-  font-weight: 500;
+  font-size: 13px;
   cursor: pointer;
-  text-align: center;
+  text-transform: none;
 }
 #${TOGGLE_ID}:hover {
-  background: #1d4ed8;
+  background: var(--vrcfb-hover);
 }
 #${TOGGLE_ID}:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 2px solid var(--vrcfb-accent);
   outline-offset: 2px;
 }
 #${CREATE_HOST_ID} {
@@ -77,6 +78,7 @@ export function consumeBoardPreselectSuppression(): boolean {
 
 function ensureStyles(target: Window & typeof globalThis): void {
   const doc = target.document;
+  ensureBridgeTheme(doc);
   if (doc.getElementById(STYLE_ID)) {
     return;
   }
@@ -249,7 +251,7 @@ function buildToggle(target: Window & typeof globalThis): HTMLButtonElement {
   const button = doc.createElement("button");
   button.id = TOGGLE_ID;
   button.type = "button";
-  button.textContent = "Create post";
+  button.textContent = "Open create page";
   button.addEventListener("click", () => {
     navigateToCreate(target);
   });
@@ -278,6 +280,7 @@ function buildPicker(target: Window & typeof globalThis): HTMLElement | null {
   const current = currentSlug(target);
   const dropdown = createCannyDropdown({
     doc,
+    label: "Select board",
     options: options.map((option) => ({ value: option.slug, label: option.name })),
     value: current,
     placeholder: "Select board",

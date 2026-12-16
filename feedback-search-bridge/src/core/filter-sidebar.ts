@@ -1,5 +1,7 @@
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, postAuthorFacetLabel, postAuthorFacetValue } from "../../../shared/post-author-facet";
+import { ensureBridgeTheme } from "./bridge-theme";
 import { createCannyDropdown } from "./canny-dropdown";
+import { BOARD_TOOLBAR_CLASS, findBoardToolbar } from "./canny-query";
 import {
   DATE_ATTRS,
   DEFAULT_SORT,
@@ -17,7 +19,7 @@ import {
   toggleRefinement,
 } from "./filter-state";
 import { onFacets } from "./search-handler";
-import { ACTIVE_CLASS, isLocationCovered } from "./coverage";
+import { ACTIVE_CLASS, isLocationCovered, onCoverageChange, onRouteChange } from "./coverage";
 import { aiCategoryName } from "./feature-tree";
 import {
   filterNestedBoardNodes,
@@ -38,6 +40,7 @@ function valueLabel(attr: string, value: string): string {
 
 const STYLE_ID = "vrcfb-sidebar-style";
 const PANEL_ID = "vrcfb-filter-panel";
+const DISCLOSURE_CLASS = "vrcfb-mobile-filters";
 export const LUCENE_CLASS = "vrcfb-lucene";
 const SIDEBAR_CONTAINER_SELECTOR = ".sidebarContainer";
 const NATIVE_BOARD_SELECTOR = "ul.boardListContainer";
@@ -125,26 +128,71 @@ for (const section of SECTIONS) {
 }
 
 const SIDEBAR_CSS = `
-html.${ACTIVE_CLASS} ${NATIVE_BOARD_SELECTOR} { display: none !important; }
+html.${ACTIVE_CLASS} .sidebarContainer:has(#${PANEL_ID}) ${NATIVE_BOARD_SELECTOR} { display: none !important; }
 /* Canny's native sort/filter dropdown is replaced by the sidebar widgets,
    but the search box lives in the same toolbar so only hide the menu. */
 html.${ACTIVE_CLASS} .postListMenu .menu { display: none !important; }
 /* Board name + description block above the create-post form. */
 html.${ACTIVE_CLASS} .boardHeader { display: none !important; }
-/* Native home roadmap is replaced by our gateway-backed columns (our own copy
-   reuses the roadmapView class for styling, so exclude it from the hide). */
-html.${ACTIVE_CLASS} .roadmapView:not(#vrcfb-roadmap) { display: none !important; }
 /* On boards we do not cover, keep the bridge UI out of the way entirely. */
 html:not(.${ACTIVE_CLASS}) #${PANEL_ID},
-html:not(.${ACTIVE_CLASS}) #vrcfb-attribution,
-html:not(.${ACTIVE_CLASS}) #vrcfb-control-root { display: none !important; }
+html:not(.${ACTIVE_CLASS}) .vrcfb-attribution,
+html:not(.${ACTIVE_CLASS}) #vrcfb-control-root,
+html:not(.${ACTIVE_CLASS}) .${DISCLOSURE_CLASS},
+html.${LUCENE_CLASS} .${DISCLOSURE_CLASS} { display: none !important; }
+.${DISCLOSURE_CLASS} {
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+  min-width: 0;
+}
+.${DISCLOSURE_CLASS}[open] { flex-basis: 100%; }
+.${DISCLOSURE_CLASS} summary {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  gap: 8px;
+  min-height: 36px;
+  padding: 4px 10px;
+  list-style: none;
+  border: 1px solid var(--vrcfb-control-border);
+  border-radius: 8px;
+  background: var(--vrcfb-surface);
+  color: var(--vrcfb-text);
+  font-size: 13px;
+  cursor: pointer;
+}
+.${DISCLOSURE_CLASS} summary::-webkit-details-marker { display: none; }
+.${DISCLOSURE_CLASS} summary::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg) translateY(-2px);
+}
+.${DISCLOSURE_CLASS}[open] summary::after { transform: rotate(225deg); }
+.${DISCLOSURE_CLASS} summary:hover { background: var(--vrcfb-hover); }
+.${DISCLOSURE_CLASS}[open] summary,
+.${DISCLOSURE_CLASS}:has(.vrcfb-chip-active) summary {
+  color: var(--vrcfb-accent);
+  background: var(--vrcfb-selected);
+}
+.${DISCLOSURE_CLASS} #${PANEL_ID} { margin: 12px 0 0; }
+.${DISCLOSURE_CLASS} .vrcfb-panel-head > .vrcfb-panel-title { display: none; }
+.${DISCLOSURE_CLASS} #${PANEL_ID} .vrcfb-panel-head { justify-content: flex-end; }
 #${PANEL_ID} {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  box-sizing: border-box;
+  min-width: 0;
   margin: 0 0 16px;
-  font: 13px/1.4 system-ui, -apple-system, Segoe UI, sans-serif;
-  color: inherit;
+  border: 1px solid var(--vrcfb-border);
+  border-radius: 12px;
+  background: var(--vrcfb-raised);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--vrcfb-text);
 }
 /* Desktop: one page scrollbar. Mobile keeps Canny's own sidebar scrollport. */
 @media (min-width: 821px) {
@@ -161,66 +209,82 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--vrcfb-border);
 }
 #${PANEL_ID} .vrcfb-panel-title {
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  opacity: 0.7;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
 }
 #${PANEL_ID} .vrcfb-clear {
-  border: 1px solid rgba(127, 127, 127, 0.4);
-  background: transparent;
-  color: inherit;
-  border-radius: 6px;
+  border: 1px solid var(--vrcfb-control-border);
+  background: var(--vrcfb-surface);
+  color: var(--vrcfb-muted);
+  border-radius: 7px;
+  min-height: 28px;
   padding: 3px 8px;
-  font-size: 11px;
+  font: inherit;
+  font-size: 12px;
+  text-transform: none;
   cursor: pointer;
 }
+#${PANEL_ID} .vrcfb-clear:hover:not(:disabled) { background: var(--vrcfb-hover); }
 #${PANEL_ID} .vrcfb-clear[disabled] { opacity: 0.4; cursor: default; }
-#${PANEL_ID} .vrcfb-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+#${PANEL_ID} .vrcfb-chips:not(:empty) { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px 0; }
 #${PANEL_ID} .vrcfb-chip-active {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  background: rgba(37, 99, 235, 0.12);
-  border: 1px solid rgba(37, 99, 235, 0.35);
-  border-radius: 999px;
-  padding: 2px 8px;
-  font-size: 11px;
+  gap: 5px;
+  max-width: 100%;
+  color: var(--vrcfb-accent);
+  background: var(--vrcfb-selected);
+  border: 1px solid var(--vrcfb-border);
+  border-radius: 7px;
+  padding: 3px 7px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
 }
 #${PANEL_ID} .vrcfb-chip-active button {
+  flex: none;
   border: 0;
   background: transparent;
   color: inherit;
   cursor: pointer;
   font-size: 12px;
   line-height: 1;
-  padding: 0;
+  padding: 2px;
 }
-#${PANEL_ID} .vrcfb-sort { display: flex; flex-direction: column; gap: 4px; }
-#${PANEL_ID} .vrcfb-section { display: flex; flex-direction: column; gap: 6px; }
+#${PANEL_ID} .vrcfb-sort,
+#${PANEL_ID} .vrcfb-section { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+#${PANEL_ID} > .vrcfb-section,
+#${PANEL_ID} > .vrcfb-sort { padding: 11px 12px; border-bottom: 1px solid var(--vrcfb-border); }
+#${PANEL_ID} > .vrcfb-section:last-child { border-bottom: none; }
+#${PANEL_ID} .vrcfb-sort > span { font-size: 13px; font-weight: 650; }
 #${PANEL_ID} .vrcfb-section-heading {
-  font-size: 12px;
-  font-weight: 700;
+  font-size: 13px;
+  font-weight: 650;
   margin: 0;
 }
 #${PANEL_ID} .vrcfb-subheading {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
-  opacity: 0.7;
+  color: var(--vrcfb-muted);
   margin: 4px 0 0;
 }
-#${PANEL_ID} .vrcfb-hint { font-size: 11px; opacity: 0.6; margin: 0; }
-#${PANEL_ID} .vrcfb-facet-search {
+#${PANEL_ID} .vrcfb-hint { font-size: 12px; color: var(--vrcfb-muted); margin: 0; }
+#${PANEL_ID} .vrcfb-facet-search,
+#${PANEL_ID} .vrcfb-range input {
+  box-sizing: border-box;
   width: 100%;
-  padding: 4px 6px;
-  border-radius: 6px;
-  border: 1px solid rgba(127, 127, 127, 0.4);
-  background: inherit;
-  color: inherit;
-  font-size: 12px;
+  min-width: 0;
+  min-height: 32px;
+  padding: 4px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--vrcfb-control-border);
+  background: var(--vrcfb-surface);
+  color: var(--vrcfb-text);
+  font: inherit;
 }
 #${PANEL_ID} .vrcfb-list {
   display: flex;
@@ -232,40 +296,38 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
 #${PANEL_ID} .vrcfb-row {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
+  min-height: 26px;
   cursor: pointer;
-  padding: 1px 0;
+  padding: 3px 4px;
+  border-radius: 6px;
 }
-#${PANEL_ID} .vrcfb-row input { margin: 0; }
+#${PANEL_ID} .vrcfb-row:hover { background: var(--vrcfb-hover); }
+#${PANEL_ID} .vrcfb-row:has(input:checked) { background: var(--vrcfb-selected); }
+#${PANEL_ID} input[type="checkbox"] { flex: none; margin: 0; accent-color: var(--vrcfb-accent); }
+#${PANEL_ID} :focus-visible,
+.${DISCLOSURE_CLASS} summary:focus-visible { outline: 2px solid var(--vrcfb-accent); outline-offset: 1px; }
 #${PANEL_ID} .vrcfb-row-child { padding-left: 18px; }
 #${PANEL_ID} .vrcfb-row-label {
-  flex: 1 1 auto;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
-#${PANEL_ID} .vrcfb-count { opacity: 0.55; font-variant-numeric: tabular-nums; }
-#${PANEL_ID} .vrcfb-empty { opacity: 0.5; font-size: 11px; }
+#${PANEL_ID} .vrcfb-count { flex: none; color: var(--vrcfb-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+#${PANEL_ID} .vrcfb-empty { color: var(--vrcfb-muted); font-size: 12px; }
 #${PANEL_ID} .vrcfb-more {
   align-self: flex-start;
   border: 0;
   background: transparent;
-  color: #2563eb;
+  color: var(--vrcfb-accent);
   cursor: pointer;
-  font-size: 11px;
-  padding: 2px 0;
-}
-#${PANEL_ID} .vrcfb-range { display: flex; align-items: center; gap: 6px; }
-#${PANEL_ID} .vrcfb-range input {
-  width: 100%;
-  padding: 4px 6px;
-  border-radius: 6px;
-  border: 1px solid rgba(127, 127, 127, 0.4);
-  background: inherit;
-  color: inherit;
+  font: inherit;
   font-size: 12px;
+  text-transform: none;
+  padding: 5px 4px;
 }
-#${PANEL_ID} .vrcfb-range span { opacity: 0.5; }
+#${PANEL_ID} .vrcfb-range { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 6px; }
+#${PANEL_ID} .vrcfb-range span { color: var(--vrcfb-muted); }
 #${PANEL_ID} .vrcfb-toggle { display: flex; align-items: center; gap: 6px; cursor: pointer; }
 `;
 
@@ -316,6 +378,7 @@ function el<K extends keyof HTMLElementTagNameMap>(
 }
 
 function ensureStyles(target: Window & typeof globalThis): void {
+  ensureBridgeTheme(target.document);
   if (target.document.getElementById(STYLE_ID)) {
     return;
   }
@@ -564,6 +627,7 @@ function buildListSection(
     const input = el(doc, "input", "vrcfb-facet-search");
     input.type = "search";
     input.placeholder = `Filter ${section.label.toLowerCase()}…`;
+    input.setAttribute("aria-label", `Filter ${section.label.toLowerCase()}`);
     input.value = searchTextByAttr.get(section.attr) ?? "";
     input.addEventListener("input", () => {
       searchTextByAttr.set(section.attr, input.value);
@@ -591,6 +655,9 @@ function buildRangeControls(
   const maxInput = el(doc, "input");
   minInput.type = isDate ? "date" : "number";
   maxInput.type = isDate ? "date" : "number";
+  const label = ATTR_LABEL.get(attr) ?? attr;
+  minInput.setAttribute("aria-label", `${label} ${isDate ? "from" : "minimum"}`);
+  maxInput.setAttribute("aria-label", `${label} ${isDate ? "to" : "maximum"}`);
   if (!isDate) {
     minInput.placeholder = "min";
     maxInput.placeholder = "max";
@@ -691,9 +758,10 @@ function buildSort(
   registerUpdate: (fn: () => void) => void,
 ): HTMLElement {
   const wrap = el(doc, "div", "vrcfb-sort");
-  wrap.appendChild(el(doc, "span", "vrcfb-panel-title", "Sort"));
+  wrap.appendChild(el(doc, "span", undefined, "Sort"));
   const dropdown = createCannyDropdown({
     doc,
+    label: "Sort posts",
     options: SORT_OPTIONS,
     value:
       getEffectiveSort(readActiveSearchQuery(target)) || DEFAULT_SORT,
@@ -772,7 +840,7 @@ function buildPanel(
   };
 
   const head = el(doc, "div", "vrcfb-panel-head");
-  head.appendChild(el(doc, "span", "vrcfb-panel-title", "Filters"));
+  head.appendChild(el(doc, "h2", "vrcfb-panel-title", "Filters"));
   const clear = el(doc, "button", "vrcfb-clear", "Clear all");
   clear.type = "button";
   clear.addEventListener("click", () => {
@@ -825,40 +893,44 @@ export function installFilterSidebar(
   ensureStyles(target);
   bridgeWindow = target;
 
-  let update: (() => void) | null = null;
+  const doc = target.document;
+  const narrow = target.matchMedia("(max-width: 820px)");
+  const disclosure = el(doc, "details", DISCLOSURE_CLASS);
+  disclosure.appendChild(el(doc, "summary", undefined, "Filters"));
+  let built: ReturnType<typeof buildPanel> | undefined;
 
   const mount = (): void => {
-    const doc = target.document;
     if (!isLocationCovered(target)) {
-      doc.getElementById(PANEL_ID)?.remove();
+      built?.panel.remove();
+      disclosure.remove();
       return;
     }
-    if (doc.getElementById(PANEL_ID)) {
-      return;
+
+    const toolbar = narrow.matches ? findBoardToolbar(doc) : null;
+    if (toolbar?.classList.contains(BOARD_TOOLBAR_CLASS)) {
+      if (disclosure.parentElement !== toolbar) toolbar.appendChild(disclosure);
+      if (built?.panel.parentElement === disclosure) return;
+      built ??= buildPanel(target, onRefresh);
+      disclosure.appendChild(built.panel);
+    } else {
+      disclosure.remove();
+      const container = doc.querySelector<HTMLElement>(SIDEBAR_CONTAINER_SELECTOR);
+      if (!container || built?.panel.parentElement === container) return;
+      built ??= buildPanel(target, onRefresh);
+      container.prepend(built.panel);
     }
-    const container = doc.querySelector<HTMLElement>(SIDEBAR_CONTAINER_SELECTOR);
-    if (!container) {
-      return;
-    }
-    const built = buildPanel(target, onRefresh);
-    update = built.update;
-    container.insertBefore(built.panel, container.firstChild);
-    // Populate facet counts whenever the panel (re)appears, e.g. after SPA
-    // navigation re-renders Canny's sidebar.
     onVisible?.();
   };
 
   mount();
-
-  const observer = new MutationObserver(() => {
-    if (!target.document.getElementById(PANEL_ID)) {
-      mount();
-    }
-  });
-  observer.observe(target.document.documentElement, {
+  const observer = new MutationObserver(mount);
+  observer.observe(doc.documentElement, {
     childList: true,
     subtree: true,
   });
+  narrow.addEventListener("change", mount);
+  onRouteChange(target, mount);
+  onCoverageChange(mount);
 
   onFacets((facets: SearchFacets) => {
     const boardName = facets.facets.board_name ?? facetData.facets.board_name;
@@ -870,14 +942,14 @@ export function installFilterSidebar(
         ...(boardName ? { board_name: boardName } : {}),
       },
     };
-    update?.();
+    built?.update();
   });
 
   onFilterStateChange(() => {
-    update?.();
+    built?.update();
   });
 
   installSearchQueryWatch(target, () => {
-    update?.();
+    built?.update();
   });
 }

@@ -1,4 +1,7 @@
+import { ensureBridgeTheme } from "./bridge-theme";
 import { createCannyDropdown } from "./canny-dropdown";
+import { BOARD_TOOLBAR_CLASS, findBoardSearchInput, findBoardToolbar } from "./canny-query";
+import { isLocationCovered, onCoverageChange, onRouteChange } from "./coverage";
 import {
   DEFAULT_SORT,
   getEffectiveSort,
@@ -28,28 +31,79 @@ const CONTROL_CSS = `
   flex-wrap: wrap;
   gap: 8px;
 }
-#${CONTROL_ID} {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
-  padding: 4px 8px;
-  border-radius: 8px;
-  background: rgba(17, 24, 39, 0.06);
-  color: inherit;
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  font: 12px/1.3 system-ui, -apple-system, Segoe UI, sans-serif;
+.${BOARD_TOOLBAR_CLASS}:has(#${CONTROL_ID}) > :has(> button[aria-label="Sort and filter posts"]) {
+  display: none;
 }
-#${CONTROL_ID} label {
+.${BOARD_TOOLBAR_CLASS}:has(#${CONTROL_ID}) > :has(input[aria-label="Search this board"]) {
+  flex: 1 1 12rem;
+  min-width: 0;
+  margin-inline-start: 0;
+}
+.${BOARD_TOOLBAR_CLASS}:has(#${CONTROL_ID}) > :has(input[aria-label="Search this board"]) > div {
+  width: 100%;
+}
+#${CONTROL_ID} {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  min-height: 36px;
+  color: var(--vrcfb-text);
+  font: inherit;
+  font-size: 13px;
+}
+@media (max-width: 820px) {
+  .${BOARD_TOOLBAR_CLASS}:has(#${CONTROL_ID}) > :has(input[aria-label="Search this board"]) { flex-basis: 100%; }
+  .${BOARD_TOOLBAR_CLASS} > #${CONTROL_ID} { flex: 1 1 auto; }
+}
+#${CONTROL_ID} .vrcfb-syntax-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  box-sizing: border-box;
+  gap: 7px;
+  min-height: 36px;
+  padding: 4px 10px;
+  border: 1px solid var(--vrcfb-control-border);
+  border-radius: 8px;
+  background: var(--vrcfb-surface);
   white-space: nowrap;
   cursor: pointer;
-  margin: 0;
 }
-#${CONTROL_ID} input {
+#${CONTROL_ID} .vrcfb-syntax-toggle:hover { background: var(--vrcfb-hover); }
+#${CONTROL_ID} .vrcfb-syntax-toggle:has(input:checked) {
+  color: var(--vrcfb-accent);
+  background: var(--vrcfb-selected);
+}
+#${CONTROL_ID} .vrcfb-syntax-toggle input {
+  appearance: none;
+  box-sizing: border-box;
+  position: relative;
+  width: 26px;
+  height: 15px;
   margin: 0;
+  border: 1px solid var(--vrcfb-control-border);
+  border-radius: 99px;
+  background: var(--vrcfb-hover);
+  cursor: pointer;
+}
+#${CONTROL_ID} .vrcfb-syntax-toggle input::before {
+  content: "";
+  position: absolute;
+  inset: 2px auto 2px 2px;
+  width: 9px;
+  border-radius: 50%;
+  background: var(--vrcfb-muted);
+}
+#${CONTROL_ID} .vrcfb-syntax-toggle input:checked { border-color: var(--vrcfb-accent); }
+#${CONTROL_ID} .vrcfb-syntax-toggle input:checked::before {
+  inset-inline: auto 2px;
+  background: var(--vrcfb-accent);
+}
+#${CONTROL_ID} :focus-visible,
+#${HELP_ID}:focus-visible {
+  outline: 2px solid var(--vrcfb-accent);
+  outline-offset: 2px;
 }
 #${CONTROL_ID} .vrcfb-control-sort {
   display: none;
@@ -64,23 +118,27 @@ html.${LUCENE_CLASS} #${CONTROL_ID} .vrcfb-control-sort {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 18px;
-  height: 18px;
+  width: 36px;
+  height: 36px;
   padding: 0;
-  border: 1px solid rgba(0, 0, 0, 0.12);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.7);
-  color: #4b5563;
-  font: 650 11px/1 system-ui, sans-serif;
+  border: 1px solid var(--vrcfb-control-border);
+  border-radius: 8px;
+  background: var(--vrcfb-surface);
+  color: var(--vrcfb-muted);
+  font: inherit;
+  font-weight: 650;
   cursor: pointer;
 }
 #${CONTROL_ID} .vrcfb-help-btn:hover,
 #${CONTROL_ID} .vrcfb-help-btn[aria-expanded="true"] {
-  color: #2563eb;
-  border-color: rgba(37, 99, 235, 0.35);
+  color: var(--vrcfb-accent);
+  background: var(--vrcfb-selected);
 }
 #${CONTROL_ID} .vrcfb-private-status {
-  opacity: 0.75;
+  padding: 3px 8px;
+  border-radius: 999px;
+  color: var(--vrcfb-muted);
+  background: var(--vrcfb-hover);
   white-space: nowrap;
   max-width: 180px;
   overflow: hidden;
@@ -92,60 +150,65 @@ html.${LUCENE_CLASS} #${CONTROL_ID} .vrcfb-control-sort {
 #${HELP_ID} {
   position: fixed;
   z-index: 2147482001;
-  width: min(480px, calc(100vw - 24px));
-  max-height: min(70vh, 560px);
+  box-sizing: border-box;
+  width: min(500px, calc(100vw - 24px));
   overflow: auto;
-  padding: 12px 14px 14px;
+  overscroll-behavior: contain;
+  padding: 15px;
   border-radius: 12px;
-  background: rgba(17, 24, 39, 0.96);
-  color: #e5e7eb;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
-  font: 11px/1.45 system-ui, -apple-system, Segoe UI, sans-serif;
+  background: var(--vrcfb-raised);
+  color: var(--vrcfb-text);
+  border: 1px solid var(--vrcfb-border);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.19);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.45;
 }
 #${HELP_ID}[hidden] {
   display: none;
 }
 #${HELP_ID} h3 {
   margin: 0 0 8px;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 650;
 }
 #${HELP_ID} h4 {
-  margin: 12px 0 6px;
-  font-size: 11px;
+  margin: 16px 0 6px;
+  font-size: 13px;
   font-weight: 650;
-  color: #d1d5db;
+  color: inherit;
 }
 #${HELP_ID} ul {
   margin: 0 0 10px;
   padding-left: 16px;
-  color: #9ca3af;
+  color: var(--vrcfb-muted);
 }
 #${HELP_ID} table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 10px;
+  font-size: 12px;
 }
 #${HELP_ID} th,
 #${HELP_ID} td {
-  padding: 4px 0;
+  padding: 6px 6px 6px 0;
+  border-bottom: 1px solid var(--vrcfb-border);
   vertical-align: top;
   text-align: left;
 }
 #${HELP_ID} th {
-  color: #9ca3af;
+  color: var(--vrcfb-muted);
   font-weight: 600;
   padding-bottom: 6px;
 }
 #${HELP_ID} code {
-  font: 10px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace;
-  color: #bfdbfe;
-  word-break: break-word;
+  font: 11px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--vrcfb-accent);
+  overflow-wrap: anywhere;
 }
 `;
 
 function ensureStyles(): void {
+  ensureBridgeTheme(document);
   if (document.getElementById(STYLE_ID)) {
     return;
   }
@@ -155,20 +218,11 @@ function ensureStyles(): void {
   document.documentElement.appendChild(style);
 }
 
-function findSearchBar(): HTMLElement | null {
-  const input = document.querySelector<HTMLInputElement>(
-    '.searchContainer input[placeholder="Search…"]',
-  );
-  if (!input) {
-    return null;
-  }
-  return input.closest(".searchBar");
-}
-
 function buildHelpPanel(): HTMLElement {
   const panel = document.createElement("aside");
   panel.id = HELP_ID;
   panel.hidden = true;
+  panel.tabIndex = -1;
   panel.setAttribute("role", "dialog");
   panel.setAttribute("aria-label", "Lucene search syntax help");
 
@@ -222,10 +276,14 @@ function buildHelpPanel(): HTMLElement {
 
 function positionHelpPanel(panel: HTMLElement, anchor: HTMLElement): void {
   const rect = anchor.getBoundingClientRect();
-  panel.style.right = `${Math.max(12, window.innerWidth - rect.right)}px`;
-  panel.style.top = `${rect.bottom + 8}px`;
-  panel.style.bottom = "auto";
-  panel.style.left = "auto";
+  const gap = 12;
+  const below = window.innerHeight - rect.bottom - 2 * gap;
+  const above = rect.top - 2 * gap;
+  const showAbove = below < 270 && above > below;
+  panel.style.left = `${Math.max(gap, Math.min(rect.left, window.innerWidth - panel.offsetWidth - gap))}px`;
+  panel.style.top = showAbove ? "auto" : `${rect.bottom + gap}px`;
+  panel.style.bottom = showAbove ? `${window.innerHeight - rect.top + gap}px` : "auto";
+  panel.style.maxHeight = `${Math.max(0, Math.min(560, showAbove ? above : below))}px`;
 }
 
 function createControlRoot(
@@ -241,8 +299,10 @@ function createControlRoot(
   root.id = CONTROL_ID;
 
   const luceneLabel = document.createElement("label");
+  luceneLabel.className = "vrcfb-syntax-toggle";
   const luceneInput = document.createElement("input");
   luceneInput.type = "checkbox";
+  luceneInput.setAttribute("role", "switch");
   luceneInput.checked = current.luceneMode;
   luceneInput.addEventListener("change", () => {
     current = { ...current, luceneMode: luceneInput.checked };
@@ -253,13 +313,14 @@ function createControlRoot(
       }
     });
   });
-  luceneLabel.append(luceneInput, document.createTextNode("Lucene"));
+  luceneLabel.append(luceneInput, document.createTextNode("Lucene syntax"));
 
   const sortLabel = document.createElement("label");
   sortLabel.className = "vrcfb-control-sort";
   sortLabel.appendChild(document.createTextNode("Sort"));
   const sortDropdown = createCannyDropdown({
     doc: document,
+    label: "Sort posts",
     options: SORT_OPTIONS,
     value:
       getEffectiveSort(readActiveSearchQuery(target)) || DEFAULT_SORT,
@@ -284,15 +345,18 @@ function createControlRoot(
   helpBtn.className = "vrcfb-help-btn";
   helpBtn.textContent = "?";
   helpBtn.title = "Lucene syntax and sorting help";
+  helpBtn.setAttribute("aria-label", helpBtn.title);
+  helpBtn.setAttribute("aria-controls", HELP_ID);
   helpBtn.setAttribute("aria-expanded", "false");
 
   helpBtn.addEventListener("click", () => {
     const open = helpPanel.hidden;
-    if (open) {
-      positionHelpPanel(helpPanel, helpBtn);
-    }
     helpPanel.hidden = !open;
     helpBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) {
+      positionHelpPanel(helpPanel, helpBtn);
+      helpPanel.focus({ preventScroll: true });
+    }
   });
 
   root.append(luceneLabel, sortLabel, helpBtn);
@@ -339,22 +403,34 @@ export function mountBridgeControl(
 ): void {
   ensureStyles();
 
-  let helpPanel = document.getElementById(HELP_ID);
-  if (!helpPanel) {
-    helpPanel = buildHelpPanel();
+  const existingHelpPanel = document.getElementById(HELP_ID);
+  const helpPanel = existingHelpPanel ?? buildHelpPanel();
+  if (!existingHelpPanel) {
     document.documentElement.appendChild(helpPanel);
+
+    helpPanel.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      const helpBtn = document.querySelector<HTMLElement>(`#${CONTROL_ID} .vrcfb-help-btn`);
+      helpPanel.hidden = true;
+      helpBtn?.setAttribute("aria-expanded", "false");
+      helpBtn?.focus();
+      event.stopPropagation();
+    });
+    target.addEventListener("resize", () => {
+      const helpBtn = document.querySelector<HTMLElement>(`#${CONTROL_ID} .vrcfb-help-btn`);
+      if (helpBtn && !helpPanel.hidden) positionHelpPanel(helpPanel, helpBtn);
+    });
 
     document.addEventListener(
       "click",
       (event) => {
-        if (helpPanel?.hidden) {
+        if (helpPanel.hidden) {
           return;
         }
         const target = event.target;
         const helpBtn = document.querySelector(`#${CONTROL_ID} .vrcfb-help-btn`);
         if (
           target instanceof Node &&
-          helpPanel &&
           !helpPanel.contains(target) &&
           !(helpBtn instanceof Node && helpBtn.contains(target))
         ) {
@@ -368,40 +444,40 @@ export function mountBridgeControl(
     );
   }
 
-  const mount = (): boolean => {
-    if (document.getElementById(CONTROL_ID)) {
-      return true;
+  let root: HTMLElement | undefined;
+  const mount = (): void => {
+    const toolbar = isLocationCovered(target) ? findBoardToolbar(document) : null;
+    if (!toolbar) {
+      root?.remove();
+      helpPanel.hidden = true;
+      root?.querySelector(".vrcfb-help-btn")?.setAttribute("aria-expanded", "false");
+      return;
     }
-    const searchBar = findSearchBar();
-    if (!searchBar) {
-      return false;
-    }
-    const root = createControlRoot(
+    if (root?.parentElement === toolbar) return;
+
+    root ??= createControlRoot(
       storage,
       initial,
       target,
       onChange,
       onSearchRefresh,
-      helpPanel!,
+      helpPanel,
     );
-    searchBar.appendChild(root);
+    const searchInput = findBoardSearchInput(document);
+    const searchGroup = Array.from(toolbar.children).find((child) => child.contains(searchInput));
+    if (searchGroup) searchGroup.after(root);
+    else toolbar.append(root);
     if (readActiveSearchQuery(target)) {
       target.setTimeout(() => onSearchRefresh(), 100);
     }
-    return true;
   };
 
-  if (mount()) {
-    return;
-  }
-
-  const observer = new MutationObserver(() => {
-    if (mount()) {
-      observer.disconnect();
-    }
-  });
+  mount();
+  const observer = new MutationObserver(mount);
   observer.observe(document.documentElement, {
     childList: true,
     subtree: true,
   });
+  onRouteChange(target, mount);
+  onCoverageChange(mount);
 }

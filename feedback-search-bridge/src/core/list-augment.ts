@@ -1,3 +1,6 @@
+import { ensureBridgeTheme } from "./bridge-theme";
+import { boardPostKey, boardPostLinks } from "./canny-post-links";
+import { readActiveSearchQuery } from "./canny-query";
 import { onSearchContext } from "./search-handler";
 import { isLocationCovered } from "./coverage";
 import type { SearchContext } from "./types";
@@ -5,27 +8,33 @@ import type { SearchContext } from "./types";
 const STYLE_ID = "vrcfb-augment-style";
 const META_CLASS = "vrcfb-post-meta";
 const HIGHLIGHT_NAME = "vrcfb-search";
-const POST_ITEM_SELECTOR = ".postListItem, .postListItemV2";
 
 const AUGMENT_CSS = `
 .${META_CLASS} {
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
-  color: inherit;
-  white-space: nowrap;
+  gap: 3px 7px;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 3px;
+  color: var(--vrcfb-muted);
+  font-size: 12px;
+  line-height: 1.4;
 }
 .${META_CLASS} .vrcfb-chip {
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  min-width: 0;
+  max-width: 100%;
 }
 .${META_CLASS} .vrcfb-sep {
   opacity: 0.55;
 }
 .${META_CLASS} .vrcfb-avatar {
-  width: 14px;
-  height: 14px;
+  width: 16px;
+  height: 16px;
   border-radius: 999px;
   object-fit: cover;
   flex-shrink: 0;
@@ -34,22 +43,24 @@ const AUGMENT_CSS = `
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: rgba(127, 127, 127, 0.28);
-  color: currentColor;
-  font-size: 8px;
+  background: var(--vrcfb-selected);
+  color: var(--vrcfb-accent);
+  font-size: 9px;
   font-weight: 650;
   text-transform: uppercase;
 }
 .${META_CLASS} .vrcfb-author {
-  font-weight: 600;
+  color: var(--vrcfb-text);
+  font-weight: 550;
   overflow: hidden;
   text-overflow: ellipsis;
+  white-space: nowrap;
   max-width: 200px;
 }
+.${META_CLASS} time { white-space: nowrap; }
 ::highlight(${HIGHLIGHT_NAME}) {
-  background-color: rgba(250, 204, 21, 0.45);
-  color: inherit;
-  border-radius: 2px;
+  background-color: #ffe8ac;
+  color: #31270f;
 }
 `;
 
@@ -62,8 +73,7 @@ type PostMeta = {
 
 export type { PostMeta };
 
-let metaByUrlName = new Map<string, PostMeta>();
-let activeTerms: string[] = [];
+const metaByPost = new Map<string, PostMeta>();
 
 function readString(obj: unknown, key: string): string {
   if (!obj || typeof obj !== "object" || Array.isArray(obj)) {
@@ -118,6 +128,7 @@ function extractTerms(query: string): string[] {
 }
 
 function ensureStyles(target: Window & typeof globalThis): void {
+  ensureBridgeTheme(target.document);
   if (target.document.getElementById(STYLE_ID)) {
     return;
   }
@@ -125,22 +136,6 @@ function ensureStyles(target: Window & typeof globalThis): void {
   style.id = STYLE_ID;
   style.textContent = AUGMENT_CSS;
   target.document.documentElement.appendChild(style);
-}
-
-function urlNameFromLink(link: HTMLAnchorElement): string | null {
-  const href = link.getAttribute("href");
-  if (!href) {
-    return null;
-  }
-  const match = href.match(/\/p\/([^/?#]+)/);
-  if (!match) {
-    return null;
-  }
-  try {
-    return decodeURIComponent(match[1]);
-  } catch {
-    return match[1];
-  }
 }
 
 function appendSeparator(doc: Document, parent: HTMLElement): void {
@@ -163,11 +158,9 @@ export function postMetaFromHit(hit: Record<string, unknown>): PostMeta {
 
 export function buildPostMeta(doc: Document, meta: PostMeta): HTMLElement {
   const group = doc.createElement("span");
-  group.className = `${META_CLASS} text-secondary-foreground text-sm`;
+  group.className = META_CLASS;
 
   if (meta.authorName) {
-    appendSeparator(doc, group);
-
     const chip = doc.createElement("span");
     chip.className = "vrcfb-chip";
 
@@ -196,7 +189,7 @@ export function buildPostMeta(doc: Document, meta: PostMeta): HTMLElement {
   }
 
   if (meta.createdLabel) {
-    appendSeparator(doc, group);
+    if (meta.authorName) appendSeparator(doc, group);
 
     const chip = doc.createElement("span");
     chip.className = "vrcfb-chip";
@@ -212,49 +205,16 @@ export function buildPostMeta(doc: Document, meta: PostMeta): HTMLElement {
   return group;
 }
 
-function buildMetaGroup(
-  target: Window & typeof globalThis,
-  meta: PostMeta,
-): HTMLElement {
-  return buildPostMeta(target.document, meta);
-}
-
-function findMetaTarget(item: HTMLElement): HTMLElement | null {
-  const body = item.querySelector<HTMLElement>(".postListItemBody");
-  if (body) {
-    const row = body.lastElementChild;
-    return row instanceof HTMLElement ? row : body;
-  }
-  return item.querySelector<HTMLElement>(".body");
-}
-
 function augmentAll(target: Window & typeof globalThis): void {
-  const items = Array.from(
-    target.document.querySelectorAll<HTMLElement>(POST_ITEM_SELECTOR),
-  );
-  for (const item of items) {
-    if (item.closest("#vrcfb-roadmap")) {
-      continue;
-    }
-    const link = item.querySelector<HTMLAnchorElement>("a.postLink");
-    const metaTarget = findMetaTarget(item);
-    if (!link || !metaTarget) {
-      continue;
-    }
-
-    const urlName = urlNameFromLink(link);
-    const meta = urlName ? metaByUrlName.get(urlName) : undefined;
-
-    const existing = item.querySelector(`.${META_CLASS}`);
-    if (!meta) {
+  for (const link of boardPostLinks(target.document)) {
+    const meta = metaByPost.get(boardPostKey(link));
+    const existing = link.querySelector(`.${META_CLASS}`);
+    if (!meta || (!meta.authorName && !meta.createdLabel)) {
       existing?.remove();
-      continue;
+    } else if (!existing) {
+      const body = link.querySelector(".postListItemBody, .body") ?? link.firstElementChild ?? link;
+      body.appendChild(buildPostMeta(target.document, meta));
     }
-    if (existing) {
-      continue;
-    }
-
-    metaTarget.appendChild(buildMetaGroup(target, meta));
   }
 }
 
@@ -270,35 +230,28 @@ function applyHighlights(target: Window & typeof globalThis): void {
   }
 
   cssApi.highlights.delete(HIGHLIGHT_NAME);
+  const activeTerms = extractTerms(readActiveSearchQuery(target));
   if (activeTerms.length === 0) {
     return;
   }
 
-  const lowerTerms = activeTerms.map((term) => term.toLowerCase());
   const ranges: Range[] = [];
-  const items = Array.from(
-    target.document.querySelectorAll<HTMLElement>(POST_ITEM_SELECTOR),
+  const pattern = new RegExp(
+    activeTerms.map((term) => term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"),
+    "giu",
   );
 
-  for (const item of items) {
-    if (item.closest("#vrcfb-roadmap")) {
-      continue;
-    }
-    const walker = target.document.createTreeWalker(item, NodeFilter.SHOW_TEXT);
+  for (const link of boardPostLinks(target.document)) {
+    const walker = target.document.createTreeWalker(link, NodeFilter.SHOW_TEXT);
     let node = walker.nextNode();
     while (node) {
-      if (!node.parentElement?.closest(`.${META_CLASS}`)) {
+      if (!node.parentElement?.closest(`mark, .${META_CLASS}`)) {
         const text = node.nodeValue ?? "";
-        const lower = text.toLowerCase();
-        for (const term of lowerTerms) {
-          let index = lower.indexOf(term);
-          while (index !== -1) {
-            const range = target.document.createRange();
-            range.setStart(node, index);
-            range.setEnd(node, index + term.length);
-            ranges.push(range);
-            index = lower.indexOf(term, index + term.length);
-          }
+        for (const match of text.matchAll(pattern)) {
+          const range = target.document.createRange();
+          range.setStart(node, match.index);
+          range.setEnd(node, match.index + match[0].length);
+          ranges.push(range);
         }
       }
       node = walker.nextNode();
@@ -332,22 +285,12 @@ export function installListAugment(
   };
 
   onSearchContext((context: SearchContext) => {
-    const posts = context.cannyResponse.result?.posts ?? [];
-    const next = new Map<string, PostMeta>();
-    for (const post of posts) {
+    // Facet refreshes can return a different page from the one Canny is showing.
+    for (const post of context.cannyResponse.result?.posts ?? []) {
       const urlName = readString(post, "urlName");
-      if (!urlName) {
-        continue;
-      }
-      next.set(urlName, {
-        authorName: readString(post.author, "name"),
-        avatarURL: readString(post.author, "avatarURL"),
-        createdLabel: formatCreatedAt(post.created),
-        createdISO: typeof post.created === "string" ? post.created : "",
-      });
+      const board = readString(post.board, "urlName") || readString(context.cannyBody, "currentBoard");
+      if (board && urlName) metaByPost.set(`${board}/${urlName}`, postMetaFromHit(post));
     }
-    metaByUrlName = next;
-    activeTerms = extractTerms(readString(context.cannyBody, "textSearch"));
     refresh();
   });
 

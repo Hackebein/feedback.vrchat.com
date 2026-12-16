@@ -20,15 +20,14 @@ import {
   Pagination,
   RefinementList,
   SearchBox,
-  Snippet,
   SortBy,
-  Stats,
   ToggleRefinement,
   useCurrentRefinements,
   useInstantSearch,
   useRange,
   useRefinementList,
   useSearchBox,
+  useStats,
 } from "react-instantsearch";
 import type { Hit, StateMapping, UiState } from "instantsearch.js/es/types";
 import type { RefinementListItem } from "instantsearch.js/es/connectors/refinement-list/connectRefinementList";
@@ -364,12 +363,29 @@ const indexName = FEEDBACK_INDEX;
 
 type RouteState = Record<string, unknown>;
 
-/** Lucene-style field names shown in chips (maps InstantSearch facet `attribute` strings). */
-const ATTR_DISPLAY_LABEL: Record<string, string> = Object.fromEntries([
-  ...REFINEMENT_LIST_ATTRS.map((e) => [e.attr, e.urlKey]),
-  ...RANGE_ATTRS.map((e) => [e.attr, e.urlKey]),
-  ...TOGGLE_ATTRS.map((e) => [e.attr, e.urlKey]),
-]);
+const ATTR_DISPLAY_LABEL: Record<string, string> = {
+  board_name: "Board",
+  status: "Status",
+  category_name: "Category",
+  aiCategories: "AI category",
+  [POST_AUTHOR_FACET]: "Author",
+  voter_name: "Voted by",
+  comment_author_name: "Comment author",
+  score: "Votes",
+  maxScore: "Max votes",
+  commentCount: "Comment count",
+  mergeCount: "Merge count",
+  trendingScore: "Trending",
+  comment_likeCount: "Comment likes",
+  post_created: "Created",
+  post_updated: "Updated",
+  post_statusChanged: "Status changed",
+  comment_created: "Comment created",
+  vote_highEngagement: "High engagement",
+  vote_moderateEngagement: "Moderate engagement",
+  vote_lowEngagement: "Low engagement",
+  comment_pinned: "Pinned comment",
+};
 
 function ActiveRefinements() {
   const { items } = useCurrentRefinements();
@@ -380,7 +396,7 @@ function ActiveRefinements() {
           const label = ATTR_DISPLAY_LABEL[item.attribute] ?? item.label;
           return (
             <li className="current-refinements-item" key={`${item.indexName}/${item.attribute}`}>
-              <span className="current-refinements-label">{label.charAt(0).toUpperCase() + label.slice(1)}: </span>
+              <span className="current-refinements-label">{label}</span>
               {item.refinements.map((refinement) => {
                 const value = String(refinement.value);
                 const isPostAuthor = item.attribute === POST_AUTHOR_FACET;
@@ -1417,19 +1433,18 @@ function CommentsThread({
     return null;
   }
   const roots = buildCommentThreadTree(comments);
+  const countLabel = formatCommentLabel(comments.length);
   return (
-    <section className="comments-thread">
-      <div className="comments-heading-row">
-        <h3 className="comments-heading">{formatCommentLabel(comments.length)}</h3>
-        <button
-          type="button"
-          className="comments-toggle"
-          aria-expanded={showComments}
-          onClick={() => setShowComments((v) => !v)}
-        >
-          {showComments ? "Hide Comments" : "Show Comments"}
-        </button>
-      </div>
+    <div className="comments-thread">
+      <button
+        type="button"
+        className="comments-toggle"
+        aria-expanded={showComments}
+        aria-label={`${showComments ? "Hide" : "Show"} ${countLabel}`}
+        onClick={() => setShowComments((v) => !v)}
+      >
+        {countLabel}
+      </button>
       {showComments ? (
         <ul className="comments-list">
           {roots.map((node, idx) => (
@@ -1447,7 +1462,7 @@ function CommentsThread({
           ))}
         </ul>
       ) : null}
-    </section>
+    </div>
   );
 }
 
@@ -1615,8 +1630,19 @@ function readHitVoteCount(hit: Record<string, unknown>): number | undefined {
   return undefined;
 }
 
+function previewPostDetails(details: string): string {
+  const text = details
+    .replace(/!?\[([^\]\n]*)\]\([^\n)]*\)/g, "$1")
+    .replace(/^\s{0,3}(?:[#>*-]+)\s+/gm, "")
+    .replace(/`/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return text.length > 320 ? `${text.slice(0, 320).trimEnd()}…` : text;
+}
+
 function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
   const terms = useQueryTerms();
+  const [detailsOpen, setDetailsOpen] = useState(false);
   const userNameById = useMemo(() => buildCannyUserNameMap(hit), [hit]);
   const urlName = typeof hit.urlName === "string" ? hit.urlName : undefined;
   const boardSlug = readBoardSlug(hit);
@@ -1631,33 +1657,13 @@ function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
   const details = substituteCannyMentions(detailsRaw, userNameById);
   const postImages = readImageUrls(hit.imageURLs);
   const postFiles = readFileAttachments(hit.files);
-  const hasAttachments = postImages.length > 0 || postFiles.length > 0;
+  const hasDetails = details.trim().length > 0;
+  const attachmentCount = postImages.length + postFiles.length;
+  const attachmentLabel = `${attachmentCount} ${attachmentCount === 1 ? "attachment" : "attachments"}`;
+  const preview = previewPostDetails(details);
   const visibleComments = readVisibleComments(hit.comments);
   const aiCategories = readAiCategories(hit);
   const boardLabel = boardName || boardSlug;
-  const statsParts: ReactNode[] = [];
-  if (boardLabel) statsParts.push(<span key="board">{boardLabel}</span>);
-  if (authorName)
-    statsParts.push(
-      <span key="author" className="hit-author">
-        By
-        <AuthorAvatar avatarUrl={authorAvatarUrl} name={authorName} />
-        {highlightInline(authorName, terms)}
-      </span>,
-    );
-  if (status)
-    statsParts.push(
-      <span key="status" className="hit-status">
-        {status}
-      </span>,
-    );
-  if (voteCount !== undefined)
-    statsParts.push(
-      <span key="votes" className="hit-votes">
-        {voteCount === 1 ? "1 vote" : `${voteCount} votes`}
-      </span>,
-    );
-  if (createdLabel) statsParts.push(<span key="created">Created {createdLabel}</span>);
 
   const objectId =
     typeof hit.objectID === "string" && hit.objectID
@@ -1669,32 +1675,47 @@ function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
       className="hit-card"
       data-object-id={objectId || undefined}
     >
-      <header className="hit-title-row">
-        <span className="hit-title">
-          {postUrl ? (
-            <a
-              className="hit-title-link"
-              href={postUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Highlight attribute="title" hit={hit} />
-            </a>
-          ) : (
-            <Highlight attribute="title" hit={hit} />
+      <header className="hit-header">
+        {voteCount !== undefined && (
+          <div className="hit-votes">
+            <strong>{voteCount.toLocaleString()}</strong>
+            <span>{voteCount === 1 ? "vote" : "votes"}</span>
+          </div>
+        )}
+        <div className="hit-heading">
+          {(boardLabel || status) && (
+            <div className="hit-context">
+              {boardLabel && <span className="hit-board">{boardLabel}</span>}
+              {status && <span className="hit-status" data-status={status.toLowerCase()}>{status}</span>}
+            </div>
           )}
-        </span>
+          <h2 className="hit-title">
+            {postUrl ? (
+              <a
+                className="hit-title-link"
+                href={postUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Highlight attribute="title" hit={hit} />
+              </a>
+            ) : (
+              <Highlight attribute="title" hit={hit} />
+            )}
+          </h2>
+          {(authorName || createdLabel) && (
+            <div className="hit-stats">
+              {authorName && (
+                <span className="hit-author">
+                  <AuthorAvatar avatarUrl={authorAvatarUrl} name={authorName} />
+                  {highlightInline(authorName, terms)}
+                </span>
+              )}
+              {createdLabel && <span>{createdLabel}</span>}
+            </div>
+          )}
+        </div>
       </header>
-      {statsParts.length > 0 ? (
-        <p className="hit-stats">
-          {statsParts.map((part, idx) => (
-            <Fragment key={idx}>
-              {idx > 0 ? " · " : null}
-              {part}
-            </Fragment>
-          ))}
-        </p>
-      ) : null}
       {aiCategories.length > 0 ? (
         <ul className="ai-category-list" aria-label="AI categories">
           {aiCategories.map((cid) => (
@@ -1708,18 +1729,72 @@ function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
           ))}
         </ul>
       ) : null}
-      <div
-        className={
-          "hit-body" + (hasAttachments ? " has-attachments" : "")
-        }
-      >
-        <div className="hit-body-text">
-          <MarkdownText source={details} highlightTerms={terms} />
-        </div>
-        <Attachments imageUrls={postImages} files={postFiles} />
-      </div>
+      {(hasDetails || attachmentCount > 0) && (
+        <details className="hit-details" onToggle={(event) => setDetailsOpen(event.currentTarget.open)}>
+          <summary aria-label={attachmentCount ? `Post details, ${attachmentLabel}` : "Post details"}>
+            {preview && <span className="hit-preview">{highlightInline(preview, terms)}</span>}
+            <span className="hit-details-label">
+              {detailsOpen ? "Hide details" : "Read details"}
+              {attachmentCount > 0 && ` · ${attachmentLabel}`}
+            </span>
+          </summary>
+          {detailsOpen && (
+            <div className={hasDetails && attachmentCount ? "hit-body has-attachments" : "hit-body"}>
+              {hasDetails && (
+                <div className="hit-body-text">
+                  <MarkdownText source={details} highlightTerms={terms} />
+                </div>
+              )}
+              <Attachments imageUrls={postImages} files={postFiles} />
+            </div>
+          )}
+        </details>
+      )}
       <CommentsThread comments={visibleComments} terms={terms} userNameById={userNameById} />
     </article>
+  );
+}
+
+function SearchCount() {
+  const { results, status } = useInstantSearch({ catchError: true });
+  const { nbHits } = useStats();
+  if (results.__isArtificial || status === "error") return null;
+  return (
+    <span className="stats-line" role="status">
+      {nbHits.toLocaleString()} {nbHits === 1 ? "post" : "posts"}
+    </span>
+  );
+}
+
+function PostResults({ hidden }: { hidden: boolean }) {
+  const { results, status } = useInstantSearch({ catchError: true });
+  const waiting = results.__isArtificial || (status !== "idle" && !results.nbHits);
+
+  return (
+    <div hidden={hidden}>
+      {status !== "error" && waiting && (
+        <p className="results-message" role="status">Searching feedback…</p>
+      )}
+      {status === "idle" && !results.__isArtificial && !results.nbHits && (
+        <p className="results-message">No posts match your search.</p>
+      )}
+      <Hits
+        hitComponent={FeedbackHit}
+        classNames={{ root: "hit-list-root", list: "hit-list", item: "hit-list-item" }}
+      />
+      <div hidden={results.nbPages < 2}>
+        <Pagination
+          padding={2}
+          classNames={{
+            root: "pagination-root",
+            list: "pagination-list",
+            item: "pagination-item",
+            link: "pagination-link",
+            selectedItem: "pagination-selected",
+          }}
+        />
+      </div>
+    </div>
   );
 }
 
@@ -1743,30 +1818,6 @@ export function App() {
     window.addEventListener("popstate", onPopState);
     return () => window.removeEventListener("popstate", onPopState);
   }, []);
-
-  useEffect(() => {
-    if (!filtersOpen) {
-      return;
-    }
-    const mq = window.matchMedia("(max-width: 820px)");
-    function applyBodyScrollLock() {
-      document.body.style.overflow = mq.matches ? "hidden" : "";
-    }
-    applyBodyScrollLock();
-    mq.addEventListener("change", applyBodyScrollLock);
-
-    function onKeyDown(e: KeyboardEvent) {
-      if (e.key === "Escape") {
-        setFiltersOpen(false);
-      }
-    }
-    window.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.body.style.overflow = "";
-      mq.removeEventListener("change", applyBodyScrollLock);
-      window.removeEventListener("keydown", onKeyDown);
-    };
-  }, [filtersOpen]);
 
   const [resultsView, setResultsView] = useState<"posts" | "analytics">("posts");
 
@@ -1797,134 +1848,68 @@ export function App() {
     >
       <Configure hitsPerPage={50} maxValuesPerFacet={200} />
       <IndexLiveRefresh />
-      <main className="layout search-layout">
-        <header className="top">
-          <div className="top-heading">
-            <h1>
-              <a
-                className="site-title-link"
-                href={CANNY_ORIGIN}
-                target="_blank"
-                rel="noreferrer"
-              >
-                VRChat feedback search
-              </a>
-            </h1>
-            <p className="lede">
-              Search VRChat feedback posts.{" "}
-              <a href="/openapi.html" target="_blank" rel="noreferrer">
-                API reference
-              </a>
-              .{" "}
-              <a href="/install.html">Install userscript</a>.
-            </p>
+      <main className="search-layout">
+        <header className="search-header">
+          <div className="search-header-inner">
+            <h1>VRChat Feedback Search</h1>
+            <nav aria-label="Resources" className="search-resource-links">
+              <a href={CANNY_ORIGIN} target="_blank" rel="noreferrer">Official feedback <span aria-hidden="true">↗</span></a>
+              <a href="/openapi.html" target="_blank" rel="noreferrer">API reference</a>
+              <a href="/install.html" className="search-install-link">Install userscript</a>
+            </nav>
+            <Notifications luceneMode={luceneMode} />
           </div>
-          <Notifications luceneMode={luceneMode} />
         </header>
-
-        <div className="panels">
-          <aside className="facets">
-            <div className="facets-toolbar">
-              <div className="search-row">
-                <SearchBox
-                  autoFocus
-                  placeholder={
-                    luceneMode
-                      ? "Lucene query (field:value, ranges, booleans)…"
-                      : "Search title or body…"
-                  }
-                  searchAsYouType
-                  classNames={{
-                    root: "searchbox-root",
-                    form: "searchbox-form",
-                    input: "searchbox-input",
-                    submit: "searchbox-submit",
-                    reset: "searchbox-reset",
-                    loadingIndicator: "searchbox-loading",
-                  }}
-                />
-                <label className="lucene-toggle">
-                  <input
-                    type="checkbox"
-                    role="switch"
-                    checked={luceneMode}
-                    onChange={(e) => {
-                      const checked = e.target.checked;
-                      writeUrlLuceneMode(checked);
-                      setLuceneMode(checked);
-                    }}
-                  />
-                  <span className="lucene-toggle-label">Lucene syntax</span>
-                </label>
-                <div className="sort-filter-row">
-                  <SortBy
-                    classNames={{ root: "sort-root", select: "sort-select" }}
-                    items={[
-                      { label: "Newest", value: indexName },
-                      { label: "Oldest", value: `${indexName}_created_asc` },
-                      {
-                        label: "Newest activity",
-                        value: `${indexName}_activity_desc`,
-                      },
-                      {
-                        label: "Oldest activity",
-                        value: `${indexName}_activity_asc`,
-                      },
-                      {
-                        label: "Most voters",
-                        value: `${indexName}_score_desc`,
-                      },
-                      {
-                        label: "Fewest voters",
-                        value: `${indexName}_score_asc`,
-                      },
-                      {
-                        label: "Relevance",
-                        value: `${indexName}_relevance_desc`,
-                      },
-                    ]}
-                  />
-                  {!luceneMode ? (
-                    <button
-                      type="button"
-                      className="mobile-filter-toggle"
-                      onClick={() => setFiltersOpen(true)}
-                    >
-                      Filters
-                    </button>
-                  ) : null}
-                  {luceneMode && !attrPanelDismissed ? (
-                    <button
-                      type="button"
-                      className="mobile-filter-toggle mobile-field-reference-toggle"
-                      onClick={() => setFiltersOpen(true)}
-                    >
-                      Field reference
-                    </button>
-                  ) : null}
-                </div>
-              </div>
-              <div className="stats-toolbar">
-                <p className="stats-line">
-                  <Stats />
-                </p>
-              </div>
-              {luceneMode ? <LuceneSearchError /> : null}
-              {luceneMode ? null : <ActiveRefinements />}
-            </div>
+        <div className="search-toolbar search-workspace">
+          <SearchBox
+            placeholder={
+              luceneMode
+                ? "Lucene query (field:value, ranges, booleans)…"
+                : "Search feedback by title or description…"
+            }
+            searchAsYouType
+            classNames={{
+              root: "searchbox-root",
+              form: "searchbox-form",
+              input: "searchbox-input",
+              submit: "searchbox-submit",
+              reset: "searchbox-reset",
+              loadingIndicator: "searchbox-loading",
+            }}
+          />
+          <label className="lucene-toggle">
+            <input
+              type="checkbox"
+              role="switch"
+              checked={luceneMode}
+              onChange={(e) => {
+                const checked = e.target.checked;
+                writeUrlLuceneMode(checked);
+                setLuceneMode(checked);
+              }}
+            />
+            <span className="lucene-toggle-label">Lucene syntax</span>
+          </label>
+          {(!luceneMode || !attrPanelDismissed) && (
+            <button
+              type="button"
+              className="mobile-filter-toggle"
+              aria-controls="search-filters"
+              aria-expanded={filtersOpen}
+              onClick={() => setFiltersOpen((open) => !open)}
+            >
+              {luceneMode ? "Field reference" : "Filters"}
+            </button>
+          )}
+        </div>
+        <div className="panels search-workspace">
+          <aside className="facets" aria-label={luceneMode ? "Lucene field reference" : "Feedback filters"}>
             <div
+              id="search-filters"
               className={
                 "facets-drawer" + (filtersOpen ? " facets-drawer--open" : "")
               }
             >
-              <button
-                type="button"
-                className="mobile-filter-close"
-                aria-label="Close filters"
-                onClick={() => setFiltersOpen(false)}
-              >
-                ×
-              </button>
               {luceneMode && !attrPanelDismissed ? (
                 <LuceneAttributesPanel
                   onClose={() => {
@@ -1935,14 +1920,17 @@ export function App() {
               ) : null}
               {luceneMode ? null : (
                 <>
-                  <ClearRefinements
-                    classNames={{
-                      root: "clear-refinements-root",
-                      button: "clear-refinements-button",
-                      disabledButton: "clear-refinements-button-disabled",
-                    }}
-                    translations={{ resetButtonText: "Clear all filters" }}
-                  />
+                  <div className="facets-toolbar">
+                    <h2>Filters</h2>
+                    <ClearRefinements
+                      classNames={{
+                        root: "clear-refinements-root",
+                        button: "clear-refinements-button",
+                        disabledButton: "clear-refinements-button-disabled",
+                      }}
+                      translations={{ resetButtonText: "Clear all filters" }}
+                    />
+                  </div>
                   <section className="facet-section">
                     <h2 className="facet-heading">Board</h2>
                     <BoardRefinement />
@@ -2069,40 +2057,36 @@ export function App() {
                 </>
               )}
             </div>
-            {filtersOpen ? (
-              <div
-                className="facets-backdrop"
-                aria-hidden
-                onClick={() => setFiltersOpen(false)}
-              />
-            ) : null}
           </aside>
-          <section className="results">
-            <div className="results-view-switch" role="group" aria-label="Results view">
-              <button type="button" aria-pressed={resultsView === "posts"} onClick={() => setResultsView("posts")}>Posts</button>
-              <button type="button" aria-pressed={resultsView === "analytics"} onClick={() => setResultsView("analytics")}>Analytics</button>
+          <section className="results" aria-label="Search results">
+            <div className="results-toolbar">
+              <div className="results-view-switch" role="group" aria-label="Results view">
+                <button type="button" aria-pressed={resultsView === "posts"} onClick={() => setResultsView("posts")}>Posts</button>
+                <button type="button" aria-pressed={resultsView === "analytics"} onClick={() => setResultsView("analytics")}>Analytics</button>
+              </div>
+              <div className="results-sort" role="group" aria-label="Sort posts">
+                <span aria-hidden="true">Sort</span>
+                <SortBy
+                  classNames={{ root: "sort-root", select: "sort-select" }}
+                  items={[
+                    { label: "Newest", value: indexName },
+                    { label: "Oldest", value: `${indexName}_created_asc` },
+                    { label: "Newest activity", value: `${indexName}_activity_desc` },
+                    { label: "Oldest activity", value: `${indexName}_activity_asc` },
+                    { label: "Most voters", value: `${indexName}_score_desc` },
+                    { label: "Fewest voters", value: `${indexName}_score_asc` },
+                    { label: "Relevance", value: `${indexName}_relevance_desc` },
+                  ]}
+                />
+              </div>
             </div>
+            <div className="results-summary">
+              <SearchCount />
+              {!luceneMode && <ActiveRefinements />}
+            </div>
+            <LuceneSearchError />
             {resultsView === "analytics" && <Analytics luceneMode={luceneMode} />}
-            <div hidden={resultsView !== "posts"}>
-            <Hits
-              hitComponent={FeedbackHit}
-              classNames={{
-                root: "hit-list-root",
-                list: "hit-list",
-                item: "hit-list-item",
-              }}
-            />
-            <Pagination
-              padding={2}
-              classNames={{
-                root: "pagination-root",
-                list: "pagination-list",
-                item: "pagination-item",
-                link: "pagination-link",
-                selectedItem: "pagination-selected",
-              }}
-            />
-            </div>
+            <PostResults hidden={resultsView !== "posts"} />
           </section>
         </div>
       </main>

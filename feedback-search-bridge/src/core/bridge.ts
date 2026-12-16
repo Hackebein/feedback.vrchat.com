@@ -1,4 +1,5 @@
 import { installNetworkIntercept } from "./intercept";
+import { getCannyReduxStore } from "./canny-store";
 import { installListAugment } from "./list-augment";
 import { applyLuceneMode, installFilterSidebar } from "./filter-sidebar";
 import {
@@ -99,7 +100,6 @@ export function installBridge(
   target: Window & typeof globalThis = window,
 ): void {
   installNetworkIntercept(options, target);
-  installListAugment(target);
 
   // Coverage gating: mark the page active for covered boards / home, refresh on
   // route changes, and disable the bridge on boards we do not index.
@@ -117,36 +117,30 @@ export function installBridge(
     scheduleSearchRefresh(options, target, 250);
   };
 
-  // Preselect the board facet when arriving at a board via SPA navigation too
-  // (the empty-guard inside keeps it from clobbering an existing selection).
-  onRouteChange(target, () => {
-    if (consumeBoardPreselectSuppression()) {
-      return;
-    }
-    if (preselectCurrentBoard(target)) {
-      triggerRefresh();
-    }
-  });
-
-  installSearchQueryWatch(target, (query, previous) => {
-    if (!isSearchQueryCleared(previous, query)) {
-      return;
-    }
-    // Clearing search often restores Canny's cached board list with no new
-    // /api/posts/get, so intercept never refreshes sidebar facet counts.
-    void primeFacets(options, target, { textSearch: "" });
-    triggerRefresh();
-  });
-
-  installFilterSidebar(target, triggerRefresh, () => {
-    void primeFacets(options, target);
-  });
-  installCreateBoardSelect(target);
-  installRoadmap(options, target);
-  installAttribution(target);
   installIndexWatch(options, target, () => runSearchRefresh(options, target));
 
   const bootUi = () => {
+    onRouteChange(target, () => {
+      if (!consumeBoardPreselectSuppression() && preselectCurrentBoard(target)) {
+        triggerRefresh();
+      }
+    });
+
+    installSearchQueryWatch(target, (query, previous) => {
+      if (!isSearchQueryCleared(previous, query)) return;
+      // Clearing search can restore the cached board list without requesting new facet counts.
+      void primeFacets(options, target, { textSearch: "" });
+      triggerRefresh();
+    });
+
+    installListAugment(target);
+    installFilterSidebar(target, triggerRefresh, () => {
+      void primeFacets(options, target);
+    });
+    installRoadmap(options, target);
+    installAttribution(target);
+    installCreateBoardSelect(target);
+
     void loadBridgeSettings(options.storage).then((current) => {
       applyLuceneMode(target, current.luceneMode);
       mountBridgeControl(options.storage, current, target, (next) => {
@@ -170,10 +164,22 @@ export function installBridge(
     });
   };
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", bootUi, { once: true });
+  // Canny uses its server-rendered queries during hydration, which can run after load.
+  const bootWhenReady = (): void => {
+    const deadline = Date.now() + 5000;
+    const check = () => {
+      if (getCannyReduxStore(target) || Date.now() >= deadline) {
+        bootUi();
+      } else {
+        target.setTimeout(check, 50);
+      }
+    };
+    check();
+  };
+  if (target.document.readyState === "complete") {
+    bootWhenReady();
   } else {
-    bootUi();
+    target.addEventListener("load", bootWhenReady, { once: true });
   }
 
   document.addEventListener("vrcfb-settings-changed", ((event: CustomEvent<BridgeSettings>) => {

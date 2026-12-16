@@ -18,12 +18,11 @@ for (const pane of ["facets", "results"]) {
   assert.match(css, new RegExp(`\\.search-layout \\.${pane}\\s*\\{[^}]*overflow-y:\\s*auto`));
   assert.match(css, new RegExp(`\\.search-layout \\.${pane}\\s*\\{[^}]*overscroll-behavior-y:\\s*contain`));
 }
-assert.match(css, /\.search-layout \.facets\s*\{[^}]*margin-left:\s*calc\(-1 \* var\(--layout-edge\)\)/);
-
 assert.match(
   css,
-  /@media\s*\(\s*min-width:\s*821px\s*\)\s*\{[^]*?\.facets-toolbar\s*\{[^}]*position:\s*sticky/,
+  /@media\s*\(\s*min-width:\s*821px\s*\)\s*\{[^]*?\.facets-toolbar,\s*\.results-toolbar\s*\{[^}]*position:\s*sticky/,
 );
+assert.match(css, /\.facets:not\(:has\(\.facets-drawer--open\)\)\s*\{[^}]*display:\s*none/);
 assert.match(
   css,
   /@media\s*\(\s*max-width:\s*820px\s*\)\s*\{[^]*?\.facets\s*\{[^}]*position:\s*static/,
