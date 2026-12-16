@@ -1,5 +1,6 @@
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, postAuthorFacetLabel, postAuthorFacetValue } from "../../../shared/post-author-facet";
 import { createCannyDropdown } from "./canny-dropdown";
+import { BOARD_TOOLBAR_CLASS, findBoardToolbar } from "./canny-query";
 import {
   DATE_ATTRS,
   DEFAULT_SORT,
@@ -17,7 +18,7 @@ import {
   toggleRefinement,
 } from "./filter-state";
 import { onFacets } from "./search-handler";
-import { ACTIVE_CLASS, isLocationCovered } from "./coverage";
+import { ACTIVE_CLASS, isLocationCovered, onCoverageChange, onRouteChange } from "./coverage";
 import { aiCategoryName } from "./feature-tree";
 import {
   filterNestedBoardNodes,
@@ -38,6 +39,7 @@ function valueLabel(attr: string, value: string): string {
 
 const STYLE_ID = "vrcfb-sidebar-style";
 const PANEL_ID = "vrcfb-filter-panel";
+const DISCLOSURE_CLASS = "vrcfb-mobile-filters";
 export const LUCENE_CLASS = "vrcfb-lucene";
 const SIDEBAR_CONTAINER_SELECTOR = ".sidebarContainer";
 const NATIVE_BOARD_SELECTOR = "ul.boardListContainer";
@@ -125,25 +127,45 @@ for (const section of SECTIONS) {
 }
 
 const SIDEBAR_CSS = `
-html.${ACTIVE_CLASS} ${NATIVE_BOARD_SELECTOR} { display: none !important; }
+html.${ACTIVE_CLASS} .sidebarContainer:has(#${PANEL_ID}) ${NATIVE_BOARD_SELECTOR} { display: none !important; }
 /* Canny's native sort/filter dropdown is replaced by the sidebar widgets,
    but the search box lives in the same toolbar so only hide the menu. */
 html.${ACTIVE_CLASS} .postListMenu .menu { display: none !important; }
 /* Board name + description block above the create-post form. */
 html.${ACTIVE_CLASS} .boardHeader { display: none !important; }
-/* Native home roadmap is replaced by our gateway-backed columns (our own copy
-   reuses the roadmapView class for styling, so exclude it from the hide). */
-html.${ACTIVE_CLASS} .roadmapView:not(#vrcfb-roadmap) { display: none !important; }
 /* On boards we do not cover, keep the bridge UI out of the way entirely. */
 html:not(.${ACTIVE_CLASS}) #${PANEL_ID},
 html:not(.${ACTIVE_CLASS}) #vrcfb-attribution,
-html:not(.${ACTIVE_CLASS}) #vrcfb-control-root { display: none !important; }
+html:not(.${ACTIVE_CLASS}) #vrcfb-control-root,
+html:not(.${ACTIVE_CLASS}) .${DISCLOSURE_CLASS},
+html.${LUCENE_CLASS} .${DISCLOSURE_CLASS} { display: none !important; }
+.${DISCLOSURE_CLASS} {
+  flex-basis: 100%;
+  min-width: 0;
+}
+.${DISCLOSURE_CLASS} summary {
+  width: fit-content;
+  padding: 6px 8px;
+  border: 1px solid var(--color-border, GrayText);
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--color-primary-hc, LinkText);
+}
+.${DISCLOSURE_CLASS} #${PANEL_ID} { margin: 12px 0 0; }
+.${DISCLOSURE_CLASS} .vrcfb-panel-title { display: none; }
 #${PANEL_ID} {
+  --filter-border: var(--color-border, GrayText);
+  --filter-accent: var(--color-primary-hc, LinkText);
   display: flex;
   flex-direction: column;
   gap: 14px;
   margin: 0 0 16px;
-  font: 13px/1.4 system-ui, -apple-system, Segoe UI, sans-serif;
+  padding: 12px;
+  border: 1px solid var(--filter-border);
+  border-radius: 10px;
+  background: var(--color-background, Canvas);
+  font: inherit;
+  font-size: 13px;
   color: inherit;
 }
 /* Desktop: one page scrollbar. Mobile keeps Canny's own sidebar scrollport. */
@@ -163,14 +185,11 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   gap: 8px;
 }
 #${PANEL_ID} .vrcfb-panel-title {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  opacity: 0.7;
 }
 #${PANEL_ID} .vrcfb-clear {
-  border: 1px solid rgba(127, 127, 127, 0.4);
+  border: 1px solid var(--filter-border);
   background: transparent;
   color: inherit;
   border-radius: 6px;
@@ -184,8 +203,9 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: rgba(37, 99, 235, 0.12);
-  border: 1px solid rgba(37, 99, 235, 0.35);
+  color: var(--filter-accent);
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  border: 1px solid var(--filter-border);
   border-radius: 999px;
   padding: 2px 8px;
   font-size: 11px;
@@ -217,7 +237,7 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   width: 100%;
   padding: 4px 6px;
   border-radius: 6px;
-  border: 1px solid rgba(127, 127, 127, 0.4);
+  border: 1px solid var(--filter-border);
   background: inherit;
   color: inherit;
   font-size: 12px;
@@ -234,9 +254,11 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   align-items: center;
   gap: 6px;
   cursor: pointer;
-  padding: 1px 0;
+  padding: 3px 4px;
+  border-radius: 5px;
 }
-#${PANEL_ID} .vrcfb-row input { margin: 0; }
+#${PANEL_ID} .vrcfb-row:hover { background: var(--color-accent, color-mix(in srgb, currentColor 8%, transparent)); }
+#${PANEL_ID} input[type="checkbox"] { margin: 0; accent-color: var(--filter-accent); }
 #${PANEL_ID} .vrcfb-row-child { padding-left: 18px; }
 #${PANEL_ID} .vrcfb-row-label {
   flex: 1 1 auto;
@@ -244,13 +266,13 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-#${PANEL_ID} .vrcfb-count { opacity: 0.55; font-variant-numeric: tabular-nums; }
+#${PANEL_ID} .vrcfb-count { color: var(--color-secondary-foreground, CanvasText); font-variant-numeric: tabular-nums; }
 #${PANEL_ID} .vrcfb-empty { opacity: 0.5; font-size: 11px; }
 #${PANEL_ID} .vrcfb-more {
   align-self: flex-start;
   border: 0;
   background: transparent;
-  color: #2563eb;
+  color: var(--filter-accent);
   cursor: pointer;
   font-size: 11px;
   padding: 2px 0;
@@ -260,7 +282,7 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   width: 100%;
   padding: 4px 6px;
   border-radius: 6px;
-  border: 1px solid rgba(127, 127, 127, 0.4);
+  border: 1px solid var(--filter-border);
   background: inherit;
   color: inherit;
   font-size: 12px;
@@ -825,40 +847,44 @@ export function installFilterSidebar(
   ensureStyles(target);
   bridgeWindow = target;
 
-  let update: (() => void) | null = null;
+  const doc = target.document;
+  const narrow = target.matchMedia("(max-width: 820px)");
+  const disclosure = el(doc, "details", DISCLOSURE_CLASS);
+  disclosure.appendChild(el(doc, "summary", undefined, "Filters"));
+  let built: ReturnType<typeof buildPanel> | undefined;
 
   const mount = (): void => {
-    const doc = target.document;
     if (!isLocationCovered(target)) {
-      doc.getElementById(PANEL_ID)?.remove();
+      built?.panel.remove();
+      disclosure.remove();
       return;
     }
-    if (doc.getElementById(PANEL_ID)) {
-      return;
+
+    const toolbar = narrow.matches ? findBoardToolbar(doc) : null;
+    if (toolbar?.classList.contains(BOARD_TOOLBAR_CLASS)) {
+      if (disclosure.parentElement !== toolbar) toolbar.appendChild(disclosure);
+      if (built?.panel.parentElement === disclosure) return;
+      built ??= buildPanel(target, onRefresh);
+      disclosure.appendChild(built.panel);
+    } else {
+      disclosure.remove();
+      const container = doc.querySelector<HTMLElement>(SIDEBAR_CONTAINER_SELECTOR);
+      if (!container || built?.panel.parentElement === container) return;
+      built ??= buildPanel(target, onRefresh);
+      container.prepend(built.panel);
     }
-    const container = doc.querySelector<HTMLElement>(SIDEBAR_CONTAINER_SELECTOR);
-    if (!container) {
-      return;
-    }
-    const built = buildPanel(target, onRefresh);
-    update = built.update;
-    container.insertBefore(built.panel, container.firstChild);
-    // Populate facet counts whenever the panel (re)appears, e.g. after SPA
-    // navigation re-renders Canny's sidebar.
     onVisible?.();
   };
 
   mount();
-
-  const observer = new MutationObserver(() => {
-    if (!target.document.getElementById(PANEL_ID)) {
-      mount();
-    }
-  });
-  observer.observe(target.document.documentElement, {
+  const observer = new MutationObserver(mount);
+  observer.observe(doc.documentElement, {
     childList: true,
     subtree: true,
   });
+  narrow.addEventListener("change", mount);
+  onRouteChange(target, mount);
+  onCoverageChange(mount);
 
   onFacets((facets: SearchFacets) => {
     const boardName = facets.facets.board_name ?? facetData.facets.board_name;
@@ -870,14 +896,14 @@ export function installFilterSidebar(
         ...(boardName ? { board_name: boardName } : {}),
       },
     };
-    update?.();
+    built?.update();
   });
 
   onFilterStateChange(() => {
-    update?.();
+    built?.update();
   });
 
   installSearchQueryWatch(target, () => {
-    update?.();
+    built?.update();
   });
 }

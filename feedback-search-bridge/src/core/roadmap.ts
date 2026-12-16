@@ -26,7 +26,7 @@ const COLUMNS: Column[] = [
     preset: { refinements: { status: ["interested"] }, sort: "statusChanged_desc" },
   },
   {
-    title: "In Process",
+    title: "In Progress",
     color: "#f59e0b",
     preset: { refinements: { status: ["in progress"] }, sort: "statusChanged_desc" },
   },
@@ -46,20 +46,51 @@ const COLUMNS: Column[] = [
 const CHEVRON_SVG =
   '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-up chevron" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg>';
 
-// The columns reuse Canny's own roadmap classes so they inherit native card
-// styling; we only restore the side-by-side column layout (Canny's grid
-// collapses to a single track inside our container) plus the loading hint.
 const ROADMAP_CSS = `
-#${ROADMAP_ID} { margin: 16px 0 24px; }
+.subdomainHomeContents:has(#${ROADMAP_ID}) .roadmapView:not(#${ROADMAP_ID}) { display: none; }
+#${ROADMAP_ID} {
+  --roadmap-border: var(--color-border, GrayText);
+  margin: 32px 0 24px;
+}
+#${ROADMAP_ID} h2 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
 #${ROADMAP_ID} .roadmapColumns {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: 12px;
   align-items: start;
   overflow: visible;
 }
 #${ROADMAP_ID} .roadmapColumn {
   min-width: 0;
+  border: 1px solid var(--roadmap-border);
+  border-radius: 10px;
+  background: var(--color-background, Canvas);
+  overflow: hidden;
+}
+#${ROADMAP_ID} .columnHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--roadmap-border);
+}
+#${ROADMAP_ID} .columnHeader .dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+}
+#${ROADMAP_ID} h3 { margin: 0; font-size: 14px; }
+#${ROADMAP_ID} .scrollContainer { max-height: 23rem; overflow: auto; }
+#${ROADMAP_ID} .posts { display: grid; gap: 6px; padding: 8px; }
+@media (max-width: 920px) {
+  #${ROADMAP_ID} .roadmapColumns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  #${ROADMAP_ID} .roadmapColumns { grid-template-columns: minmax(0, 1fr); }
 }
 #${ROADMAP_ID} .vrcfb-roadmap-note {
   padding: 8px 4px;
@@ -67,7 +98,12 @@ const ROADMAP_CSS = `
   opacity: 0.6;
 }
 #${ROADMAP_ID} .postListItem {
+  display: flex;
+  gap: 9px;
   align-items: flex-start;
+  border: 1px solid var(--roadmap-border);
+  border-radius: 8px;
+  padding: 8px;
 }
 #${ROADMAP_ID} .postVotesV2 {
   flex: 0 0 auto;
@@ -77,7 +113,10 @@ const ROADMAP_CSS = `
 #${ROADMAP_ID} .postLink {
   flex: 1 1 auto;
   min-width: 0;
+  color: inherit;
+  text-decoration: none;
 }
+#${ROADMAP_ID} .postLink:hover .postTitle { text-decoration: underline; }
 #${ROADMAP_ID} .boardName {
   text-transform: none;
 }
@@ -325,15 +364,12 @@ function buildRoadmap(
   const doc = target.document;
   const root = doc.createElement("section");
   root.id = ROADMAP_ID;
-  // Reuse Canny's roadmap class so the native column borders, header bars, and
-  // title styling apply; the hide rule excludes our id.
-  root.className = "roadmapView";
 
   const header = doc.createElement("header");
   header.className = "header";
   const heading = doc.createElement("h2");
   heading.className = "textV2 headingMd";
-  heading.textContent = "Roadmap";
+  heading.textContent = "Feedback highlights";
   header.appendChild(heading);
   root.appendChild(header);
 

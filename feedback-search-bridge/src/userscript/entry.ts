@@ -1,5 +1,4 @@
 import { installBridge } from "../core/bridge";
-import { installSsrHook } from "../core/ssr-hook";
 import {
   createUserscriptStorage,
   createUserscriptTransport,
@@ -55,7 +54,6 @@ function scheduleBoot(): void {
 
   const run = (): void => {
     try {
-      installSsrHook(target);
       installBridge(
         {
           transport: createUserscriptTransport(),

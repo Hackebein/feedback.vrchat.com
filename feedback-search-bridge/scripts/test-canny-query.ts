@@ -3,6 +3,7 @@ import {
   buildPostQueryParams,
   cannyListSortKey,
   CANNY_SEARCH_SORT,
+  findBoardSearchInput,
   readActiveSearchQuery,
   syncSearchInputValue,
 } from "../src/core/canny-query";
@@ -158,6 +159,22 @@ assert.equal(
   readActiveSearchQuery(mockTarget("https://feedback.vrchat.com/?search=foo")),
   "foo",
 );
+
+const boardInput = { value: "" };
+const legacyInput = { value: "legacy" };
+const portalDoc = (currentInput: typeof boardInput | null) => ({
+  querySelector: (selector: string) => {
+    if (selector === '.mainContainer input[aria-label="Search this board"]') return currentInput;
+    if (selector === '.searchContainer input[placeholder="Search…"]') return legacyInput;
+    return null;
+  },
+}) as unknown as Document;
+assert.equal(findBoardSearchInput(portalDoc(boardInput)), boardInput);
+assert.equal(findBoardSearchInput(portalDoc(null)), legacyInput);
+assert.equal(readActiveSearchQuery({
+  location: { href: "https://feedback.vrchat.com/feature-requests?search=old" },
+  document: portalDoc(boardInput),
+} as Window & typeof globalThis), "");
 
 const syncInput = { value: "bar" };
 const syncTarget = {

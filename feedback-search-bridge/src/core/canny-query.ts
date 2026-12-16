@@ -40,6 +40,32 @@ type ReduxStore = {
 
 /** Sort string Canny uses as the postQueries key while a text search is active. */
 export const CANNY_SEARCH_SORT = "relevance";
+export const BOARD_TOOLBAR_CLASS = "vrcfb-board-toolbar";
+
+export function findBoardSearchInput(doc: Document): HTMLInputElement | null {
+  return doc.querySelector<HTMLInputElement>(
+    '.mainContainer input[aria-label="Search this board"]',
+  ) ?? doc.querySelector<HTMLInputElement>(
+    '.searchContainer input[placeholder="Search…"]',
+  );
+}
+
+export function findBoardToolbar(doc: Document): HTMLElement | null {
+  const input = findBoardSearchInput(doc);
+  if (!input) return null;
+  const mountedToolbar = input.closest<HTMLElement>(`.${BOARD_TOOLBAR_CLASS}, .searchBar`);
+  if (mountedToolbar) return mountedToolbar;
+
+  const main = input.closest(".mainContainer");
+  const nativeSort = main?.querySelector('button[aria-label="Sort and filter posts"]');
+  for (let parent = input.parentElement; parent && parent !== main; parent = parent.parentElement) {
+    if ((nativeSort && parent.contains(nativeSort)) || parent.nextElementSibling?.matches(".postList")) {
+      parent.classList.add(BOARD_TOOLBAR_CLASS);
+      return parent;
+    }
+  }
+  return null;
+}
 
 /**
  * Redux postQueries key sort: Canny's search list is always keyed by
@@ -64,9 +90,7 @@ export function cannyListSortKey(
 export function readActiveSearchQuery(
   target: Window & typeof globalThis,
 ): string {
-  const input = target.document.querySelector<HTMLInputElement>(
-    '.searchContainer input[placeholder="Search…"]',
-  );
+  const input = findBoardSearchInput(target.document);
   if (input) {
     return input.value.trim();
   }
@@ -192,9 +216,7 @@ export function syncSearchInputValue(
   target: Window & typeof globalThis,
   query: string,
 ): void {
-  const input = target.document.querySelector<HTMLInputElement>(
-    '.searchContainer input[placeholder="Search…"]',
-  );
+  const input = findBoardSearchInput(target.document);
   if (!input || input.value.trim() === query || input.value.trim() !== "") {
     return;
   }
