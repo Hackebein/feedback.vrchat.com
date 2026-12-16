@@ -3,6 +3,7 @@ import {
   createMemoryStorage,
   handleCannySearch,
   onFacets,
+  onSearchContext,
 } from "../src/core/search-handler";
 import { resetFilterState, toggleRefinement } from "../src/core/filter-state";
 import type {
@@ -73,6 +74,10 @@ const seen: number[] = [];
 const stop = onFacets((facets: SearchFacets) => {
   seen.push(facets.facets.status?.open ?? -1);
 });
+const contexts: string[] = [];
+const stopContext = onSearchContext(({ cannyBody }) => {
+  contexts.push(cannyBody.textSearch ?? "");
+});
 
 const stale = handleCannySearch(options, { textSearch: "avatar", pages: 1 });
 const fresh = handleCannySearch(options, { textSearch: "", pages: 1 });
@@ -81,10 +86,12 @@ const freshResult = await fresh;
 slow.resolve(jsonResponse(gatewayWithOpenCount(1)));
 const staleResult = await stale;
 stop();
+stopContext();
 
 assert.equal(staleResult.stale, true);
 assert.equal(freshResult.stale, undefined);
 assert.deepEqual(seen, [99]);
+assert.deepEqual(contexts, ["", "avatar"]);
 
 function gatewayWithFacets(facets: Record<string, Record<string, number>>): unknown {
   return {

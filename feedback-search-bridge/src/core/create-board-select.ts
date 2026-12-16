@@ -1,3 +1,4 @@
+import { ensureBridgeTheme } from "./bridge-theme";
 import { createCannyDropdown } from "./canny-dropdown";
 import {
   currentSlug,
@@ -20,20 +21,20 @@ const PICKER_CSS = `
   box-sizing: border-box;
   min-height: 32px;
   padding: 4px 12px;
-  border: 1px solid var(--color-border, GrayText);
-  border-radius: 6px;
-  background: var(--color-background, Canvas);
-  color: var(--color-foreground, CanvasText);
+  border: 1px solid var(--vrcfb-control-border);
+  border-radius: 8px;
+  background: var(--vrcfb-surface);
+  color: var(--vrcfb-text);
   font: inherit;
   font-size: 13px;
   cursor: pointer;
   text-transform: none;
 }
 #${TOGGLE_ID}:hover {
-  background: var(--color-accent, color-mix(in srgb, currentColor 8%, transparent));
+  background: var(--vrcfb-hover);
 }
 #${TOGGLE_ID}:focus-visible {
-  outline: 2px solid var(--color-primary-hc, LinkText);
+  outline: 2px solid var(--vrcfb-accent);
   outline-offset: 2px;
 }
 #${CREATE_HOST_ID} {
@@ -77,6 +78,7 @@ export function consumeBoardPreselectSuppression(): boolean {
 
 function ensureStyles(target: Window & typeof globalThis): void {
   const doc = target.document;
+  ensureBridgeTheme(doc);
   if (doc.getElementById(STYLE_ID)) {
     return;
   }
@@ -278,6 +280,7 @@ function buildPicker(target: Window & typeof globalThis): HTMLElement | null {
   const current = currentSlug(target);
   const dropdown = createCannyDropdown({
     doc,
+    label: "Select board",
     options: options.map((option) => ({ value: option.slug, label: option.name })),
     value: current,
     placeholder: "Select board",

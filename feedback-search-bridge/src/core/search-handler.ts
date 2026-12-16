@@ -417,19 +417,19 @@ export async function handleCannySearch(
     };
   }
 
-  // A newer list/facet request (e.g. the user cleared search) owns the sidebar
-  // and Redux inject. Still return this payload so Canny's in-flight intercept
-  // completes with 200 instead of aborting into "posts couldn't be loaded".
-  if (epoch !== searchEpoch) {
-    return { ...cannyResponse, stale: true };
-  }
-
+  // Canny can display these posts even when a newer request owns the filters.
   const context: SearchContext = {
     cannyBody: body,
     gatewayResponse,
     cannyResponse,
   };
   dispatchSearchContext(context);
+
+  // A newer list/facet request owns the sidebar and Redux refresh. Canny's
+  // intercepted request still receives the full result so its list can render.
+  if (epoch !== searchEpoch) {
+    return { ...cannyResponse, stale: true };
+  }
 
   const gatewayFacets = extractFacets(gatewayResponse);
   const baseFacets = mergeSearchFacets(gatewayFacets, facetsFromPosts(matches));

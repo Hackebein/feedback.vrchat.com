@@ -1,3 +1,5 @@
+import { ensureBridgeTheme } from "./bridge-theme";
+
 const STYLE_ID = "vrcfb-canny-dropdown-style";
 
 const CHEVRON_SVG =
@@ -10,6 +12,7 @@ const DROPDOWN_CSS = `
 .vrcfb-dropdown {
   position: relative;
   width: 100%;
+  min-width: 0;
 }
 .vrcfb-dropdown-trigger {
   display: flex;
@@ -18,16 +21,20 @@ const DROPDOWN_CSS = `
   gap: 8px;
   width: 100%;
   box-sizing: border-box;
-  min-height: 32px;
+  min-height: 36px;
   padding: 0 8px 0 12px;
-  border-radius: 4px;
-  background: transparent;
-  color: inherit;
+  border: 1px solid var(--vrcfb-control-border);
+  border-radius: 8px;
+  background: var(--vrcfb-surface);
+  color: var(--vrcfb-text);
   font: inherit;
   text-align: left;
   text-transform: none;
   cursor: pointer;
 }
+.vrcfb-dropdown-trigger:hover { background: var(--vrcfb-hover); }
+.vrcfb-dropdown-trigger[aria-expanded="true"] { border-color: var(--vrcfb-accent); }
+.vrcfb-dropdown :focus-visible { outline: 2px solid var(--vrcfb-accent); outline-offset: -2px; }
 .vrcfb-dropdown-trigger .vrcfb-dropdown-value {
   flex: 1;
   overflow: hidden;
@@ -51,6 +58,11 @@ const DROPDOWN_CSS = `
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  border: 1px solid var(--vrcfb-border);
+  border-radius: 9px;
+  background: var(--vrcfb-raised);
+  color: var(--vrcfb-text);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
 }
 .vrcfb-dropdown-panel.hidden {
   display: none;
@@ -59,7 +71,9 @@ const DROPDOWN_CSS = `
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 8px;
+  min-height: 36px;
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--vrcfb-border);
 }
 .vrcfb-dropdown-search svg {
   flex-shrink: 0;
@@ -92,9 +106,12 @@ const DROPDOWN_CSS = `
   color: inherit;
   font: inherit;
   text-transform: none;
-  padding: 6px 8px;
+  padding: 7px 8px;
+  border-radius: 6px;
   cursor: pointer;
 }
+.vrcfb-dropdown-option:hover { background: var(--vrcfb-hover); }
+.vrcfb-dropdown-option[aria-selected="true"] { color: var(--vrcfb-accent); background: var(--vrcfb-selected); }
 .vrcfb-dropdown-empty {
   padding: 8px;
   opacity: 0.6;
@@ -105,12 +122,13 @@ const DROPDOWN_CSS = `
   min-width: 120px;
 }
 .vrcfb-dropdown.vrcfb-dropdown-compact .vrcfb-dropdown-trigger {
-  min-height: 26px;
+  min-height: 36px;
   padding: 2px 6px 2px 8px;
   font-size: 12px;
 }
 .vrcfb-dropdown.vrcfb-dropdown-compact .vrcfb-dropdown-panel {
-  min-width: 160px;
+  inset-inline: auto 0;
+  min-width: 148px;
 }
 `;
 
@@ -120,6 +138,7 @@ export type CannyDropdownOptions = {
   doc: Document;
   options: DropdownOption[];
   value: string;
+  label: string;
   placeholder?: string;
   /** When true, always show search. When false, never. When omitted, search appears for 9+ options. */
   searchable?: boolean;
@@ -136,8 +155,10 @@ export type CannyDropdownHandle = {
 };
 
 let closeOpenDropdown: (() => void) | null = null;
+let dropdownCount = 0;
 
 function ensureStyles(doc: Document): void {
+  ensureBridgeTheme(doc);
   if (doc.getElementById(STYLE_ID)) {
     return;
   }
@@ -154,6 +175,7 @@ function labelFor(options: DropdownOption[], value: string): string {
 export function createCannyDropdown(opts: CannyDropdownOptions): CannyDropdownHandle {
   ensureStyles(opts.doc);
   const doc = opts.doc;
+  const dropdownId = `vrcfb-dropdown-${++dropdownCount}`;
 
   let options = opts.options;
   let value = opts.value;
@@ -171,15 +193,18 @@ export function createCannyDropdown(opts: CannyDropdownOptions): CannyDropdownHa
 
   const trigger = doc.createElement("button");
   trigger.type = "button";
-  trigger.className = ["vrcfb-dropdown-trigger", "input-border", opts.triggerClassName]
+  trigger.className = ["vrcfb-dropdown-trigger", opts.triggerClassName]
     .filter(Boolean)
     .join(" ");
   trigger.setAttribute("role", "combobox");
+  trigger.setAttribute("aria-label", opts.label);
   trigger.setAttribute("aria-haspopup", "listbox");
   trigger.setAttribute("aria-expanded", "false");
 
   const valueEl = doc.createElement("span");
   valueEl.className = "vrcfb-dropdown-value";
+  valueEl.id = `${dropdownId}-value`;
+  trigger.setAttribute("aria-describedby", valueEl.id);
 
   const chevron = doc.createElement("span");
   chevron.className = "vrcfb-dropdown-chevron";
@@ -188,14 +213,12 @@ export function createCannyDropdown(opts: CannyDropdownOptions): CannyDropdownHa
   trigger.append(valueEl, chevron);
 
   const panel = doc.createElement("div");
-  panel.className =
-    "vrcfb-dropdown-panel bg-popover text-popover-foreground base-border shadow-md rounded-sm hidden";
-  panel.setAttribute("role", "listbox");
+  panel.className = "vrcfb-dropdown-panel hidden";
 
   let searchInput: HTMLInputElement | null = null;
   if (searchable) {
     const searchWrap = doc.createElement("div");
-    searchWrap.className = "vrcfb-dropdown-search base-border-b p-1";
+    searchWrap.className = "vrcfb-dropdown-search";
     searchWrap.innerHTML = SEARCH_SVG;
     searchInput = doc.createElement("input");
     searchInput.type = "text";
@@ -207,6 +230,10 @@ export function createCannyDropdown(opts: CannyDropdownOptions): CannyDropdownHa
 
   const optionsEl = doc.createElement("div");
   optionsEl.className = "vrcfb-dropdown-options";
+  optionsEl.id = `${dropdownId}-options`;
+  optionsEl.setAttribute("role", "listbox");
+  optionsEl.setAttribute("aria-label", opts.label);
+  trigger.setAttribute("aria-controls", optionsEl.id);
   panel.appendChild(optionsEl);
 
   root.append(trigger, panel);
@@ -242,16 +269,7 @@ export function createCannyDropdown(opts: CannyDropdownOptions): CannyDropdownHa
     for (const option of filtered) {
       const button = doc.createElement("button");
       button.type = "button";
-      const selected = option.value === value;
-      button.className = [
-        "vrcfb-dropdown-option",
-        "rounded-sm",
-        "hover:bg-accent",
-        "hover:text-accent-foreground",
-        selected ? "bg-accent text-accent-foreground" : "",
-      ]
-        .filter(Boolean)
-        .join(" ");
+      button.className = "vrcfb-dropdown-option";
       button.setAttribute("role", "option");
       button.setAttribute("aria-selected", option.value === value ? "true" : "false");
       button.textContent = option.label;
@@ -263,6 +281,7 @@ export function createCannyDropdown(opts: CannyDropdownOptions): CannyDropdownHa
         closePanel();
         syncTrigger();
         renderOptions();
+        trigger.focus({ preventScroll: true });
       });
       optionsEl.appendChild(button);
     }

@@ -1,3 +1,4 @@
+import { ensureBridgeTheme } from "./bridge-theme";
 import { currentSlug, isLocationCovered, onRouteChange } from "./coverage";
 import { buildPostMeta, postMetaFromHit } from "./list-augment";
 import { getNativeFetch } from "./intercept";
@@ -49,8 +50,8 @@ const CHEVRON_SVG =
 const ROADMAP_CSS = `
 .subdomainHomeContents:has(#${ROADMAP_ID}) .roadmapView:not(#${ROADMAP_ID}) { display: none; }
 #${ROADMAP_ID} {
-  --roadmap-border: var(--color-border, GrayText);
   margin: 32px 0 24px;
+  color: var(--vrcfb-text);
 }
 #${ROADMAP_ID} h2 {
   margin: 0 0 12px;
@@ -65,9 +66,9 @@ const ROADMAP_CSS = `
 }
 #${ROADMAP_ID} .roadmapColumn {
   min-width: 0;
-  border: 1px solid var(--roadmap-border);
-  border-radius: 10px;
-  background: var(--color-background, Canvas);
+  border: 1px solid var(--vrcfb-border);
+  border-radius: 12px;
+  background: var(--vrcfb-raised);
   overflow: hidden;
 }
 #${ROADMAP_ID} .columnHeader {
@@ -75,7 +76,7 @@ const ROADMAP_CSS = `
   align-items: center;
   gap: 8px;
   padding: 10px 12px;
-  border-bottom: 1px solid var(--roadmap-border);
+  border-bottom: 1px solid var(--vrcfb-border);
 }
 #${ROADMAP_ID} .columnHeader .dot {
   width: 8px;
@@ -95,15 +96,16 @@ const ROADMAP_CSS = `
 #${ROADMAP_ID} .vrcfb-roadmap-note {
   padding: 8px 4px;
   font-size: 13px;
-  opacity: 0.6;
+  color: var(--vrcfb-muted);
 }
 #${ROADMAP_ID} .postListItem {
   display: flex;
   gap: 9px;
   align-items: flex-start;
-  border: 1px solid var(--roadmap-border);
+  border: 1px solid var(--vrcfb-border);
   border-radius: 8px;
   padding: 8px;
+  background: var(--vrcfb-surface);
 }
 #${ROADMAP_ID} .postVotesV2 {
   flex: 0 0 auto;
@@ -119,6 +121,7 @@ const ROADMAP_CSS = `
 #${ROADMAP_ID} .postLink:hover .postTitle { text-decoration: underline; }
 #${ROADMAP_ID} .boardName {
   text-transform: none;
+  color: var(--vrcfb-accent);
 }
 `;
 
@@ -189,6 +192,7 @@ function setVoteAppearance(
 
 function ensureStyles(target: Window & typeof globalThis): void {
   const doc = target.document;
+  ensureBridgeTheme(doc);
   if (doc.getElementById(STYLE_ID)) {
     return;
   }
