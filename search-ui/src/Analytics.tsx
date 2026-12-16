@@ -33,7 +33,7 @@ function Timeline({ rows, description, unit }: { rows: MonthCounts[]; descriptio
   const barWidth = plotWidth / Math.max(1, rows.length);
   return <>
     <div className="analytics-chart-scroll"><svg className="analytics-timeline" viewBox={`0 0 ${width} 240`} style={{ minWidth: width }} role="img" aria-label={description}>
-      {[0, 0.5, 1].map((fraction) => <g key={fraction}><line x1="52" x2={width - 8} y1={200 - fraction * 180} y2={200 - fraction * 180} stroke="#30394b" /><text x="45" y={204 - fraction * 180} textAnchor="end">{number(max * fraction)}</text></g>)}
+      {[0, 0.5, 1].map((fraction) => <g key={fraction}><line x1="52" x2={width - 8} y1={200 - fraction * 180} y2={200 - fraction * 180} stroke="var(--border)" /><text x="45" y={204 - fraction * 180} textAnchor="end">{number(max * fraction)}</text></g>)}
       {rows.map((row, i) => {
         let offset = 0;
         return <g key={row.month}>{statuses.map((status) => {
