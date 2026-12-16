@@ -48,14 +48,18 @@ const CHEVRON_SVG =
   '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-up chevron" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg>';
 
 const ROADMAP_CSS = `
+/* The current Overview uses a horizontal grid. Older Canny pages use .roadmapView. */
+${HOME_CONTAINER_SELECTOR}:has(> #${ROADMAP_ID}) > .mt-10:has(h2):has(.grid-flow-col),
 .subdomainHomeContents:has(#${ROADMAP_ID}) .roadmapView:not(#${ROADMAP_ID}) { display: none; }
 #${ROADMAP_ID} {
-  margin: 32px 0 24px;
+  margin: 40px 0 0;
   color: var(--vrcfb-text);
 }
 #${ROADMAP_ID} h2 {
   margin: 0 0 12px;
-  font-size: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
 }
 #${ROADMAP_ID} .roadmapColumns {
   display: grid;
@@ -66,9 +70,9 @@ const ROADMAP_CSS = `
 }
 #${ROADMAP_ID} .roadmapColumn {
   min-width: 0;
-  border: 1px solid var(--vrcfb-border);
+  border: 1px solid var(--color-surface-border, var(--vrcfb-border));
   border-radius: 12px;
-  background: var(--vrcfb-raised);
+  background: var(--color-surface-page, var(--vrcfb-raised));
   overflow: hidden;
 }
 #${ROADMAP_ID} .columnHeader {
@@ -76,7 +80,7 @@ const ROADMAP_CSS = `
   align-items: center;
   gap: 8px;
   padding: 10px 12px;
-  border-bottom: 1px solid var(--vrcfb-border);
+  border-bottom: 1px solid var(--color-surface-border, var(--vrcfb-border));
 }
 #${ROADMAP_ID} .columnHeader .dot {
   width: 8px;
@@ -102,10 +106,14 @@ const ROADMAP_CSS = `
   display: flex;
   gap: 9px;
   align-items: flex-start;
-  border: 1px solid var(--vrcfb-border);
+  border: 1px solid var(--color-surface-border, var(--vrcfb-border));
   border-radius: 8px;
   padding: 8px;
-  background: var(--vrcfb-surface);
+  background: var(--color-surface-nested, var(--vrcfb-raised));
+  box-shadow: var(--surface-shadow, none);
+}
+html.darkTheme #${ROADMAP_ID} .postListItem {
+  --post-votes-background: var(--color-gray-40, var(--vrcfb-hover));
 }
 #${ROADMAP_ID} .postVotesV2 {
   flex: 0 0 auto;
@@ -118,10 +126,15 @@ const ROADMAP_CSS = `
   color: inherit;
   text-decoration: none;
 }
+#${ROADMAP_ID} .postTitle {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
 #${ROADMAP_ID} .postLink:hover .postTitle { text-decoration: underline; }
 #${ROADMAP_ID} .boardName {
   text-transform: none;
-  color: var(--vrcfb-accent);
+  color: var(--vrcfb-muted);
 }
 `;
 

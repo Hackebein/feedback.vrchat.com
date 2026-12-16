@@ -43,7 +43,7 @@ const PANEL_ID = "vrcfb-filter-panel";
 const DISCLOSURE_CLASS = "vrcfb-mobile-filters";
 export const LUCENE_CLASS = "vrcfb-lucene";
 const SIDEBAR_CONTAINER_SELECTOR = ".sidebarContainer";
-const NATIVE_BOARD_SELECTOR = "ul.boardListContainer";
+const NATIVE_BOARD_SELECTOR = ".boardListContainer";
 const COLLAPSED_LIMIT = 8;
 
 type ListSection = { kind: "list"; attr: string; label: string; searchable: boolean };
@@ -128,7 +128,7 @@ for (const section of SECTIONS) {
 }
 
 const SIDEBAR_CSS = `
-html.${ACTIVE_CLASS} .sidebarContainer:has(#${PANEL_ID}) ${NATIVE_BOARD_SELECTOR} { display: none !important; }
+html.${ACTIVE_CLASS}:has(#${PANEL_ID}) ${SIDEBAR_CONTAINER_SELECTOR} ${NATIVE_BOARD_SELECTOR} { display: none !important; }
 /* Canny's native sort/filter dropdown is replaced by the sidebar widgets,
    but the search box lives in the same toolbar so only hide the menu. */
 html.${ACTIVE_CLASS} .postListMenu .menu { display: none !important; }
@@ -217,7 +217,11 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   font-size: 15px;
   font-weight: 650;
 }
-#${PANEL_ID} .vrcfb-clear {
+#${PANEL_ID} :is(.vrcfb-clear, .vrcfb-more) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
   border: 1px solid var(--vrcfb-control-border);
   background: var(--vrcfb-surface);
   color: var(--vrcfb-muted);
@@ -226,10 +230,11 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   padding: 3px 8px;
   font: inherit;
   font-size: 12px;
+  line-height: 1.25;
   text-transform: none;
   cursor: pointer;
 }
-#${PANEL_ID} .vrcfb-clear:hover:not(:disabled) { background: var(--vrcfb-hover); }
+#${PANEL_ID} :is(.vrcfb-clear, .vrcfb-more):hover:not(:disabled) { background: var(--vrcfb-hover); }
 #${PANEL_ID} .vrcfb-clear[disabled] { opacity: 0.4; cursor: default; }
 #${PANEL_ID} .vrcfb-chips:not(:empty) { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px 0; }
 #${PANEL_ID} .vrcfb-chip-active {
@@ -246,6 +251,9 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
   overflow-wrap: anywhere;
 }
 #${PANEL_ID} .vrcfb-chip-active button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex: none;
   border: 0;
   background: transparent;
@@ -317,15 +325,9 @@ html.${ACTIVE_CLASS}.${LUCENE_CLASS} .mainContainer { width: 100% !important; ma
 #${PANEL_ID} .vrcfb-empty { color: var(--vrcfb-muted); font-size: 12px; }
 #${PANEL_ID} .vrcfb-more {
   align-self: flex-start;
-  border: 0;
-  background: transparent;
   color: var(--vrcfb-accent);
-  cursor: pointer;
-  font: inherit;
-  font-size: 12px;
-  text-transform: none;
-  padding: 5px 4px;
 }
+#${PANEL_ID} .vrcfb-more[hidden] { display: none; }
 #${PANEL_ID} .vrcfb-range { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 6px; }
 #${PANEL_ID} .vrcfb-range span { color: var(--vrcfb-muted); }
 #${PANEL_ID} .vrcfb-toggle { display: flex; align-items: center; gap: 6px; cursor: pointer; }
@@ -541,77 +543,30 @@ function renderList(
   container: HTMLElement,
   attr: string,
   refresh: Refresher,
-): void {
+): number {
   container.replaceChildren();
   const search = (searchTextByAttr.get(attr) ?? "").toLowerCase();
   const expanded = expandedByAttr.get(attr) === true;
-
-  if (attr === "board_name") {
-    const nodes = filterNestedBoardNodes(
-      nestBoardFacetEntries(facetEntries(attr)),
-      search,
-    );
-    if (nodes.length === 0) {
-      container.appendChild(el(doc, "div", "vrcfb-empty", "No values"));
-      return;
-    }
-    const visible = expanded ? nodes : nodes.slice(0, COLLAPSED_LIMIT);
-    for (const node of visible) {
-      renderFacetRow(doc, container, attr, node, refresh, false);
-      for (const child of node.children) {
-        renderFacetRow(doc, container, attr, child, refresh, true);
-      }
-    }
-    if (nodes.length > COLLAPSED_LIMIT) {
-      const more = el(
-        doc,
-        "button",
-        "vrcfb-more",
-        expanded ? "Show less" : `Show ${nodes.length - COLLAPSED_LIMIT} more`,
-      );
-      more.type = "button";
-      more.addEventListener("click", () => {
-        expandedByAttr.set(attr, !expanded);
-        renderList(doc, container, attr, refresh);
-      });
-      container.appendChild(more);
-    }
-    return;
-  }
-
-  let entries = facetEntries(attr);
-  if (search) {
-    entries = entries.filter(
-      (entry) =>
-        entry.value.toLowerCase().includes(search) ||
-        valueLabel(attr, entry.value).toLowerCase().includes(search),
-    );
-  }
+  const facets = facetEntries(attr);
+  const entries: (FacetEntry & { children?: FacetEntry[] })[] = attr === "board_name"
+    ? filterNestedBoardNodes(nestBoardFacetEntries(facets), search)
+    : facets.filter((entry) => !search ||
+      entry.value.toLowerCase().includes(search) ||
+      valueLabel(attr, entry.value).toLowerCase().includes(search));
 
   if (entries.length === 0) {
     container.appendChild(el(doc, "div", "vrcfb-empty", "No values"));
-    return;
+    return 0;
   }
 
   const visible = expanded ? entries : entries.slice(0, COLLAPSED_LIMIT);
   for (const entry of visible) {
     renderFacetRow(doc, container, attr, entry, refresh, false);
+    for (const child of entry.children ?? []) {
+      renderFacetRow(doc, container, attr, child, refresh, true);
+    }
   }
-
-  if (entries.length > COLLAPSED_LIMIT) {
-    const more = el(
-      doc,
-      "button",
-      "vrcfb-more",
-      expanded ? "Show less" : `Show ${entries.length - COLLAPSED_LIMIT} more`,
-    );
-    more.type = "button";
-    more.addEventListener("click", () => {
-      expandedByAttr.set(attr, !expanded);
-      renderList(doc, container, attr, refresh);
-    });
-    container.appendChild(more);
-  }
+  return entries.length;
 }
 
 function buildListSection(
@@ -623,6 +578,25 @@ function buildListSection(
   const wrap = el(doc, "section", "vrcfb-section");
   wrap.appendChild(el(doc, "h2", "vrcfb-section-heading", section.label));
 
+  const list = el(doc, "div", "vrcfb-list");
+  list.id = `${PANEL_ID}-${section.attr}`;
+  const more = el(doc, "button", "vrcfb-more");
+  more.type = "button";
+  more.setAttribute("aria-controls", list.id);
+  const update = (): void => {
+    const count = renderList(doc, list, section.attr, refresh);
+    const expanded = expandedByAttr.get(section.attr) === true;
+    more.hidden = count <= COLLAPSED_LIMIT;
+    more.setAttribute("aria-expanded", String(expanded));
+    if (!more.hidden) {
+      more.textContent = expanded ? "Show less" : `Show ${count - COLLAPSED_LIMIT} more`;
+    }
+  };
+  more.addEventListener("click", () => {
+    expandedByAttr.set(section.attr, expandedByAttr.get(section.attr) !== true);
+    update();
+  });
+
   if (section.searchable) {
     const input = el(doc, "input", "vrcfb-facet-search");
     input.type = "search";
@@ -631,15 +605,14 @@ function buildListSection(
     input.value = searchTextByAttr.get(section.attr) ?? "";
     input.addEventListener("input", () => {
       searchTextByAttr.set(section.attr, input.value);
-      renderList(doc, list, section.attr, refresh);
+      update();
     });
     wrap.appendChild(input);
   }
 
-  const list = el(doc, "div", "vrcfb-list");
-  wrap.appendChild(list);
-  registerUpdate(() => renderList(doc, list, section.attr, refresh));
-  renderList(doc, list, section.attr, refresh);
+  wrap.append(list, more);
+  registerUpdate(update);
+  update();
   return wrap;
 }
 
