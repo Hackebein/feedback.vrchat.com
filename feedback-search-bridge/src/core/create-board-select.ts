@@ -16,24 +16,24 @@ const NATIVE_BOARD_LINK_SELECTOR = "ul.boardListContainer a";
 // picker uses the shared Canny-style searchable dropdown component.
 const PICKER_CSS = `
 #${TOGGLE_ID} {
-  display: block;
-  width: 100%;
+  align-self: flex-start;
   box-sizing: border-box;
-  padding: 8px 16px;
-  border: none;
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 1px solid var(--color-border, GrayText);
   border-radius: 6px;
-  background: #2563eb;
-  color: #fff;
+  background: var(--color-background, Canvas);
+  color: var(--color-foreground, CanvasText);
   font: inherit;
-  font-weight: 500;
+  font-size: 13px;
   cursor: pointer;
-  text-align: center;
+  text-transform: none;
 }
 #${TOGGLE_ID}:hover {
-  background: #1d4ed8;
+  background: var(--color-accent, color-mix(in srgb, currentColor 8%, transparent));
 }
 #${TOGGLE_ID}:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 2px solid var(--color-primary-hc, LinkText);
   outline-offset: 2px;
 }
 #${CREATE_HOST_ID} {
@@ -249,7 +249,7 @@ function buildToggle(target: Window & typeof globalThis): HTMLButtonElement {
   const button = doc.createElement("button");
   button.id = TOGGLE_ID;
   button.type = "button";
-  button.textContent = "Create post";
+  button.textContent = "Open create page";
   button.addEventListener("click", () => {
     navigateToCreate(target);
   });
