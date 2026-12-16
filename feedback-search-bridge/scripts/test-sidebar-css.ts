@@ -10,20 +10,15 @@ const source = readFileSync(
 
 assert.match(source, /#\$\{PANEL_ID\} \.vrcfb-list\s*\{[^}]*max-height:\s*14rem/);
 assert.match(source, /#\$\{PANEL_ID\} \.vrcfb-list\s*\{[^}]*overflow:\s*auto/);
-assert.match(
-  source,
-  /@media \(min-width: 821px\) \{[\s\S]*?overflow:\s*visible !important;/,
-);
-assert.match(
-  source,
-  /@media \(min-width: 821px\) \{[\s\S]*?max-height:\s*none !important;/,
-);
+const desktop = source.match(/^@media \(min-width: 821px\) \{([\s\S]*?)^\}/m)?.[1];
+assert.ok(desktop);
+assert.match(desktop, /\.sidebarContainerWrapper:has\(> \$\{SIDEBAR_CONTAINER_SELECTOR\} > #\$\{PANEL_ID\}\)/);
+assert.match(desktop, /^\s+height:\s*calc\(100dvh[^;]*\);$/m);
+assert.match(desktop, /min-height:\s*0;/);
+assert.match(desktop, /overflow-y:\s*auto;/);
+assert.match(desktop, /overscroll-behavior-y:\s*contain;/);
 
-const outsideDesktop = source.replace(
-  /@media \(min-width: 821px\) \{[\s\S]*?\n\s*\}/,
-  "",
-);
-assert.equal(outsideDesktop.includes("overflow: visible"), false);
-assert.equal(outsideDesktop.includes("max-height: none"), false);
+const outsideDesktop = source.replace(desktop, "");
+assert.doesNotMatch(outsideDesktop, /overscroll-behavior-y:\s*contain;/);
 
 console.info("sidebar css tests passed");

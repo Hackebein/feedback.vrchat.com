@@ -194,12 +194,20 @@ html.${LUCENE_CLASS} .${DISCLOSURE_CLASS} { display: none !important; }
   line-height: 1.4;
   color: var(--vrcfb-text);
 }
-/* Desktop: one page scrollbar. Mobile keeps Canny's own sidebar scrollport. */
+/* Leave room for Canny's desktop header and page padding. */
 @media (min-width: 821px) {
-  html.${ACTIVE_CLASS} .sidebarContainerWrapper { align-self: flex-start !important; }
-  html.${ACTIVE_CLASS} .sidebarContainer {
-    max-height: none !important;
-    overflow: visible !important;
+  html.${ACTIVE_CLASS} .sidebarContainerWrapper:has(> ${SIDEBAR_CONTAINER_SELECTOR} > #${PANEL_ID}) {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    box-sizing: border-box;
+    height: calc(100dvh - 6rem);
+  }
+  html.${ACTIVE_CLASS} ${SIDEBAR_CONTAINER_SELECTOR}:has(> #${PANEL_ID}) {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
   }
 }
 html.${ACTIVE_CLASS}.${LUCENE_CLASS} .sidebarContainerWrapper { display: none !important; }
