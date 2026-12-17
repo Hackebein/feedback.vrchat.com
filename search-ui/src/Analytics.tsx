@@ -17,11 +17,11 @@ function Card({ title, note, children }: { title: string; note?: string; childre
   return <section className="analytics-card"><header className="analytics-card-heading"><h3>{title}</h3>{note && <p className="analytics-note">{note}</p>}</header>{children}</section>;
 }
 
-function Bars({ rows, unit = "posts" }: { rows: Array<{ label: string; value: number; status?: string }>; unit?: string }) {
-  const max = Math.max(1, ...rows.map((row) => row.value));
+function Bars({ rows, unit = "post" }: { rows: Array<{ label: string; value: number; status?: string }>; unit?: string }) {
   return <div className="analytics-bars">{rows.map((row) => <div className="analytics-bar-row" key={row.label}>
-    <span>{row.label}</span><div className="analytics-bar-track" aria-hidden="true"><span style={{ width: `${100 * row.value / max}%`, background: color(row.status ?? "tracked") }} /></div>
-    <span className="analytics-bar-value">{number(row.value)} <small>{unit}</small></span>
+    <span className="analytics-bar-label">{row.label}</span>
+    <span className="analytics-bar" aria-hidden="true" style={{ backgroundColor: color(row.status ?? "tracked") }} />
+    <span className="analytics-bar-value">{number(row.value)} <small>{unit}{row.value === 1 ? "" : "s"}</small></span>
   </div>)}</div>;
 }
 
@@ -123,7 +123,7 @@ export function Analytics({ luceneMode }: { luceneMode: boolean }) {
           <Bars rows={report.completion.buckets.map((row) => ({ label: row.label, value: row.count, status: "complete" }))} />
         </Card>
         <Card title="Total time in each status" note="Days added across posts, including repeat visits.">
-          <Bars rows={report.dwell.map((row) => ({ label: label(row.status), value: row.days, status: row.status }))} unit="days" />
+          <Bars rows={report.dwell.map((row) => ({ label: label(row.status), value: row.days, status: row.status }))} unit="day" />
           <details className="analytics-data"><summary>View duration data</summary><table><caption>Recorded time by status</caption><thead><tr><th scope="col">Status</th><th scope="col">Post-days</th><th scope="col">Posts with time recorded</th></tr></thead><tbody>{report.dwell.map((row) => <tr key={row.status}><th scope="row">{label(row.status)}</th><td>{number(row.days)}</td><td>{number(row.tickets)}</td></tr>)}</tbody></table></details>
         </Card>
       </div>
