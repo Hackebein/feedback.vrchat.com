@@ -5,6 +5,7 @@
  */
 
 import type { ElasticsearchQuery, SearchRequest } from "searchkit";
+import { LEGACY_TAGS_FIELD } from "../../shared/post-tags";
 import { facetAttributes } from "./searchkit-config";
 
 export type ExcludeFacet = {
@@ -33,7 +34,7 @@ export function readExcludeFacet(params: unknown): ExcludeFacet | undefined {
   if (!exclude.attribute || values.length === 0) {
     return undefined;
   }
-  return { attribute: exclude.attribute, values };
+  return { attribute: exclude.attribute === LEGACY_TAGS_FIELD ? "tags" : exclude.attribute, values };
 }
 
 function facetField(

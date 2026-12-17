@@ -1,4 +1,5 @@
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, postAuthorFacetLabel, postAuthorFacetValue } from "../../shared/post-author-facet";
+import { LEGACY_TAGS_FIELD } from "../../shared/post-tags";
 
 export const FEEDBACK_INDEX = "feedback-posts";
 
@@ -9,7 +10,7 @@ export const REFINEMENT_LIST_ATTRS: readonly RouteAttr[] = [
   { urlKey: "board.name", attr: "board_name" },
   { urlKey: "status", attr: "status" },
   { urlKey: "category.name", attr: "category_name" },
-  { urlKey: "aiCategories", attr: "aiCategories" },
+  { urlKey: "tags", attr: "tags" },
   { urlKey: "author.name", attr: POST_AUTHOR_FACET },
   { urlKey: "voters.name", attr: "voter_name" },
   { urlKey: "comments.author.name", attr: "comment_author_name" },
@@ -42,7 +43,7 @@ export function refinementListsFromRoute(
 ): Record<string, string[]> {
   const lists: Record<string, string[]> = {};
   for (const { urlKey, attr } of attrs) {
-    const raw = route[urlKey];
+    const raw = route[urlKey] ?? (attr === "tags" ? route[LEGACY_TAGS_FIELD] : undefined);
     let list = Array.isArray(raw) ? raw.map(String).filter(Boolean) : [];
     if (typeof raw === "string" && raw) list = [raw];
     if (attr === POST_AUTHOR_FACET) {

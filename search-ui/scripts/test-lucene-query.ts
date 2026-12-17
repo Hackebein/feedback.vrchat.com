@@ -11,6 +11,14 @@ import {
   withPhraseResultFallback,
 } from "../server/phrase-mode";
 
+assert.deepEqual(buildLuceneQueryBody('tags.keyword:"groups.calendar"'), buildLuceneQueryBody('aiCategories.keyword:"groups.calendar"'));
+assert.deepEqual(buildLuceneQueryBody("_exists_:tags"), buildLuceneQueryBody("_exists_:aiCategories"));
+assert.equal(
+  rewriteEnumOr('tags.keyword:"groups.calendar" aiCategories.keyword:"inclient.report"'),
+  'aiCategories.keyword:"groups.calendar" OR aiCategories.keyword:"inclient.report"',
+);
+assert.equal(rewriteEnumOr('title:"tags:groups"'), 'title:"tags:groups"');
+
 assert.equal(
   rewriteEnumOr("status:open status:planned author.name:Alice title:avatar"),
   "(status:open OR status:planned) AND author.name:Alice AND title:avatar",

@@ -99,8 +99,8 @@ function buildLookup(): Map<string, string> {
 
 const lookup = buildLookup();
 
-/** Maps an internal category ID (e.g. "loc.in-world") to its display name. */
-export function aiCategoryName(id: string): string {
+/** Maps a tag ID to its display name. */
+export function tagName(id: string): string {
   const trimmed = id.trim();
   if (!trimmed) {
     return id;

@@ -20,7 +20,7 @@ import {
 } from "./filter-state";
 import { onFacets } from "./search-handler";
 import { ACTIVE_CLASS, isLocationCovered, onCoverageChange, onRouteChange } from "./coverage";
-import { aiCategoryName } from "./feature-tree";
+import { tagName } from "./feature-tree";
 import {
   filterNestedBoardNodes,
   nestBoardFacetEntries,
@@ -31,8 +31,8 @@ import { viewerLoggedIn, viewerName } from "./viewer-votes";
 import type { FacetStats, SearchFacets } from "./types";
 
 function valueLabel(attr: string, value: string): string {
-  if (attr === "aiCategories") {
-    return aiCategoryName(value);
+  if (attr === "tags") {
+    return tagName(value);
   }
   if (attr === POST_AUTHOR_FACET) return postAuthorFacetLabel(value);
   return value;
@@ -61,7 +61,7 @@ const SECTIONS: Section[] = [
   { kind: "list", attr: "board_name", label: "Board", searchable: true },
   { kind: "list", attr: "status", label: "Status", searchable: false },
   { kind: "list", attr: "category_name", label: "Board categories", searchable: true },
-  { kind: "list", attr: "aiCategories", label: "Categories", searchable: true },
+  { kind: "list", attr: "tags", label: "Tags", searchable: true },
   { kind: "list", attr: POST_AUTHOR_FACET, label: "Author", searchable: true },
   { kind: "list", attr: "voter_name", label: "Voted by", searchable: true },
   {

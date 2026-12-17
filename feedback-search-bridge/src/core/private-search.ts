@@ -1,6 +1,7 @@
 import { ENGLISH_STOP } from "../../../shared/english-stop";
 import { splitSearchIdentifier } from "../../../shared/identifier-split";
 import { POST_AUTHOR_FACET, postAuthorFacetValue } from "../../../shared/post-author-facet";
+import { LEGACY_TAGS_FIELD, readPostTags } from "../../../shared/post-tags";
 import {
   RANGE_ATTRS,
   REFINEMENT_ATTRS,
@@ -419,7 +420,7 @@ function matchesPlainQuery(text: string, query: string): boolean {
   return scorePlain(text, query) > 0;
 }
 
-const KEYWORD_FIELDS: ReadonlySet<string> = new Set(["status", "board.urlName"]);
+const KEYWORD_FIELDS: ReadonlySet<string> = new Set(["status", "board.urlName", "tags.keyword", `${LEGACY_TAGS_FIELD}.keyword`]);
 
 type PrivateNode =
   | { op: "term"; field: string; value: string; phrase: boolean }
@@ -447,6 +448,11 @@ function textsFor(post: Record<string, unknown>, field: string, combinedText: st
       return [readString(nestedRecord(post.board)?.urlName)];
     case "status":
       return [readString(post.status)];
+    case "tags":
+    case "tags.keyword":
+    case LEGACY_TAGS_FIELD:
+    case `${LEGACY_TAGS_FIELD}.keyword`:
+      return readPostTags(post);
     case "comments.value":
       return payloadComments(post).map((comment) => readString(comment.value));
     default:
@@ -798,15 +804,8 @@ function refinementValues(
       const name = readString(nestedRecord(payload.category)?.name);
       return name ? [name] : [];
     }
-    case "aiCategories": {
-      const cats = payload.aiCategories;
-      if (!Array.isArray(cats)) {
-        return [];
-      }
-      return cats
-        .map((entry) => (typeof entry === "string" ? entry.trim() : ""))
-        .filter(Boolean);
-    }
+    case "tags":
+      return readPostTags(payload);
     case POST_AUTHOR_FACET:
       return [postAuthorFacetValue(nestedRecord(payload.author)?.name)];
     case "voter_name": {

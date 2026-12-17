@@ -56,6 +56,12 @@ assert.deepEqual(
   togglesFromRoute(boardFirst, TOGGLE_ATTRS),
 );
 
+const legacyTags = qs.parse("aiCategories=groups.calendar&aiCategories=inclient.report&category.name=SDK");
+const tagsRoute = refinementListsFromRoute(legacyTags, REFINEMENT_LIST_ATTRS);
+assert.deepEqual(tagsRoute, { category_name: ["SDK"], tags: ["groups.calendar", "inclient.report"] });
+assert.deepEqual(refinementListsToRoute(tagsRoute), { "category.name": ["SDK"], tags: ["groups.calendar", "inclient.report"] });
+assert.deepEqual(refinementListsFromRoute({ aiCategories: "groups.calendar", tags: "inclient.report" }, REFINEMENT_LIST_ATTRS), { tags: ["inclient.report"] });
+
 const namedAuthor = postAuthorFacetValue("No author");
 assert.notEqual(namedAuthor, NO_AUTHOR_VALUE);
 assert.deepEqual(refinementListsFromRoute(qs.parse("author.name=No%20author"), REFINEMENT_LIST_ATTRS), {

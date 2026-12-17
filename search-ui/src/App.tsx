@@ -52,7 +52,8 @@ import {
   filterNestedBoardNodes,
   nestBoardFacetEntries,
 } from "./boardHierarchy";
-import { aiCategoryDescription, aiCategoryName } from "./featureTree";
+import { tagDescription, tagName } from "./featureTree";
+import { readPostTags } from "../../shared/post-tags";
 import { MarkdownText } from "./MarkdownText";
 import { Notifications } from "./Notifications";
 import { Analytics } from "./Analytics";
@@ -367,7 +368,7 @@ const ATTR_DISPLAY_LABEL: Record<string, string> = {
   board_name: "Board",
   status: "Status",
   category_name: "Board category",
-  aiCategories: "Category",
+  tags: "Tag",
   [POST_AUTHOR_FACET]: "Author",
   voter_name: "Voted by",
   comment_author_name: "Comment author",
@@ -403,7 +404,7 @@ function ActiveRefinements() {
                 const missingAuthor = isPostAuthor && value === NO_AUTHOR_VALUE;
                 let text = refinement.label;
                 if (isPostAuthor) text = postAuthorFacetLabel(value);
-                if (item.attribute === "aiCategories") text = aiCategoryName(value);
+                if (item.attribute === "tags") text = tagName(value);
                 return (
                   <span className="current-refinements-category" key={`${refinement.type}/${refinement.operator}/${value}`}>
                     <span className="current-refinements-category-label">{missingAuthor ? <em>{text}</em> : text}</span>
@@ -633,14 +634,14 @@ type LuceneAttrRow = { field: string; kind: string; example: string };
 
 const LUCENE_ATTRIBUTE_ROWS: LuceneAttrRow[] = [
   {
-    field: "aiCategories",
+    field: "tags",
     kind: "text",
-    example: `aiCategories:groups`,
+    example: `tags:groups`,
   },
   {
-    field: "aiCategories.keyword",
+    field: "tags.keyword",
     kind: "keyword",
-    example: `aiCategories.keyword:"groups.calendar"`,
+    example: `tags.keyword:"groups.calendar"`,
   },
   {
     field: "aiTaggedAt",
@@ -1466,16 +1467,6 @@ function CommentsThread({
   );
 }
 
-function readAiCategories(hit: Record<string, unknown>): string[] {
-  const raw = hit.aiCategories;
-  if (!Array.isArray(raw)) return [];
-  const out: string[] = [];
-  for (const v of raw) {
-    if (typeof v === "string" && v.trim()) out.push(v.trim());
-  }
-  return out;
-}
-
 const BOARD_FACET_COLLAPSED_LIMIT = 20;
 
 type AuthorFacetEntry = { isRefined: boolean; count: number; name: string };
@@ -1550,7 +1541,7 @@ function BoardRefinement() {
     <div className="ais-RefinementList">
       <input
         type="search"
-        className="ai-category-search"
+        className="facet-search-input"
         placeholder="Filter boards…"
         value={q}
         onChange={(e) => setQ(e.target.value)}
@@ -1583,27 +1574,27 @@ function BoardRefinement() {
   );
 }
 
-function AiCategoryRefinement() {
+function TagRefinement() {
   const [q, setQ] = useState("");
   const needle = q.trim().toLowerCase();
   return (
     <>
       <input
         type="search"
-        className="ai-category-search"
-        placeholder="Filter categories…"
+        className="facet-search-input"
+        placeholder="Filter tags…"
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        aria-label="Filter categories"
+        aria-label="Filter tags"
       />
       <RefinementList
-        attribute="aiCategories"
+        attribute="tags"
         showMore={false}
         limit={200}
         transformItems={(items: RefinementListItem[]) => {
           const mapped = items.map((it) => ({
             ...it,
-            label: aiCategoryName(it.value),
+            label: tagName(it.value),
           }));
           if (!needle) return mapped;
           return mapped.filter(
@@ -1662,7 +1653,7 @@ function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
   const attachmentLabel = `${attachmentCount} ${attachmentCount === 1 ? "attachment" : "attachments"}`;
   const preview = previewPostDetails(details);
   const visibleComments = readVisibleComments(hit.comments);
-  const aiCategories = readAiCategories(hit);
+  const tags = readPostTags(hit);
   const boardLabel = boardName || boardSlug;
 
   const objectId =
@@ -1716,15 +1707,15 @@ function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
           )}
         </div>
       </header>
-      {aiCategories.length > 0 ? (
-        <ul className="ai-category-list" aria-label="Categories">
-          {aiCategories.map((cid) => (
+      {tags.length > 0 ? (
+        <ul className="post-tags" aria-label="Tags">
+          {tags.map((id) => (
             <li
-              key={cid}
-              className="ai-category-chip"
-              title={aiCategoryDescription(cid) ?? cid}
+              key={id}
+              className="post-tag"
+              title={tagDescription(id) ?? id}
             >
-              {aiCategoryName(cid)}
+              {tagName(id)}
             </li>
           ))}
         </ul>
@@ -1951,8 +1942,8 @@ export function App() {
                     />
                   </section>
                   <section className="facet-section">
-                    <h2 className="facet-heading">Categories</h2>
-                    <AiCategoryRefinement />
+                    <h2 className="facet-heading">Tags</h2>
+                    <TagRefinement />
                   </section>
                   <section className="facet-section">
                     <h2 className="facet-heading">Author</h2>
