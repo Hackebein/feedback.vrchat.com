@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 15
     services:
       opensearch:
-        image: public.ecr.aws/opensearchproject/opensearch:3.9.0@sha256:3bf4fe26aeb9f7b03c0ebcb1302bb24e855ee6b89fd926d26a71a83ef6f7e076
+        image: public.ecr.aws/opensearchproject/opensearch:3.10.1@sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108
         env:
           discovery.type: single-node
           OPENSEARCH_INITIAL_ADMIN_PASSWORD: Analytics_CI_Only_9!mQ2
@@ -67,7 +67,7 @@ jobs:
     timeout-minutes: 25
     services:
       opensearch:
-        image: public.ecr.aws/opensearchproject/opensearch:3.9.0@sha256:3bf4fe26aeb9f7b03c0ebcb1302bb24e855ee6b89fd926d26a71a83ef6f7e076
+        image: public.ecr.aws/opensearchproject/opensearch:3.10.1@sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108
         env:
           discovery.type: single-node
           DISABLE_SECURITY_PLUGIN: "true"
@@ -253,7 +253,7 @@ jobs:
       - name: Set up Terraform
         uses: hashicorp/setup-terraform@v4
         with:
-          terraform_version: v1.17.1
+          terraform_version: v1.17.3
           terraform_wrapper: false
 
       - name: Cache Terraform providers
