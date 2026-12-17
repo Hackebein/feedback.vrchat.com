@@ -1,10 +1,10 @@
 {
   "_id": "6b1d1a5407ae238ef7df1973",
   "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
+    "loc.website",
+    "web.worlds"
   ],
-  "aiTaggedAt": "2026-12-17T08:42:58.174499Z",
+  "aiTaggedAt": "2026-12-17T15:21:36.145864Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5f3df2f75af9f322b0f66e1b",
@@ -28,7 +28,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 43,
+  "commentCount": 44,
   "commentingDisabled": false,
   "comments": [
     {
@@ -1231,7 +1231,9 @@
       "postDeleted": false,
       "postID": "6b1d1a5407ae238ef7df1973",
       "private": false,
-      "reactions": null,
+      "reactions": {
+        "like": 1
+      },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
       "sourceLink": null,
@@ -1282,6 +1284,64 @@
       "spam": false,
       "statusChangeID": null,
       "value": "I feel like we're getting sidetracked.\n\nnarazaka-san is calling for the AI disclosure tags to be removed because they aren't working as intended. While the wording may be a little spicy at times, I largely agree with the underlying point. Given the situation so far, I'm inclined to support that proposal.\n\nThis discussion should focus on whether the tags VRChat introduced to address AI slop actually work, whether their scope is reasonable, and what unintended consequences they create. So far, there are serious reasons to question whether the system is doing more harm than good.\n\nPersonal reflections on AI, human creativity, or the meaning of art may be worth discussing elsewhere, but they don't answer whether these tags are an effective and fair solution to the problem they were meant to address.\n\nI'd also ask people to consider the position of non-native English speakers. As far as I can tell, VRChat's official AI usage documentation is only available in English. There are also questions about differences between document versions, and some wording is ambiguous enough that even native English speakers disagree on its meaning. It's hardly surprising that non-native speakers may struggle to understand the rules and their scope. Please don't assume they're unwilling to understand the guidelines or are deliberately causing trouble.\n\nFinally, I'd like VRChat to explain its change in direction. In October, VRChat decided not to introduce AI tags. I suspect concerns about the kind of conflict and confusion we're seeing now may have played a part in that decision. Yet the decision was later reversed, and the tags were introduced without an SDK beta testing period.\n\nWhat changed? Why was the original decision reconsidered, and why was there no beta testing phase? We need transparency not only about whether these tags are appropriate, but also about why they were introduced and how VRChat intends to operate them.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b23fbcfc8e632e228181ab3",
+      "aiGenerated": false,
+      "author": {
+        "_id": "62df013246e66844a84a8ef1",
+        "alias": "Conceptual Harrier",
+        "aliasID": "65c26ed9ed6eefce4c854f77",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/46a8f244a8b8846cb9b37bd3d3c6be5f.png",
+        "created": "2022-07-25T20:46:42.667Z",
+        "name": "DarkSwordsman",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-17T15:12:15.139Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [
+        "https://canny-assets.io/images/89f45b8055ae6a49db81ebd719d73843.png"
+      ],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "6aea39c1e79b1cb64bec0fb8",
+          "alias": "Elated Condor",
+          "aliasID": "6aea39c1da302d926d25e056",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/b6ae7b27ec4fc2f062ea1a8d612b9cd9.png",
+          "created": "2026-11-03T19:45:05.499Z",
+          "name": "Yumiri_VRC",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b239daf62680b0cd9160e9d",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b1d1a5407ae238ef7df1973",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{6aea39c1e79b1cb64bec0fb8|full_name} As far as I am aware, this one, where it specifies if \"you used generative AI\" (implied: directly), is the official and correct one.\n\nWhich if anything, Japanese creators should be happy with this. When it is scoped in that way, I think it will cut through the crux of the problem (AI slop). If someone uses the `ai_none` tag, but it turns out that the shader or objects they use were made with AI, it doesn't matter, they still qualify. Which is good, because it means a human was still present for the entire creative process.\n\nhttps://creators.vrchat.com/worlds/ai-usage-disclosure/",
       "viewerReactions": null,
       "voteID": null
     }
