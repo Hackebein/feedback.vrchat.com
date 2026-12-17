@@ -50,7 +50,7 @@ def _post(
     board_url: str = "bug-reports",
     board_id: str = BUG_REPORTS_ID,
     board_name: str = "Bug Reports",
-    ai_categories: list[str] | None = None,
+    tags: list[str] | None = None,
 ) -> dict:
     return {
         "_id": "post123",
@@ -63,7 +63,7 @@ def _post(
             "name": board_name,
             "urlName": board_url,
         },
-        "aiCategories": list(ai_categories or []),
+        "tags": list(tags or []),
     }
 
 
@@ -142,59 +142,55 @@ class TransformVirtualInClientBoardTest(unittest.TestCase):
         assert doc is not None
         self.assertEqual(doc["board"]["name"], opensearch_bulk.IN_CLIENT_BOARD_NAME)
         self.assertEqual(doc["boardID"], opensearch_bulk.IN_CLIENT_BOARD_ID)
-        cats = doc["tags"]
-        self.assertFalse(any(c.startswith("inclient.category.") for c in cats))
-        self.assertIn("inclient.frequency.once", cats)
-        self.assertIn("inclient.report", cats)
+        tags = doc["tags"]
+        self.assertFalse(any(tag.startswith("inclient.category.") for tag in tags))
+        self.assertIn("inclient.frequency.once", tags)
+        self.assertIn("inclient.report", tags)
 
 
 class TransformInClientTagsTest(unittest.TestCase):
     def test_indexes_archived_classification_as_tags(self) -> None:
-        source = _post(details=UNRELATED, ai_categories=["groups.calendar"])
+        source = _post(details=UNRELATED, tags=["groups.calendar"])
         doc = opensearch_bulk.transform_post(source)
         assert doc is not None
         self.assertEqual(doc["tags"], ["groups.calendar"])
-        self.assertNotIn("aiCategories", doc)
-        self.assertEqual(source["aiCategories"], ["groups.calendar"])
+        self.assertEqual(source["tags"], ["groups.calendar"])
 
     def test_merges_location_and_inclient_tags(self) -> None:
-        doc = opensearch_bulk.transform_post(
-            _post(
-                details=QUEST_TEMPLATE,
-                ai_categories=["avatars.upload-performance"],
-            )
-        )
+        source = _post(details=QUEST_TEMPLATE, tags=["avatars.upload-performance"])
+        doc = opensearch_bulk.transform_post(source)
         assert doc is not None
-        cats = doc["tags"]
-        self.assertIn("avatars.upload-performance", cats)
-        self.assertIn("loc.standalone-vr", cats)
-        self.assertIn("platforms.standalone-vr.quest", cats)
-        self.assertIn("inclient.category.performance", cats)
-        self.assertIn("inclient.frequency.once", cats)
-        self.assertIn("inclient.platform.quest", cats)
-        self.assertIn("inclient.headset.oculus-quest-2", cats)
-        self.assertIn("inclient.report", cats)
+        tags = doc["tags"]
+        self.assertIn("avatars.upload-performance", tags)
+        self.assertIn("loc.standalone-vr", tags)
+        self.assertIn("platforms.standalone-vr.quest", tags)
+        self.assertIn("inclient.category.performance", tags)
+        self.assertIn("inclient.frequency.once", tags)
+        self.assertIn("inclient.platform.quest", tags)
+        self.assertIn("inclient.headset.oculus-quest-2", tags)
+        self.assertIn("inclient.report", tags)
+        self.assertEqual(source["tags"], ["avatars.upload-performance"])
 
     def test_does_not_duplicate_existing_location(self) -> None:
         doc = opensearch_bulk.transform_post(
             _post(
                 details=QUEST_TEMPLATE,
-                ai_categories=["loc.standalone-vr", "platforms.standalone-vr.quest"],
+                tags=["loc.standalone-vr", "platforms.standalone-vr.quest"],
             )
         )
         assert doc is not None
-        cats = doc["tags"]
-        self.assertEqual(cats.count("loc.standalone-vr"), 1)
-        self.assertEqual(cats.count("platforms.standalone-vr.quest"), 1)
+        tags = doc["tags"]
+        self.assertEqual(tags.count("loc.standalone-vr"), 1)
+        self.assertEqual(tags.count("platforms.standalone-vr.quest"), 1)
 
     def test_pc_template_adds_pc_location(self) -> None:
         doc = opensearch_bulk.transform_post(_post(details=TEMPLATE_NO_LOG))
         assert doc is not None
-        cats = doc["tags"]
-        self.assertIn("loc.pc-client", cats)
-        self.assertIn("platforms.pc.steam", cats)
-        self.assertIn("inclient.category.user-interface", cats)
-        self.assertNotIn("loc.standalone-vr", cats)
+        tags = doc["tags"]
+        self.assertIn("loc.pc-client", tags)
+        self.assertIn("platforms.pc.steam", tags)
+        self.assertIn("inclient.category.user-interface", tags)
+        self.assertNotIn("loc.standalone-vr", tags)
 
 
 class _Serializer:

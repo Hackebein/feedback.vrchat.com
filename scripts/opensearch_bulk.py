@@ -135,7 +135,7 @@ def apply_virtual_in_client_board(doc: dict[str, Any]) -> None:
 
 def add_search_tags(doc: dict[str, Any]) -> None:
     """Combine archived classifications and template values in the indexed tags field."""
-    classified = doc.pop("aiCategories", None)
+    classified = doc.get("tags")
     tags = [tag for tag in classified if isinstance(tag, str)] if isinstance(classified, list) else []
     parsed = in_client_report.parse_in_client_template(doc.get("details"))
     if parsed is not None:
