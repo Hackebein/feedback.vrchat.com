@@ -12,6 +12,12 @@ import {
 } from "../server/phrase-mode";
 
 assert.equal(
+  rewriteEnumOr('tags.keyword:"groups.calendar" tags.keyword:"inclient.report"'),
+  'tags.keyword:"groups.calendar" OR tags.keyword:"inclient.report"',
+);
+assert.equal(rewriteEnumOr('title:"tags:groups"'), 'title:"tags:groups"');
+
+assert.equal(
   rewriteEnumOr("status:open status:planned author.name:Alice title:avatar"),
   "(status:open OR status:planned) AND author.name:Alice AND title:avatar",
 );
@@ -89,7 +95,7 @@ assert.deepEqual(mixed, {
           default_operator: "AND",
           lenient: true,
           analyze_wildcard: true,
-          fields: ["combined_text^3", "title^2", "details", "author.name", "aiCategories"],
+          fields: ["combined_text^3", "title^2", "details", "author.name", "tags"],
         },
       },
       {
@@ -170,7 +176,7 @@ const queryString = (query: string) => ({
     default_operator: "AND" as const,
     lenient: true,
     analyze_wildcard: true,
-    fields: ["combined_text^3", "title^2", "details", "author.name", "aiCategories"],
+    fields: ["combined_text^3", "title^2", "details", "author.name", "tags"],
   },
 });
 

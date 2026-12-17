@@ -5,11 +5,11 @@ export type LuceneHelpRow = {
 };
 
 export const LUCENE_HELP_ROWS: LuceneHelpRow[] = [
-  { field: "aiCategories", kind: "text", example: "aiCategories:groups" },
+  { field: "tags", kind: "text", example: "tags:groups" },
   {
-    field: "aiCategories.keyword",
+    field: "tags.keyword",
     kind: "keyword",
-    example: 'aiCategories.keyword:"groups.calendar"',
+    example: 'tags.keyword:"groups.calendar"',
   },
   {
     field: "aiTaggedAt",

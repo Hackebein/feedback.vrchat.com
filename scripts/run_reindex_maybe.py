@@ -17,6 +17,7 @@ BRANCH = os.environ.get("FEEDBACK_GIT_BRANCH", "main")
 STATE_DIR = Path(os.environ.get("FEEDBACK_STATE_DIR", "/var/lib/feedback-search"))
 LAST_DEPLOYED = STATE_DIR / "last_deployed_sha"
 LAST_INGESTED = STATE_DIR / "last_ingested_sha"
+INDEX_MAPPING = "deploy/opensearch/index_mappings.json"
 
 
 @dataclass(frozen=True)
@@ -299,6 +300,10 @@ def main() -> int:
         if step == "ingest":
             ingest_rc = run_ingest(new)
             if ingest_rc != 0:
+                last_ingested = read_state(LAST_INGESTED)
+                if want_deploy and (not last_ingested or INDEX_MAPPING in changed_paths(last_ingested, new)):
+                    print(f"[warn] ingest failed (exit {ingest_rc}); index mapping deploy postponed", flush=True, file=sys.stderr)
+                    return ingest_rc
                 print(
                     f"[warn] ingest failed (exit {ingest_rc}); deploying so the gateway can fall back",
                     flush=True,

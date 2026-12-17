@@ -114,7 +114,7 @@ function buildLookup(): Map<string, { name: string; description: string }> {
 
 const lookup = buildLookup();
 
-export function aiCategoryName(id: string): string {
+export function tagName(id: string): string {
   const trimmed = id.trim();
   if (!trimmed) return id;
   const row = lookup.get(trimmed);
@@ -122,7 +122,7 @@ export function aiCategoryName(id: string): string {
   return inclientCategoryName(trimmed) ?? titleizeId(trimmed);
 }
 
-export function aiCategoryDescription(id: string): string | undefined {
+export function tagDescription(id: string): string | undefined {
   const trimmed = id.trim();
   if (!trimmed) return undefined;
   const row = lookup.get(trimmed);

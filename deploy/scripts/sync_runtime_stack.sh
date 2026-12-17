@@ -112,16 +112,7 @@ if ! command -v npm >/dev/null 2>&1; then
 fi
 
 (cd "${REPO}/search-ui" && npm ci && npm run build)
-rm -rf "${WWW_ROOT}/assets"
-cp -a "${REPO}/search-ui/dist/web/"* "${WWW_ROOT}/"
-
 (cd "${REPO}/feedback-search-bridge" && npm ci && npm run build)
-# Path must end in ".user.js" so userscript managers auto-trigger the install prompt.
-install -m 0644 \
-  "${REPO}/feedback-search-bridge/dist/feedback.vrchat.com.user.js" \
-  "${WWW_ROOT}/feedback.vrchat.com.user.js"
-
-chmod -R a+rX "${WWW_ROOT}"
 
 NGINX_SRC="${REPO}/deploy/nginx"
 install -d /etc/nginx/conf.d
@@ -151,6 +142,15 @@ if systemctl cat feedback-search-gateway.service >/dev/null 2>&1; then
   systemctl daemon-reload
   systemctl restart feedback-search-gateway.service
 fi
+
+# Publish clients after the gateway starts serving their search fields.
+rm -rf "${WWW_ROOT}/assets"
+cp -a "${REPO}/search-ui/dist/web/"* "${WWW_ROOT}/"
+# Path must end in ".user.js" so userscript managers auto-trigger the install prompt.
+install -m 0644 \
+  "${REPO}/feedback-search-bridge/dist/feedback.vrchat.com.user.js" \
+  "${WWW_ROOT}/feedback.vrchat.com.user.js"
+chmod -R a+rX "${WWW_ROOT}"
 
 # Notification dispatcher (Web Push + webhooks). Builds the Go binary and
 # (re)registers the unit; skipped until bootstrap_security.sh has minted the

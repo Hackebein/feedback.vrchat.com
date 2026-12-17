@@ -98,5 +98,36 @@ try {
   assert.deepEqual(authorResults[6]?.facets[POST_AUTHOR_FACET], { [literalAuthor]: 1, [postAuthorFacetValue("Alice")]: 1 });
   assert.equal((await analytics({ query: "fixture", facetFilters: combinedScope }, false)).total, 2);
   console.info("Post author facets passed against OpenSearch, including literal names, facet search and analytics");
+
+  const tagBoard = { name: "Tag fixtures", urlName: "tag-fixtures" };
+  await bulkIndex(index, [
+    { ...authorPost, board: tagBoard, post_id: "ai-tag", tags: ["groups.calendar"] },
+    { ...authorPost, board: tagBoard, post_id: "template-tag", tags: ["inclient.report"], category: { name: "Client" } },
+  ]);
+  const tagScope = "board_slug:tag-fixtures";
+  const reportTag = "tags:inclient.report";
+  const tagResponse = await search.search(false, [
+    { indexName: index, params: { facetFilters: [tagScope], facets: ["*"] } },
+    { indexName: index, params: { facetFilters: [tagScope, reportTag], facets: ["tags", "category_name"] } },
+    { indexName: index, params: { facetFilters: [tagScope], facetName: "tags", facetQuery: "inclient" } },
+    { indexName: index, params: { facetFilters: [tagScope], facets: ["tags"], excludeFacet: { attribute: "tags", values: ["inclient.report"] } } },
+  ]);
+  const tagResults = (tagResponse.body as unknown as { results: Array<{
+    hits: Array<{ post_id: string; tags: string[] }>;
+    facets: Record<string, Record<string, number>>;
+    facetHits: Array<{ value: string; count: number }>;
+  }> }).results;
+  assert.deepEqual(tagResults[0]?.facets.tags, { "groups.calendar": 1, "inclient.report": 1 });
+  assert.deepEqual(tagResults[1]?.hits.map((hit) => [hit.post_id, hit.tags]), [["template-tag", ["inclient.report"]]]);
+  assert.deepEqual(tagResults[1]?.facets.category_name, { Client: 1 });
+  assert.deepEqual(tagResults[2]?.facetHits.map(({ value, count }) => ({ value, count })), [{ value: "inclient.report", count: 1 }]);
+  assert.deepEqual(tagResults[3]?.facets.tags, { "groups.calendar": 1 });
+  const tagLucene = await search.search(true, [{ indexName: index, params: { query: 'tags.keyword:"inclient.report"' } }]);
+  const tagHitList = tagLucene.body.results[0];
+  assert.ok(tagHitList && "hits" in tagHitList);
+  assert.deepEqual(tagHitList.hits.map((hit) => hit.objectID), ["template-tag"]);
+  assert.equal((await analytics({ facetFilters: [tagScope, reportTag] }, false)).total, 1);
+  console.info("Tags passed against OpenSearch, including facet search, Lucene and analytics");
+
   console.info("analytics / Posts filter parity passed against OpenSearch (11 cases, 610 tickets); exact totals verified above 10,000 tickets");
 } finally { await deleteIndex(index); }

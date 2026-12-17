@@ -134,7 +134,7 @@ class TransformVirtualInClientBoardTest(unittest.TestCase):
         self.assertEqual(doc["board"]["_id"], BUG_REPORTS_ID)
         self.assertEqual(doc["boardID"], BUG_REPORTS_ID)
         self.assertEqual(doc["board"]["urlName"], "bug-reports")
-        self.assertEqual(doc["aiCategories"], [])
+        self.assertEqual(doc["tags"], [])
 
     def test_unmapped_localized_category_remaps(self) -> None:
         details = TEMPLATE_NO_LOG.replace("User Interface", "유저 인터페이스")
@@ -142,13 +142,21 @@ class TransformVirtualInClientBoardTest(unittest.TestCase):
         assert doc is not None
         self.assertEqual(doc["board"]["name"], opensearch_bulk.IN_CLIENT_BOARD_NAME)
         self.assertEqual(doc["boardID"], opensearch_bulk.IN_CLIENT_BOARD_ID)
-        cats = doc["aiCategories"]
+        cats = doc["tags"]
         self.assertFalse(any(c.startswith("inclient.category.") for c in cats))
         self.assertIn("inclient.frequency.once", cats)
         self.assertIn("inclient.report", cats)
 
 
 class TransformInClientTagsTest(unittest.TestCase):
+    def test_indexes_archived_classification_as_tags(self) -> None:
+        source = _post(details=UNRELATED, ai_categories=["groups.calendar"])
+        doc = opensearch_bulk.transform_post(source)
+        assert doc is not None
+        self.assertEqual(doc["tags"], ["groups.calendar"])
+        self.assertNotIn("aiCategories", doc)
+        self.assertEqual(source["aiCategories"], ["groups.calendar"])
+
     def test_merges_location_and_inclient_tags(self) -> None:
         doc = opensearch_bulk.transform_post(
             _post(
@@ -157,7 +165,7 @@ class TransformInClientTagsTest(unittest.TestCase):
             )
         )
         assert doc is not None
-        cats = doc["aiCategories"]
+        cats = doc["tags"]
         self.assertIn("avatars.upload-performance", cats)
         self.assertIn("loc.standalone-vr", cats)
         self.assertIn("platforms.standalone-vr.quest", cats)
@@ -175,14 +183,14 @@ class TransformInClientTagsTest(unittest.TestCase):
             )
         )
         assert doc is not None
-        cats = doc["aiCategories"]
+        cats = doc["tags"]
         self.assertEqual(cats.count("loc.standalone-vr"), 1)
         self.assertEqual(cats.count("platforms.standalone-vr.quest"), 1)
 
     def test_pc_template_adds_pc_location(self) -> None:
         doc = opensearch_bulk.transform_post(_post(details=TEMPLATE_NO_LOG))
         assert doc is not None
-        cats = doc["aiCategories"]
+        cats = doc["tags"]
         self.assertIn("loc.pc-client", cats)
         self.assertIn("platforms.pc.steam", cats)
         self.assertIn("inclient.category.user-interface", cats)

@@ -71,6 +71,11 @@ const older = stored({
 
 assert.match(buildCombinedText(internal.payload), /in backlog/);
 
+const tagged = stored({ _id: "tagged", tags: ["groups.calendar"] });
+assert.deepEqual(facetsFromPosts([tagged, internal]).facets.tags, { "groups.calendar": 1 });
+const tagMatches = filterPrivatePosts([tagged, internal], { textSearch: 'tags.keyword:"groups.calendar"' }, { luceneMode: true });
+assert.deepEqual(tagMatches.map((post) => post._id), ["tagged"]);
+
 const textBody: CannySearchBody = {
   textSearch: "udon backlog",
   filters: { refinements: {}, ranges: {}, toggles: {}, sort: "newest" },
