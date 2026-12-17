@@ -1,0 +1,102 @@
+{
+  "_id": "6b23cba1f8964191589f69ce",
+  "aiCategories": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
+  "aiTaggedAt": "2026-12-17T11:52:13.950496Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "6b23c9889c164868bddd7ef4",
+    "alias": "Okay Marten",
+    "aliasID": "6b23c9893f75b74241761d86",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/6b03231ede7981e2fd9f8101ab10d742.png",
+    "created": "2026-12-17T11:37:44.953Z",
+    "name": "雨苺なつき",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "6b23c9889c164868bddd7ef4",
+  "board": {
+    "_id": "5d09629c3511d825c8e56214",
+    "name": "SDK Bug & Feature Requests",
+    "urlName": "sdk-bug-reports"
+  },
+  "boardID": "5d09629c3511d825c8e56214",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6616d2d2a2e6663fc0beca36",
+    "created": "2024-04-10T17:56:34.317Z",
+    "name": "Bug Report",
+    "parentID": null,
+    "urlName": "bug-report"
+  },
+  "categoryID": "6616d2d2a2e6663fc0beca36",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-17T11:46:41.779Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "VRChat Version\n\nVRChat SDK 3.10.7 (Base and Avatars)\n\nUnity 2022.3.22f1 on Windows 11 x64\n\nDescription of the bug\n\nUnity reports four outstanding native allocations when the Editor exits in batch mode. I reproduced this on both runs in a project with an empty Assets folder, the VRChat SDK and its dependencies.\n\nNo avatar, custom scripts, Play Mode or test run is required.\n\nSteps to reproduce\n\n1. Create a Unity 2022.3.22f1 project with com.vrchat.base and com.vrchat.avatars 3.10.7. Leave Assets empty.\n\n2. Let Unity finish importing the packages, then close the Editor.\n\n3. Open Command Prompt in the project root and run the following command, adjusting the Unity path if needed.\n\n\"%ProgramFiles%\\Unity\\Hub\\Editor\\2022.3.22f1\\Editor\\Unity.exe\" -batchmode -nographics -projectPath \"%CD%\" -quit -logFile \"%CD%\\shutdown.log\"\n\n4. After Unity exits, search shutdown.log for \"Leak Detected\".\n\nExpected result\n\nUnity releases the SDK's native allocations before the Editor exits.\n\nActual result\n\nUnity exits with code 0, but the following warnings appear immediately after \"Cleanup mono\" on both runs.\n\nLeak Detected : Persistent allocates 2 individual allocations.\n\nLeak Detected : TransformAccessArray allocates 2 individual allocations.\n\nAdditional diagnostics\n\nIn a separate diagnostic run, all four allocation stack traces led to VRC.Dynamics.VRCConstraintManager.Initialize(), called by VRCConstraintAssemblyReloadMonitor.InitializeEditorPlayback().\n\nCalling VRCConstraintManager.UnInitialize() from EditorApplication.quitting in an isolated test removed both warnings.\n\nCould you check whether the SDK releases these buffers on Editor shutdown?\n\nI have only confirmed the shutdown warnings. I have not established whether memory usage grows during an editing session.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [
+    "https://canny-assets.io/files/08990a3bbbda6d21e4c1e03b5541e251.txt"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/08990a3bbbda6d21e4c1e03b5541e251.txt",
+      "mimeType": "text/plain",
+      "name": "SDK-3.10.7-shutdown-excerpts",
+      "url": "https://canny-assets.io/files/08990a3bbbda6d21e4c1e03b5541e251.txt"
+    }
+  ],
+  "ideaID": "6b23cba1f8964191589f69cd",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": null,
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-17T11:46:41.779Z",
+  "subCategoryID": null,
+  "title": "[SDK 3.10.7] VRCConstraintManager leaves four native allocations on Unity Editor shutdown in batch mode",
+  "trendingScore": 2972.7632555800315,
+  "updatedBy": null,
+  "urlName": "sdk-3107-vrcconstraintmanager-leaves-four-native-allocations-on-unity-editor-shu",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "6b23c9889c164868bddd7ef4",
+      "alias": "Okay Marten",
+      "aliasID": "6b23c9893f75b74241761d86",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/6b03231ede7981e2fd9f8101ab10d742.png",
+      "companies": [],
+      "name": "雨苺なつき",
+      "urlName": null,
+      "voteID": "6b23cba23f75b74241762263"
+    }
+  ]
+}
