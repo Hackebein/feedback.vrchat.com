@@ -60,8 +60,8 @@ type Section = ListSection | RangeSection | ToggleSection | GroupSection;
 const SECTIONS: Section[] = [
   { kind: "list", attr: "board_name", label: "Board", searchable: true },
   { kind: "list", attr: "status", label: "Status", searchable: false },
-  { kind: "list", attr: "category_name", label: "Category", searchable: true },
-  { kind: "list", attr: "aiCategories", label: "AI category", searchable: true },
+  { kind: "list", attr: "category_name", label: "Board categories", searchable: true },
+  { kind: "list", attr: "aiCategories", label: "Categories", searchable: true },
   { kind: "list", attr: POST_AUTHOR_FACET, label: "Author", searchable: true },
   { kind: "list", attr: "voter_name", label: "Voted by", searchable: true },
   {

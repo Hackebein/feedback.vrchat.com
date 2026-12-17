@@ -366,8 +366,8 @@ type RouteState = Record<string, unknown>;
 const ATTR_DISPLAY_LABEL: Record<string, string> = {
   board_name: "Board",
   status: "Status",
-  category_name: "Category",
-  aiCategories: "AI category",
+  category_name: "Board category",
+  aiCategories: "Category",
   [POST_AUTHOR_FACET]: "Author",
   voter_name: "Voted by",
   comment_author_name: "Comment author",
@@ -1591,10 +1591,10 @@ function AiCategoryRefinement() {
       <input
         type="search"
         className="ai-category-search"
-        placeholder="Filter AI categories…"
+        placeholder="Filter categories…"
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        aria-label="Filter AI categories"
+        aria-label="Filter categories"
       />
       <RefinementList
         attribute="aiCategories"
@@ -1717,7 +1717,7 @@ function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
         </div>
       </header>
       {aiCategories.length > 0 ? (
-        <ul className="ai-category-list" aria-label="AI categories">
+        <ul className="ai-category-list" aria-label="Categories">
           {aiCategories.map((cid) => (
             <li
               key={cid}
@@ -1940,18 +1940,18 @@ export function App() {
                     <RefinementList attribute="status" limit={50} />
                   </section>
                   <section className="facet-section">
-                    <h2 className="facet-heading">Category</h2>
+                    <h2 className="facet-heading">Board categories</h2>
                     <RefinementList
                       attribute="category_name"
                       searchable
-                      searchablePlaceholder="Filter categories…"
+                      searchablePlaceholder="Filter board categories…"
                       showMore
                       limit={10}
                       showMoreLimit={200}
                     />
                   </section>
                   <section className="facet-section">
-                    <h2 className="facet-heading">AI category</h2>
+                    <h2 className="facet-heading">Categories</h2>
                     <AiCategoryRefinement />
                   </section>
                   <section className="facet-section">
