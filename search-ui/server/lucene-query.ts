@@ -7,7 +7,6 @@
  */
 
 import type { ElasticsearchQuery } from "searchkit";
-import { LEGACY_TAGS_FIELD } from "../../shared/post-tags";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
 
 const POST_QUERY_STRING_FIELDS = [
@@ -15,7 +14,7 @@ const POST_QUERY_STRING_FIELDS = [
   "title^2",
   "details",
   "author.name",
-  LEGACY_TAGS_FIELD,
+  "tags",
 ] as const;
 
 const QUERY_STRING_COMMON = {
@@ -265,8 +264,8 @@ const ENUM_FIELDS: ReadonlySet<string> = new Set([
   "board.urlName",
   "category.name",
   "category.name.keyword",
-  LEGACY_TAGS_FIELD,
-  `${LEGACY_TAGS_FIELD}.keyword`,
+  "tags",
+  "tags.keyword",
   "comments.author.name",
   "comments.author.name.keyword",
 ]);
@@ -441,19 +440,13 @@ function tokenize(input: string): Token[] {
   return tokens;
 }
 
-function indexedTagField(field: string): string {
-  if (field === "tags") return LEGACY_TAGS_FIELD;
-  if (field === "tags.keyword") return `${LEGACY_TAGS_FIELD}.keyword`;
-  return field;
-}
-
 /** Field name when `atom` is a plain enum equality (`field:term` or `field:"phrase"`). */
 function enumFieldOf(atom: string): string | undefined {
   const match = /^([A-Za-z_][\w.]*)\s*:([\s\S]+)$/.exec(atom);
   if (!match) {
     return undefined;
   }
-  const field = indexedTagField(match[1]!);
+  const field = match[1]!;
   const value = match[2]!;
   if (!ENUM_FIELDS.has(field) || !isSimpleEnumValue(value)) {
     return undefined;
@@ -1019,13 +1012,10 @@ function normalizeLuceneBody(body: string): string {
     }
     return normalizeLuceneValue(body, false);
   }
-  const name = indexedTagField(field[1]!);
+  const name = field[1] ?? "";
   const raw = field[2] ?? "";
   if (raw.startsWith("/")) {
-    return normalizeLuceneValue(name + body.slice(field[1]!.length), false);
-  }
-  if (name === "_exists_") {
-    return `${name}:${normalizeLuceneValue(indexedTagField(raw.trim()), false)}`;
+    return normalizeLuceneValue(body, false);
   }
   const fuzzy = camelFuzzyTerm(raw);
   if (fuzzy && (EXACT_SUBFIELDS as readonly string[]).includes(name)) {

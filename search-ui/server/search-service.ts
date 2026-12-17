@@ -1,6 +1,5 @@
 import API from "@searchkit/api";
 import type { ElasticsearchQuery, ElasticsearchResponseBody, MultipleQueriesQuery, SearchAttribute, SearchRequest } from "searchkit";
-import { LEGACY_TAGS_FIELD } from "../../shared/post-tags";
 import type { OpenSearchTarget } from "./agent-api";
 import { AnalyticsError, withoutInnerHits } from "./analytics-api";
 import { bilingualQuery, type BilingualQuery } from "./bilingual-query";
@@ -27,39 +26,6 @@ export function extractElasticsearchBadRequestDetail(err: unknown): string | und
 export function searchRequestText({ params }: MultipleQueriesQuery): string {
   if (typeof params === "string") return new URLSearchParams(params).get("query") ?? "";
   return params && typeof params === "object" && "query" in params && typeof params.query === "string" ? params.query : "";
-}
-
-function adaptTagFacet(request: MultipleQueriesQuery) {
-  const params = request.params;
-  if (!params || typeof params === "string") return { request, legacyFacet: false };
-  const facets: unknown = params.facets;
-  const legacyFacet = facets === LEGACY_TAGS_FIELD || (Array.isArray(facets) && facets.includes(LEGACY_TAGS_FIELD));
-  if (!legacyFacet && params.facetName !== LEGACY_TAGS_FIELD) return { request, legacyFacet };
-
-  const normalized = { ...params };
-  if (legacyFacet) {
-    normalized.facets = Array.isArray(facets)
-      ? [...new Set(facets.map((name) => name === LEGACY_TAGS_FIELD ? "tags" : name))]
-      : ["tags"];
-  }
-  if (normalized.facetName === LEGACY_TAGS_FIELD) normalized.facetName = "tags";
-  return { request: { ...request, params: normalized }, legacyFacet };
-}
-
-type SearchResult = Awaited<ReturnType<ReturnType<typeof API>["handleRequest"]>>["results"][number];
-
-function exposeTags(row: SearchResult, legacyFacet: boolean): SearchResult {
-  if (!("hits" in row)) return row;
-  const facets = "facets" in row ? row.facets as Record<string, unknown> : undefined;
-  return {
-    ...row,
-    ...(legacyFacet && facets?.tags ? { facets: { ...facets, [LEGACY_TAGS_FIELD]: facets.tags } } : {}),
-    hits: row.hits.map((hit) => {
-      const { [LEGACY_TAGS_FIELD]: tags, ...source } = hit as typeof hit & Record<string, unknown>;
-      if (!Array.isArray(tags)) return source;
-      return legacyFacet ? { ...source, tags, [LEGACY_TAGS_FIELD]: tags } : { ...source, tags };
-    }),
-  };
 }
 
 export function createSearchService(target: OpenSearchTarget, resolveIndex = async () => target.index) {
@@ -100,15 +66,12 @@ export function createSearchService(target: OpenSearchTarget, resolveIndex = asy
     };
   }
   async function run(lucene: boolean, requests: MultipleQueriesQuery[], generalizePair: boolean, plans: Plans, pinned?: string, transform?: Transform) {
-    const tagRequests = requests.map(adaptTagFacet);
-    const adapted = tagRequests.map(({ request }) => request);
     let degraded = false;
     const body = await retryWithoutNestedClauses(lucene, (nextDegraded) => {
       degraded = nextDegraded;
-      return withPhraseFallback((mode) => apiClient.handleRequest(adapted, options(lucene, mode, nextDegraded, generalizePair, plans, pinned, transform)), extractElasticsearchBadRequestDetail);
+      return withPhraseFallback((mode) => apiClient.handleRequest(requests, options(lucene, mode, nextDegraded, generalizePair, plans, pinned, transform)), extractElasticsearchBadRequestDetail);
     });
-    const results = body.results.map((row, index) => exposeTags(row, tagRequests[index]?.legacyFacet ?? false));
-    return { body: { ...body, results }, degraded };
+    return { body, degraded };
   }
   async function search(lucene: boolean, requests: MultipleQueriesQuery[], transform?: Transform, backingIndex?: string) {
     const texts = lucene ? [] : requests.map(searchRequestText);

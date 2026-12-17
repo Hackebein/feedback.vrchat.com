@@ -1,5 +1,4 @@
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, postAuthorFacetLabel, postAuthorFacetValue } from "../../shared/post-author-facet";
-import { LEGACY_TAGS_FIELD } from "../../shared/post-tags";
 
 export const FEEDBACK_INDEX = "feedback-posts";
 
@@ -43,7 +42,7 @@ export function refinementListsFromRoute(
 ): Record<string, string[]> {
   const lists: Record<string, string[]> = {};
   for (const { urlKey, attr } of attrs) {
-    const raw = route[urlKey] ?? (attr === "tags" ? route[LEGACY_TAGS_FIELD] : undefined);
+    const raw = route[urlKey];
     let list = Array.isArray(raw) ? raw.map(String).filter(Boolean) : [];
     if (typeof raw === "string" && raw) list = [raw];
     if (attr === POST_AUTHOR_FACET) {

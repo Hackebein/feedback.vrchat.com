@@ -7,7 +7,6 @@ import indexMappings from "../../deploy/opensearch/index_mappings.json" with { t
 import { ENGLISH_STOP } from "../../shared/english-stop";
 import { splitSearchIdentifier } from "../../shared/identifier-split";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX } from "../../shared/post-author-facet";
-import { LEGACY_TAGS_FIELD } from "../../shared/post-tags";
 import { buildLuceneQueryBody } from "./lucene-query";
 import { japaneseQuestionQuery } from "./japanese-question";
 import { phraseAnalyzer, phraseSearchFields, type PhraseMode } from "./phrase-mode";
@@ -1798,7 +1797,7 @@ export const facetAttributes = [
   },
   {
     attribute: "tags",
-    field: `${LEGACY_TAGS_FIELD}.keyword`,
+    field: "tags.keyword",
     type: "string" as const,
     facetQuery: slugSafeFacetQuery,
   },
@@ -1911,13 +1910,12 @@ export function searchkitConfig(host: string, username: string, password: string
         "voters",
         "comments",
         "pinnedComment",
-        LEGACY_TAGS_FIELD,
+        "tags",
         "aiTaggedAt",
       ],
       highlight_attributes: ["title", "details", "author.name"],
       snippet_attributes: ["details:200"],
       facet_attributes: facetAttributes,
-      filter_attributes: [{ attribute: LEGACY_TAGS_FIELD, field: `${LEGACY_TAGS_FIELD}.keyword`, type: "string" }],
       sorting: {
         // Default (unsuffixed index name) sorts newest-first.
         default: {

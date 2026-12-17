@@ -2,7 +2,6 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { getCurrentSearchParams } from "./searchFilterStore";
 import { POST_AUTHOR_FACET, postAuthorFacetLabel } from "../../shared/post-author-facet";
-import { LEGACY_TAGS_FIELD } from "../../shared/post-tags";
 
 const NOTIFY_BASE = "/api/notify";
 
@@ -243,13 +242,7 @@ function canonical(value: unknown): unknown {
 /** Stable identity for a filter, so the current filter and a saved row that
  *  describe the same search resolve to a single subscription. */
 function filterKey(filter: Record<string, unknown> | null | undefined): string {
-  if (!Array.isArray(filter?.facetFilters)) return JSON.stringify(canonical(filter ?? {}));
-  const normalizeTag = (facet: unknown) =>
-    typeof facet === "string" && facet.startsWith(`${LEGACY_TAGS_FIELD}:`)
-      ? `tags${facet.slice(LEGACY_TAGS_FIELD.length)}`
-      : facet;
-  const facets = filter.facetFilters.map((facet) => Array.isArray(facet) ? facet.map(normalizeTag) : normalizeTag(facet));
-  return JSON.stringify(canonical({ ...filter, facetFilters: facets }));
+  return JSON.stringify(canonical(filter ?? {}));
 }
 
 export function Notifications({ luceneMode }: { luceneMode: boolean }) {
@@ -451,9 +444,9 @@ export function Notifications({ luceneMode }: { luceneMode: boolean }) {
   const toggleCurrent = useCallback(
     (type: EventType) => {
       const next = toggleEvent(currentEvents, type);
-      void applyEvents(currentSub?.filter ?? getCurrentSearchParams(), luceneMode, currentLabel, next);
+      void applyEvents(getCurrentSearchParams(), luceneMode, currentLabel, next);
     },
-    [applyEvents, currentEvents, currentLabel, currentSub, luceneMode],
+    [applyEvents, currentEvents, currentLabel, luceneMode],
   );
 
   const toggleSaved = useCallback(

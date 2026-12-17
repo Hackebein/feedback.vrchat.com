@@ -133,22 +133,15 @@ def apply_virtual_in_client_board(doc: dict[str, Any]) -> None:
     doc["boardID"] = IN_CLIENT_BOARD_ID
 
 
-def merge_in_client_search_tags(doc: dict[str, Any]) -> None:
-    """Add template location and inclient.* tags to indexed aiCategories."""
+def add_search_tags(doc: dict[str, Any]) -> None:
+    """Combine archived classifications and template values in the indexed tags field."""
+    classified = doc.pop("aiCategories", None)
+    tags = [tag for tag in classified if isinstance(tag, str)] if isinstance(classified, list) else []
     parsed = in_client_report.parse_in_client_template(doc.get("details"))
-    if parsed is None:
-        return
-    extra = in_client_report.client_location_tags(parsed)
-    extra.extend(in_client_report.in_client_search_tags(parsed))
-    cats = doc.get("aiCategories")
-    if not isinstance(cats, list):
-        cats = []
-    seen: set[str] = {c for c in cats if isinstance(c, str)}
-    for tag in extra:
-        if tag not in seen:
-            cats.append(tag)
-            seen.add(tag)
-    doc["aiCategories"] = cats
+    if parsed is not None:
+        tags.extend(in_client_report.client_location_tags(parsed))
+        tags.extend(in_client_report.in_client_search_tags(parsed))
+    doc["tags"] = list(dict.fromkeys(tags))
 
 
 def _filter_scraper_voter(doc: dict[str, Any], scraper_id: str | None) -> None:
@@ -191,7 +184,7 @@ def transform_post(line: dict[str, Any], *, scraper_id: str | None = None) -> di
     safe.pop("updatedAt", None)
 
     apply_virtual_in_client_board(safe)
-    merge_in_client_search_tags(safe)
+    add_search_tags(safe)
 
     title = safe.get("title") or ""
     details = safe.get("details") or ""

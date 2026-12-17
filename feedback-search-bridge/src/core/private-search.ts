@@ -1,7 +1,7 @@
 import { ENGLISH_STOP } from "../../../shared/english-stop";
 import { splitSearchIdentifier } from "../../../shared/identifier-split";
 import { POST_AUTHOR_FACET, postAuthorFacetValue } from "../../../shared/post-author-facet";
-import { LEGACY_TAGS_FIELD, readPostTags } from "../../../shared/post-tags";
+import { readPostTags } from "../../../shared/post-tags";
 import {
   RANGE_ATTRS,
   REFINEMENT_ATTRS,
@@ -420,7 +420,7 @@ function matchesPlainQuery(text: string, query: string): boolean {
   return scorePlain(text, query) > 0;
 }
 
-const KEYWORD_FIELDS: ReadonlySet<string> = new Set(["status", "board.urlName", "tags.keyword", `${LEGACY_TAGS_FIELD}.keyword`]);
+const KEYWORD_FIELDS: ReadonlySet<string> = new Set(["status", "board.urlName", "tags.keyword"]);
 
 type PrivateNode =
   | { op: "term"; field: string; value: string; phrase: boolean }
@@ -450,8 +450,6 @@ function textsFor(post: Record<string, unknown>, field: string, combinedText: st
       return [readString(post.status)];
     case "tags":
     case "tags.keyword":
-    case LEGACY_TAGS_FIELD:
-    case `${LEGACY_TAGS_FIELD}.keyword`:
       return readPostTags(post);
     case "comments.value":
       return payloadComments(post).map((comment) => readString(comment.value));
