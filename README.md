@@ -24,9 +24,9 @@ Scrape horizon: **2026-11-27 20:16 UTC (20d ago)**.
 | `localization` | 673 / 673 (100.0%) |
 | `merch` | 37 / 37 (100.0%) |
 | `noise-beta` | 6 / 6 (100.0%) |
-| `open-beta` | 3,446 / 3,445 (100.0%) |
+| `open-beta` | 3,445 / 3,445 (100.0%) |
 | `persistence` | 74 / 74 (100.0%) |
-| `sdk-bug-reports` | 1,500 / 1,501 (99.9%) |
+| `sdk-bug-reports` | 1,501 / 1,501 (100.0%) |
 | `third-person-view` | 85 / 85 (100.0%) |
 | `udon` | 1,911 / 1,911 (100.0%) |
 | `unity-6-sdk` | 18 / 25 (72.0%) |
