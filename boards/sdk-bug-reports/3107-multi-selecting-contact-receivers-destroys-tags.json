@@ -1,0 +1,93 @@
+{
+  "_id": "6b248f6b47401ead3965012f",
+  "aiTaggedAt": "2026-12-18T01:45:50.990499Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "5f2e0a4e8464150716ffd322",
+    "alias": "Aegean blue Kangaroo",
+    "aliasID": "65c26da3ed6eefce4c4d0953",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/68d7e99638eb2a262954d59018e530e8.png",
+    "created": "2020-08-08T02:13:34.907Z",
+    "name": "ZenithVal",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "5f2e0a4e8464150716ffd322",
+  "board": {
+    "_id": "5d09629c3511d825c8e56214",
+    "name": "SDK Bug & Feature Requests",
+    "urlName": "sdk-bug-reports"
+  },
+  "boardID": "5d09629c3511d825c8e56214",
+  "by": null,
+  "byID": null,
+  "category": {
+    "_id": "6616d2d2a2e6663fc0beca36",
+    "created": "2024-04-10T17:56:34.317Z",
+    "name": "Bug Report",
+    "parentID": null,
+    "urlName": "bug-report"
+  },
+  "categoryID": "6616d2d2a2e6663fc0beca36",
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-18T01:42:03.790Z",
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "If you multi-select contact receivers, tags will be replaced with the ones of the last selected receiver. \n\nSenders don't suffer from this.\n\nRepro:\n\n- Add two gameobjects contact receivers \n\n- Give unique tags to both\n\n- Multi Select both at the same time\n\nExample Video:\n\nhttps://drive.google.com/file/d/16CtFSvNkLidkhuKByk0OxdJ6vdncQZwF",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [],
+  "files": [],
+  "ideaID": "6b248f6b47401ead3965012e",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 1,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": null,
+  "opportunities": [],
+  "pinnedComment": null,
+  "score": 1,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-18T01:42:03.790Z",
+  "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
+  "title": "[3.10.7] Multi Selecting Contact Receivers Destroys Tags",
+  "trendingScore": 2972.846129177088,
+  "updatedBy": null,
+  "urlName": "3107-multi-selecting-contact-receivers-destroys-tags",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": true,
+    "moderateEngagement": false,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "5f2e0a4e8464150716ffd322",
+      "alias": "Aegean blue Kangaroo",
+      "aliasID": "65c26da3ed6eefce4c4d0953",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/68d7e99638eb2a262954d59018e530e8.png",
+      "companies": [],
+      "name": "ZenithVal",
+      "urlName": null,
+      "voteID": "6b248f6b3f75b742417a3202"
+    }
+  ]
+}
