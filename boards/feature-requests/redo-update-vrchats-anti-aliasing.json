@@ -1,6 +1,6 @@
 {
   "_id": "6acbc506ec93768bd3bae538",
-  "aiTaggedAt": "2026-10-13T14:23:53.567300Z",
+  "aiTaggedAt": "2026-12-19T02:50:39.425472Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "69423a604927a96e58ec1f61",
@@ -24,7 +24,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 2,
+  "commentCount": 4,
   "commentingDisabled": false,
   "comments": [
     {
@@ -61,7 +61,9 @@
       "postDeleted": false,
       "postID": "6acbc506ec93768bd3bae538",
       "private": false,
-      "reactions": null,
+      "reactions": {
+        "like": 1
+      },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
       "sourceLink": null,
@@ -106,7 +108,7 @@
       "postID": "6acbc506ec93768bd3bae538",
       "private": false,
       "reactions": {
-        "like": 1
+        "like": 2
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -115,6 +117,118 @@
       "statusChangeID": "6ace3de905ec001bf950f330",
       "statusChangeNewStatus": "closed",
       "value": "I think Wub is confusing something here with motion vectors, the real answer here is that Anti Aliasing is simply an expensive technique. For VR purposes, most algorithms such as TSAA used in modern desktop games do not work (and can't work), and the working one (MSAA) that VRChat uses scales by screen resolution, so gets expensive at VR resolutions as you discovered. Anti aliasing is also a full-screen post processing technique, so it can't be separated for world/avatar/UI purposes.\n\nOne way to find the sweet spot for you is to disable anti aliasing and play with VR render resolutions in SteamVR etc. instead.\n\nIf someone discovers a VR-native anti aliasing solution with better performance, we will happily consider it :)",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b2598ebe7430f8cb9319b99",
+      "aiGenerated": false,
+      "author": {
+        "_id": "69423a604927a96e58ec1f61",
+        "alias": "Venetian yellow Marmot",
+        "aliasID": "69423a604927a96e58ec3cb6",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/e1b59923bfc36aa5b236ebf5b7bdf6a4.png",
+        "created": "2025-12-17T05:06:40.432Z",
+        "name": "choconuto",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-18T20:34:51.374Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "62b61f8ec938a62475e4cd14",
+          "alias": "Zircon Canidae",
+          "aliasID": "65c26e06ed6eefce4c5e475a",
+          "anonymized": false,
+          "avatarURL": null,
+          "created": "2022-06-24T20:33:18.686Z",
+          "name": "_tau_",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6ace3de905ec001bf950f331",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6acbc506ec93768bd3bae538",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{62b61f8ec938a62475e4cd14|full_name} hello i dont know about all that sure i have alot to learn about how these things work i dont care for the how though if no one knows what could be done to improve the anti aliasing maybe more people need to start researching it youd have to be blind not to see its the worst anti aliasing so much so i actually think it would be better with 0 anti aliasing the performance costs dont warrant its existence or use idk anyone in vrchat that prefers it on even in worlds with so much jaggies its disorientating also ive heard alot of \"oh its not possible for vr and or in unity\" and then a few weeks later someone finds a trick around it i bet if you hadn't closed this there would of been thousands of upvotes after a few weeks sorry if i wrote this with a bit of attitude im just tired of people defending the wrong side of things im sure there's a balanced better looking and better performing way of reducing jaggys in vrchat\n\nalso i guess im just very passionate about vrchat and how good it could look and right now in my opinion the 2 things holding back peak sharp visual quality is 1 the jaggys (intensity being world dependant) and 2 the popular (quest 2 quest 3 quest 3s) vr headsets video decode limits which limits us to the best available codec of AV1 at 200 mbps bandwidth but even this i could fix if i bought a better headset where as we are stuck with the jaggys or the blurry 20 fps loss anti aliasing currently implemented\n\nalso i just realised you werent calling me a wub lmao and there is actaully a user in here called wub completely my mistake lol",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b259c298f60da7f8ef01df8",
+      "aiGenerated": false,
+      "author": {
+        "_id": "69423a604927a96e58ec1f61",
+        "alias": "Venetian yellow Marmot",
+        "aliasID": "69423a604927a96e58ec3cb6",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/e1b59923bfc36aa5b236ebf5b7bdf6a4.png",
+        "created": "2025-12-17T05:06:40.432Z",
+        "name": "choconuto",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-18T20:48:41.465Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "68098a4626271974ef4d2775",
+          "alias": "Extraordinary Peacock",
+          "aliasID": "68098a468ccc1d8b3bb09eda",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/6b53d4e19d48732ad3206f7609054558.png",
+          "created": "2025-04-24T00:48:06.176Z",
+          "name": "WubTheCaptain",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6acc1f83c54e0d72fb00b2c2",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6acbc506ec93768bd3bae538",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{68098a4626271974ef4d2775|full_name}  well then they could keep the current anti aisling for legacy content and worlds and switch to a better anti aliasing when there is new content/worlds that updated to support it",
       "viewerReactions": null,
       "voteID": null
     }
@@ -148,6 +262,8 @@
   "subCategoryID": null,
   "tags": [
     "loc.pc-client",
+    "loc.standalone-vr",
+    "platforms.cross-platform",
     "client.settings"
   ],
   "title": "redo/update vrchats anti aliasing",
