@@ -13,12 +13,12 @@ Scrape horizon: **2026-11-29 08:16 UTC (20d ago)**.
 | `avatar-30` | 908 / 908 (100.0%) |
 | `avatar-accessories` | 12 / 12 (100.0%) |
 | `avatar-marketplace` | 82 / 82 (100.0%) |
-| `bug-reports` | 14,096 / 14,096 (100.0%) |
+| `bug-reports` | 14,096 / 14,097 (99.99%) |
 | `client-bug-reporting` | 179 |
 | `creator-companion` | 290 / 290 (100.0%) |
 | `creator-economy` | 88 / 88 (100.0%) |
 | `example-central` | 7 / 7 (100.0%) |
-| `feature-requests` | 14,713 / 14,714 (99.99%) |
+| `feature-requests` | 14,713 / 14,715 (99.99%) |
 | `impostors` | 92 / 92 (100.0%) |
 | `ios-mobile-beta` | 279 / 279 (100.0%) |
 | `localization` | 673 / 673 (100.0%) |
@@ -33,7 +33,7 @@ Scrape horizon: **2026-11-29 08:16 UTC (20d ago)**.
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 138 / 138 (100.0%) |
 | `website` | 944 / 944 (100.0%) |
-| **Total** | **40,454** / **40,283** (99.98%) |
+| **Total** | **40,454** / **40,285** (99.98%) |
 
 ## OpenSearch
 
