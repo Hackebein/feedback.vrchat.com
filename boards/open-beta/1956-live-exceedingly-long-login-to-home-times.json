@@ -1,6 +1,6 @@
 {
-  "_id": "6b273953e7bab9b89a442d88",
-  "aiTaggedAt": "2026-12-20T02:17:46.346633Z",
+  "_id": "6b2735264e98540e0be74c41",
+  "aiTaggedAt": "2026-12-20T02:34:12.348688Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62e119bdaf6e2b467378e642",
@@ -34,17 +34,26 @@
   "commentingDisabled": false,
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
-  "created": "2026-12-20T02:11:31.568Z",
+  "created": "2026-12-20T01:53:42.714Z",
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "I'm failing to receive ANY notifications in-game. VRCX picks up on them all, so I know it's not an API issue, and the log file shows receiving them, so it's not a client backend issue - realistically if one can get them, the other should be able to get them as well.\n\nSince this is part of a few different bug families I'm putting up, I'm using the same log for them all, collectively.\n\nhttps://feedback.vrchat.com/api/files/download/6b37b42b1a187edd38c1533c3258d089.txt",
+  "details": "# NOTE: I just saw that this is technically a live build, because Open Beta is closed for the remainder of the year. I cannot delete it to move it to the main bug report category.\n\nI've been seeing this since slightly before the UI recolor. When initially launching VRChat, after the client logs in automatically, it hangs in my loading environment for upwards of 45 seconds before beginning the download/prep/load/join stage of signin. I looked over my logs in hopes that it'd turn up anything useful, but I haven't seen anything of note. This persists across launches, and has persisted across updates. \n\nI have Bitdefender as my firewall provider, and VRChat processes are permitted full access to the internet. I have also disabled my firewall as a troubleshooting step, and have not found it to be useful. I have also attempted to reinstall VRChat, delete my profile data, remove the AppData folders for VRChat and its cache, and none of these steps have worked. VRChat does not use excessive or unexpected network bandwidth, or disk I/O when in this state.\n\nLaunch args:\n\n--fps=90 --process-priority=0 --main-thread-priority=1 -screen-width 1920 -screen-height 1080 -screen-fullscreen 0\n\nIncluded my second most recent log, since I was only in game for a short period. Notifications have been removed (not that I can see any of them - that's another canny I have to write).",
   "error": null,
   "eta": null,
   "etaPublic": true,
-  "fileURLs": [],
-  "files": [],
-  "ideaID": "6b273953e7bab9b89a442d6f",
+  "fileURLs": [
+    "https://canny-assets.io/files/6b37b42b1a187edd38c1533c3258d089.txt"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/6b37b42b1a187edd38c1533c3258d089.txt",
+      "mimeType": "text/plain",
+      "name": "output_log_2026-12-19_14-26-33",
+      "url": "https://canny-assets.io/files/6b37b42b1a187edd38c1533c3258d089.txt"
+    }
+  ],
+  "ideaID": "6b2735254e98540e0be74c40",
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
@@ -58,17 +67,18 @@
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
-  "statusChanged": "2026-12-20T02:11:31.568Z",
+  "statusChanged": "2026-12-20T01:53:42.714Z",
   "subCategoryID": null,
   "tags": [
     "loc.pc-client",
+    "loc.loading-screen",
     "platforms.pc.steam",
-    "client.settings"
+    "open-beta"
   ],
-  "title": "[1956] Unable to receive notifications",
-  "trendingScore": 2973.5405012232222,
+  "title": "[1956, LIVE] Exceedingly long login-to-home times",
+  "trendingScore": 2973.5387005522366,
   "updatedBy": "62e119bdaf6e2b467378e642",
-  "urlName": "1956-unable-to-receive-notifications",
+  "urlName": "1956-live-exceedingly-long-login-to-home-times",
   "viewerIsAuthor": false,
   "viewerVote": 0,
   "voteSettings": {
@@ -88,7 +98,7 @@
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
-      "voteID": "6b273b3c87d4f29171b71dd3"
+      "voteID": "6b2736d387d4f29171b6fc74"
     },
     {
       "_id": "62e119bdaf6e2b467378e642",
@@ -99,7 +109,7 @@
       "companies": [],
       "name": "starfox․64",
       "urlName": null,
-      "voteID": "6b27395387d4f29171b71be2"
+      "voteID": "6b27352687d4f29171b6fa60"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "_id": "6b273b26deffd5ee3bd70e43",
-  "aiTaggedAt": "2026-12-20T02:26:09.411746Z",
+  "aiTaggedAt": "2026-12-20T02:34:12.348225Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "62e119bdaf6e2b467378e642",
@@ -38,7 +38,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "Opening profiles via laser or via the friend list results in exceedingly long load times, regardless of profile effects. This also affects my own profile, when attempting to change my status for example. I have not seen anything of note in my logs pertaining to the menus in particular.\n\nI believe this is a persistent issue or regression from tracked reports on 1896.\n\nhttps://feedback.vrchat.com/open-beta/p/1896-opening-peoples-profiles-can-sometimes-take-upwards-of-5-seconds-to-load\n\nBecause this is part of a series of bug reports, I am using the same log file for them all, collectively.\n\nhttps://feedback.vrchat.com/api/files/download/6b37b42b1a187edd38c1533c3258d089.txt",
+  "details": "# NOTE: I just saw that this is technically a live build, because Open Beta is closed for the remainder of the year. I cannot delete it to move it to the main bug report category.\n\nOpening profiles via laser or via the friend list results in exceedingly long load times, regardless of profile effects. This also affects my own profile, when attempting to change my status for example. I have not seen anything of note in my logs pertaining to the menus in particular.\n\nI believe this is a persistent issue or regression from tracked reports on 1896.\n\nhttps://feedback.vrchat.com/open-beta/p/1896-opening-peoples-profiles-can-sometimes-take-upwards-of-5-seconds-to-load\n\nBecause this is part of a series of bug reports, I am using the same log file for them all, collectively.\n\nhttps://feedback.vrchat.com/api/files/download/6b37b42b1a187edd38c1533c3258d089.txt",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -63,7 +63,6 @@
   "tags": [
     "loc.pc-client",
     "open-beta",
-    "platforms.pc.steam",
     "web.profiles"
   ],
   "title": "[1956, LIVE] Unable to load profile modals in a timely manner",
