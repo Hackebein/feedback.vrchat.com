@@ -1,6 +1,6 @@
 {
   "_id": "6b2315f93268ad17a8db441a",
-  "aiTaggedAt": "2026-12-20T01:40:35.356396Z",
+  "aiTaggedAt": "2026-12-20T06:28:01.169244Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b230a38d29b7046f2bb4d7d",
@@ -24,7 +24,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 8,
+  "commentCount": 9,
   "commentingDisabled": false,
   "comments": [
     {
@@ -408,13 +408,71 @@
       "postDeleted": false,
       "postID": "6b2315f93268ad17a8db441a",
       "private": false,
-      "reactions": null,
+      "reactions": {
+        "like": 0
+      },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
       "sourceLink": null,
       "spam": false,
       "statusChangeID": null,
       "value": "For anyone affected by this issue: Are you able to reproduce this issue by launching VRChat from `vrchat.exe` into offline mode from the Steam directory without EasyAntiCheat?",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b2772c1e7bab9b89a4666a8",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b26a228c7cfe847e2aa7acb",
+        "alias": "Mathematical Partridge",
+        "aliasID": "6b26a22887d4f29171b5e186",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/017229ff5b2577acbd3fa7b081ba8a9b.png",
+        "created": "2026-12-19T15:26:32.330Z",
+        "name": "沙茶 sate",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-20T06:16:33.935Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "68098a4626271974ef4d2775",
+          "alias": "Extraordinary Peacock",
+          "aliasID": "68098a468ccc1d8b3bb09eda",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/6b53d4e19d48732ad3206f7609054558.png",
+          "created": "2025-04-24T00:48:06.176Z",
+          "name": "WubTheCaptain",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b27303ec00513e19912aeb9",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b2315f93268ad17a8db441a",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{68098a4626271974ef4d2775|full_name} ok yeah, I just launch the vrchat.exe in steam directory, it doesn't affects wacom pens this way. so I guess it's a eac problem?",
       "viewerReactions": null,
       "voteID": null
     }
