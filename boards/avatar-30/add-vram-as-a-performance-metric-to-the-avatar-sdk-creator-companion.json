@@ -621,6 +621,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-04T22:26:12.777Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I recently found out about Thry's Avatar VRAM Calculator. I didn't really have any idea that I should be looking into how much VRAM my models were using before uploading them. I realized this week that most of my complex models could easily go up to 800MB in VRAM with all features enabled. I feel like I would have made a more conscious effort to keep this number low if it was made aware to me via the SDK. \nIt is really nice to know how bad my model could impact others with these metrics. Thry's VRAM Calculator very bluntly let's you know how much Video Memory is being used.\nPlease add some form of metric for this with the Avatar SDK or Creator Companion.",
   "error": null,
@@ -634,14 +635,15 @@
   ],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 994,
+  "maxScore": 995,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/629bdc04d500080b65e2f8db/1967127247.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 994,
+  "portalFields": [],
+  "score": 995,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-07-10T20:31:29.978Z",
@@ -652,7 +654,7 @@
     "sdk.vrcsdk"
   ],
   "title": "Add VRAM as a Performance Metric to the Avatar SDK/Creator Companion",
-  "trendingScore": 2972.6081839672534,
+  "trendingScore": 2973.405716034176,
   "urlName": "add-vram-as-a-performance-metric-to-the-avatar-sdk-creator-companion",
   "viewerIsAuthor": false,
   "viewerVote": 0,
@@ -664,6 +666,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "676b93e0df788249e93e1ca4",
+      "alias": "Formidable Parrot",
+      "aliasID": "68e338964f674f1b1e792999",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/c59824be3a190a1f1ddf39207f1585ed.png",
+      "companies": [],
+      "name": "NotaGames",
+      "urlName": null,
+      "voteID": "6b2a98ba87d4f29171d86ebf"
+    },
     {
       "_id": "6495466abec709090d6195a7",
       "alias": "Contemporary Gopher",
@@ -1202,17 +1215,6 @@
       "name": "Nullmatic",
       "urlName": null,
       "voteID": "657b52f73d279c6cf4b171a5"
-    },
-    {
-      "_id": "6573cbd1564bd7bcfed0e9b0",
-      "alias": "Absinthe green Bear",
-      "aliasID": "65c2a2c2ed6eefce4c7bd6ee",
-      "anonymized": false,
-      "avatarURL": null,
-      "companies": [],
-      "name": "GatooKyloVtuber",
-      "urlName": null,
-      "voteID": "6573cc833d279c6cf43f6b61"
     }
   ]
 }

@@ -204,7 +204,7 @@ function ensureVoteSettings(post: Record<string, unknown>): void {
 export function normalizeGatewayHit(
   hit: Record<string, unknown>,
   viewerVotes?: Map<string, number>,
-  options?: { restoreScraperVote?: boolean },
+  options?: { restoreScraperVote?: boolean; scoreDelta?: number },
 ): Record<string, unknown> {
   // Defaults first so Canny list payloads (private-board index) keep their own
   // `viewerVote` / `etaPublic` instead of being reset to stubs.
@@ -217,7 +217,7 @@ export function normalizeGatewayHit(
   if (id) {
     post._id = id;
   }
-  applyViewerVoteState(post, viewerVotes);
+  applyViewerVoteState(post, viewerVotes, options?.scoreDelta);
   if (options?.restoreScraperVote !== false) {
     restoreScraperVoteCount(post);
   }

@@ -11,6 +11,7 @@ import {
   privateMatchScore,
   queryTokens,
   relevanceScore,
+  createPrivateSearch,
   sortHits,
   toStoredPost,
 } from "../src/core/private-search";
@@ -229,6 +230,50 @@ const voterAdditional = additionalFacetCounts(
 );
 assert.equal(voterAdditional.voter_name?.Bob, 1);
 assert.equal(voterAdditional.voter_name?.Alice, undefined);
+
+// Two selected facets must share one text pass. Counts include alternatives
+// that match the text and all other filters, even when no checked value hits.
+const rows = [
+  stored({ _id: "hit", title: "Calibration" }),
+  stored({ _id: "other", title: "Calibration", board: { name: "Other" } }),
+  stored({ _id: "closed", title: "Calibration", status: "closed" }),
+  stored({ _id: "unrelated", title: "Keyboard", status: "closed" }),
+  stored({ _id: "range", title: "Calibration", score: 2, status: "closed" }),
+  stored({ _id: "both", title: "Calibration", board: { name: "Other" }, status: "closed" }),
+];
+let textReads = 0;
+const observed = rows.map((row) => ({
+  ...row,
+  get combinedText() {
+    textReads += 1;
+    return row.combinedText;
+  },
+}));
+const query = {
+  textSearch: "calibrtion",
+  filters: {
+    refinements: { board_name: ["Internal Roadmap Posts"], status: ["open"] },
+    ranges: { score: { min: 5 } }, toggles: {}, sort: "relevance",
+  },
+};
+const selection = createPrivateSearch(query, false);
+selection.add(observed.slice(0, 2));
+selection.add(observed.slice(2));
+assert.equal(textReads, rows.length);
+assert.deepEqual(selection.matches.map((post) => post._id), ["hit"]);
+assert.deepEqual(selection.facets.additional, { board_name: { Other: 1 }, status: { closed: 1 } });
+assert.deepEqual([...selection.scores], [["hit", 5]]);
+const alternatives = createPrivateSearch(query, false);
+alternatives.add(rows.slice(1));
+assert.equal(alternatives.matches.length, 0);
+assert.deepEqual(alternatives.facets.additional, selection.facets.additional);
+const luceneSelection = createPrivateSearch({ ...query, textSearch: "status:closed" }, true);
+luceneSelection.add(rows);
+assert.deepEqual(luceneSelection.matches.map((post) => post._id), ["closed", "unrelated", "range", "both"]);
+assert.deepEqual(luceneSelection.facets.additional, {});
+const stopOnly = createPrivateSearch({ textSearch: "the" }, false);
+stopOnly.add(rows);
+assert.deepEqual(stopOnly.matches, rows);
 
 const groupIdsPost = stored({
   _id: "group-ids",

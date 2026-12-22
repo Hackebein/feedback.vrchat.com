@@ -253,6 +253,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-09-05T18:16:00.922Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If I set the Minimum Displayed Performance Rank to Medium it will still display Poor avatars but Very Poor Avatars won't be shown.\nOutput Log:\nhttps://pastebin.com/wnjVSNhP",
   "error": null,
@@ -311,6 +312,7 @@
     "value": "As noted by another poster, this is expected behavior in some cases. We try to \"upgrade\" perf ranks by disabling components when possible-- such as when you are marked as VP due to Dynamic Bones, we'll turn off DB scripts when your filtering is on to try to get you up to a reasonable rank for display.",
     "viewerReactions": null
   },
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
