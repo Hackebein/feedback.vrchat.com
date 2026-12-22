@@ -10,7 +10,7 @@
  * queries are not in the agreement set.
  */
 import assert from "node:assert/strict";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { privateMatchScore, filterPrivatePosts, toStoredPost } from "../../feedback-search-bridge/src/core/private-search";
 import type { StoredPrivatePost } from "../../feedback-search-bridge/src/core/private-store";
 import { buildLuceneQueryBody } from "../server/lucene-query";

@@ -1,4 +1,3 @@
-import Client from "@searchkit/instantsearch-client";
 import {
   Fragment,
   type ChangeEvent,
@@ -15,6 +14,7 @@ import {
   ClearRefinements,
   Configure,
   Highlight,
+  historyRouter,
   Hits,
   InstantSearch,
   Pagination,
@@ -28,11 +28,13 @@ import {
   useRefinementList,
   useSearchBox,
   useStats,
+  type Hit,
+  type SearchClient,
+  type SearchResponses,
+  type StateMapping,
+  type UiState,
 } from "react-instantsearch";
-import type { Hit, StateMapping, UiState } from "instantsearch.js/es/types";
-import type { RefinementListItem } from "instantsearch.js/es/connectors/refinement-list/connectRefinementList";
 import qs from "qs";
-import historyRouter from "instantsearch.js/es/lib/routers/history";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX, postAuthorFacetLabel } from "../../shared/post-author-facet";
 import { AttachmentTextView } from "./AttachmentTextView";
 import {
@@ -150,32 +152,20 @@ function nudgeEpochRangeBounds(
 }
 
 function EpochMsRangeInput({ attribute }: { attribute: string }) {
-  const { start, range, refine, canRefine } = useRange({
+  const { currentRefinement, range, refine, canRefine } = useRange({
     attribute,
     precision: 0,
   });
+  const { min: low, max: high } = currentRefinement;
   const rmin = range.min;
   const rmax = range.max;
   const [fromLocal, setFromLocal] = useState("");
   const [toLocal, setToLocal] = useState("");
 
   useEffect(() => {
-    const [low, high] = start;
-    const hasFrom =
-      typeof low === "number" &&
-      Number.isFinite(low) &&
-      low !== -Infinity &&
-      rmin !== undefined &&
-      low !== rmin;
-    const hasTo =
-      typeof high === "number" &&
-      Number.isFinite(high) &&
-      high !== Infinity &&
-      rmax !== undefined &&
-      high !== rmax;
-    setFromLocal(hasFrom ? msToDatetimeLocalValue(low) : "");
-    setToLocal(hasTo ? msToDatetimeLocalValue(high) : "");
-  }, [start, rmin, rmax]);
+    setFromLocal(low === undefined ? "" : msToDatetimeLocalValue(low));
+    setToLocal(high === undefined ? "" : msToDatetimeLocalValue(high));
+  }, [low, high]);
 
   function applyRange(nextFrom: string, nextTo: string): void {
     const trimmedFrom = nextFrom.trim();
@@ -196,7 +186,7 @@ function EpochMsRangeInput({ attribute }: { attribute: string }) {
       return;
     }
     const [lo, hi] = nudgeEpochRangeBounds(lowOk, highOk, rmin, rmax);
-    refine([lo, hi]);
+    refine({ min: lo, max: hi });
   }
 
   function attachEpochInputHandlers(which: "from" | "to") {
@@ -274,29 +264,15 @@ function parseNumericRangeBound(s: string): number | undefined {
 
 /** Same layout as EpochMsRangeInput; refines immediately on input change (no Apply/Go button). */
 function AutoNumericRangeInput({ attribute }: { attribute: string }) {
-  const { start, range, refine, canRefine } = useRange({ attribute });
-  const rmin = range.min;
-  const rmax = range.max;
+  const { currentRefinement, refine, canRefine } = useRange({ attribute });
+  const { min: low, max: high } = currentRefinement;
   const [minLocal, setMinLocal] = useState("");
   const [maxLocal, setMaxLocal] = useState("");
 
   useEffect(() => {
-    const [low, high] = start;
-    const hasMin =
-      typeof low === "number" &&
-      Number.isFinite(low) &&
-      low !== -Infinity &&
-      rmin !== undefined &&
-      low !== rmin;
-    const hasMax =
-      typeof high === "number" &&
-      Number.isFinite(high) &&
-      high !== Infinity &&
-      rmax !== undefined &&
-      high !== rmax;
-    setMinLocal(hasMin ? String(low) : "");
-    setMaxLocal(hasMax ? String(high) : "");
-  }, [start, rmin, rmax]);
+    setMinLocal(low === undefined ? "" : String(low));
+    setMaxLocal(high === undefined ? "" : String(high));
+  }, [low, high]);
 
   function applyRange(nextMin: string, nextMax: string): void {
     const lowOk = parseNumericRangeBound(nextMin);
@@ -308,7 +284,7 @@ function AutoNumericRangeInput({ attribute }: { attribute: string }) {
     ) {
       return;
     }
-    refine([lowOk, highOk]);
+    refine({ min: lowOk, max: highOk });
   }
 
   return (
@@ -363,6 +339,7 @@ function AutoNumericRangeInput({ attribute }: { attribute: string }) {
 const indexName = FEEDBACK_INDEX;
 
 type RouteState = Record<string, unknown>;
+type RefinementListItem = ReturnType<typeof useRefinementList>["items"][number];
 
 const ATTR_DISPLAY_LABEL: Record<string, string> = {
   board_name: "Board",
@@ -492,44 +469,28 @@ function makeFeedbackStateMapping(
 /** Query params not controlled by InstantSearch routing; preserved on URL writes */
 const PRESERVED_URL_PARAMS = ["lucene"] as const;
 
-function makeSearchHistoryRouter(): ReturnType<typeof historyRouter> {
-  return historyRouter({
-    createURL({
-      qsModule,
-      routeState,
-      location,
-    }: {
-      qsModule: typeof qs;
-      routeState: Record<string, unknown>;
-      location: Location;
-    }) {
-      const existing = qsModule.parse(location.search.slice(1), {
+function makeSearchHistoryRouter() {
+  return historyRouter<RouteState>({
+    createURL({ routeState, currentURL }) {
+      const existing = qs.parse(currentURL.search.slice(1), {
         arrayLimit: 99,
-      }) as Record<string, unknown>;
+      });
       const preserved: Record<string, unknown> = {};
       for (const k of PRESERVED_URL_PARAMS) {
         if (existing[k] !== undefined) preserved[k] = existing[k];
       }
       const merged = { ...preserved, ...routeState };
-      const queryString = qsModule.stringify(merged, {
+      const queryString = qs.stringify(merged, {
         arrayFormat: "repeat",
         encodeValuesOnly: true,
       });
-      const { pathname, hash } = location;
-      return queryString
-        ? `${pathname}?${queryString}${hash}`
-        : `${pathname}${hash}`;
+      const { origin, pathname, hash } = currentURL;
+      return `${origin}${pathname}${queryString ? `?${queryString}` : ""}${hash}`;
     },
-    parseURL({
-      qsModule,
-      location,
-    }: {
-      qsModule: typeof qs;
-      location: Location;
-    }) {
-      const parsed = qsModule.parse(location.search.slice(1), {
+    parseURL({ currentURL }) {
+      const parsed = qs.parse(currentURL.search.slice(1), {
         arrayLimit: 99,
-      }) as Record<string, unknown>;
+      });
       for (const k of PRESERVED_URL_PARAMS) {
         delete parsed[k];
       }
@@ -566,8 +527,7 @@ function writeUrlLuceneMode(on: boolean): void {
 }
 
 /** POST /api/search; throws on HTTP error so InstantSearch exposes status `error`. */
-function createFeedbackSearchClient(apiUrl: string) {
-  const inner = Client({ url: apiUrl });
+function createFeedbackSearchClient(apiUrl: string): SearchClient {
   async function fetchSearchJson(body: unknown) {
     const response = await fetch(apiUrl, {
       method: "POST",
@@ -599,35 +559,24 @@ function createFeedbackSearchClient(apiUrl: string) {
     }
     return parsed;
   }
-  return Object.assign(inner, {
-    async search(requests: unknown) {
-      captureSearchParams(requests);
-      return fetchSearchJson(requests);
-    },
-  });
-}
+  return {
+    async search<T>(requests: Parameters<SearchClient["search"]>[0]): Promise<SearchResponses<T>> {
+      // Notification subscriptions use the post filters even after a facet lookup.
+      const main = requests.find((request) => request.type !== "facet");
+      if (main) setCurrentSearchParams({ ...main.params });
 
-/**
- * Capture the primary search request's params so notification subscriptions can
- * replay the exact filter the user is viewing. Facet-only sub-queries (which
- * carry `facetName`) are skipped in favor of the main search request.
- */
-function captureSearchParams(requests: unknown): void {
-  if (!Array.isArray(requests) || requests.length === 0) {
-    return;
-  }
-  const withParams = requests.filter(
-    (r): r is { params: Record<string, unknown> } =>
-      typeof r === "object" &&
-      r !== null &&
-      "params" in r &&
-      typeof (r as { params?: unknown }).params === "object",
-  );
-  const main =
-    withParams.find((r) => !("facetName" in r.params)) ?? withParams[0];
-  if (main) {
-    setCurrentSearchParams(main.params);
-  }
+      // InstantSearch v8 sends facet searches through search(). Searchkit reads the facet from params.
+      const payload = requests.map((request) =>
+        request.type === "facet"
+          ? {
+              indexName: request.indexName,
+              params: { ...request.params, facetName: request.facet, hitsPerPage: 0 },
+            }
+          : request,
+      );
+      return (await fetchSearchJson(payload)) as SearchResponses<T>;
+    },
+  };
 }
 
 type LuceneAttrRow = { field: string; kind: string; example: string };
@@ -1835,7 +1784,6 @@ export function App() {
       indexName={indexName}
       stalledSearchDelay={0}
       routing={routing}
-      future={{ preserveSharedStateOnUnmount: true }}
     >
       <Configure hitsPerPage={50} maxValuesPerFacet={200} />
       <IndexLiveRefresh />
