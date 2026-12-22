@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f3e15a756590868e4817058",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-15T08:05:37.640243Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-20T06:18:15.599Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If I want to download and show an avatar I should be able to do so without bypassing the safety settings.\nRight now it is an all or nothing situation. You can not show an avatar but still have the safety settings enabled and you can not show an avatar while still using the performance settings. \nNot only has the community requested that individual safety settings need bypass options on a per user basis, but now I request the separation of the performance and safety settings when wanting to show an avatar.\n\nPerhaps a compromise could be the ability to temporary bypasses the individual settings. Say I want to download an avatar to see it, then just shove it in my temp folder and delete it when I leave the instance. Say I want to show an avatars animations, then just revert when either I or the user leaves the instance.",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-20T06:18:15.599Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "moderation.safety-system"
+  ],
   "title": "Show avatar should not bypass both performance and safety settings",
   "trendingScore": 2951.655792010582,
   "urlName": "show-avatar-should-not-bypass-both-performance-and-safety-settings",

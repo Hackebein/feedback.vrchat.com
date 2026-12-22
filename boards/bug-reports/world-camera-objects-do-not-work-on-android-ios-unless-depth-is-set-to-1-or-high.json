@@ -1,11 +1,5 @@
 {
   "_id": "69637a996dc74a2ace1f7450",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera",
-    "platforms.mobile.ios",
-    "platforms.mobile.android"
-  ],
   "aiTaggedAt": "2026-06-13T05:35:15.990456Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -126,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-01-11T10:25:29.462Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Normally, turning on a Camera Object in a VRChat world switches what is being rendered on screen to what is viewed by the camera. This works fine on Desktop or Quest but not at all on Android / iOS unless you increase the depth setting on the camera to 1 or higher. While this is an easy workaround, to prevent extra headaches, please either add this information to the documentation or have parity with this setting across all platforms to avoid confusion.",
@@ -145,11 +140,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69637a996dc74a2ace1f7450/13988784.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-01-20T16:11:22.491Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera",
+    "platforms.mobile.ios",
+    "platforms.mobile.android"
+  ],
   "title": "World Camera Objects do not work on Android / iOS unless depth is set to 1 or higher.",
   "trendingScore": 2951.224329952063,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6746868403212cd25a8fd975",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T20:23:06.565632Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -137,6 +133,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-27T02:40:04.600Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open VRChat\n\n2. Take a print from the camera\n\n3. Input text (Screenshot 1) (doesn't actually make a difference)\n\n4. Other user saves print in gallery (Screenshot 2\n\n5. Owner removes print from world (Screenshot 3)\n\n6. Owner deletes picture from gallery (Screenshot 4)\n\n7. Other user tries printing the deleted picture and their client won't let them print any other pictures (the print button is blacked out) regardless of ownership. The user can't also delete their copy but can delete other pictures.\n\nThis can only be fixed by restarting the client.\n\nError logs can be found in the screenshots. (Screenshot 5)",
@@ -159,14 +156,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6746868403212cd25a8fd975/1491922915.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6746868403212cd25a8fd975/1472569143.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-12-03T13:52:32.218Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "[1549] Printing breaks after deleting picture unless the client is restarted",
   "trendingScore": 2951.331553708664,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "667ed114209e2b4f15239f83",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T00:15:03.705352Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -390,6 +386,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-28T15:04:52.610Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When a disagreement occurs with OnOwnershipRequest (Original Owner returns false but Requesting Player returns true) the ownership will desync and will be transferred for the Requesting Player and not revert back when the Original Owner declines.\n\nThis is when the local player attempts to claim ownership for themself. I am unsure how remote ownership assignment is handled.\n\nVideo Example: https://1drv.ms/v/c/907a50bc9a229edf/EVF-rqS_6_xIgXAE8DLgVEoBWaIrXAqG4yOQlQYgJ3Orxg?e=TTbIko\n\nExample code used:\n\npublic override bool OnOwnershipRequest(VRCPlayerApi requestingPlayer, VRCPlayerApi requestedOwner)\n\n{\n\n    return !Networking.IsOwner(gameObject);\n\n}",
@@ -409,11 +406,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/667ed114209e2b4f15239f83/550235708.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-10-23T00:06:06.608Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "OnOwnershipRequest disagreement causes Ownership Desync that does not resolve",
   "trendingScore": 2951.2489801107804,
   "updatedBy": null,

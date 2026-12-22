@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6388b98cf7308a31d67ccffb",
-  "aiCategories": [
-    "loc.website",
-    "groups.roles"
-  ],
   "aiTaggedAt": "2026-06-10T15:50:43.768454Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-01T14:26:20.996Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is the first thing we needed that I noticed isn't there.\n\nIdeally there should be a list of banned users that I can manage somewhere.\n\nThis list should include:\n\n- Banned user\n\n- Moderator who issued the ban\n\n- Reason (textbox)\n\nWe need a way to ban players by player ID, or a button on their profile, who we know would be a problem if they could join.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-01T14:26:20.996Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "groups.roles"
+  ],
   "title": "[1270] Need to be able to ban people that aren't already in the group.",
   "trendingScore": 2951.4987558035714,
   "updatedBy": null,

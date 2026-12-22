@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "680bb4b64ccde05840104dba",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T17:44:24.936533Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-25T16:13:42.018Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "As someone currently learning Udon I was surprised to find out objects can't actually be parented to players, instead you need to follow the player's position and rotation. This method works, but isn't as efficient, especially at scale. Being able to parent to a player, or have something to parent to, would be more straightforward. \n\nI started wondering if the reason why not was due to concerns over parenting causing issues with avatars, and then realized an ideal-solution: PlayerObjects. If PlayerObjects were automatically attached to the player themselves (or could be with an optional checkbox), the parenting could be specially set up by VRchat devs in a way that doesn't cause issues, and creators could simply attach objects to the parented playerobject. It should also theoretically keep existing follow-based systems functional and even work alongside them if needed (e.g. a game prefab).\n\nAlternatively, a separate component, a PlayerParent or ParentPoint, that allows parenting onto avatars and can be added/removed as needed. Ideally one per player. This would be ideal for if a set of code expects/needs all playerobjects to be in one place.\n\nEssentially, having a point on an avatar that creators can successfully mount an object to, rather than having objects follow players.",
@@ -50,14 +47,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680bb4b64ccde05840104dba/585574515.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680bb4b64ccde05840104dba/1472935071.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-25T16:13:42.018Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Parent playerobjects to players (so objects can be parented to players)",
   "trendingScore": 2951.304559996574,
   "updatedBy": null,

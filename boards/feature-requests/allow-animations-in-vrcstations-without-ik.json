@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5aeb3546191ffb2ec3a32dbe",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-10T20:25:24.831838Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-03T16:13:58.250Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently it seems like custom animations in VRC_Stations do not work without enabling \"Seated\", and therefore IK.\n\nIn the MMD Avatars Dance Stage world, this has the undesirable effect of rooting your feet to the floor and rotating your head with your viewpoint, which completely breaks the dance animations. The current workaround used in the world is to use an emote (I think the emotes are assigned the same animation clip as the idle?) while in the VRC_Station, which switches off IK for a while but needs to be regularly reapplied mid-dance.\n\nImproved VRC_Stations that allow worlds like the MMD Avatars Dance Stage world to work smoothly would be appreciated.",
   "error": null,
@@ -49,11 +46,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-05-03T16:13:58.251Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "Allow animations in VRC_Stations without IK",
   "trendingScore": 2951.730604050926,
   "urlName": "allow-animations-in-vrcstations-without-ik",

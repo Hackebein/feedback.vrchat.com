@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67efbe55c739cc1b92851fc4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T00:30:52.814334Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-04T11:11:17.359Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Since VRCSDK 3.7.6, there is a bug where if the scale of a parent or child object containing a PhysBone component is changed, the PhysBone continues to rotate until it reaches its limit angle.\n\nThis issue is still present in VRCSDK 3.8.0 and persists even after today's update.\n\nSteps to reproduce:\n\n1.Create an object and add a PhysBone component to it.\n\n2.Set a limit angle for the PhysBone.\n\n3.Upload the avatar and test it in VRChat.\n\n4.Use a Float parameter to control Motion Time and modify the Y-axis scale of the parent or child object in-game.\n\n5.Observe that the PhysBone rotates continuously until it reaches its limit angle.\n\nExpected behavior:\n\nThe PhysBone should not continue rotating uncontrollably when the scale of the parent or child object is modified.\n\nThis issue affects avatar dynamics and can cause unintended behavior in various use cases. Please investigate and provide a fix.",
@@ -139,14 +136,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67efbe55c739cc1b92851fc4/916375725.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67efbe55c739cc1b92851fc4/1733232345.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-04T11:11:17.359Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "PhysBone continues rotating to the limit angle when parent or child object scale is changed",
   "trendingScore": 2951.241776203704,
   "updatedBy": null,

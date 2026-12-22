@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c3996f22c01050b6e2752e8",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T02:53:44.220035Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -472,6 +468,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-01-12T07:27:46.323Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Here's 2 URLs that work fine\nhttps://i.scruffyrules.com/m3LEk3.mp4\nhttps://i.scruffyrules.com/[m3LEk3]nospaces.mp4\nAnd here's a URL that doesn't work at all\nhttps://i.scruffyrules.com/[m3LEk3]%20spaces.mp4\nAll 3 tried in Jetdog's Dynamic Theater and I've added a screenshot of the in game log",
   "error": null,
@@ -491,11 +488,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c3996f22c01050b6e2752e8/456455942.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T16:15:10.077Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "VideoSyncPlayer can't handle URLs with ] + space in them",
   "trendingScore": 2951.4527934953703,
   "urlName": "videosyncplayer-cant-handle-urls-with-space-in-them",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d0fd3f0886f5e21a285ee87",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-15T05:50:34.899410Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -260,6 +256,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-23T19:33:04.443Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If the world is PC only (example: The Great Pug), use local IK exclusively. Else if the world is cross-platform (example: The Great Pug - West) or Quest only (example: Quest Only Club), use networked IK exclusively.\n\nThis way PC users can make use of the much more accurate local IK with the vastly more powerful CPUs than the Quest, which with this implementation would be completely spared from the computational load of local IK. In addition, it will reduce network traffic since the majority of players play on PC only worlds, therefore networked IK will function better than in current iterations (Build 801 for instance)",
   "error": null,
@@ -278,11 +275,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d0fd3f0886f5e21a285ee87/1448389694.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 73,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2020-11-04T11:48:24.676Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Split local IK and networked IK by world platform",
   "trendingScore": 2951.6478112103177,
   "urlName": "split-local-ik-and-networked-ik-by-world-platform",

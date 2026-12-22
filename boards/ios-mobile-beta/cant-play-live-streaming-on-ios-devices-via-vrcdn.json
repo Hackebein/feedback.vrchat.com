@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66bcb1fef28b2a888a5d4037",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.ios",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-08-17T19:27:22.679495Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -186,6 +181,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-14T13:32:46.857Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have built the world for iOS and tried the MPEG-TS protocol and the fMP4 protocol, but could not play live streaming via VRCDN.\n\nAccording to Apple's iOS specs, TS and fMP4 appear to be supported, and AV Pro's iOS support version was 12 or later, so I thought the platform requirements were met.\n\nI contacted the VRCDN team and their view was that the VRCDN platform is implemented in accordance with the RFC, so whether or not it can play it depends on the iOS implementation of VRChat.\n\nWhat would be a possible way to achieve live streaming playback of VRCDN on the iOS version of VRChat?\n\nEnvironment in which it is being tested: iPhone 15 Pro Max, iOS 17.5.1, VRChat iOS 2024.2.3 (333)",
@@ -202,14 +198,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66bcb1fef28b2a888a5d4037/1055505136.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66bcb1fef28b2a888a5d4037/1777431908.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-14T13:32:46.857Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.ios",
+    "worlds.video"
+  ],
   "title": "Can't play live streaming on iOS devices via VRCDN",
   "trendingScore": 2957.3674590513083,
   "updatedBy": null,

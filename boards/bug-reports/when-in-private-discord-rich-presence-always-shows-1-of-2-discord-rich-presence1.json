@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66e3bc42497e63ff83d4b4b6",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-16T00:41:45.020219Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-13T04:14:58.504Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Steps to reproduce:\n\n1. Open VRChat\n\n2. Join a private instance.\n\n3. Check your Discord profile.\n\n*If your status is invisible or your activity is private, it will not be visible.\n\nActual behavior:\n\nIt will always show \"1 of 2\" and will not sync with the number of people in the instance.\n\nExpected behavior:\n\nIn private instances, the number of people will be hidden and only your status will be displayed.",
@@ -101,11 +98,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-09-13T15:01:02.523Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.settings"
+  ],
   "title": "When in private, Discord Rich Presence always shows \"1 of 2\" - プライベートの時、Discord Rich Presenceで人数が1 of 2と常時表示される",
   "trendingScore": 2951.3530594212966,
   "updatedBy": null,

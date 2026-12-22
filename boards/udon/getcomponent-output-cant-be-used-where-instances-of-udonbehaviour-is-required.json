@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5eee7daf737498494e481c9b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:14:17.919367Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -170,6 +166,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-20T21:20:47.853Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "With the current Live graph we can do this by switching to (T), attach the output to the input, then switch to (Type) again.\nBut in beta, we can't attach this to anything that requires UdonBehaviour as input.\nThis could potentially break graphs that use the live method to do things with the  remote Behaviour in something like OnTriggerEnter",
   "error": null,
@@ -187,11 +184,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-06-23T00:16:16.189Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "GetComponent output can't be used where instances of UdonBehaviour is required.",
   "trendingScore": 2951.6662544824735,
   "urlName": "getcomponent-output-cant-be-used-where-instances-of-udonbehaviour-is-required",

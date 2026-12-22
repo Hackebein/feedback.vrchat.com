@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64006c3bd27cfe1ebe5e32cf",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-12-08T14:33:32.632206Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -824,6 +819,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-02T09:28:27.608Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "String/Image downloader has been implemented and there is a growing demand for dynamically generating URLs with Udon. However, I can understand that you are concerned about sending requests to URLs indiscriminately from the viewpoint of privacy protection.\n\nTherefore, we request a function that can generate VRCUrl at runtime only for URLs that are listed in the trusted URL list.\n\nFor example, you can use it in U# code like this:\n\n```\n\nvar urlStr = \"https://youtube.com/\" + \"?v=PWLPw4RE9Ig\";\n\n　\n\nVRCUrl resultUrl;\n\n　\n\nvar success = VRCUrl.TryGenerateVRCUrl(urlStr, out resultUrl);\n\n　\n\nif(success)\n\n{\n\n  videoPlayer.LoadUrl(resultUrl);\n\n}\n\nelse\n\n{\n\n  // `resultUrl` is null\n\n  Debug.Log($\"Failed: the host of `{urlStr}` is not allowd to generate VRCUrl.\");\n\n}\n\n```\n\nIf this is implemented, for example, it will be possible to read YouTube search results as a list of video IDs with String Downloader, create video URLs with `TryGenerateVRCUrl`, and input them to the video player.",
   "error": null,
@@ -839,14 +835,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64006c3bd27cfe1ebe5e32cf/36612997.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64006c3bd27cfe1ebe5e32cf/636579929.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 213,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-26T18:20:50.434Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.content-gating"
+  ],
   "title": "Please provide a method to generate VRCUrl at runtime for trusted domain URLs",
   "trendingScore": 2965.902000012795,
   "urlName": "please-provide-a-method-to-generate-vrcurl-at-runtime-for-trusted-domain-urls",
@@ -1118,7 +1120,7 @@
       "alias": "Topaz Llama",
       "aliasID": "65c3d035ed6eefce4ca927d2",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/48422c298b6aee94a42070b002076bcc.png",
+      "avatarURL": "https://canny-assets.io/images/dab96f9cdf9f4ac46cf472db7a8a722e.png",
       "companies": [],
       "name": "C0D3 M4513R",
       "urlName": null,

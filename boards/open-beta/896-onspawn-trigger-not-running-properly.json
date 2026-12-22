@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e39a23ea1a10965cedaa790",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T01:52:30.681958Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-04T16:56:30.984Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is a regression compared to previous open beta versions from December (I don't remember which versions from January worked)\nHere is my test world uploaded in 2018 which exhibit the problem, same world from prior cannys now no longer functions as before:\nhttps://www.vrchat.com/home/launch?worldId=wrld_48b2c1ee-fd9c-4aa1-b53d-b046b305c4c0\nNo way to pick up object (VR) or use mouse (desktop) due to OnSpawn trigger apparently not executing.\nAlso reproducible on some of my 2017 worlds with a similar spawning mechanic.",
   "error": null,
@@ -136,11 +133,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e39a23ea1a10965cedaa790/962107667.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-31T22:53:10.250Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[896] OnSpawn trigger not running properly",
   "trendingScore": 2951.6360001587304,
   "urlName": "896-onspawn-trigger-not-running-properly",

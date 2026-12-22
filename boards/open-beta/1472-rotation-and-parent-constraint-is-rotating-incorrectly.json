@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6699f4877a64b9d81ba4269b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-08-01T16:36:11.847202Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -497,6 +492,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-19T05:07:19.471Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "These issues are being caused by convertion of the Unity Constrains to VRC Constrains\n\nThe tests were done within a World constraint ( Parent constraint with the object at the origin of the world )\n\nMy Object is a GameObject with Rotation and Position Constraint:\n\nWhen the rotation constraint has more than one source and you interpolate between them, sometimes it is calculated incorrectly\n\nIn the Parent Constrain, when the \"Is Active\" box is deactivated, the rotation is sometimes set to random\n\nThis video shows the bugs\n\nhttps://youtu.be/AilKXE1eVjk\n\nIf you dev want a copy of the asset (Camera Path) to test, contact me on Twitter (@DX_Nacca) and I'll give you a key",
@@ -516,11 +512,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6699f4877a64b9d81ba4269b/1188324599.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-31T19:48:32.798Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.dynamics"
+  ],
   "title": "[1472] Rotation and Parent Constraint is rotating incorrectly",
   "trendingScore": 2951.3724010482806,
   "updatedBy": null,

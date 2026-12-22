@@ -1,9 +1,5 @@
 {
   "_id": "69a5255bb7e1f98d44b3092f",
-  "aiCategories": [
-    "loc.pc-client",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-09-14T23:56:32.305416Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -664,6 +660,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-02T05:51:23.232Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "To be clear this is not asking for support, this is asking to configure EAC to not run it's VM detection at all. EAC can still run the same as it has and the security it provides is not changed. This will remove the Epic VM whitelist/exclusive special sauce for allowed VMs (to my knowledge only GeforceNow), and allow VM users such as ShadowPC and regular end-users to play in a VM without workaround s or custom patches to VM host software or guest software.\n\nThis is not new but since EAC has been deployed it has been configured to block execution from within a VM. The current workarounds in the wiki do not presently work as of around the middle of January this year, and even at the time prove that EAC was attempting to block VMs, as it was looking for common VM smbios values to block the execution in conflict with VRChat's previous statements that they do not care if an end-user runs a VM or not. \n\nHow it presently is trying to detect a VM I do not know exactly but I can tell that the methods to get VRChat to work solely with VM config tweaks do reduce performance and are windows guest exclusive:\n\n1)Run with the hypervisor CPU extension disabled. (small performance loss)\n\n2)run windows with  the hyper-v platform enabled after ensuring the vendor virtualization cpu extension (SVM AMD/ VMX INTEL) is enabled. (massive performance loss)\n\nIt is possible to configure EAC to not block VMs, all Fromsoft titles I have (Armored Core, Elden Ring, Nightreign) that include EAC run in a VM fine with no workarounds on both Windows and Linux.\n\nTupper Promised to read this at a minimum :) (please and thank you)",
@@ -680,14 +677,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69a5255bb7e1f98d44b3092f/1486987344.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69a5255bb7e1f98d44b3092f/768965212.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 106,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-03-02T05:51:23.232Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "moderation.safety-system"
+  ],
   "title": "EAC Blocks VMs Conflicting With VRChat's Statements Not Caring If People Use VMs",
   "trendingScore": 2962.2291763529543,
   "updatedBy": null,

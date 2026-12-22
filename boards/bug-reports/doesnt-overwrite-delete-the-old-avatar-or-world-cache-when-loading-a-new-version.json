@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6850d1c570cc5d29eea3e83c",
-  "aiCategories": [
-    "loc.loading-screen",
-    "avatars.upload-performance",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T20:23:57.570898Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -127,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-17T02:24:05.119Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When ever someone updates their avatar or world the old cache doesnt get overwritten or deleted and stacks. \n\neasy to reproduce. upload a world load it update the world load it again and you got 2 cached versions.\n\nPossible solution: Check if there is a old cached version when downloading an avatar/world and delete it.",
@@ -143,14 +139,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6850d1c570cc5d29eea3e83c/1756839400.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6850d1c570cc5d29eea3e83c/541786900.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-06-17T14:15:43.146Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "avatars.upload-performance",
+    "worlds.travel"
+  ],
   "title": "Doesnt overwrite/delete the old avatar or world cache when loading a new version.",
   "trendingScore": 2951.2799771964296,
   "updatedBy": null,

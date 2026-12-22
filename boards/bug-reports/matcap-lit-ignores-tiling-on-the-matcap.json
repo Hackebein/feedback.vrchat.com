@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "638e946141127b43e56bf4be",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-12T23:25:08.606887Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-06T01:01:21.394Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The Vrchat/Mobile/MatCap Lit shader does not use TRANSFORM_TEX when sampling the MatCap texture but still has Scale/Offset parameters in the shader editor\n\nMatCap Lit should use TRANSFORM_TEX to allow for atlasing multiple matcaps together or allowing for all of an avatars textures to be atlassed into one, the current version would require a material swap to change matcap textures in-game",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-06T01:01:21.395Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "MatCap Lit ignores tiling on the MatCap",
   "trendingScore": 2951.4961727843915,
   "urlName": "matcap-lit-ignores-tiling-on-the-matcap",

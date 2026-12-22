@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5fec31212e0af475e55f9fb5",
-  "aiCategories": [
-    "loc.quick-menu",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T14:14:36.695009Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-12-30T07:49:53.207Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Even when all users are at the default volume the “Rest User Volume Settings” button in settings is still highlighted.\nSteps to reproduce:\nFind another user\nOpen your quick menu\nSelect the user you have found\nSet the user's volume to any value\nClick reset\nOpen settings\nObserve that the “Rest User Volume Settings” button in settings is still highlighted",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-12-30T07:49:53.207Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "audio.voice"
+  ],
   "title": "[1032]resetting a users volume does not set it to null.",
   "trendingScore": 2951.6409419824736,
   "urlName": "1032resetting-a-users-volume-does-not-set-it-to-null",

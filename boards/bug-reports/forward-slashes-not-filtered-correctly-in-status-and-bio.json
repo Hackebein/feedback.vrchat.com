@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60c3dd5f1ea0b2335ac9ae20",
-  "aiCategories": [
-    "loc.website",
-    "web.profiles",
-    "web.api"
-  ],
   "aiTaggedAt": "2026-06-12T22:08:08.354596Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -480,6 +475,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-11T22:02:07.570Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When entering a forward slash into your bio (/) it is replaced with a fraction slash (⁄  U+2044). This is fine, however due to filtering of status and bios preventing the entry of unicode characters, the fraction slash is then filtered out the next time the user edits their bio with the new fraction slash in it. \nIt would be preferable that the fraction slash not be filtered out when saving your status, since it was but there by the API in the first place.\nThis may be a separate issue, but a user’s status does not sub the forward slash for the fraction slash while the bio does, so nothing resembling a forward slash can be entered into a user’s status.\nThe pictures bellow are of the status with a regular slash, followed by the fraction slash appearing after saving, then saving again without making any edits.",
   "error": null,
@@ -502,11 +498,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60c3dd5f1ea0b2335ac9ae20/1988501750.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-06-18T17:48:48.408Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.profiles",
+    "web.api"
+  ],
   "title": "Forward slashes not filtered correctly in status and bio",
   "trendingScore": 2951.6178121246694,
   "urlName": "forward-slashes-not-filtered-correctly-in-status-and-bio",

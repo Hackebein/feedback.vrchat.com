@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6116873739053d72ca1f5a63",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T19:14:36.171610Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -234,6 +230,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-13T14:52:39.579Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "To reproduce:\n- Create a behaviour with ExecutionOrder -100000\n- Create a child of it with another behaviour with no execution order overrides\n- Create a behaviour with ExecutionOrder -100000 and **NO** child objects as a control\n- Create a new separate behaviour with ExecutionOrder +100000\n- Add a log to Start() to keep track of it\nExpected result:\n- Behaviours with -100000 to log first\n- Behaviours with no override to log second\n- Behaviours with +100000 to log third\nWhat actually happens:\n- Behaviours with -100000 and **NO** children log first\n- Behaviours with no override log second\n- Behaviours with +100000 log third\n- Behaviours with -100000 **WITH** children log fourth\n\nRepro world: https://vrchat.com/home/world/wrld_f43e6a53-97c2-4a6b-88af-60612f4b3cce\n\n**This also creates another large issue**\nIf you also try to disable those -100000 objects (with Default children) via the +100000 Start() method - the -100000 behaviour will enter a broken state where it will never initialize or receive any events no matter what.\nYou can toggle them on and off after - no methods will ever fire\n\nI have created a test world that illustrates the above: https://vrchat.com/home/world/wrld_06ab5f32-ffbe-44dd-9930-b3b28074fcfd\n\nChecking the logs when loading in - you'll see a bunch of objects logging OnEnable (the ones that report `withChild False`), and a bunch of Default objects which are children of other -100000 objects.\nThen they will all get disabled by the +100000 behaviour.\nClicking the sphere enables those -100000 parents, but they never log either Start() or OnEnable",
   "error": null,
@@ -252,14 +249,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6116873739053d72ca1f5a63/1096796716.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6116873739053d72ca1f5a63/1868031104.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 40,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-11-22T01:08:55.119Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1123] Udon Objects with Udon Children initialize late despite execution order overrides",
   "trendingScore": 2951.3345486805556,
   "urlName": "1123-udon-objects-with-udon-children-initialize-late-despite-execution-order-ove",

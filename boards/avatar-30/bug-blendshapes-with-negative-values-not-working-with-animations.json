@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f6a11ab49aa3b57f57ac1a1",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:48:00.668834Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-22T15:00:59.258Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Description:\nBlendshapes set to negative values do not apply the animation in game (only when activated via an animation blendshapes set as default are fine)\nSteps to reproduce (how did you encounter the bug?):\nTested with a facial animation known to be working - can see the other blendshapes on the same mesh animatings just found.  However using negative values on \"small eyes\" doesn't increase the eye size.",
   "error": null,
@@ -98,11 +95,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-09-22T15:00:59.258Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "[BUG] Blendshapes with negative values not working with animations",
   "trendingScore": 2951.613359869378,
   "urlName": "bug-blendshapes-with-negative-values-not-working-with-animations",

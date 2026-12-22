@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "62618f35dd670b5721c5d9a1",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:12:50.122172Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-21T17:07:01.227Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Now that so many trackers are supported, and all combinations are supported as well, SteamVR tracker roles should be respected when they're set. This would apply on top of the calibration range and help avoid issues like an elbow tracker mapping to the chest.\nAs well, the Disabled role should apply, so a tracker could still be within the calibration range but unused by VRChat. I can't think of a use right now, but Im sure there's some.",
   "error": null,
@@ -96,11 +91,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62618f35dd670b5721c5d9a1/1083963201.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-21T17:07:01.227Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "[11784] Respect SteamVR tracker roles",
   "trendingScore": 2951.5775655092593,
   "urlName": "11784-respect-steamvr-tracker-roles",

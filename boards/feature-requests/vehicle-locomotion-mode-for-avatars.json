@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65835bef326c602d17c5ba9d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T13:36:30.842480Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -132,6 +127,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-20T21:26:07.269Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Vehicle avatars aren't super popular, I get it. But I would like to see an option to change locomotion controls to be more suitable for vehicles. I love making vehicle avatars, but have always been frustrated at some of the limitations with these. This would be an option on the avatar descriptor component toggled upon upload. Maybe even provide an option to animate this property on and off, so a vehicle avatar containing a driver could see the driver able to lock the vehicle in world space, get out, and return to humanoid controls. \n\nVehicle locomotion mode should work as follows:\n\nMoving the mouse should rotate only the \"head\", keeping the rest of the avatar moving in the direction it was originally facing. This means a vehicle avatar could look around without changing their direction. This could be useful for having a driver in a car avatar able to look around while driving, or a tank to rotate its turret while driving. \n\nW and S would still represent forward and back, but A and D would be the new rotation keys. Vehicle avatars will not be able to strafe (which is realistic). A and D should rotate the avatar on its Y axis when pressed, possibly with a maximum rotation rate and minimum turning radius that can be specified.\n\nI know this probably won't be a popular idea, but thank you for at least considering this idea.",
@@ -150,11 +146,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-20T21:26:07.269Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor",
+    "client.controls"
+  ],
   "title": "Vehicle locomotion mode for avatars",
   "trendingScore": 2951.41814848545,
   "updatedBy": null,

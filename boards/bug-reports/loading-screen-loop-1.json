@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62ec3b0f66337c63e2e66cc1",
-  "aiCategories": [
-    "loc.loading-screen",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T23:12:27.291454Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-04T21:33:03.166Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I tried to join a public world and I ended up having some really long loading times and every time I would click join once it had loaded it would kinda just forget that it was joining and then try to rejoin, and also reloading the entire world again, it did this like 3-4 times until in ended with the loading screen button looking like the provided image where the loading bar is looking wierd and stops loading entirely. Clicking home repeats what is described above, it didn't bring me back to my home world, just stuck in a endless loading screen load and reload until I closed the game on my desktop",
   "error": null,
@@ -99,11 +96,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-03-23T17:37:09.604Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "client.settings"
+  ],
   "title": "Loading screen loop",
   "trendingScore": 2951.2070742592596,
   "urlName": "loading-screen-loop-1",

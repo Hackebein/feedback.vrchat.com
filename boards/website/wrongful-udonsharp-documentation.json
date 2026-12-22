@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65fc68232c950e63d705e19f",
-  "aiCategories": [
-    "loc.website",
-    "web.docs"
-  ],
   "aiTaggedAt": "2026-06-13T23:28:49.830344Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -163,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-21T17:02:27.064Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In the UdonSharp docs at:\n\nhttps://udonsharp.docs.vrchat.com/frequently-asked-questions/#can-i-access-the-player-camera\n\nIt's stated you can get the player head position using: \n\n\"localPlayer.GetTrackingData(TrackingData.Head).position\"\n\neven though it should be using: \n\n\"TrackingDataType.Head\"",
@@ -179,14 +176,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65fc68232c950e63d705e19f/1557240485.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65fc68232c950e63d705e19f/425803089.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-08-22T00:34:04.731Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.docs"
+  ],
   "title": "Wrongful UdonSharp Documentation",
   "trendingScore": 2951.362674001323,
   "updatedBy": null,

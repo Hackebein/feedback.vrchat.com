@@ -1,10 +1,5 @@
 {
   "_id": "68c852bd58c156667ea248cd",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:48.445502Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -500,6 +495,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-15T17:54:05.246Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I'm trying to find the most efficient way to encode long videos for a VRChat world, and I found this table:\n\nhttps://ask.vrchat.com/t/hevc-h265-video-playback/17150\n\nwhich in theory is exactly what I want, except, the table is two years old, and I have no way of telling whether the information is still correct (I have no Quest hardware to test with, for example).\n\nThere should be an official table, either in the docs or on the wiki, that states what codecs we should expect to work in each situation (AVPro vs Unity, PC vs Quest).",
@@ -516,14 +512,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c852bd58c156667ea248cd/828919427.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c852bd58c156667ea248cd/1116078161.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-09-24T16:25:28.877Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.video"
+  ],
   "title": "Document supported codecs for Unity and AVPro video players on PC & Quest",
   "trendingScore": 2951.2450482671957,
   "updatedBy": null,

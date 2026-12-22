@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5ebf31860789b319517f0056",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T02:26:56.874893Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-16T00:19:18.176Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When VRChat crashes or gets killed through task manager, trying to immediately load into the same instance again (for example, through Steam's VRChat launch options) before waiting for the client to time out on the server side causes a Photon 32752 (PluginReportedError) error. On older versions, VRChat displayed a correct message, something like \"duplicate client detected\" and gracefully disconnected the user from the room.\n2020.05.16 00:00:51 Log        -  [VRCFlowManagerVRC] Spent 0.0001373291s entering world.\n2020.05.16 00:00:51 Log        -  [VRCFlowManagerVRC] Waiting for Photon to enter room\n2020.05.16 00:00:53 Log        -  [NetworkManager] OnConnected\n2020.05.16 00:00:53 Log        -  [NetworkManager] OnJoinRoomFailed\n2020.05.16 00:00:53 Error      -  [VRCFlowNetworkManager] OnPhotonJoinRoomFailed. error code = 32752 msg = 32752\n2020.05.16 00:00:53 Log        -  [VRCFlowManagerVRC] Resetting game flow because \"OnPhotonJoinRoomFailed for unknown reasons\": [SkipLogin, TryAlternateInstance]\n2020.05.16 00:00:53 Log        -  [RoomManager] Clearing Room Metadata",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-16T00:19:18.176Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.settings"
+  ],
   "title": "Unable to rejoin an instance before the photon ping timeout expires, causing PluginReportedError",
   "trendingScore": 2951.671132662037,
   "urlName": "unable-to-rejoin-an-instance-before-the-photon-ping-timeout-expires-causing-plug",

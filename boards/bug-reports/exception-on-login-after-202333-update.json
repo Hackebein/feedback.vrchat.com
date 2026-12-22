@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "651e9245d0c7d998dd4f0ce8",
-  "aiCategories": [
-    "loc.login",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "account.auth"
-  ],
   "aiTaggedAt": "2026-06-12T22:03:53.413621Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -898,6 +892,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-05T10:39:01.022Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After the 2023.3.3 update, 4 same exceptions will always be triggered when logging in successfully and the screen will get stuck after it.\n\nRestarting, reinstalling, cleaning cache and registry, updating graphics card drivers, switching different networks and VPNs, etc. all do not work.\n\nExceptions in the log file:\n\n2023.10.05 18:32:39 Exception  -  Sequence contains no elements\n\n  at System.Linq.Enumerable.Min (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at ÎÎÌÌÌÌÏÎÎÍÏÍÌÎÍÌÎÎÍÍÌÍÏ.ÎÌÌÌÌÌÌÌÏÎÏÏÌÎÍÎÌÌÌÍÎÎÏ () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Xml.Serialization.XmlSerializationFixupCallback.Invoke (System.Object fixup) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Action`1[T].Invoke (T obj) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.ExecutionContext.RunInternal (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.QueueUserWorkItemCallback.System.Threading.IThreadPoolWorkItem.ExecuteWorkItem () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.ThreadPoolWorkQueue.Dispatch () [0x00000] in <00000000000000000000000000000000>:0 \n\n2023.10.05 18:32:40 Exception  -  Sequence contains no elements\n\n  at System.Linq.Enumerable.Min (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at ÎÎÌÌÌÌÏÎÎÍÏÍÌÎÍÌÎÎÍÍÌÍÏ.ÎÌÌÌÌÌÌÌÏÎÏÏÌÎÍÎÌÌÌÍÎÎÏ () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Xml.Serialization.XmlSerializationFixupCallback.Invoke (System.Object fixup) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Action`1[T].Invoke (T obj) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.ExecutionContext.RunInternal (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.QueueUserWorkItemCallback.System.Threading.IThreadPoolWorkItem.ExecuteWorkItem () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.ThreadPoolWorkQueue.Dispatch () [0x00000] in <00000000000000000000000000000000>:0 \n\n2023.10.05 18:32:40 Exception  -  Sequence contains no elements\n\n  at System.Linq.Enumerable.Min (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at ÎÎÌÌÌÌÏÎÎÍÏÍÌÎÍÌÎÎÍÍÌÍÏ.ÎÌÌÌÌÌÌÌÏÎÏÏÌÎÍÎÌÌÌÍÎÎÏ () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Xml.Serialization.XmlSerializationFixupCallback.Invoke (System.Object fixup) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Action`1[T].Invoke (T obj) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.ExecutionContext.RunInternal (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.QueueUserWorkItemCallback.System.Threading.IThreadPoolWorkItem.ExecuteWorkItem () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.ThreadPoolWorkQueue.Dispatch () [0x00000] in <00000000000000000000000000000000>:0 \n\n2023.10.05 18:32:40 Exception  -  Sequence contains no elements\n\n  at System.Linq.Enumerable.Min (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at ÎÎÌÌÌÌÏÎÎÍÏÍÌÎÍÌÎÎÍÍÌÍÏ.ÎÌÌÌÌÌÌÌÏÎÏÏÌÎÍÎÌÌÌÍÎÎÏ () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Xml.Serialization.XmlSerializationFixupCallback.Invoke (System.Object fixup) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Action`1[T].Invoke (T obj) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.ExecutionContext.RunInternal (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.QueueUserWorkItemCallback.System.Threading.IThreadPoolWorkItem.ExecuteWorkItem () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Threading.ThreadPoolWorkQueue.Dispatch () [0x00000] in <00000000000000000000000000000000>:0",
@@ -919,11 +914,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651e9245d0c7d998dd4f0ce8/493454732.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-22T19:26:15.022Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.login",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "account.auth"
+  ],
   "title": "Exception on Login after 2023.3.3 Update",
   "trendingScore": 2951.3615151107806,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6706abf925ee05a0abd7e52a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:36:35.822019Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-09T16:14:49.957Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When making a method, and using an enum as a parameter, if a default value is set for that enum, UdonSharp spits out an error (full attached in errorlog.txt):\n\n```\n\n[UdonSharp] Assets/TestCode.cs(7,0): System.ArgumentException: Type provided must be an Enum.\n\nParameter name: enumType\n\n```\n\nMaking either the method or the enum does not solve this, using an integer in place of the default value does not solve this, and the error is only on the U# compiler side.\n\nThe C# script is attached, and I'll repeat it here for completion:\n\n```\n\nusing UdonSharp;\n\nusing UnityEngine;\n\nusing VRC.SDKBase;\n\nusing VRC.Udon;\n\nenum TestEnum {One, Two, Three}\n\npublic class TestCode : UdonSharpBehaviour\n\n{\n\n    void UdonEnumTest(TestEnum te = TestEnum.One){\n\n        Debug.Log(te);\n\n    }\n\n}\n\n```\n\nI love enums way too much to not use them like this:( tupper plz",
@@ -109,14 +106,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6706abf925ee05a0abd7e52a/1069268366.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6706abf925ee05a0abd7e52a/447950662.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-12-19T16:25:26.341Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Default Value for Enum Parameter in a Method U# Compile Error",
   "trendingScore": 2952.159758814123,
   "updatedBy": "617d8291e4c1214cfd4234eb",

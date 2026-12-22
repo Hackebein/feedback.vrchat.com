@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "62599bfab2ec0f5291591184",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T16:10:20.342568Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -204,6 +199,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-15T16:23:22.449Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "stiffness is converted to max angle in both the sdk and the game, witch for most avatars isent to bad. the issues come from it doesn't convert falloffs properly. like given this example stiffness it set to max then falls off to zero at the ends. this is very useful for long hair and alot of avatars set there's up this way but when its converted the fall off transfers into max angle and it will set max angle to zero witch just makes your bones completely immobile. i feel like stiffness should be either converted to stiffness or make it so it wont set max angle to zero.",
   "error": null,
@@ -224,11 +220,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62599bfab2ec0f5291591184/389214600.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-04-21T02:09:21.296Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "[1188] stiffness converts to max angle and not stiffness improperly",
   "trendingScore": 2951.5786504646167,
   "urlName": "1188-stiffness-converts-to-max-angle-and-not-stiffness-improperly",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "617cfbf651bee57d1002ddac",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T19:14:37.861375Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-30T08:01:58.292Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Udon InputJump event does not fire while Quick Menu is open.\nHow to reproduce:\n- Join the Hook Junkers world ( https://vrchat.com/home/world/wrld_d3e5abc3-2464-4e2f-b3df-d8f1758bf74e )\n- Jump, then jump again while in the air. This causes a double-jump to trigger in mid-air (a gameplay element).\n- Open the quick menu on any hand\n- Jump, then jump again while in the air.\nObserved:\n- Double-jump does not happen\nExpected:\n- Double-jump should happen due to the InputJump event\nAdditional notes:\n- This has been tested to happen in other game worlds.",
   "error": null,
@@ -101,11 +97,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-10-30T08:07:46.380Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "sdk.udon"
+  ],
   "title": "[1134] InputJump does not fire while Quick Menu is open",
   "trendingScore": 2951.599322782738,
   "urlName": "1134-inputjump-does-not-fire-while-quick-menu-is-open",

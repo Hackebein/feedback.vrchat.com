@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6385c769c035ac425cb5774c",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-09-16T09:49:54.694476Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -252,6 +247,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-29T08:48:41.587Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you use Blendshape driven visemes, you currently can't accurately reproduce the same result by manually implementing it; you can approximate it by utilizing `Voice` float in combination with the `Viseme` int, but the actual viseme system seems to be handling things differently.\nIt'd be nice to be able to get access to this data so you could recreate the entire system, manually if you wanted.",
   "error": null,
@@ -270,11 +266,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6385c769c035ac425cb5774c/637725015.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 159,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-09-05T17:42:30.409Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking",
+    "avatars.expressions"
+  ],
   "title": "Expose Viseme Floats",
   "trendingScore": 2970.8913177012046,
   "urlName": "expose-viseme-floats",
@@ -480,7 +482,7 @@
       "alias": "Mandarin Wolf",
       "aliasID": "66300d8ed36452c179018ae8",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/32323830807a8ae31d3c07ad965240f1.png",
+      "avatarURL": "https://canny-assets.io/images/78c33008c9a1d02ab139742f1c50b30f.png",
       "companies": [],
       "name": "Kamare",
       "urlName": null,

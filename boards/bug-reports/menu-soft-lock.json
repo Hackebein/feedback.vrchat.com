@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c79c26822a41e664e8aea66",
-  "aiCategories": [
-    "loc.quick-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T23:29:59.531477Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -305,6 +301,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-01T23:38:16.839Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've noticed that, while looking around in the menus, there's a chance you'll hear the 'menu up' and 'menu down' sounds at the same time.\n\nthis can lead to a soft-lock if you exit the menu completely. the only way I know how to avoid a soft-lock is to exit the world and re-enter the world again.\n\notherwise, if you are in a soft-lock state, then your only option is alt + F4 to force the program to close.",
   "error": null,
@@ -323,11 +320,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c79c26822a41e664e8aea66/1484558796.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-04-12T21:04:50.845Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "client.settings"
+  ],
   "title": "menu soft-lock",
   "trendingScore": 2951.704391587302,
   "urlName": "menu-soft-lock",

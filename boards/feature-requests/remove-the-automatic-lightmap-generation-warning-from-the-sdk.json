@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6057b8230516ab2acf2d8918",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T10:11:58.800826Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-21T21:18:27.863Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When this is disabled the default environment reflections don't get baked, so anyone using a default unity scene for their avatars (with that feature disabled) will see no reflections, and metallic surfaces will be black. This warning is somewhat more justified in world projects, but even then, the odds of someone making non-low-effort content with that feature enabled are basically zero.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-03-21T21:18:27.863Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Remove the Automatic Lightmap Generation warning from the SDK",
   "trendingScore": 2951.6305548015876,
   "urlName": "remove-the-automatic-lightmap-generation-warning-from-the-sdk",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6401f2bb48190745107feada",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T07:23:58.719059Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -116,7 +111,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -155,6 +150,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-03T13:14:35.918Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "# Issue:\n\nWhen using multiple HMDs or just switching between Desktop and VR it's possible that you want to use different setting for the microphone threshold and volume per input device. This can be quite annoying to do though, since you have to readjust them every time you switch input devices, as they aren't saved on a per input device basis.\n\n# Suggestion:\n\nSave Microphone Volume and Threshold Settings on a per input device basis. This makes it easier for people who use multiple input devices to have different settings depending on what device they are using.",
   "error": null,
@@ -173,11 +169,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6401f2bb48190745107feada/2092634448.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 53,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-03-03T13:14:35.918Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings",
+    "audio.voice"
+  ],
   "title": "Microphone Settings should be saved on a per input device basis",
   "trendingScore": 2951.3276486011905,
   "urlName": "microphone-settings-should-be-saved-on-a-per-input-device-basis",

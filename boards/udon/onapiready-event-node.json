@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b41733e4d692303b186828a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T13:09:34.430439Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-07-08T02:13:18.148Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "On start is too early to access player information. On network ready is late enough to access player information, but can be called multiple times and player name can be empty.\nCan we have a node that fires only once that lets us know when we can access player information.\n(Or fix on network ready so it only fires once)",
   "error": null,
@@ -100,11 +97,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-12-19T19:44:13.078Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "OnAPIReady event node",
   "trendingScore": 2951.684942862103,
   "urlName": "onapiready-event-node",

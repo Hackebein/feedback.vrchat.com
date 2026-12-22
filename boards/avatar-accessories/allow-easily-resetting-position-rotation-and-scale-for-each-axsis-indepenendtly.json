@@ -1,9 +1,5 @@
 {
   "_id": "69a8a0a0b492ca32ab5e0d85",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.accessories"
-  ],
   "aiTaggedAt": "2026-06-10T14:10:38.472827Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -156,6 +152,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-04T21:14:08.468Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nCurrently, you can only fully reset an accessory, which resets everything:\n\n- X,Y,Z Position\n\n- X,Y,Z Rotation\n\n- X,Y,Z Scale\n\n- Custom Settings, e.g. Color\n\nThis makes it really annoying if you e.g. by accident move and accessory on the wrong axis which makes off centre.\n\n# Suggestion:\n\nAdd a little \"reset arrow\" button to the X, Y and Z labels of each slider for position, rotation and scale, to allow us to reset each axis individually.\n\n# Attachments:\n\nHere is a very bad mock-up on what this could look like :D",
@@ -177,11 +174,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69a8a0a0b492ca32ab5e0d85/1569398055.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-03-05T19:02:19.265Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.accessories"
+  ],
   "title": "Allow easily resetting position, rotation and scale for each axsis indepenendtly",
   "trendingScore": 2951.190343203316,
   "updatedBy": null,

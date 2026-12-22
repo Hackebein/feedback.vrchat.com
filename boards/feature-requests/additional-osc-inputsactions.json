@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63cb615afb05c35467c822ed",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:20:31.051649Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-01-21T03:51:54.072Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Had a thought that it would be neat if we could control some of the settings/actions in VRchat.\n\nMy main request would be to be able to toggle settings and do actions through OSC like:\n\n\"Toggle Full Body\"\n\n\"Toggle FBT Locomotion Animation\"\n\n\"Toggle FBT Avatar Measurement Mode\"\n\n\"FBT Lock Mode (advances through them one by one)\"\n\n\"Sit/Stand\"\n\n\"Allow/Pause Interactions\"\n\n\"Enable/Disable Camera\"\n\n\"Enable/Disable Personal Mirror\"\n\n\"Respawn\"\n\n\"Go Home\"\n\nI know that most of these are relatively easy to access through menus already and are probably used seldom enough that adding them as actions that can be completed through isn't that useful, but I think having the option to control these settings without having to open the menu could open up some creative uses/custom control schemes.",
   "error": null,
@@ -97,11 +93,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63cb615afb05c35467c822ed/1649053820.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-01-21T03:51:54.072Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc",
+    "client.settings"
+  ],
   "title": "Additional OSC Inputs/Actions",
   "trendingScore": 2951.458033569775,
   "urlName": "additional-osc-inputsactions",

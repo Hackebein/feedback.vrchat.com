@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "675dec629389fa3a4763003e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-11T10:06:41.925977Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-14T20:36:50.948Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Place a VRC Scale Constraint on the hand bone\n\n2. Set the source transform to some game object\n\n3. Animate that game object to scale down to 0\n\n4. Enter VR and enable the toggle to scale down the hand\n\nExpected result: Hand will shrink down to a point.\n\nActual result: Hand remains unaffected in-game.\n\nThe expected result was true until quite recently. This is also not an issue for any other bone except the hands or children of the hands.\n\nThis bug breaks scenarios where the hands need to be scaled or moved precisely with the use of constraints, where the scaling is important to prevent clipping or to suppress movement in the fingers.\n\nSetting the finger tracking to \"Animated\" does not work around this issue.\n\nThis issue does not appear on desktop mode. (To me, this suggests the issue comes from the vr hand tracking solutions, although it is weird that it is not helped by setting the tracking mode to \"animated\")",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/675dec629389fa3a4763003e/1872351661.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-12-14T20:36:50.948Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics",
+    "avatars.tracking"
+  ],
   "title": "Hand bones can no longer be scaled by constraints",
   "trendingScore": 2951.3269754017856,
   "updatedBy": null,

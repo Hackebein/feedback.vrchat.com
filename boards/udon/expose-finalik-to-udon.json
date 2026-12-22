@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60c002b92fd83c5dbd31371c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:28.212630Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-08T23:52:25.655Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "FinalIK is whitelisted for SDK3 worlds, but Udon cannot modify anything on these scripts. Checking the example scenes within FinalIK, the helper methods used to set values in the FinalIK scripts are not within the whitelist. \nWithout those helper scripts or methods exposed in Udon, FinalIk can only be used as is and cannot be changed during runtime.",
   "error": null,
@@ -134,14 +131,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60c002b92fd83c5dbd31371c/1810604558.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60c002b92fd83c5dbd31371c/939889734.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 46,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-01-14T17:28:36.759Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose FinalIK to Udon",
   "trendingScore": 2951.320425648148,
   "urlName": "expose-finalik-to-udon",

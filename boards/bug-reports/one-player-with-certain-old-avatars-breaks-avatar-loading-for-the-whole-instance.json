@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6504bc7408ffde51de244a43",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T00:14:03.677127Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -126,7 +121,7 @@
         "alias": "Continuing Parrot",
         "aliasID": "65c319eaed6eefce4c72e532",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd0e5fd03217b1230f4a4d8142c751f8.png",
+        "avatarURL": "https://canny-assets.io/images/dbddbaa5d2312c3a5197b68b2f7aaf13.png",
         "created": "2022-07-25T21:56:13.300Z",
         "name": "digitalf0x",
         "serviceAccount": false,
@@ -162,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-15T20:20:04.474Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When one player loads into a very old avatar that appears broken in the beta, (for example the public avatar avtr_6cb10461-e3ff-4871-a679-a00d7148b378)\n\nthe loading for this avatar on remote clients will be stuck and the loading of other avatars in the instance becomes completely stalled or broken until you rejoin the instance. \n\nSo you won't be able to see most avatars in an instance if one player is in an old avatar with this issue.\n\nIt appears to maybe be related to an API issue for this avatar. An error in the logs indicate an HTTPS transport issue when this avatar loads. Perhaps the avatar download queue stops due to the unexpected HTTPS transport error. \n\nLogs: https://pastebin.com/P1t9zWw9",
@@ -181,11 +177,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6504bc7408ffde51de244a43/351806412.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-18T15:23:50.508Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "avatars.upload-performance"
+  ],
   "title": "One player with certain old avatars breaks avatar loading for the whole instance",
   "trendingScore": 2951.436193764881,
   "updatedBy": null,

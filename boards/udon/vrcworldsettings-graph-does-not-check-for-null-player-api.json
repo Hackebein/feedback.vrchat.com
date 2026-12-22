@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e8f7ba62379365d28e780a2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T00:42:07.005311Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-09T19:46:46.458Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The VRCWorldSettings graph asset included as of Udon SDK VRCSDK3-UDON-2020.04.09.10.32_Public and automatically added on the VRCWorld prefab does not check for a null player api and throws a runtime exception in the editor when entering play mode because player api is null. Please fix this exception since it will be confusing for people.",
   "error": null,
@@ -102,11 +99,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e8f7ba62379365d28e780a2/723893960.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-04-10T04:10:22.156Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRCWorldSettings graph does not check for null player API",
   "trendingScore": 2951.6758388789685,
   "urlName": "vrcworldsettings-graph-does-not-check-for-null-player-api",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65392a62dfd4e990e032fcb1",
-  "aiCategories": [
-    "loc.in-world",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:33:06.216471Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-25T14:46:58.451Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "(this bug was reported by @ArcWAG on twitter, I'm translating it on their behalf)\n\nSample avatar: https://vrchat.com/home/avatar/avtr_17a01d30-a2fb-4bf8-baf1-9c82e12a8529\n\nWhen you select \"cube reset\" from the menu, the size of the cube in front of you should reset. However, on open beta, this gimmick does not work properly.\n\n# Repro steps\n\nPlace the following objects at the root of the avatar.\n\nObject A (contains an animation to set object B's scale to 1)\n\n -> Object B (contains an animation to increase its own scale)\n\n    -> Cube\n\n- Object A: Contains an animator. Plays an animation to set object B's scale to 1\n\n- Object B contains an animator. Increases its own scale\n\n- Cube: Unity's default cube (for debugging)\n\nIn the FX layer, set up animations to activate just one of either A or B's animator, and turn the other off, and set up a menu to switch between these.\n\nExpected behavior:\n\nWhen you disable A's animator and enable B's, the cube gets larger. Then, if you disable B's animator and enable A's animator, the cube's side returns to normal.\n\nOpen beta:\n\nWhen you disable A and enable B, the cube gets larger. Then, when you disable B and enable A, the cube's size remains large.",
@@ -101,11 +98,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-26T14:29:32.650Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "open-beta"
+  ],
   "title": "[1370] Gimmicks using multiple animators don't work",
   "trendingScore": 2951.429163287037,
   "updatedBy": null,

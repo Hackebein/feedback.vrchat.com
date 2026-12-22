@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "618b284382101d4768c588db",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "avatars",
-    "worlds",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T13:42:35.277654Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -43,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-10T02:02:43.811Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently any station be it world or avatar will not animate properly as the default sitting controller detects sitting then animates stuff, but does NOT animate head wich many animations need so you end up crumpled or spinning.\n\nvrc_AvatarV3SittingLayer >\nmust have UpperBodyTracked = no change (DisableTracking already has it set to animation), then you can animate how the custom animation intented it to be (+hands also is handy i guess)\n\nThis really need to be set on EVERY avatar made or the default need to change.\n\nmore chair bugs >\n3.0 world station - create your own using station - put controller/custom anim on it behaves\n\n3.0 world station - Dont bother using the udon exsample ( VRCChair3 ) unless you like breaking your ik after use using a chair with custom animation after the udon exsample will not change your tracking now it will also remove ANY custom controller you put on it on a build (udon thing i guess) - exsample gif below\n\n3.0 av station - do NOT toggle them off , they will break! toggle their box collider instead\n3.0 av station - do NOT use enter/exit if you want 6 stations on an avatar(that is max) they suddenly counts as a chair and disables a random one\n\ntested on latest sdk ; VRCSDK3-AVATAR-2021.11.08.14.28_Public & VRCSDK3-WORLD-2021.11.08.14.28_Public\n\n(gifs are too big for this site , have mp4's wich are much smaller but not accepted)",
   "error": null,
@@ -64,11 +58,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-11-10T02:02:43.811Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "avatars",
+    "worlds",
+    "sdk.udon"
+  ],
   "title": "3.0 stations -world & av- sitting will never do custom anims properly",
   "trendingScore": 2951.597342895172,
   "urlName": "30-stations-world-av-sitting-will-never-do-custom-anims-properly",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "680c9fea396d79217904abe4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-14T03:12:13.594570Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -208,6 +203,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-26T08:57:14.826Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "SDK ver 3.8.1-beta.1\n\nWhen setting platform overrides, which avatar you have selected when pressing build & publish still matters and it attempts to build & publish the avatar you have selected instead of what you specified in the platform overrides. I consider this to be a bug as the user already went out of their way to set a platform override, so I think that should take precedence.\n\nAn easy way to get this is to be on the android build platform and have your PC avatar as the selected avatar, obviously with your android version set in the platform overrides, and then build and publish with just the android platform set as the build target. The build will fail with avatar validation failed.",
@@ -224,14 +220,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680c9fea396d79217904abe4/1845409390.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680c9fea396d79217904abe4/1379319490.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-05-12T21:22:46.562Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.descriptor"
+  ],
   "title": "SDK attempts to build selected avatar instead of platform override",
   "trendingScore": 2951.291979905754,
   "updatedBy": null,
@@ -295,7 +297,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

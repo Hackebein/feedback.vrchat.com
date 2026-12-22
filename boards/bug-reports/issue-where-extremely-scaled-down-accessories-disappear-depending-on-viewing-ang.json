@@ -1,9 +1,5 @@
 {
   "_id": "69f750eb3ae31692e225f2b1",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.accessories"
-  ],
   "aiTaggedAt": "2026-06-12T22:55:58.798100Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-05-03T13:43:07.949Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There seems to be an unexpected behavior regarding the accessory feature.\n\nSpecifically, for accessories that have been scaled down extremely using the accessory feature, the situation is as follows:\n\n- The accessory disappears from view depending on the viewing angle and distance.\n\n- However, it does not disappear from the user's own perspective, nor does it disappear when viewed through the user's own camera, even if the distance or angle is changed.\n\nIf possible, I would appreciate it if this behavior could be investigated.\n\nThank you very much.",
@@ -106,14 +103,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f750eb3ae31692e225f2b1/308296313.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f750eb3ae31692e225f2b1/1301475917.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-05-04T13:58:55.331Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.accessories"
+  ],
   "title": "Issue where extremely scaled-down accessories disappear depending on viewing angle and distance",
   "trendingScore": 2969.0995295393936,
   "updatedBy": null,

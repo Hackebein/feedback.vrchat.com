@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f1f99989a6bf932f4124ba4",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.standalone-vr",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-14T01:53:44.090412Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -130,6 +125,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-28T03:20:56.095Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This doesn't happen for desktop, only VR (I have Windows Mixed Reality). When attempting to click once to equip pickups set to gun auto hold, they fall out of hand. Now requiring you to hold the trigger and breaking anything like a gun etc. that would stay in your hand and perform an event on trigger press. Haven't tested pickups set to Grip auto hold.",
   "error": null,
@@ -147,11 +143,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-31T22:51:59.453Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.standalone-vr",
+    "client.controls"
+  ],
   "title": "[962] VRC Pickups no longer auto-hold when set to Gun",
   "trendingScore": 2951.63632224041,
   "urlName": "962-vrc-pickups-no-longer-auto-hold-when-set-to-gun",

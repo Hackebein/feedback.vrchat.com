@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60faf5b318db270b18f5ed23",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:23.211791Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -163,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-23T17:00:35.296Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "See this post, as this SDK also affects Unity 2019: https://feedback.vrchat.com/open-beta/p/1116-some-materials-on-avatars-appearing-black-in-parts-of-the-world\n\nI used 2021.07.12 of the Live version of SDK3 to find this bug while running the live Unity 2018 version of VRChat. \nI uploaded this as a Build & Test avatar, but have also created a public upload for anyone to look into (avtr_cce787bf-e342-48ed-9b64-60486ff71fc2). It's using the Unity-chan shaders that come with the avatar, but changing it to another shader makes it look normal.\n\nThe legacy upload of Unity-chan on the avatar menu looks fine, but I have suspicion that this is an SDK bug.",
   "error": null,
@@ -182,11 +179,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-04-17T18:46:03.223Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "[VRCSDK3-AVATAR-2021.07.12.17.52_Public] Materials are pitch black",
   "trendingScore": 2951.4707677876986,
   "urlName": "vrcsdk3-avatar-202107121752public-materials-are-pitch-black",

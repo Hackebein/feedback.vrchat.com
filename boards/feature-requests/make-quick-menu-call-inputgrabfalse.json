@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60faef4e299470768792cb4c",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.main-menu",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T19:31:38.353783Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-23T16:33:18.143Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently if you program something to happen on InputGrab, then you open your quick menu and release your Grab trigger, InputGrab doesn't call false and you can close the with grab released and never have to hold the trigger again.\nAt the very least, making opening the menu force an InputGrab(false) would resolve this problem, but I also don't quite see why we can't just make Input Events run while the quick menu is open.\nThis happens with both menus, the quick menu and the actual VRC menu (worlds, avatars, social, settings).",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-07-23T16:33:18.143Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.main-menu",
+    "sdk.udon"
+  ],
   "title": "Make Quick Menu call InputGrab(false)",
   "trendingScore": 2951.61419776455,
   "urlName": "make-quick-menu-call-inputgrabfalse",

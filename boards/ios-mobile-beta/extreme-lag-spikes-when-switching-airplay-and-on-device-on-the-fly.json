@@ -1,11 +1,5 @@
 {
   "_id": "68c48d7bb6e04a391b6fcfd5",
-  "aiCategories": [
-    "loc.mobile-app",
-    "loc.in-world",
-    "platforms.mobile.ios",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-10T15:54:07.808071Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -132,6 +126,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-12T21:15:39.332Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Testing Session Specs:\n\n- iPad Pro M2 (iPadOS 18.3)\n\n- Sony DualSense (Wireless Mode)\n\n- Generic Wired Type-C to HDMI connection\n\n- Generic Display (TV, Monitor, etc)\n\n======\n\nReproduction Method 1: \n\n> Have device on its own without connections to a display.\n\n> Launch VRC completely from the social screen.\n\n> Let VRC load you into any world as needed.\n\n> Connect your display. In this case it was wired through HDMI.\n\n> Extreme lag spikes occur.\n\nReproduction Method 2:\n\n> Have your HDMI/AirPlay connection already established.\n\n> Launch VRC completely from the social screen.\n\n> Load as needed.\n\n> Unplug your connection/disable your AirPlay\n\n> Extreme lag spikes occur.\n\n======\n\nMy sneaking suspicion is that VRC seems to have some sort of recurring loop of errors or something when you switch displays on the fly while the game is already loaded and running, causing a ton of lag. Whether this is the case on iPhone/iOS is beyond me for testing (iPhone XR can’t run VRC past the social screen).",
@@ -148,14 +143,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c48d7bb6e04a391b6fcfd5/1627221014.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c48d7bb6e04a391b6fcfd5/2093310914.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2025-10-17T20:09:10.194Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "loc.in-world",
+    "platforms.mobile.ios",
+    "client"
+  ],
   "title": "Extreme Lag Spikes When Switching AirPlay and On-Device On-the-fly",
   "trendingScore": 2951.2507757539684,
   "updatedBy": null,

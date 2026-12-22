@@ -1,9 +1,5 @@
 {
   "_id": "69b9fe4e42512fb8568898b5",
-  "aiCategories": [
-    "loc.pc-client",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-08-31T20:07:47.176927Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -667,6 +663,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-18T01:22:22.209Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Since we now have a looks system for saving presets for avatar accessories, it would be an excellent opportunity to extend this feature to cover the much-requested feature of saving avatar parameter presets. \n\nAs an example: Editing a look should show the avatar in it current state (instead of the default as it does now) or perhaps there should be a button to sync the state to match how it is in game. Saving the look should save all saved parameters to the look. And loading a look should restore all saved parameters to those saved values, along with the attached accessories. \n\nThis would also solve the issue of default-disabled transforms not showing up in the looks editor.\n\nThis would be a big boon especially to marketplace avatars, who currently have to implement complex animator systems to provide save slots.",
@@ -679,20 +676,25 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 100,
+  "maxScore": 102,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69b9fe4e42512fb8568898b5/1672845035.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 100,
+  "portalFields": [],
+  "score": 102,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-03-23T17:38:37.685Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "avatars.expressions"
+  ],
   "title": "[1814] Looks should save current avatar parameters",
-  "trendingScore": 2968.0269992122176,
+  "trendingScore": 2973.294361805272,
   "updatedBy": "5f30ecee654cd4491456a82f",
   "urlName": "1814-looks-should-save-current-avatar-parameters",
   "viewerIsAuthor": false,
@@ -705,6 +707,28 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6b28ace94e98540e0bf75eaa",
+      "alias": "Midnight blue Parakeet",
+      "aliasID": "6b28ace987d4f29171d1bfac",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/bb636aa10dbd45efebf9bb3a519bcef7.png",
+      "companies": [],
+      "name": "-オハラ-",
+      "urlName": null,
+      "voteID": "6b28acec87d4f29171d1bfaf"
+    },
+    {
+      "_id": "6721d5198ee78e386282448f",
+      "alias": "Tyrian purple Panther",
+      "aliasID": "6721d519c66e81bbd4d17e1b",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/0612e427a983911f7d88ea5846f3da11.png",
+      "companies": [],
+      "name": "ahzkwid",
+      "urlName": null,
+      "voteID": "6b289f5d87d4f29171d1b017"
+    },
     {
       "_id": "66cdb274b161089707e1eedb",
       "alias": "Satisfactory Bovid",
@@ -1117,7 +1141,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,
@@ -1232,28 +1256,6 @@
       "name": "Kitshay",
       "urlName": null,
       "voteID": "69d83a9435a0fd856408dd4e"
-    },
-    {
-      "_id": "649b83fd8ca61609383735ec",
-      "alias": "Rosewood Orca",
-      "aliasID": "65c28396ed6eefce4cd16ac0",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/53bd4c3b55daf7acf2ed3489e06ea7c7.png",
-      "companies": [],
-      "name": "Purpzie",
-      "urlName": null,
-      "voteID": "69d6c98b35a0fd8564264451"
-    },
-    {
-      "_id": "61af28116b1f36339f75bc78",
-      "alias": "Whole Swordfish",
-      "aliasID": "65c289eded6eefce4cc4b5fe",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/df4b080df91a7855758ab215285fe919.png",
-      "companies": [],
-      "name": "Nicalay2",
-      "urlName": null,
-      "voteID": "69d6c49b35a0fd856451c003"
     }
   ]
 }

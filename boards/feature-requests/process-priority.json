@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64a9fb96faaf5e094e8b0a86",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T10:23:16.423916Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -175,6 +171,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-09T00:13:10.766Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have been running a few experiments with the vive liptracker and methods on how to improve the tracking. One of the experiments I ran required me to make a registry edit to allow vrc to run at a higher CPU priority. I was unable to do it in Task manager. I know that there are some launch options for AMD cpu's to run on specific cores, but I have noticed significant improvement in facetracking by setting the process priority to high or real time for the following applications:\n\nVRChat (registry edit is needed to do this. Not recommended if you don't know what you are doing), HtcConnectionUtility.exe, steamVR, VRCFaceTracking UI, and SRanipalRuntime. \n\nDoing this has made my facetracking a lot smoother for me. Also others that have seen my facetracking have noticed it's smoother and less jittery.\n\nTL;DR I would like to have launch options to set a higher cpu priority for VRChat without editing the registry.",
@@ -194,11 +191,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64a9fb96faaf5e094e8b0a86/666805164.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-06-08T10:45:18.795Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.settings"
+  ],
   "title": "Process Priority",
   "trendingScore": 2951.382773298611,
   "updatedBy": null,

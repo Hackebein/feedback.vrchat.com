@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6813730d89979c8c1565de48",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T14:06:58.459110Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -291,6 +286,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-01T13:11:41.604Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Switch to an avatar with an animation that is triggered when the _Stretch of the Physbone exceeds a certain threshold.\n\n2. The moment the avatar is loaded, the _Stretch behaves as if it were stretched to the maximum, and the animation is triggered.\n\n3. _Stretch reacted when the avatar teleported or returned from a specific pose, etc., and the avatar's posture suddenly changed and the physbone moved.\n\n4. In some cases, _Stretch reacted abnormally when the player was moving too fast or under the influence of Station.\n\nThe specific behavior is as follows\n\nBefore the update: If Immobile is 1, it did not extend regardless of the value of stretch motion\n\nAfter the update: Stretch motion value is used regardless of Immobile value.",
@@ -307,14 +303,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6813730d89979c8c1565de48/1787878657.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6813730d89979c8c1565de48/1690403795.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 97,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-02T15:04:20.431Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Physbone's _Stretch parameter is extremely reactive when the avatar teleports or reacts to a pose with less Duration.",
   "trendingScore": 2951.29310175232,
   "updatedBy": null,

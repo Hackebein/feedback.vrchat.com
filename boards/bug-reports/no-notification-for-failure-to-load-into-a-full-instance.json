@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ce8576601ea0753d7e855ea",
-  "aiCategories": [
-    "loc.loading-screen",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T23:59:29.813743Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-24T20:43:18.957Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Build 772\nThis is probably old behavior, but it is much more relevant now that we have smaller player-capped cross-platform worlds.\n\nIf you join on someone in a full instance, it allows you to try to join, but then you blackscreen for a while, and eventually get sent to a new empty instance of that world.  There is not any indication of what happened, which is very confusing to new users and feels like a bug/crash.",
   "error": null,
@@ -179,11 +176,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ce8576601ea0753d7e855ea/915812958.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 32,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-05-24T20:43:18.957Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "client.settings"
+  ],
   "title": "No notification for failure to load into a full instance",
   "trendingScore": 2951.700261068122,
   "urlName": "no-notification-for-failure-to-load-into-a-full-instance",

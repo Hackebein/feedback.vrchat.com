@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "687f58c081d9755b52cf4164",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T15:16:57.753014Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -221,6 +217,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-22T09:24:16.102Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Animator doesn't run when offscreen. See video attached.\n\nTo test this I used a setup where the state transition is the thing that is supposed to update offscreen, which should always happen. Note that the avatar isnt distance culled.\n\nIsAnimatorEnabled also isn't set to false in this use case, leading me to think this is unintentional.\n\nIf this is intentional it should be communciated to the community clearer.\n\nNote: Only tested on PC, unsure about other platforms",
@@ -246,14 +243,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/687f58c081d9755b52cf4164/46184620.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/687f58c081d9755b52cf4164/205690152.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-07-25T18:53:28.282Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "Animator doesn't run when offscreen",
   "trendingScore": 2951.271088086971,
   "updatedBy": null,

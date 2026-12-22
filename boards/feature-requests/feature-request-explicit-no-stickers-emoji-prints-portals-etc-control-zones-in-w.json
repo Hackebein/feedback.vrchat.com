@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "675e2cb0510a857689f4a934",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T13:39:05.491281Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-15T01:11:12.004Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "As the number of personal in-world interactive features grows, so does the number of ways to abuse them.\n\nIt would be nice to have some kind of special area type object in the SDK, like audio zones, so that world creators could explicitly mark certain areas as restricted to user content (even better, by type), or vice versa - ban it everywhere except certain defined places.\n\nVRC allows creator to turn some of them off completely on a per-world basis, but that's often too much and overkill. Right now, in most of the world I visit, it's possible to put a sticker or portal right on a mirror or TV. That's why some creators prefer to disable those features at all. It also possible to remove those manually by moderator but that requires some effort, manual policing is not necessary. So, it would be nice to have things in the expected order without having to turn features off completely. \n\nIt would also be nice to have Udon control over this, so moderators or event hosts could override it, for example.\n\nI know it's possible to trick the system using specific colliders configurations to not allow placing content, but it's too unobvious and not suitable for daily use.",
@@ -53,14 +50,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/675e2cb0510a857689f4a934/279843101.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/675e2cb0510a857689f4a934/1050296375.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-12-15T01:11:12.004Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Feature request: Explicit No- Stickers/Emoji/Prints/Portals/etc control zones in worlds.",
   "trendingScore": 2956.890762566077,
   "updatedBy": "5a9fe9983955314156acc4f7",

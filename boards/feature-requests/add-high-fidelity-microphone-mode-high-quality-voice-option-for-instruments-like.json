@@ -1,10 +1,5 @@
 {
   "_id": "69e909aadc8428190260aba3",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-10-25T23:34:28.072138Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -173,6 +168,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-22T17:47:22.315Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, VRChat’s microphone processing seems heavily optimized for speech, which causes major issues when using a mic for music (e.g., playing piano live).\n\nWhen I play piano into my mic:\n\n- The sound becomes metallic and distorted\n\n- Compression removes most of the dynamics\n\n- Noise suppression and processing make it sound unnatural\n\nEven with a good microphone and proper setup, the audio ends up sounding very degraded.\n\nSUGGESTION:\n\nIt would be really helpful to have a high-fidelity microphone mode or an option that reduces audio processing, for example:\n\n- Lower or disabled compression\n\n- Reduced/no noise suppression\n\n- Higher bitrate audio for better sound quality\n\nThis could be:\n\n- A toggle in settings (opt-in, since it may use more bandwidth), or\n\n- A per-user permission/role\n\nALTERNATIVE IDEA:\n\n- A special role (e.g., “Music/Mic Quality” role) that users can apply for (possibly via Discord or moderation)\n\n- This role would allow access to higher-quality microphone transmission\n\n- Useful for musicians performing live (piano, vocals, instruments)\n\nThis wouldn’t affect normal voice chat but would allow people who want to share music to do so without the audio being heavily degraded.\n\nThanks for considering this!",
@@ -192,11 +188,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69e909aadc8428190260aba3/1907580236.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-04-22T17:47:22.315Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice",
+    "client.settings"
+  ],
   "title": "Add High-Fidelity Microphone Mode / High-Quality Voice Option (for instruments like piano)",
   "trendingScore": 2957.9585923203012,
   "updatedBy": null,

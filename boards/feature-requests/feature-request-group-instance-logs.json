@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6397677d775fcb42d2f34f65",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.website",
-    "groups.instances",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-16T19:22:27.746921Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-12T17:40:13.519Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The group instances are great. However for some groups, the admins and moderators need a way to better moderate the users in their group and group instances. The inability to do so may prevent some groups from using the group instance feature.\n\nThe Problem:\n\nCurrently, if a user reports something about another user in the group, there is no way to verify if that user was actually at a specific group instance. The only way would be if the reporting user has a video/screenshot of the offence with nameplates on. Though this is unreliable since it may not exist and can even be doctored through image/video editing software.\n\nThe VRCX application would allow a group moderator or admin to log who is at the instance. However:\n\n1. If the moderator/admin crashes, the game log does not work\n\n2. VRCX currently does not provide a way to export these instance logs \n\n3. If VRCX crashes or otherwise becomes unresponsive, it will not work\n\nThe Solution:\n\nThe suggestion is to create a feature where:\n\n1. VRChat logs who joins and leaves the instance (at bare minimum), with timestamps\n\n2. These log files can be saved to a \"group\", where admins can access them, and admins can choose if moderators can also access them.\n\n3. These log files are generated automatically with the existence of a group instance, even if no moderators or admins are currently there\n\n4. These log files can be downloaded from VRChat by the admins/moderators.\n\n5. These log files can be accessed through the website *and* in the game.\n\nThis feature would help admins and moderators manage their groups and group instances.",
   "error": null,
@@ -53,11 +48,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-12T17:40:13.519Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.website",
+    "groups.instances",
+    "moderation.safety-system"
+  ],
   "title": "[Feature Request] Group Instance Logs",
   "trendingScore": 2951.494204596561,
   "updatedBy": null,

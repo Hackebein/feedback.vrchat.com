@@ -1,9 +1,5 @@
 {
   "_id": "68c709b58782d80aa742b2b1",
-  "aiCategories": [
-    "loc.in-world",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-13T00:18:47.603002Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -145,6 +141,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-14T18:30:13.561Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I noticed some issues with the new OSC Camera Endpoints in VRChat 2025.3.3 (OPEN BETA). Specifically:\n\nChanges to parameters of type float are not being notified.\n\nChanges to OrientationIsLandscape are not being notified.\n\nChanges to CameraEars are not being notified.\n\nFrom my testing, these parameters don’t seem to trigger any OSC notifications.",
@@ -161,14 +158,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c709b58782d80aa742b2b1/1718589520.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c709b58782d80aa742b2b1/1297087484.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-09-18T19:43:52.658Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "open-beta"
+  ],
   "title": "OSC Camera Endpoints Issues in VRChat 2025.3.3 (OPEN BETA)",
   "trendingScore": 2955.8510434782925,
   "updatedBy": null,

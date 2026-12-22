@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bc67a1bc144c25b21dc180f",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T15:24:08.830090Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -223,6 +219,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-10-16T23:54:03.536Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "So I've been using a system on one of my avatars to glide/fly around a world, but when this update rolled out, it stopped working. Context on how this worked:\nI had a collider system that would let me fly around at select speeds, one for normal walking, one for moderately quick speeds, and one for much faster speeds. The one that I would walk on, which was the one that I would use by default, had been broken in this update. I have a likely suspicion about what's going on.\nThe one I walked on was using a Fixed Joint component so I could stay in place upon it instead of shooting forward as the other ones did. Now, since this is broken, my main collider shoots me forward as well. I have tried mending this issue with a number of fixes but none have worked.\nAnyway, that's enough out of me. I think I made it clear what this issue is. Thanks for reading.",
   "error": null,
@@ -240,11 +237,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5bc67a1bc144c25b21dc180f/1924986454.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-18T20:23:16.591Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Avatar Colliders aren't working correctly.",
   "trendingScore": 2951.455590390212,
   "urlName": "avatar-colliders-arent-working-correctly",

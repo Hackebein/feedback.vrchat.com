@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "609725172e2c880cff6d2230",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "web.docs"
-  ],
   "aiTaggedAt": "2026-06-16T05:56:30.940482Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-08T23:56:07.965Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "> LocalPlayer - returns the VRC Player API object of the local player. Will be null in editor or when a player leaves but you've cached it - use Utilities.IsValid to easily branch your logic on this.\nShouldn't LocalPlayer remain valid (locally) for the life of the local scene? That is, when the local player leaves, we don't care if our udon programs break locally, so it should be safe to cache indefinitely, shouldn't it?",
   "error": null,
@@ -142,11 +138,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-05-18T01:21:14.043Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "web.docs"
+  ],
   "title": "Confusing documentation around LocalPlayer",
   "trendingScore": 2951.622346502976,
   "urlName": "confusing-documentation-around-localplayer",

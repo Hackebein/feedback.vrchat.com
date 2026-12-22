@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5a48c3e7ee571525fdbed5ba",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "avatars.dynamic-bones",
-    "platforms.pc.desktop"
-  ],
   "aiTaggedAt": "2026-06-10T20:27:00.485455Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,7 +35,7 @@
         "alias": "Cerulean Walrus",
         "aliasID": "65c2c188ed6eefce4c8dca22",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/41ca2a005a3748c1b23845bb678bce80.png",
+        "avatarURL": "https://canny-assets.io/images/8c0ad2fb8da4f6107d9120911096bf2b.png",
         "created": "2017-10-01T10:07:41.630Z",
         "name": "MotoFckr9k",
         "serviceAccount": false,
@@ -106,7 +100,7 @@
           "alias": "Cerulean Walrus",
           "aliasID": "65c2c188ed6eefce4c8dca22",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/41ca2a005a3748c1b23845bb678bce80.png",
+          "avatarURL": "https://canny-assets.io/images/8c0ad2fb8da4f6107d9120911096bf2b.png",
           "created": "2017-10-01T10:07:41.630Z",
           "name": "MotoFckr9k",
           "serviceAccount": false,
@@ -210,6 +204,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-12-31T11:03:03.324Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I have this issue on desktop client, where the hair and everything else with dynamic bones is jittering when I move.\nIt looks like my hair moves at 5 fps, stops and then starts moving again. That includes public avatars like Unity-chan and players made.\nI tried a lot of things like changing dynamic bone settings, update rate, copying others settings, but nothing worked. I also reinstalled unity, made my avatar from scratch, tried verifying game integrity, reinstalled the game, went back to older graphic drivers, tried locking the game at 45 and 60 fps, turned on and off vsync, used steam and vrchat account... Nothing worked so far.\n\nI should also mention that people with similar ping to mine (around 130) see no problem with my avatar (EU), but people from NA can easily see it. Now the more I think about this, its starting to look like connection issue, the delay to vrchat servers, but why it doesnt affect others, right?\n\nHere are my PC specs:\n\nIntel Core i5-4590 @3.3 GHz\n\n8GB RAM\n\nWindows 8.1 64 bit\n\nMSI GTX 970 4G GAMING\n\nPS. Heres vide clip recorded in 60 fps\n\nhttps://streamable.com/qs9v6",
   "error": null,
@@ -227,11 +222,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a48c3e7ee571525fdbed5ba/1498987978.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-08-12T09:03:53.735Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "avatars.dynamic-bones",
+    "platforms.pc.desktop"
+  ],
   "title": "Dynamic Bones and jitter on all avatars. (Desktop client)",
   "trendingScore": 2951.0152329464286,
   "urlName": "dynamic-bones-and-jitter-on-all-avatars-desktop-client",

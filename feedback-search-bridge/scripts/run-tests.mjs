@@ -5,7 +5,6 @@ import { fileURLToPath } from "node:url";
 
 const scriptsDir = dirname(fileURLToPath(import.meta.url));
 const root = join(scriptsDir, "..");
-const tsxBin = join(root, "node_modules", ".bin", "tsx");
 
 const files = (await readdir(scriptsDir))
   .filter((name) => name.startsWith("test-") && name.endsWith(".ts"))
@@ -24,10 +23,11 @@ if (files.length === 0) {
 }
 
 for (const file of files) {
-  const result = spawnSync(tsxBin, [join(scriptsDir, file)], {
+  const result = spawnSync(process.execPath, ["--import", "tsx", join(scriptsDir, file)], {
     stdio: "inherit",
     cwd: root,
   });
+  if (result.error) throw result.error;
   if (result.status !== 0) {
     console.error(`${file} failed (exit ${result.status ?? "signal"})`);
     process.exit(result.status ?? 1);

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d75597afe2fff16f5022376",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-13T01:27:28.863068Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -819,6 +815,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-08T19:41:46.062Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "[details]\navatar shoulder moves differently.\n- with only VR, the shoulder moves GREATLY\n- with fullbody tracking, the shoulder moves SLIGHTLY\n\n[why this is matter]\nThis problem makes it difficult to rig an avatar. To avoid this problem, we have to rig carefully and test with both VR and fullbody tracing over and over. This is really painful and time consuming. I saw many avatar creators suffer this problem (of course me too)\n\n[what I want]\n- the same shoulder move no matter when using only VR and fullbody tracking",
   "error": null,
@@ -834,14 +831,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d75597afe2fff16f5022376/450849620.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d75597afe2fff16f5022376/1113035392.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 173,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-02-15T18:10:42.485Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Shoulder move is different when using only VR and fullbody tracking",
   "trendingScore": 2951.3239464467592,
   "urlName": "shoulder-move-is-different-when-using-only-vr-and-fullbody-tracking",

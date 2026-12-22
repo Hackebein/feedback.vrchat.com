@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e4921f061ed814a6369200f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-10T20:36:33.051605Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -566,6 +562,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-16T11:05:20.301Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've encountered a serious problem with the lighting in my world. \nI want baked lights, but I also want avatars to cast shadows, and for them to be dark when they go inside away from the sun.\nThe usual solution to this would be to mix realtime and baked lighting, and enable Distance Shadowmasking but I can't do this because it must be enabled in the project settings (Quality Settings -> ShadowMask Mode), and it appears the VRChat client doesn't enable this feature, and doesn't make it available to be enabled via the world descriptor.\nAllowing it to be enabled by the world creator would be easy. \nYou can adjust this setting in a script like so:\nQualitySettings.shadowmaskMode = ShadowmaskMode.DistanceShadowmask;\nWithout distance shadowmasking, when avatars go indoors they are still lit up bright as day from the realtime directional light I use for my sun. \nNow you may be thinking light probes might solve this problem, but they don't, and I already have them in my world. \nThe reason light probes don't help here is because they can't dim realtime lights shining on an avatar. They only add light to them. With this setup, light probes simply act to add ambient light to characters in shadow, but the characters aren't in shadow unless there are dynamic objects between them and the light source.\n\"Aha!\" you exclaim, \"Why not create some invisible dynamic objects to shadow the objects behind them!\"\nUnfortunately, I tried this as well, but I found shadows cast this way don't line up precisely with the polygons beneath them even if I set the light's shadow offsets to 0, so I end up with speckles from fully lit pixels along the edges that aren't shadowed.",
   "error": null,
@@ -584,11 +581,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e4921f061ed814a6369200f/1043492849.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 98,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-06-05T18:37:50.385Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "worlds.layers"
+  ],
   "title": "Allow world creators to enable Distance Shadowmasks",
   "trendingScore": 2971.9465931577224,
   "urlName": "allow-world-creators-to-enable-distance-shadowmasks",
@@ -662,7 +664,7 @@
       "alias": "Quicksilver Bovid",
       "aliasID": "65c2b4d5ed6eefce4ce77dea",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/9e2cdb4d18a8180589ecb8661419c507.png",
+      "avatarURL": "https://canny-assets.io/images/b31d34b1a27d49c0e7bd409bc8d5b8c4.png",
       "companies": [],
       "name": "LiveDimensions",
       "urlName": null,
@@ -717,7 +719,7 @@
       "alias": "Vanilla ice Alligator",
       "aliasID": "675fd28ba367fa639203291f",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/5906e2bbe37d07cc394b42cd34a6a461.png",
+      "avatarURL": "https://canny-assets.io/images/8abee462beb208dae0bc6d375e32d0de.png",
       "companies": [],
       "name": "Geki",
       "urlName": null,
@@ -1091,7 +1093,7 @@
       "alias": "Krypton green Penguin",
       "aliasID": "65f52331a63714bcb3ec41a1",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d24951f9d529e517fcbe7d173f2fcbc1.png",
+      "avatarURL": "https://canny-assets.io/images/949314f94693a124e054d9a41add8195.png",
       "companies": [],
       "name": "Pyxaron",
       "urlName": null,

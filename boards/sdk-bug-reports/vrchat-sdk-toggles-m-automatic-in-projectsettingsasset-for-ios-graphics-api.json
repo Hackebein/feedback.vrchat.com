@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "683837c28c6db3a48f0bd60c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-14T23:35:27.725514Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-29T10:32:34.843Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've noticed that the VRChat SDK occasionally causes the m_Automatic field in ProjectSettings.asset for iOS Graphics API to switch between 0 and 1, seemingly at random. This tends to happen on Unity launch or when entering/exiting play mode.\n\nIt's not a serious issue since I can just reset the changes each time, but it's a bit annoying when working with version control, as it creates noise in diffs even when I haven't changed any settings myself.\n\nI'd appreciate it if the SDK could stick to one consistent value for this field to avoid unnecessary diffs. Either 0 or 1 is fine — I just want it to stop flipping back and forth.\n\nUnity 2022.3.22f1 on Windows with iOS build module\n\nVRChat SDK 3.8.1 (though this has been happening for a long time)",
@@ -99,14 +95,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/683837c28c6db3a48f0bd60c/1454607599.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/683837c28c6db3a48f0bd60c/1435253827.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-06-02T16:10:03.077Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "client.settings"
+  ],
   "title": "VRChat SDK toggles m_Automatic in ProjectSettings.asset for iOS Graphics API",
   "trendingScore": 2963.502291589351,
   "updatedBy": "5f3ccdb0bec42e17e8d9aedc",

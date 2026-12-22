@@ -1,10 +1,5 @@
 {
   "_id": "692e0fead70a243a55a97250",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T20:29:00.542641Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -135,6 +130,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-01T22:00:10.435Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Pretty simple, I wonder if it would be possible to set an FPS threshold bellow which avatars start culling/ turning off. I've been crashed quite a few times in the last week, and while ONCE I was able to save myself by pressing all the buttons to enable safe mode it took a LONG time to register the input.\n\nBut if the game could automatically start culling the most performance intensive avatars (not worn by friends) as FPS drops, it may get a chance to cull an offending avatar before it generates enough particles or whatever to actually crash people.\n\nThis could also be beneficial server side as particularly if each players system culls different avatars first, it would make it easier to pinpoint which avatar caused the crash.\n\nIt would also help with non-crasher that still cause significant performance hits, as fps drops tend to be the main cause of motion sickness for most players.",
@@ -154,11 +150,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/692e0fead70a243a55a97250/2013828478.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-01T22:00:10.435Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "client.settings"
+  ],
   "title": "Dynamic Avatar Culling Based on Framerate",
   "trendingScore": 2968.1079136763733,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62976782bfc8750b6e186ef7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:23:44.616230Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-01T13:20:02.546Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The latest update broke the joint appearance of my avatar with mechanical arms, since the elbow joints are no longer uniaxial hinge.\nFortunately, we have been able to work around this by selecting LegacyIK for now.\nHowever, we do not believe it is correct for the wearer to switch the IK selection.\nSince this is a choice made for the convenience of the avatar design, I would like to see a parameter added that creators can set on the avatar SDK.\n\nFor example, \"[x] elbow joints as legacy(or hinge).\"",
   "error": null,
@@ -53,11 +50,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-01T13:20:02.546Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.fbt"
+  ],
   "title": "Add a setting item for elbow joints as legacy in Avatar SDK",
   "trendingScore": 2951.568115436508,
   "urlName": "add-a-setting-item-for-elbow-joints-as-legacy-in-avatar-sdk",

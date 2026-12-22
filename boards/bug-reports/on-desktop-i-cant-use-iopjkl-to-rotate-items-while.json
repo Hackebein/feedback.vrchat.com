@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "650716de05700d09b4ae266c",
-  "aiCategories": [
-    "loc.in-world",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T00:12:43.527536Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-17T15:10:22.099Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "*I noticed that the item rotation with IOPJKL keys will cut off after a certain speed threshold is reached!*\n\nOn desktop, I can't use IOPJKL to grabbed objects while...\n\n-Walking\n\n-Running (holding shift)\n\n-Crouch walking\n\n-Crouch running (holding shift)\n\n-Jumping\n\n-Falling\n\nBut I can still rotate a grabbed object while\n\n-Standing still\n\n-Standing still crouched\n\n-Standing still prone\n\n-Crawling in prone state (by pressing Z).\n\n-Speed crawling (holding shift in prone while moving).",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-09-17T15:10:22.099Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.controls"
+  ],
   "title": "On desktop, I can't use IOPJKL to rotate items while...",
   "trendingScore": 2951.4376763690475,
   "updatedBy": null,

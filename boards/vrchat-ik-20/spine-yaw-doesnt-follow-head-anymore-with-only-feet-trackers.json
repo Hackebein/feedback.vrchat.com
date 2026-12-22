@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64e3d558fd5571093db44099",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:25:07.520919Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-21T21:21:28.613Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When just using feet trackers, and no spine tracker (5-point tracking), the spine doesn't look in the same direction as the head anymore.\n\nSince moving (left joystick) fixes it, I suspect this is due to the IK Jitter Fix.\n\nVideo: https://files.catbox.moe/68j61a.mp4",
@@ -96,11 +93,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64e3d558fd5571093db44099/1260097386.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-09-01T02:46:38.101Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Spine yaw doesn't follow head anymore with only feet trackers",
   "trendingScore": 2951.440922040344,
   "updatedBy": null,

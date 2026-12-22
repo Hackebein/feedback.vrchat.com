@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6635d227fd5c04abafcff40a",
-  "aiCategories": [
-    "loc.login",
-    "account.auth",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-13T13:44:51.875461Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -377,6 +372,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-04T06:13:59.602Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I'm not sure should it be \"Feature Requests\" or \"Bug Reports\", but since it's producable, it's not related to setup, and of course it has an expected result, so I report it here.\n\n## What happened?\n\nWhen the outbound IP of your device is changed, you'll be forced to logout, and have to type your username and password again, wait for OTP email and type again. If that's not annoying, thinking if you're in VR and you have to put off and put on your headset again and again.\n\n## Why it's required?\n\n1. IP change is very common based on your ISP. If your ISP gives you a static, never changed IP, then you're good to go. However, some ISP may change your IP by day, for that case, you're in the login hell. For example, due to shortage of IPv4 addresses, most of users in my country are behind NAT, so your outbound IP may be vary based on ISP's routers. If you acquire a public IP to attach to your network, your IP is still going to change in around 3 days, which is your DHCP or PPPoe lease time. Static IP is not an option since it's tight to business, and it's too expensive for endpoint user.\n\n2. Because of the uncontrollable unstable network reasons (if you just to know which \"country\" I mean in previous section), some of the users may use a special software to play their games. Technically, it's more like a VPN or proxy software, which only routes your playing game process and related services (like Steam network and Easy Anti-cheat) to their high-priority stable business network, then landing to their datacenter which closest to the game servers, so that you can get the least ping delay and least package loss (of course, it's business-tier network). It's a very common situation in my country, and for now I don't see any games or anti-cheats (like EAC or BattlEye) are unhappy with that, except VRChat, due to the previous IP change problem, since your IP may vary based on their best selected server, which changed by time based on network traffic.\n\n3. You're playing VRChat on your Android phone? That's very nice! Now go to somewhere where Wi-Fi signal is weak. At the time you entered your bathroom, your Wi-Fi is disconnected, your phone is using cellular data, you have been kicked out from VRChat, you have to kill VRChat because it just shows the loading logo again and again (you're in the Unity player, not webview, so no login webview pop-up), you have to launch VRChat, you have to type your username and password again, you have to switch to your 2FA / email app to see the code, and switch back to the game, just to see your instance is revoked. All of these is because your IP is changed! You're tired, you get off the bathroom. Congratulation! Your phone is connected to Wi-Fi! Your outbound IP is changed back! You have to do it again!\n\n## How to fix that?\n\nPlease give an option to remember the user on the device. Please.\n\n## Ho to fix that... technically?\n\nSwitch the login token to hardware-id based or unique-id based, instead of IP based.\n\nIn case of breaking change to old clients, if user enabled \"Remember me / Trust this device\" in new client, add a new field to the login API, and fill it with the new hwid/uuid token. New client save the new token, and old client / new client without \"Remember me\" use the previous token.\n\nIf adding a new field is not an option, because the client requires a specific format of response data, then just return the hwid/uuid based token to the old field. On server side, a simple try catch will do the trick.\n\nIf hwid can only be get from client, then only implement it to VRChat client. You don't have to apply it to website / SDK, fixing your client is enough. Putting your headset off and on is really annoying.\n\n## Is that safe for user?\n\nOf course, I don't see any games or software are having the issue, except VRChat. The only one I see which is a bit strict is Parsec (fun fact, it is a subsidiary company of Unity now), since it's a kind of remote control software. However, it only validates your IP on login. If you've logged in before, unless your credential is expired, you're still logged-in no matter what IP you're using and whether it changed. I can't see any situation that VRChat is required to be more secure than a remote control software.\n\nIf you still think it's dangerous, just send a regular warning email to the user's email address when the IP is changed. Come on, you've already sent an email (OTP) to the user, just replace it with warning email, with the login IP and located country / region / state attached. If the user doesn't change his login area, just changes his IP, then you don't need to pay for another email, profit.\n\nSince the user manually tick the \"Trust this device\" option, you can say the user has already accept any possible risk.\n\n## The bug is already reported\n\nSo you mean you didn't fix it after nearly 5 years?\n\nAnd even after noting the conclusion 4 years?\n\nBesides, it's now affected to new Android user, and as I said, it's more common than regular PC user, like I received ~5 OTC email and finally gave up login. And I've heard that VRChat may reject user login if a user changes his IP too often, then switching from Wi-Fi to 5G/4G/whateverG back and forth may resulting the IP ban.\n\nI don't check if it also happens to Quest / Pico device, but since it's a server-side logic, I think they're also affected, so I selected them, too.\n\n* 0505 update: Tested on a Pico device, and can confirm it's also affected.\n\n## What if someone steal the login token and simulate the same hwid?\n\nIs that mean EAC is 💩?",
@@ -393,14 +389,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6635d227fd5c04abafcff40a/1013552780.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6635d227fd5c04abafcff40a/1160467616.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-04T06:13:59.602Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.login",
+    "account.auth",
+    "platforms.cross-platform"
+  ],
   "title": "Please remember login status after IP changed",
   "trendingScore": 2951.374258953373,
   "updatedBy": null,

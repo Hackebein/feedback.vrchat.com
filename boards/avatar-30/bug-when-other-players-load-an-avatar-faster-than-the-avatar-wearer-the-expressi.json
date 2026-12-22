@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60114dddf30d71066f460dd4",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-11-26T14:53:49.151828Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -802,6 +798,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-27T11:26:21.449Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When other players load an avatar faster than the avatar wearer, the avatar's Expression Parameters can have unintended values from the perspective of those who have loaded the avatar.\nThis may cause the animator to execute remotely in a way that was not designed by the avatar author.\nFor instance, when all of the following are combined:\n- the avatar have pieces of clothing enabled by default in the hierarchy\n- the animator states are entering a default state that makes sure they are enabled on entry\n- the expression parameters has a default value properly set in a way that the entry state will not transition to another state unless manually acted upon\n...even when all of these conditions are satisfied, when the other players load the avatar faster than the wearer, then the Expression Parameters may be seen by others with an unintended value that is non-default, causing the animator to transition to other states after loading, which may disable said clothing.\nThis kind of behavior is invisible to the avatar wearer who may never be aware that this is happening. It puts a lot of burden onto the avatar creator to handle this edge case properly.",
   "error": null,
@@ -817,14 +814,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60114dddf30d71066f460dd4/1014410187.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60114dddf30d71066f460dd4/869087753.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 122,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-02-04T00:47:17.196Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "[Bug] When other players load an avatar faster than the avatar wearer, the expression parameters can have unintended values which may cause clothes to disappear for a split second",
   "trendingScore": 2951.4801460052913,
   "urlName": "bug-when-other-players-load-an-avatar-faster-than-the-avatar-wearer-the-expressi",

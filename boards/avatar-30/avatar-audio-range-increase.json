@@ -1,10 +1,5 @@
 {
   "_id": "69b3130e342f9dedfe27bdd5",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-07-16T23:08:52.684587Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -179,6 +174,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-12T19:25:02.113Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "For some avatars, the audio range being forcibly clamped at 40m is rather limiting. On some avatars that are used for specific purposes, audio involving music, effects, and interaction are relied upon for making the avatar what it is. The only solution if the audio is something like a music track, or a long-range sound effect (like on firearms, a common example) is being set to 2D, and thus, global. Setting the audio to global has the opposite intended effect most of the time, switching it from being a neat addition to \"ok who is playing that audio, I am disabling their avatar immediately.\"\n\nNow the stated reason to the clamped range of 40 meters is \"limitations are in place to prevent abuse and malicious sounds.\" (copied from here https://creators.vrchat.com/worlds/components/vrc_spatialaudiosource/#avatar-limitations ) However, 2D audio sources are still present, making a contradiction to this.\n\nNow whether or not this idea could be used I will include it anyway; raise the limitation to a max range of say, 500 meters, with an audio setting to either stay with the clamped 40, or have a much higher max range, with intervals for those who may want something in the middle.\n\nThis setting could default to the current clamped 40, and only be changed by the user to increase the range of avatar audios they would like to hear.",
@@ -198,11 +194,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69b3130e342f9dedfe27bdd5/588932989.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 57,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-03-12T19:25:02.113Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars",
+    "audio.voice"
+  ],
   "title": "Avatar Audio Range Increase",
   "trendingScore": 2964.4389325852626,
   "updatedBy": null,

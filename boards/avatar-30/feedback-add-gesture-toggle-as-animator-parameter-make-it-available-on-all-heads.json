@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f0a126509bac7116380fa6a",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:57:28.041807Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -82,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-11T19:26:29.610Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Gesture toggle is an amazing feature, and with avatars 3.0 there is no reason to keep it index-exclusive anymore.\nIt would be nice for Oculus (or any other headset basically) users to be able to lock their facial expression and keep moving their fingers, even if to pre-animated hand positions, and if gesture toggle state was exposed as an animator parameter, it could be perfectly doable with a bit of careful transition condition modification.\nBesides, more animator parameters is more flexibility!",
   "error": null,
@@ -99,11 +95,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-07-11T19:26:29.610Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "[FEEDBACK] Add gesture toggle as animator parameter, make it available on all headsets",
   "trendingScore": 2964.0633924157305,
   "urlName": "feedback-add-gesture-toggle-as-animator-parameter-make-it-available-on-all-heads",

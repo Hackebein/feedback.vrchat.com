@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63486ea950aa88682dd69a3a",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.main-menu",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-12T23:14:42.749756Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-13T20:01:45.519Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRC Version 2.22.3.1:1247-ee53c8ee71 in Desktop mode.\nWhen in world, if you navigate to your profile and look at the location tab, it will show 0/40 in the instance. If you select it, the world will display the correct number of people in the instance in that menu, but will still say 0/40 in the profile menu. Respawning and rejoining the world do not fix the bug.",
   "error": null,
@@ -98,11 +94,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-10-25T17:30:35.553Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.main-menu",
+    "client"
+  ],
   "title": "Location People in World Display Number Not Updating",
   "trendingScore": 2951.5064575462966,
   "urlName": "location-people-in-world-display-number-not-updating",

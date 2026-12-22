@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67092ef504f7de39522b0b59",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-10T16:07:09.936055Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -244,6 +240,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-11T13:58:13.779Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I updated to the recent 3.7.2-persistence-beta.1 SDK and this line of code returns null when it used to work fine. Object reference is not null and the object has a VRC Object Sync component.\n\nMyGun.GetComponent<VRCObjectSync>().FlagDiscontinuity();\n\nEdit: I cannot reproduce the issue in a clean project, even after an SDK upgrade. For some reason in the broken project null check on GetComponent<VRCObjectSync>() says it exists but when trying to call a function on it it returns null.\n\nEdit 2: This is only happening in editor and client sim. Works in Build and test and when uploaded.",
@@ -263,11 +260,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67092ef504f7de39522b0b59/529078003.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-10-11T14:52:14.382Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "VRCObjectSync functions are causing null reference errors in editor and client sim",
   "trendingScore": 2951.3001104861114,
   "updatedBy": null,

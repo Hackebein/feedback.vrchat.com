@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66be8061f74498fc279b99e7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.standalone-vr",
-    "sdk.udon",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-14T03:13:45.281577Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -141,6 +135,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-15T22:25:37.719Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Not really a breaking change, but I did see some complaining in a discord server over the new sensitivity of the index grips for gripping SaccFlight vehicle controls w/ the update and wanted to look into it. \n\nThe newest VRC Update that introduced Steam Input V2 seems to have changed the behavior of the Oculus CrossPlatform SecondaryHandTrigger and PrimaryHandTrigger axes on Index Controllers.\n\nExample of it in use in UdonSharp like: Input.GetAxisRaw(\"Oculus_CrossPlatform_SecondaryHandTrigger\").\n\nIt seems to return just the Index controller's Grip Pull value whereas previously it seemed to return a function of the Pull and Force values where you needed to input some Force to max out the axis. Now simply laying 1-2 fingers on the grip will max out the axis.\n\nFirst tested this in worlds w/ SaccFlight Vehicles as you used to need a little bit of grip force to grab the vehicle controls by default but now resting a single finger on the grip is usually enough to grab the controls.\n\nI also tested it in this minesweeper world as I remember you needed to grip the controller with a bit of force to grab a flag from behind your back, or reset the board. Now it's incredibly easy. Though I also have not been in this world since last year so the creator could have also changed the behavior since then as well.\n\nhttps://vrchat.com/home/world/wrld_48f47d66-8686-4fe9-92d5-ab4a00068b68\n\nIt would be nice to see if this was reversible as it is incredibly easy to accidently max out the grip's Pull value just by gripping the controller. People already complained about a similar but unrelated issue with the menu drag being too sensitive during the Steam Input V2 Beta.\n\nhttps://vrchat.canny.io/open-beta/p/1481-the-default-binding-of-the-main-menu-drag-is-too-senstive\n\nIf this isn't reversible, is there another way to properly detect the grip force used by an index user that we can switch to using instead?|\n\nEdit: By Pull and Force, I'm referring to what SteamVR calls them when in the Test Controllers ui. I've attached a screenshot of that menu for reference.",
@@ -159,14 +154,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66be8061f74498fc279b99e7/772272702.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66be8061f74498fc279b99e7/1415860078.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-15T22:25:37.719Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.standalone-vr",
+    "sdk.udon",
+    "client.controls"
+  ],
   "title": "[1490] Index Controller Grip Change in Worlds w/ Steam Input V2 Update",
   "trendingScore": 2951.3626851884924,
   "updatedBy": "62df2c865968ab44bca883ce",

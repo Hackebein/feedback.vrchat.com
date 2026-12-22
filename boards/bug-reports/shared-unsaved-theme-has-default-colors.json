@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6854504d04443ad394640bb9",
-  "aiCategories": [
-    "loc.main-menu",
-    "monetization.vrc-plus",
-    "monetization.creator-economy"
-  ],
   "aiTaggedAt": "2026-06-13T01:27:17.286465Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-19T18:00:45.425Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "[Description:]\n\nWhen creating a new UI Theme (Color Pallete), a Share button is available. If you place a Share Pedestal before saving the Theme first, the Theme colors in the pedestal will be reset to default ones.\n\n[Reproduction:]\n\n1. Open VRC+ -> UI Themes.\n\n2. Click New Theme button.\n\n3. Change colors to custom ones.\n\n4. Click Share button.\n\n5. Place pedestal.\n\n6. Pedestal Theme has default colors.\n\n[Expected:]\n\nShared Theme pedestal should have the custom colors or the Share button shouldn't be available before saving the Theme first.",
@@ -63,11 +59,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6854504d04443ad394640bb9/614830548.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-06-19T18:00:45.425Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "monetization.vrc-plus",
+    "monetization.creator-economy"
+  ],
   "title": "Shared unsaved Theme has default colors",
   "trendingScore": 2951.279467526455,
   "updatedBy": null,

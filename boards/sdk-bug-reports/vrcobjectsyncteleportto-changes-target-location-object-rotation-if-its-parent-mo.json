@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b9544560975704c6413e118",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T13:08:10.824705Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-09-09T16:03:34.209Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "For example, if parent object of VRC_ObjectSync.TeleportTo target location object has VRC_Pickup and a player moves it, then TeleportTo changes the rotation of target location object in its local space. It seems that TeleportTo restore rotation in world space as when TeleportTo was setuped.\n\nIn short, TeleportTo breaks target location object.\n\nCapture 1. Objects hierarchy.\nChildTargetP2 is target location object of TeleportTo RPC. Parent of ChildTargetP2 is ChildTargetP1 that has larger XYZ bars and VRC_Pickup. Black cube is named TeleportToSwitch having VRC_Trigger to call TeleportTo  RPC. Right front object connected TeleportToSwitch with white line is TeleportableObject. It has VRC_ObjectSync.\n\nCapture 2. In VRChat initial view.\n\nCapture 3. I pickuped TeleportTargetP1 and moved it.\n\nCapture 4. After calling TeleportTo.\nRotation of ChildTargetP2 is changed in its local space. That means, TeleportTargetP1 is broken.\n\n\nRelated:\nhttps://vrchat.canny.io/bug-reports/p/vrcobjectsyncteleportto-target-object-moves-back-when-opening-sendrpc-edit-form-1\nhttps://vrchat.canny.io/bug-reports/p/teleportto-targetlocation-becomes-none-after-hierarchy-edit",
   "error": null,
@@ -52,14 +49,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b9544560975704c6413e118/1778465954.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b9544560975704c6413e118/647238282.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-09-09T16:03:34.209Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "VRC_ObjectSync.TeleportTo changes target location object rotation if its parent moves",
   "trendingScore": 2951.7235713392856,
   "urlName": "vrcobjectsyncteleportto-changes-target-location-object-rotation-if-its-parent-mo",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "619a5fa044fca87b0c613fe9",
-  "aiCategories": [
-    "loc.login",
-    "account.auth"
-  ],
   "aiTaggedAt": "2026-06-13T02:39:55.828721Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-21T15:02:56.031Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "when a user creates a account with square in their username they will not be able to login normally they will have to input the email associated with the account to login.\nfor example if i create a new account called [Testing] i wont be able to login using the username in this case [Testing] i will be forced to login using the email associated to the account.\nthis bug only occurs during account creation but users will be able to login using the username if it is changed after account creation",
   "error": null,
@@ -93,11 +90,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-11-21T15:02:56.031Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.login",
+    "account.auth"
+  ],
   "title": "Users that created an account with Square brackets in their username are not able to login",
   "trendingScore": 2951.5953681216934,
   "urlName": "users-that-created-an-account-with-square-brackets-in-their-username-are-not-abl",

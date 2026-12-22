@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63fbad0fc3f284453eb8fb1f",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T07:22:46.317127Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-26T19:03:43.486Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "There is already a particle limiter why not add a light limiter that would work for example: \"if the number of lights available in an avatar exceeds the maximum value of 15 lights, the lights of that avatar will be automatically hidden\"",
   "error": null,
@@ -93,11 +90,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-26T19:03:43.486Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Lights limiter",
   "trendingScore": 2951.480163920304,
   "urlName": "lights-limiter",

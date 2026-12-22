@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "670abb035cf2936480be2037",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-14T22:28:23.174188Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -133,6 +128,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-12T18:08:03.221Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "\"SetKinematic\" for VRCObjectSync component returns error:   \n\nAn exception occurred during EXTERN to 'VRCSDK3ComponentsVRCObjectSync.__SetKinematic__SystemBoolean__SystemVoid'.\n\n      Parameter Addresses: 0x00000025, 0x00000026\n\n  Object reference not set to an instance of an object\n\n(reference was set in inspector proper)\n\nFull log: https://pastebin.com/mWYuGFLu\n\nDowngrading back to  3.7.1 Solves the issue.",
@@ -154,11 +150,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/670abb035cf2936480be2037/242320347.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-10-15T15:44:31.772Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.persistence"
+  ],
   "title": "[3.7.2-persistence-beta.1]\"SetKinematic\" for VRCObjectSync is broken",
   "trendingScore": 2951.3353770205026,
   "updatedBy": null,

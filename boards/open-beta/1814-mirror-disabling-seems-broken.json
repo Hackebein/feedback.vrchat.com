@@ -1,10 +1,5 @@
 {
   "_id": "69bb538e5ee330e20a37f462",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-07-09T22:59:21.313917Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -212,6 +207,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-19T01:38:22.391Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When disabling a mirror it seems like it doesnt stop rendering as performance stays the same. Ive done this in 6 point vr. Walking through the place the mirror was previously in does indeed drop my frame times like when walking behind a visible mirror. Tested with portable mirror.\n\nI switched back to live and performance is good again.",
@@ -231,11 +227,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69bb538e5ee330e20a37f462/803237007.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:50:37.715Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers",
+    "client.settings"
+  ],
   "title": "[1814] Mirror disabling seems broken",
   "trendingScore": 2951.1676895029595,
   "updatedBy": null,

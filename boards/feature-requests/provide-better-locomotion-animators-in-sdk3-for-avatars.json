@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60c79682bfaae727a6ee2770",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-15T08:02:58.174675Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +116,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-14T17:48:50.673Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Avatars currently in SDK3 have some weird problems with locomotion transitions and hand positions. The hands for the default idle pose in SDK3 almost look like they are doing the biker pose? (when you animate a rigged model in unity and it does this https://i.ytimg.com/vi/Nu04esKo-us/maxresdefault.jpg )\nThere is also a very strange 3 second transition after walking to standing still where legs slide around instead of the leg's IK grounding in the default animations.",
   "error": null,
@@ -137,11 +134,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-06-14T17:48:50.673Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "Provide better locomotion animators in SDK3 for avatars.",
   "trendingScore": 2951.618448842593,
   "urlName": "provide-better-locomotion-animators-in-sdk3-for-avatars",

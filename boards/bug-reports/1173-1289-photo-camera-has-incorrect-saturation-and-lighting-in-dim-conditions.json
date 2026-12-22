@@ -1,14 +1,6 @@
 {
   "__v": 0,
   "_id": "6240d1aa241e6a527d93a361",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "loc.pc-client",
-    "platforms.standalone-vr.quest",
-    "platforms.pc.steam",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T14:23:18.314678Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-27T21:05:46.096Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "# Update\n\n- **Issue occurs in PCVR; confirmed in version 1289.**\n\n- Behavior appears to be similar to the effect of increasing an image's \"nominal range\" by darkening dark colors and brightening bright colors. In dimly lit situations, this results in the majority of elements becoming \"washed out\" and muddy by the darkness, whilst bright elements become overly saturated and bright.\n\n- This also may contribute to why attempts to fix images \"in post\" result in brighter elements being washed out, as consumer editing tools will increase brightness uniformly, rather than on a curve.\n\nPhotos taken with the Photo Camera on Quest are currently fairly washed out. In particular:\n\n \n\n1. Colors are dull, and very dark. This can make images hard to see compared to how they look in-game.\n\n2. Avatar colors are darker still; This can make avatars look improperly lit compared to the environment.\n\n3. White/Black-point are seemingly off, along with brightness/contrast.\n\n \n\nCorrecting these in a simple photo editor results in better display, ***at the cost of emissive materials being washed out.***\n\n \n\n# Comparison photos attached:\n\n1. Unedited photo\n\n2. \"Balanced\" photo — Note locket is now white.\n\n3. Full saturation — Note eyes become bright and start to wash out.",
   "error": null,
@@ -103,11 +96,20 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-03-27T21:05:46.096Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "loc.pc-client",
+    "platforms.standalone-vr.quest",
+    "platforms.pc.steam",
+    "client.camera"
+  ],
   "title": "[1173, 1289] Photo Camera Has Incorrect Saturation and Lighting In Dim Conditions",
   "trendingScore": 2951.580897690146,
   "updatedBy": null,

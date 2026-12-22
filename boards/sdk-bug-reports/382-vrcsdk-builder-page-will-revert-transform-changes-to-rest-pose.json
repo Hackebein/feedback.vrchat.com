@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6866a38fcbaf305711e6af2d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T09:13:10.267796Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1057,6 +1052,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-03T15:36:47.697Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "**Problem**\n\nOpening VRCSDK Builder page or changing the selected avatar will revert pose (transform) to rest pose defined in the 'Avatar' asset of the root Animator component.\n\n**Cause of the problem**\n\nIn the `OnGUIAvatarCheck` method of the `VRCSdkControlPanelAvatarBuilder` class, it will call `Animator.Rebind` method to check the situations you call \"nested armature\".\n\nHowever, Animator.Rebind function will write the default pose defined in the 'Avatar' asset so it will revert any pose changes made in the editor.\n\nThis is annoying since this will disturb creating animation clips and testing them in the editor.\n\n**Solution**\n\nOne solution is to use `Animator.Rebind(bool writeDefaultPose)` private method and pass `false` to `writeDefaultPose` parameter, instead of passing `true` to it, which is the default value.\n\nThis method is not available as public API but it will keep available until [Unity 6000.2.0b4 (the latest available C# reference version](https://github.com/Unity-Technologies/UnityCsReference/blob/6000.2.0b4/Modules/Animation/ScriptBindings/Animator.bindings.cs).\n\nAnother solution is to collect the current pose before calling `Animator.Rebind` and restore it after the call but this takes more code.",
@@ -1076,11 +1072,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6866a38fcbaf305711e6af2d/418190678.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 139,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-10-09T09:19:13.033Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[3.8.2] VRCSDK Builder page will revert transform changes to rest pose",
   "trendingScore": 2951.2322416506913,
   "updatedBy": null,

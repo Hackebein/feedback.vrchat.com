@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6649edb06710b7ea312f1751",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:44:12.596788Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -182,6 +178,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-19T12:16:48.842Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "グループメニュー→「このグループに参加」→「グループのルール」ウィンドウにて\n\nウィンドウ下部に表示される、参加確定ボタンの文言が「このワールドに入る」となっています。\n\n英語UI（ビルド1449）では当該部分は単に「Join」と表記されており\n\nJoinという文言が一律で「このワールドに入る」に置換されているため起きた現象かと推測します\n\n可能であれば当該ボタンのみ「このグループに入る」とするのが望ましいのかなと思います",
@@ -201,11 +198,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-07-22T16:09:12.491Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "日本語UIでの「グループ参加」ボタンの表記がおかしい",
   "trendingScore": 2951.3732374272486,
   "updatedBy": null,

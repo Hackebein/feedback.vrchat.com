@@ -1,10 +1,5 @@
 {
   "_id": "691dc3bf01c190c15c11294f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-07-09T23:35:22.211756Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -210,6 +205,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-19T13:18:55.489Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "SDK allows uploading avatars without thumbnails when first upload is aborted in some ways.\n\n**Steps to reproduce**\n\nSteps A: SDK Only\n\n1. Create new avatar\n\n2. Initiate build and upload\n\n3. Accept copyright agreements \n\n4. The upload aborts with one of following reasons\n\n    - Asset bundle size limit exceeded\n\n    - Network errors \n\n    - Unity Editor Crash during build\n\n5. Re-start unity editor (or re-open control panel) to clear thumbnail path internally hold\n\n6. Open the control panel. You'll see the name, description, and others are filled but no thumbnails assigned.\n\n7. Re-upload the avatar. \n\n8. The avatar has asset bundle but no thumbnail when upload in step 7 successfully finished.\n\nSteps B: With API\n\n1. Call `VRCApi.CreateAvatarRecord` and assign blueprint id returned to the PipelineManager of an avatar.\n\n2. Open Control Panel. You'll see the name, description, and others are filled but no thumbnails assigned.\n\n3. Upload the avatar with control panel or `VRCSdkControlPanelAvatarBuilder.BuildAndUpload` API.\n\n4. The avatar has asset bundle but no thumbnail when upload in step 3 successfully finished.\n\nIn SDK 3.9.0, upload in 3 would fail with exception so avatars without thumbnails are prohibited.\n\n**The cause of the problem**\n\nThis was caused by incorrect assumption in the control panel and the API: avatars with blueprint id assigned will always have thumbnails.\n\nHowever this is not correct for some cases I described above.\n\nI think control panel and API should check if thumbnails exist [as noted as possible bug 4 in previous canny comment](https://feedback.vrchat.com/avatar-30/p/avatar-sdk-390-thumbnail-not-attached-upload-failure) and control panel should require users to assign thumbnails before upload if not assigned, and API should throw exception if no thumbnail path is provided.",
@@ -226,14 +222,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691dc3bf01c190c15c11294f/718781493.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691dc3bf01c190c15c11294f/1334791071.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:51:09.387Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[3.9.1-beta.2] SDK allows uploading avatars without thumbnails.",
   "trendingScore": 2951.1670649702382,
   "updatedBy": "5e4ca2145f9b3726b3b389e7",

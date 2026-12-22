@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "684c52481168bda4329bfd11",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T00:27:11.190294Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-13T16:31:04.699Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It seems that after unmuting a person who you've previously muted, you will not be able to hear anything from that person for a few minutes (maybe up to 5?).  \n\n  To test this, you can go into a random world and mute someone (preferably someone continuously playing music through their mic), and then come back and unmute them a little later.  After unmuting them, you won't be able to hear them for a couple more minutes it seems.  \n\n  I'm not sure if you need to leave them muted for a while or not for this bug to take effect, I haven't tested that, but it 100% takes effect if they've been muted for a decent amount of time.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/684c52481168bda4329bfd11/1157175658.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-06-13T16:31:04.699Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "People stay muted after being unmuted for a few minutes",
   "trendingScore": 2951.2807475429895,
   "updatedBy": null,

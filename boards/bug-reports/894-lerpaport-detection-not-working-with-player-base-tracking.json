@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e1e2ee54e4dce6756061ff1",
-  "aiCategories": [
-    "loc.in-world",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-10T15:06:26.378499Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-01-14T21:13:09.547Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I was told that there is now detection for if a teleport should be interpolated based on the distance of the teleport. If this hasn't been added in build 894 then please close this canny. \nVideo of remote client using teleports for base tracking:\nhttps://cdn.discordapp.com/attachments/424536392459223044/666747805087432714/DOouJdgn1l.mp4\nIf the lerpaport detection is measuring each intermediate teleport distance, that's probably not going to work with most worlds that use some form of base tracking since they normally teleport the player to some fixed position in the world and then back to their original location. So you can potentially have the player teleporting hundreds of meters in quick succession but only moving a few cm.",
   "error": null,
@@ -94,11 +91,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e1e2ee54e4dce6756061ff1/1248699085.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2020-01-20T03:06:23.964Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client"
+  ],
   "title": "[894] Lerpaport detection not working with player base tracking",
   "trendingScore": 2951.683119442791,
   "urlName": "894-lerpaport-detection-not-working-with-player-base-tracking",

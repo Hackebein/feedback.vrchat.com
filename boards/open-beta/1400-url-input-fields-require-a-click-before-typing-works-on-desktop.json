@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65b831455d355adebd67a021",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:34:33.498902Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Imaginative Sloth",
     "aliasID": "65c26df1ed6eefce4c5aac1a",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+    "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
     "created": "2022-02-26T09:43:27.682Z",
     "name": "syncpulse",
     "serviceAccount": false,
@@ -127,6 +123,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-29T23:14:13.669Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Tested in desktop mode. \n\nPreviously, clicking on a URL input field would pop up the input box with virtual keyboard. Typing on the physical keyboard would then work without any other action.\n\nOn build 1400, you have to actually click on the text box \"Enter text...\" to have your keyboard input (physical keyboard) be accepted.\n\nEdit: I just did more testing and it appears the input is being directed to the input field object in the world, rather than the input popup. It is unclear if this is the \"visual bug\" referenced in the announcement in the Discord.",
@@ -146,11 +143,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65b831455d355adebd67a021/1932162769.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-02-15T18:32:16.512Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "[1400] URL input fields require a click before typing works on desktop",
   "trendingScore": 2951.40833791336,
   "updatedBy": null,

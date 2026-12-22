@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "675c08e1c51cd39062fb967c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-10-01T08:10:29.804608Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -240,6 +236,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-13T10:13:53.549Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "### Current Issue\n\n- VRCImageDownloader currently only supports loading uncompressed images.\n\n- Uncompressed images consume a significant amount of VRAM, making it difficult to use conveniently.\n\n### Proposed Solution\n\n- Add the ability to load compressed files in VRCImageDownloader.\n\n- This would reduce download sizes and lower overall system load.\n\n- Alternatively, implement this functionality as a new component instead of integrating it directly into VRCImageDownloader.\n\n### Additional Information\n\nImplementing this feature would enhance user convenience and allow more users to effectively utilise VRCImageDownloader. Please consider this request.",
@@ -256,14 +253,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/675c08e1c51cd39062fb967c/662590046.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/675c08e1c51cd39062fb967c/844251274.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-12-13T10:13:53.549Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Support for Loading Compressed Images in VRCImageDownloader",
   "trendingScore": 2961.028298732313,
   "updatedBy": "5edbb04c74f96457af2c2e52",

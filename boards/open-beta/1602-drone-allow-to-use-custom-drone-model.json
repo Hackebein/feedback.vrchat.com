@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67d53708b9f4c26fb4f62bcf",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T20:29:08.329184Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -178,6 +174,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-15T08:15:04.559Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Being able to use your own drone 3D model could be really nice and add more variety in game :)\n\nIt'd also allow to have \"drones\" that could be animals, robots or such too for example :)\n\nAn easy way could be to check for the presence of a special unity object named \"drone\" in the avatar's hierarchy.\n\nThat way it doesn't require complicated things like introducing new drone polygons limits or such, \n\nas it'd be already part of the avatar and so counted in the existing avatar limits. \n\nSimple logic could be that If such a node exists, then load / replace the drone model by the 3D model under the avatar object to display as a drone.\n\n(scaling it down eventually to fit / attach it to the drone \"hitbox\" and respect the current existing drone physics. ) \n\nBeing able to have a different model per avatar would be super versatile, \n\nlike if you have a dragon avatar, the drone could be a little dragon flying around and so on :)\n\nThat would really be neat and add variety and also allow us to finally \"fly\" in game with a mini avatar / drone of our choice ;)",
@@ -197,11 +194,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d53708b9f4c26fb4f62bcf/1211101363.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-15T08:15:04.559Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "[1602] [drone] Allow to use custom drone model",
   "trendingScore": 2951.302801264881,
   "updatedBy": "616a76658ee568148ed94f24",

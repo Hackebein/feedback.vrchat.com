@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66194a3381696cf96890553e",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim",
-    "audio.steam-audio"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:35.299736Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -88,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-12T14:50:27.823Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "SDK Version: 3.5.2\n\nMinimal reproducible example\n\nScript: Attached image.\n\nScene: Attached image.\n\n* MainCamera - no Audio Listener\n\n* VRCWorld\n\n* Listener - AudioListener, AudioLowPassFilter\n\n* SwitchObject - Above script (target = Listener), BoxCollider\n\nWith this scene, you can set the cutoff frequency in ClientSim.\n\nHowever, it won't work in \"Build & Test\".\n\nIs this an expected behavior?\n\nUPDATE:\n\nAfter additional investigation, it appears that this occurs only with AudioLowPassFilter attached to AudioListener.\n\nAudioLowPassFilter attached to AudioSource is able to change the cutoff frequency.",
@@ -110,11 +106,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66194a3381696cf96890553e/151743186.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-04-19T15:27:53.181Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim",
+    "audio.steam-audio"
+  ],
   "title": "Audio Low Pass Filter Cutoff Frequency cannot be changed at runtime.",
   "trendingScore": 2951.395723859127,
   "updatedBy": "60d9b64b4f6653148924e366",

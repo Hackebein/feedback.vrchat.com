@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cf6b2e3c84e0821e9d7da20",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-13T00:45:54.323120Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -165,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-04T18:05:23.105Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A few bugs associated with Post Processing Stack are happening, I'm not sure when this started appearing but it has pretty much messed up all my worlds as I am a big fan of the Post Processing Stack asset, it allows me and other world creators to bring out the best of their worlds with a few simple effects.\n\n- Anti-aliasing\nThere's a bug where you get double (or even quadruple) vision when enabling it. This happened to all my worlds, even some of the small simple ones which I can't update at the moment since I don't have access the the files currently. (The files are on my old pc.)\n\nI'm assuming this started with the move to the newer version of Unity.\n\n- Screen Space Reflections\nI'll be refering to my old post from Feb 2018 where I talked about this feature and the rendering path required for it. (https://vrchat.canny.io/feature-requests/p/deferred-rendering-path-and-hdr)\n\nThis feature is still not functional which is sad considering how amazing this feature is. I'd go as far as saying that this is probably the best feature in Post Processing Stack. This feature enables the ability to have more accurate reflections based then the standard Reflection Probes with little to no performance impact as it's a post processing effect based on what you're seeing on the screen. \n\nPeople seem to be miss informed about the required rendering path to make this function, many saying it will be bad for performance while it actually isn't. Defered Rendering actually has a way more predictable performance impact then Forward Rendering, therefore it should also in theory be easier to work with and optimize for. I'm not gonna go too much into detail because it's all documented on Unity's website. (https://learn.unity.com/tutorial/introduction-to-lighting-and-rendering?signup=true#5c7f8528edbc2a002053b52b)\n\n- Bloom\nThis actually works but there's an odd bug with it currently where the values seem to reset default. Upon entering the world with this enabled, everything seems fine. However, after being gone from the world for awhile and re-entering it, the values seem to have changed, giving an overpowering bloom in most of my own worlds. Can't really tell why this is happening and I'm not sure if this is actually an issue with the asset or something that happens server sided, as it does initially work.\n\n- Depth of Field\nOkay, you might wonder why I would even want this for VR in the first place. To explain my situation, I have a world with cameras setup and these cameras are connected to a render texture which then is projected onto a screen. This is where Depth of Field comes into play for me, as these cameras are static and I wanted to have a clear focus on one area in the frame. Now this is very specific use for this and there might not be many other cases where you would wanna use this.\n\nTo actually come to the 'bug' I've encountered with this, this feature functions fine initially. Just like the bloom, this seems to either reset to default or turn off completely after coming back to the world at a later state.\n\n\nThese are the bugs I've personally encountered and I have been able to reproduce them. I'm not sure if there's any other bugs related to any of the other features of the Post Progressing Stack as I don't really use the other features outside of Unity's Editor.",
   "error": null,
@@ -183,11 +180,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cf6b2e3c84e0821e9d7da20/885366491.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 30,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-12-10T21:24:44.288Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers"
+  ],
   "title": "Post Processing Stack (Bloom, Anti-aliasing, etc)",
   "trendingScore": 2951.3279500198414,
   "urlName": "post-processing-stack-bloom-anti-aliasing-etc",

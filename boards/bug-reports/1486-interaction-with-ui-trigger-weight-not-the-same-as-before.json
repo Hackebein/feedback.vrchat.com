@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "66adf70c60d3d8d3c46bceea",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.in-world",
-    "client.controls",
-    "platforms.standalone-vr.quest",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T14:51:11.387967Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -37,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-03T09:23:24.639Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Now you need to press the trigger further in to click UI buttons (Quick Menu, World UI etc). This weight also doesn't match the gesture triggers, so the hand gesture would change when pressing the trigger, but it doesnt interact with UI unless pressed further in.\n\nIts easy to fail to interact with buttons now and think they're not working, so it would be great if this was reduced to how it previously was.\n\nTested with Quest 2 and Steam Link.",
@@ -56,11 +50,19 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-03T09:23:24.639Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.in-world",
+    "client.controls",
+    "platforms.standalone-vr.quest",
+    "platforms.pc.steam"
+  ],
   "title": "[1486] Interaction with UI trigger weight not the same as before",
   "trendingScore": 2951.371924796627,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "626f7bc77e0b5e52abaead9e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-11T11:33:32.098625Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,7 +77,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-02T06:35:51.744Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Video related to the issue: \nhttps://youtu.be/m_-MvoCnlOQ\nClient Version: 1192 1 w_2022.1.2p3-a925a2b3f8 \nSDK version: 2022.04.26.15.46\nOS: Windows 10\nPlatform: Steam\nHeadset: Valve Index\nUnitypackage (includes sdk3): \nhttps://drive.google.com/file/d/1OVR6N20L7JtULpXJx8ATrdCMAkMqe4oo/view?usp=sharing\n \nAfter the Phys bone update, avatar with two or more stations causes the IK to break for other players.\nLocally everything appears to be working.\nI used an other account in desktop mode on the same system to see myself using VR.\nThis doesn't happen when the player with 2 or more stations is in desktop mode.",
   "error": null,
@@ -137,11 +134,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-02T06:35:51.744Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "IK breaks for other users when an avatar has two or more stations",
   "trendingScore": 2951.569753123347,
   "urlName": "ik-breaks-for-other-users-when-an-avatar-has-two-or-more-stations",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5edfd6b4461a0233e842b6c3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:14:23.531162Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -730,6 +726,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-09T18:36:36.771Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When dealing with custom network events, it should also include who sent the event.\nSo that we can check whether or not the one sent it is allowed to trigger it or not.\nIf it's a local custom event, sender would just be null. This would also add a layer to make sure that the custom event is only allowed locally.\nExample for U#: https://gist.github.com/PhaxeNor/0a494be2d4d60f27e4f8f003321c44a2",
   "error": null,
@@ -748,11 +745,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5edfd6b4461a0233e842b6c3/325316625.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 70,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-03-16T19:54:45.618Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Include player that sent the custom network event",
   "trendingScore": 2951.2089325925926,
   "urlName": "include-player-that-sent-the-custom-network-event",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "659e6fa6dbfc9f35a8dc6c4f",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T02:13:48.733905Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -112,6 +107,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-10T10:21:26.284Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The \"Mouth & Jaw\" value in the Tracking Control persists even if the avatar is changed.\n\nIf you change the \"Mouth & Jaw\" value to \"Animation\" on one avatar and switch to an avatar with other visemes, the \"Mouth & Jaw\" value will be retained and visemes will not work on the avatar you switched to.\n\nHow it occurs:\n\n1. Use `avtr_bf6b05f2-44de-412c-9b2c-9ef0cfd20af6`\n\n2. Open the avatar's debugging UI and check that \"Mouth & Jaw\" in Tracking Control is set to \"Animation\"\n\n3. Change the avatar to one with having visemes feature\n\n4. Unmute and speak something, You will realize that mouth is not moving\n\nVideo:\n\nhttps://cdn.discordapp.com/attachments/1124037765181493320/1194585310844166174/visemes.mp4\n\nVideo (if the above link is unavailable):\n\nhttps://i.imgur.com/Z27y9Yp.mp4",
@@ -128,14 +124,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/659e6fa6dbfc9f35a8dc6c4f/1734014627.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/659e6fa6dbfc9f35a8dc6c4f/1960985737.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 157,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-01-16T23:40:23.567Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking",
+    "client.settings"
+  ],
   "title": "Tracking Control's \"Mouth & Jaw\" value persists even if the avatar is changed",
   "trendingScore": 2951.4151471808864,
   "updatedBy": null,

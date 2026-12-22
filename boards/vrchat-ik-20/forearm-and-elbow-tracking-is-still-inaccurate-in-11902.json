@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6265b81597fa1b5293b9c276",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:20:03.130930Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -184,6 +179,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-24T20:50:29.611Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "TLDR: Vrchat elbow behavior is still incorrect, With 6-point tracking. I have used streaming motion-capture software that is more accurate. The information below best explains this. Check screenshots.\n\n\nThe following is a screenshot captured from my motion capture software that I use for streaming. This software's IK system Best reflects my physical body's actual pose in physical reality. Notice where my elbows are. Notice how my forearms are parallel with my virtual body. This is a one-to-one with reality. This was captured using a six-point tracking system.\nThe Avatar reflected here is a vrm conversion of Vrchat Avatar. The Armature of the Avatar is no different than the one that is being used in vrchat. It was converted to using {UniVRM}\n\nhttps://drive.google.com/file/d/1NWHFrszOCzLsI3X6GSy3IDcuHuBQJf-t/view?usp=sharing\n\n\n\n\n\nThe following is a screenshot captured from vrchat. I'm using the exact same trackers (6 point) Again the Armature with the avatar is no different than the one in the previous screenshot. Notice where my elbows are and how they are not in the correct position. My forearms are at an angle and not parallel with my virtual body. My physical body is posed is the exact same as in the previous screenshot, above but VRChat doesn't reflect this.\n\nThe only way I can explain why there's a difference between these two is perhaps in the IK systems that the motion capture software uses in relation to the one that vrchat is currently using in the most recent ik beta. I'd really like to see behavior like this change. This is only a small example of the desync I have experienced between physical bodies and virtual ones. There's a similar effect with knees. I don't have the time to capture every single pose and every single desync that occurs. But if I notice anything specific I can post another canny post or attach it to this one\n\nhttps://drive.google.com/file/d/1NSaJEzdqrB-kP8Wp3CjCqvZLI5IdOcgP/view?usp=sharing\n\nI updated the original post to be more clear.",
   "error": null,
@@ -199,14 +195,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6265b81597fa1b5293b9c276/663783089.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6265b81597fa1b5293b9c276/511638917.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2022-04-27T06:26:34.370Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt",
+    "open-beta"
+  ],
   "title": "Forearm and elbow tracking is still inaccurate in [11902]",
   "trendingScore": 2951.5767901934523,
   "urlName": "forearm-and-elbow-tracking-is-still-inaccurate-in-11902",

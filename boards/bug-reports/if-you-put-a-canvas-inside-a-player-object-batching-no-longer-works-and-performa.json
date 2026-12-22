@@ -1,9 +1,5 @@
 {
   "_id": "6922d5890b5d432bc38feb50",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-07-06T21:59:46.330897Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -359,6 +355,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-23T09:36:09.278Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I’m not familiar with Unity, so I can’t determine whether this is an inherent issue with Instantiate(), or a problem specific to Player Objects.\n\nHowever, at the very least, inserting a Canvas into a Player Object disables batching and results in worse performance. If this is an issue in the VRCSDK implementation, I hope it will be fixed.\n\nja:\n\nPlayer Object の中に Canvas を入れると、バッチングが効かなくなりパフォーマンスが低下します。\n\n私は Unity に詳しくないため、これが元々 Instantiate() の問題なのか、それとも Player Object 固有の問題なのかを切り分けられていません。\n\nしかし少なくとも、Player Object の中に Canvas を入れるとバッチングが無効になり、パフォーマンスが悪化します。もし VRCSDK の実装による問題であれば、修正してほしいです。",
@@ -378,11 +375,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6922d5890b5d432bc38feb50/921259956.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-07-06T19:21:19.114Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "If you put a Canvas inside a Player Object, batching no longer works and performance degrades.",
   "trendingScore": 2951.1692126372354,
   "updatedBy": null,
@@ -413,7 +415,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,

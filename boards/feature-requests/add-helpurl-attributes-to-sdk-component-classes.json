@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "653a62578585dcba6842a8c4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-12T22:18:40.253343Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-26T12:57:59.227Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "HelpURL is a useful class attribute for allowing the end user to click the little question mark icon (?) on a component's header, which results in the web page assigned to that attribute to be opened.\n\nhttps://docs.unity3d.com/ScriptReference/HelpURLAttribute.html\n\nAs far as I'm aware, none of the components in the VRChat SDK are utilizing this attribute, resulting in creators having to open the web page for the documentation manually when they want to learn more about a certain component.\n\nE.g. VRCStation component would have the following attribute:\n\n```\n\nnamespace VRC.SDK3.Components\n\n{\n\n    [HelpURL(\"https://creators.vrchat.com/worlds/components/vrc_station\")]\n\n    public class VRCStation : VRC.SDKBase.VRCStation { }\n\n}\n\n```\n\nwhich points to the documentation of the VRCStation on the official Creators website.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/653a62578585dcba6842a8c4/1534184899.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-26T12:57:59.227Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Add HelpURL attributes to SDK component classes",
   "trendingScore": 2951.4291679530884,
   "updatedBy": "5bc7a9d0d651c8301543a7f2",

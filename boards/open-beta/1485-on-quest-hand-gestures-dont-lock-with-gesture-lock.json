@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "66aca14bb6daf2d7bfc061eb",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.tracking",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:08:26.414913Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -539,6 +532,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-02T09:05:15.069Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Context: PCVR, Quest pro, Steam, latest beta build, using Meta quest link and cable:\n\nPreviously, for the past 4 years, and in the live version, when I hit gesture lock, my hands also locked into position. This is extremely useful as a mute for performing as I know exactly where my fingers are going to be.\n\nOn the beta: whenever I hit gesture lock, the gestures on the face locks into position, but my hands assumed a distinct set of handpositions, and they are unlocked ie if I open my palm, they also open (and in a different handopen position than configured for the avatar). \n\nDesired behavior here is the former version: gesture lock to also lock hand gestures.\n\nThank you!\n\nEdit to provide additional context: so, on my avatar, the facial gestures are on the gesture layer, while the hand gestures are in the FX layer. (WHY?! it was like so in the original model I bought from booth 🥺)  If the new rule is that only gesture layer gets locked, I can move the hand gestures to there, and have this solved, at least for myself. If this is the case, we'd super appreciate a confirmation on this, or whether devs wanna bake on this to also cover these issue vrc-wide, thank you!",
@@ -555,14 +549,22 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66aca14bb6daf2d7bfc061eb/586168674.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66aca14bb6daf2d7bfc061eb/404507446.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-08-13T15:15:35.612Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.tracking",
+    "client.settings"
+  ],
   "title": "[1485] On Quest, hand gestures don't lock with gesture lock",
   "trendingScore": 2951.368503387897,
   "updatedBy": null,

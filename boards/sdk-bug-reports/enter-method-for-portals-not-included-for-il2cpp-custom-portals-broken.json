@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e8ee3b2fee007716832b448",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:06:25.001335Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-09T08:58:26.930Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Heyo!\nDon't know entirely what's going on behind the scenes, but custom portals seem to be broken if using a Button to `GameObject.BroadcastMessage` -> `Enter` on a VRC_Portal. \nThis breaks custom portals such as Hardlight's Doortals in the prefab database: https://tinyurl.com/vrcprefabs\nCyan was sayin' something about IL2CPP not including this method with the 2018 update.  If that could get included, or a workaround provided, that'd be great. :) Thanks.",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e8ee3b2fee007716832b448/1621589084.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-09T08:58:26.930Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Enter method for Portals not Included for IL2CPP - Custom Portals broken",
   "trendingScore": 2951.6761661789023,
   "urlName": "enter-method-for-portals-not-included-for-il2cpp-custom-portals-broken",

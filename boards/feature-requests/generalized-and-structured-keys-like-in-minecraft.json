@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65e7d6aa3fc205c8b7c2290c",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-28T00:35:35.959971Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -624,6 +620,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-06T02:36:26.838Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Translation keys are unique identifiers assigned to specific strings.\n\nThese keys act as placeholders for the actual content that needs to be translated.\n\nCurrently, \"1:1\" English strings are used as keys.\n\n**This is a really bad approach.**\n\nIt's been almost half a year since we started, and we have already encountered numerous problems because of this:\n\n1. **Keys are supposed to be static**, but as the original string changes, keys often change too (accidentally), causing duplication of strings and creating a mess both in Crowdin and the community.\n\n2. **These keys provide no context**, and even if it's given, manually-assigned labels like \"General\", \"Tooltip\", and \"Main Menu\" don't provide many clues. I propose using generalized, structured, and unified keys, exactly like in Minecraft. They use keys like `category.subcategory.whatever.entry` for every string in the game.\n\n**This approach is better because:**\n\n1. **It's stable and future-proof**. Developers can change the original English text however they want, and it will not cause a mess on Crowdin. No strange symbols or placeholder leak into keys. Simple static key.\n\n2. **It always provides context** (both grammatical and semiotic) **and the location where the string is used**. For example, we see the string \"Custom\", but we look at the key `item.minecraft.firework_star.custom_color` and know for sure that it's about a standard Minecraft-namespaced firework item which has a custom color. As we know it's about color and fireworks, we can translate it with grammatically correct gender, case, and number - \"Пользовательский\". Or we see \"Hidden\" with the key `gui.socialInteractions.status_hidden` and now know it's about status and should be \"Скрытый\", not \"Скрытое\" or \"Скрытая\". And so on.\n\n3. **Strings will be automatically split for contexts**. If we only had (for example) `gui.mainmenu.group.membership_visibility.hidden` and `gui.nameplate.visibility.hidden`, or `instance_type.friends` and `gui.world_list.access.friends`, half of the posts on this Canny might not have even happened.\n\n4. It also **solves problems of searching** as it also **provides grouping and categorization**. In the example of Minecraft, we can always search for `gui.socialInteractions` to see all the keys related to the \"social interactions\" context and translate it consistently.\n\nThe same approach can be useful in VRChat. I hope for understanding, this system will make things easier for everyone: Devs, Managers, Proofreaders and Translators.\n\nGonna drop some examples below.",
@@ -640,14 +637,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65e7d6aa3fc205c8b7c2290c/416789307.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65e7d6aa3fc205c8b7c2290c/1504913137.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-03-06T02:36:26.838Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "Generalized and Structured Keys (Like in Minecraft)",
   "trendingScore": 2951.3847738640875,
   "updatedBy": null,

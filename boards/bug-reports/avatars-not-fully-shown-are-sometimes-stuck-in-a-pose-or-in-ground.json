@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65f6325dc74677cb62b1aeab",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-12T21:22:56.469253Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -503,6 +499,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-16T23:59:25.853Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Noticing on LIVE and BETA. Some avatars not shown fully due to safety settings are stuck in the ground and/or in a T-Pose/Bicycle pose. Oddly enough, if you try viewing the avatar details on ones that are affected, it does not show the details unless the avatar is fully shown.\n\nSome workarounds to this are\n\n- Fully show the avatar by override\n\n- Turning on animations or light/particles ON, in your shield per rank\n\nThis issue seems to be only affecting avatars that fail to have their details fetched.\n\nAvatar in screenshot\n\navtr_806ce5a5-85c2-4db2-9a39-0bbf7f362436\n\nBoth Occurs on...\n\nBuild 1407\n\nOpen Beta 1431",
@@ -523,14 +520,19 @@
   "mergeCount": 4,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f6325dc74677cb62b1aeab/1873856721.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f6325dc74677cb62b1aeab/1407766821.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 38,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-03-19T18:39:42.132Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Avatars not fully shown are sometimes stuck in a pose or in ground",
   "trendingScore": 2951.227782665344,
   "updatedBy": null,

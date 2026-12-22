@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6617b8a364dc5b7d30b21518",
-  "aiCategories": [
-    "loc.website",
-    "web.social"
-  ],
   "aiTaggedAt": "2026-06-13T23:04:45.309207Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -174,6 +170,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-11T10:17:07.540Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I can't invite myself to this public instance:\n\nhttps://vrchat.com/home/launch?worldId=wrld_6caf5200-70e1-46c2-b043-e3c4abe69e0f&instanceId=ArcticLucky_AI~group%28grp_7c75c192-e00e-4ac8-a14b-95bcbfa8429b%29~groupAccessType%28public%29~region%28us%29\n\nShout-out to Nekromateion who figured out what is wrong: https://github.com/vrcx-team/VRCX/issues/767#issuecomment-2048547628\n\nThe (same) issue is present when you try to use the VRChat website to invite yourself to the instance.\n\nThe API request fails and returns a 400 error, but the website doesn't handle this and simply displays the checkmark regardless.\n\nThe endpoint that is used is (already in your original message so I figured you'd know).\n\n`/api/1/invite/myself/to/{WorldIdWithInstanceId}`\n\nThe endpoint attempts to validate the InstanceID but that filter only checks for alphanumerical and the \"_\" causes it to mark the InstanceID as invalid.",
@@ -193,11 +190,16 @@
   "ogImageURL": "https://canny.io/images/og/58c62e995865713647a7115d/posts/6617b8a364dc5b7d30b21518/8959455.jpg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-04-11T22:01:57.688Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.social"
+  ],
   "title": "Can't invite myself to a public instance",
   "trendingScore": 2951.397250525794,
   "updatedBy": "60e65f577ae9d0492b0f2a75",

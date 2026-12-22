@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65b08ff0e16794e193e9ff81",
-  "aiCategories": [
-    "loc.action-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:35:49.407414Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -537,6 +533,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-24T04:20:00.942Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It seems like, (in current l-test) once the user changes the language to Simplified Chinese, the preset messages (MM > Notification > Edit message) would be locked in Simplified Chinese forever. It was unable to test this problem further due to the hard locking nature, and it was also unsure if this problem would show up for other language(s). \n\n**Please** share any information regarding this problem.\n\n**Edit:** (29 Jan.) \n\nMassive thanks to `nekochanfood` for sharing more information!\n\nThe preset messages seems to be locked to the set language when launching the client for the first time (after an `l-test`).\n\nI am curious if the preset messages would be overwritten by sequncial updates.\n\n**Edit:** (31 Jan.)\n\nAgain informed by `nekochanfood`. Looks like the issue is currently isolated to `l-test` versions. Changing to `open-beta` (1400) does fix the issue, but it comes back after switching back to `l-test` (1393).",
@@ -555,11 +552,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-02-27T22:49:41.202Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.action-menu",
+    "localization"
+  ],
   "title": "Preset Messages Locked in One Language",
   "trendingScore": 2951.4057747536376,
   "updatedBy": null,

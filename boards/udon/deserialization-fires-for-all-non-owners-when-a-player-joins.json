@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6230660a7f168352832c5f8a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T09:10:01.875680Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -202,6 +198,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-15T10:10:18.943Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "OnDeserialization gets called for all non-owners every time a player joins.  \nI made this world to demonstrate this. Have two people in the world and then have the master click the cube and the non-owner player will see the count go up.  Then have a third player join the world and despite the master/owner not clicking the cube to change the synced variable OnDeserialization gets called again for the non-owners in the world causing the count to go up. \nhttps://vrchat.com/home/world/wrld_5b07f7c7-5fd7-46a0-9823-ae7baad767f4",
   "error": null,
@@ -217,14 +214,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6230660a7f168352832c5f8a/1012298776.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6230660a7f168352832c5f8a/324231996.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2022-10-27T01:33:58.794Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Deserialization fires for all non-owners when a player joins",
   "trendingScore": 2951.506441534392,
   "urlName": "deserialization-fires-for-all-non-owners-when-a-player-joins",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "686724b70eebc828a014eac3",
-  "aiCategories": [
-    "loc.in-world",
-    "social.nameplates",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T18:33:04.546089Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-04T00:47:51.213Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, when using Test Build avatars or enabling debug features such as Avatar Debug, the effects are only visible locally. As a result, it is difficult for both the user and others to know whether these debug modes are active during use.\n\nTo improve clarity and transparency, I would like to request the following:\n\nWhen Avatar Debug or similar developer/debug tools are active, please add a visible icon or indicator (such as the earmuff icon) on the user's nameplate or avatar to signal to others that the avatar is currently in a debug/testing state.\n\nThis visual indicator should also apply when enabling other debug-related features such as eye raycasts, PB or contact, or any tool that would not normally be active in a standard experience.\n\nThis would help users:\n\nConfirm whether their own avatar is in a debug/test state\n\nClearly identify when someone else is using option that may affect how avatars or interactions behave\n\nIt would also help avoid misunderstandings or confusion during testing sessions, especially in shared or public worlds.",
@@ -51,14 +47,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/686724b70eebc828a014eac3/862081255.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/686724b70eebc828a014eac3/98321299.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-07-04T00:47:51.213Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.nameplates",
+    "avatars.dynamics"
+  ],
   "title": "Show Visual Indicator When Using Avatar Debug or Developer Tools",
   "trendingScore": 2951.2758094444443,
   "updatedBy": null,

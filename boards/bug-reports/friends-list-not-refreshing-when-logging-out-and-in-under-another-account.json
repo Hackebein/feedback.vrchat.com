@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60a9f3482a15b87aed5356cb",
-  "aiCategories": [
-    "loc.pc-client",
-    "social.friends",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T22:19:43.420938Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -182,6 +177,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-23T06:16:40.709Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "There is a bug where one person will be using VRChat, log out, another person will log in on the same PC...and the Social tab will still reflect the first person's friends list and favorites. So the other person cannot see their friends when they log in. It's been like this for a long time, but never been fixed.",
   "error": null,
@@ -199,11 +195,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-23T06:16:40.709Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "social.friends",
+    "client.settings"
+  ],
   "title": "Friends List not refreshing when logging out and in under another account",
   "trendingScore": 2951.621363878968,
   "urlName": "friends-list-not-refreshing-when-logging-out-and-in-under-another-account",

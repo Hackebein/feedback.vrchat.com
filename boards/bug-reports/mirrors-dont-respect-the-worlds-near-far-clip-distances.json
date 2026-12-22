@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "632117bebb02f944adcce988",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-12T23:37:16.880502Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-13T23:52:30.794Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version: 1231\nDescription of the bug:\nThe clip distances in a mirror's reflection are currently independent from the distances set by the World. For example, in Worlds that use far-clip distance as a means of obscuring other areas (for visual & performance reasons), the other areas can show up in the Personal Mirror, as well as in-world mirrors.\nDepending on the needs of the world, this can be a performance & visual issue (with no known workaround, in the case of the Personal Mirror).\nSteps to reproduce:\n1. Load a world that utilises far-clip distance (e.g. Furality F.Y.N.N.'s Room)\n2. Activate personal mirror\n3. Look around through the mirror to find something that would be obscured by far-clip, and things will be visible that otherwise shouldn't be.",
   "error": null,
@@ -96,11 +93,16 @@
   "ogImageURL": "https://canny.io/images/og/58c62e995865713647a7115d/posts/632117bebb02f944adcce988/1707024689.jpg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-13T23:52:30.795Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers"
+  ],
   "title": "Mirrors don't respect the world's near & far clip distances",
   "trendingScore": 2967.622937619871,
   "urlName": "mirrors-dont-respect-the-worlds-near-far-clip-distances",
@@ -174,7 +176,7 @@
       "alias": "Raffia Catshark",
       "aliasID": "65c27bd8ed6eefce4c9b5259",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/05e075aec389d2b0ec4c4971538f93f8.png",
+      "avatarURL": "https://canny-assets.io/images/742bf6c285ed7bf0df0fbc795b877c17.png",
       "companies": [],
       "name": "Nidonocu",
       "urlName": null,

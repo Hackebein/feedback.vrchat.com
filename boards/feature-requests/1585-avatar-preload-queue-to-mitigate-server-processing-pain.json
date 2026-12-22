@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67b8c824ec3205be2cf5d01e",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.main-menu",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T15:56:32.253899Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-21T18:38:28.049Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, when switching avatars we run the risk of being stuck as a blue diamond while it's server processing. Depending on server load, this can be a while. \n\nWould it be possible to select an avatar to queue it for loading? You could switch the user's avatar after processing is complete or give them a notification similar to world preloading.",
@@ -102,11 +98,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67b8c824ec3205be2cf5d01e/1785097665.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-21T18:38:28.049Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.main-menu",
+    "avatars.upload-performance"
+  ],
   "title": "[1585] Avatar Preload/Queue to mitigate server processing pain",
   "trendingScore": 2951.312138801257,
   "updatedBy": "5f2e0a4e8464150716ffd322",

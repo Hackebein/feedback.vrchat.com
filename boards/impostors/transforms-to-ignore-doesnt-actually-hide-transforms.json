@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65b71edd1cae66c80d5ce1ee",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-10T15:49:45.497451Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -164,6 +160,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-29T03:43:25.512Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In short, ignored bones on an avatar still render in the impostor.\n\nWhile revisiting and attempting to work-around a previously reported bug (linked below), I decided to try ignoring the ears and tail on my avatar, and do nothing else.\n\nI first tried to do this with a VRC Impostor Settings component on the root of the avatar, and when that didn't work, I tried putting components on the head and the tail.\n\nSpecifically, I expected the ears and tail to disappear from the impostor entirely. Instead, they stayed visible.\n\nAvatar ID: avtr_4e0dcf4c-88bb-463a-83ff-ecfd491067a1 version 10.\n\nOther bug -- potentially related, if the reason it duplicates is *because* it fails to ignore it: https://feedback.vrchat.com/impostors/p/extra-child-transforms-on-vrcimpostorsettings-appears-to-duplicate-instead-of-re",
@@ -183,11 +180,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65b71edd1cae66c80d5ce1ee/97383437.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-11-04T21:04:30.938Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.impostors"
+  ],
   "title": "Transforms To Ignore doesn't actually hide transforms",
   "trendingScore": 2951.339151147487,
   "updatedBy": null,

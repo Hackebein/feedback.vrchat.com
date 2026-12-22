@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d50e97d6aaeca48d1d10e6d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:06:29.057045Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -203,6 +199,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-12T04:22:21.601Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Old sdk did not have a minimum height, allowing us to place the windows at a location and shrink them. The new SDK UI has a minimum height which is rather large.\n\nPlease remove the forced minimum height and allow for scrolling.\n\nSee screenshots for comparison between old and new.",
   "error": null,
@@ -221,14 +218,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d50e97d6aaeca48d1d10e6d/1898376263.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d50e97d6aaeca48d1d10e6d/681241829.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2019-08-12T04:49:07.575Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Feedback - [SDK][2019.08.08.10.22] Windows force a large minimum height with no scrolling",
   "trendingScore": 2951.6932970438647,
   "urlName": "feedback-sdk201908081022-windows-force-a-large-minimum-height-with-no-scrolling",

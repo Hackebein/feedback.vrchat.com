@@ -1,9 +1,5 @@
 {
   "_id": "6906c2da70dcab6bf70db004",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T20:39:18.661630Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-02T02:32:58.843Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When I tried to join to an instance I ended up joining different instance than the one I clicked on... and it was friends only instance with everyone on orange - so i should not be able to see or join this instance.\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] <color=red>Resetting game flow because \"Failed to join room for unknown reasons\": [TryAlternateInstance, SkipLogin]</color>\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] waiting for UI Manager\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] showing disconnect reason\n\n2025.11.02 03:05:12 Debug      -  Signature verification result 99+/0-/957=\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] Room instantiate took 1.325928s\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] showing alert\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] checking min client version\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] checking for account info update\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] checking terms of service\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] TOS current version: 12, accepted: 12\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] checking privacy policy\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] Privacy Policy current version: 2, accepted: 2\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] set connect error state\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] checking for youtube-dl updates\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] final wait for analytic experiments\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] Refreshing analytic experiments\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] launching in normal manner\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] ResetGameFlow: choosing alternate instance. destid=wrld_9c49a5d2-0139-4359-84d2-51d5381d09a2:06840~friends(...)~region(jp)\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] Destination requested: wrld_9c49a5d2-0139-4359-84d2-51d5381d09a2:20163~friends(...)~region(us)\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] Destination fetching: wrld_9c49a5d2-0139-4359-84d2-51d5381d09a2:20163~friends(...)~region(us)\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] Destination set: wrld_9c49a5d2-0139-4359-84d2-51d5381d09a2:20163~friends(...)~region(us)\n\n2025.11.02 03:05:12 Debug      -  [Behaviour] <color=red>Resetting game flow because \"Destination instance set\": [SkipLogin, RemainInNetworkRoom]</color>",
@@ -52,11 +49,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6906c2da70dcab6bf70db004/2057350628.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-02T02:32:58.843Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Failing to join an instance can send you to instance you should not be able to access",
   "trendingScore": 2951.2479391860034,
   "updatedBy": null,

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "64f182966712d909ab277606",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.loading-screen",
-    "platforms.pc.steam",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-07-09T22:18:32.638643Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -349,6 +343,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-01T06:20:06.705Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Avatars created in 2018 or earlier may have http links to the unity package, this causes endless loading under unity 2022, however works fine under 2019\n\nThis also causes anyone on 2022 to get stuck forever loading your avatar even if you swap to one that works, until either one of you rejoin the instance.\n\nSuggest runtime upgrade to https for avatar / world packages.\n\nExample avatar id: avtr_2d89d3a9-bd37-4ca7-9a92-636a2abe9b30",
@@ -368,11 +363,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64f182966712d909ab277606/1518581561.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:51:34.562Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.loading-screen",
+    "platforms.pc.steam",
+    "avatars.upload-performance"
+  ],
   "title": "[1344] [Unity 2022] Very Old avatars fail to load due to http package link",
   "trendingScore": 2951.1665906878306,
   "updatedBy": null,

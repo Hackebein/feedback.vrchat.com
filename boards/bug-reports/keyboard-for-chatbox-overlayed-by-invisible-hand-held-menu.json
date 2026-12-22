@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6707a3d2868067ef245f2932",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-12T23:02:41.437830Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -584,6 +579,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-10T09:52:18.139Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open chatbox keyboard.\n\n2. Start typing. Notice how sometimes certain keys are inactive/unclickable depending on where the keyboard is placed. \n\n3. At some point when typing, there is a chance that you randomly respawn or recalibrate, as if you had clicked the \"respawn\" or \"calibrate\" buttons on the handheld menu. This may need a few openings and re-openings of the menu and keyboard to occur fully, as it is very inconsistent for people who use the in-game keyboard a lot. \n\nThe thing that makes me think it is the quick menu being invisibly clipped into the keyboard is because of certain observations when moving the keyboard around. If you pull the keyboard directly above or below you and start typing the issue seems to disappear. I assume this is because this places the keyboard completely out of the way of any overlayed invisible menu so there is no risk of it clipping into the keyboard. Interestingly, this problem does not seem to go away when moving the keyboard to the side, at the same elevation.",
@@ -600,14 +596,20 @@
   "mergeCount": 4,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6707a3d2868067ef245f2932/1668868409.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6707a3d2868067ef245f2932/1247366373.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-12-11T20:12:52.284Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "client.chatbox"
+  ],
   "title": "Keyboard for chatbox overlayed by invisible hand-held menu",
   "trendingScore": 2951.327646309524,
   "updatedBy": null,

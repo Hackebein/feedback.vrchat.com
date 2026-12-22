@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64d038dcac9bb509ed178dea",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T14:46:23.748418Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-07T00:20:44.568Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I am using contact senders and receivers for driving 2D “eye tracking” on a stylized model base. I have 4 senders and 4 receivers (2 for each eye) for getting the horizontal and vertical distance using VRChat’s built in eye-look stuff. These should always be active and getting proximity floats.\n\nI will launch the game and load into my home world with the avatar on. Everything will initialize properly as the proximity floats are updating as expected for the blend trees. The overlay shows the receivers as green.\n\nWhen I change worlds, 100% of the time it will refuse to initialize the receivers when I load into the same avatar in the new world. The overlay shows the receivers as blue/cyan and all the proximity floats are 0.00. I either have to reset the avatar or change out of and then back into the original avatar for the receivers to initialize.\n\nI have 3 separate versions of this avatar that all do the same issue.\n\nrelevant footage https://youtu.be/0zvQit0EtQI",
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-08-09T22:02:28.885Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "[1320] \"Always-on\" Contact receivers don't initialize properly on world change",
   "trendingScore": 2951.4468514963623,
   "updatedBy": null,

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "652e4f6b1c296ff7b91d917d",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-10T15:01:45.467864Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1148,6 +1142,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-17T09:10:03.896Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Both Intel and Realtek 2.5GbE LAN ports on mid-high range motherboards (such as the x670e PG Lightning and Z690M Aorus Elite) have jittering issues exclusive to VRChat.\n\nThe jittering is not visible locally, however to every remote player there is extreme jittering and lack of stability when moving quickly.\n\nRejoining the instance temporarily fixed this for only 10-30 minutes before occuring again.\n\nSetting the 2.5GbE NIC to run at 1GbE does not solve this issue.\n\nDoes not occur via Wi-Fi or native 1GbE NICs.",
@@ -1164,14 +1159,21 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/652e4f6b1c296ff7b91d917d/1721613047.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/652e4f6b1c296ff7b91d917d/754933429.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 82,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-24T16:08:34.654Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client"
+  ],
   "title": "2.5GbE LAN causes jitterting problems exclusive to VRC",
   "trendingScore": 2951.2195267824077,
   "updatedBy": null,

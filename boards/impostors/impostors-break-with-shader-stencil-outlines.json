@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "655c6f6e758b1d3a3c4711d9",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-10T15:48:34.074875Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -247,6 +243,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-21T08:50:54.808Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "avtr_bae1393b-33dc-4cbf-9667-9bc1ccfad172 (my personal main avatar, using the most recent version of Mochies Uber Shader)\n\nIf you use stencil outlines with a shader that supports them, then anything that material touches will show as all black (presumably the outline color, ive just only seen black)\n\nStencil outlines also break the preview of the model if you click on it in the assets folder, its what clued me into finding out what was likely breaking it.\n\nSo far ive seen atleast one other person with the same issue, and i confirmed with them that they were also using stencil outlines with their model.",
@@ -266,14 +263,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/655c6f6e758b1d3a3c4711d9/2025106038.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/655c6f6e758b1d3a3c4711d9/260068918.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-11-04T21:06:55.611Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.impostors"
+  ],
   "title": "Impostors break with shader stencil outlines",
   "trendingScore": 2951.339146648479,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6893d3bb28e863c60d006be4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T09:14:47.726442Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Imaginative Sloth",
     "aliasID": "65c26df1ed6eefce4c5aac1a",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+    "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
     "created": "2022-02-26T09:43:27.682Z",
     "name": "syncpulse",
     "serviceAccount": false,
@@ -133,6 +129,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-06T22:14:19.950Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, we are able to use standard APIs to get the user's system time. However, an issue that I have encountered while building multiple world systems is that this data is often inaccurate and unreliable. Windows time sync seems to only be good +/- several seconds, and we have encountered cases where the user sets the clock on their system to display the correct local time, but their timezone is set incorrectly, which makes it impossible to calculate the correct time in UTC.\n\nIn one case where even a few seconds of error was unacceptable, I was forced to build an NTP-like system to sync the current time from a remote server using string loading. This involves a lot of complexity such as error concealment and dealing with the inherent delay/jitter in making HTTP requests. It is also not ideal due to the reliance on a remote server and the user having untrusted URLs enabled.\n\nI would like for VRChat to expose something similar to the existing Networking.GetServerTimeInSeconds() except it would return the current unix time.\n\nAn example use-case is a world where some action occurs at the exact same time for all users in every instance, such as a daily reset in a game world, or a synchronized fireworks display on a holiday.",
@@ -149,14 +146,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6893d3bb28e863c60d006be4/908138519.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6893d3bb28e863c60d006be4/1495107261.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-08-06T22:14:19.950Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose accurate time data via an Udon API",
   "trendingScore": 2963.916755013264,
   "updatedBy": null,

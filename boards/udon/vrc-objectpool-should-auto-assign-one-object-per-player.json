@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64ac1c5314b2ec0a74e7294d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T23:01:03.159787Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-10T14:57:23.867Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The VRC_ObjectPool should have an option where it automatically assigns one object to each player on join, and then also returns it to the pool when the player leaves. \n\nThis is an often required use case for an object pool, and something that should better be handled by VRChat than by our own individual Udon implementations (which are never perfect).\n\nIdeally, it should also be possible to then ask the object pool to return the object assigned to a certain player API, or ask it for the player API related to a given object.",
@@ -58,11 +55,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-07-10T14:57:23.867Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRC_ObjectPool should auto-assign one object per player",
   "trendingScore": 2951.4580291054895,
   "updatedBy": "5f3287055bc2dc276e0f1630",

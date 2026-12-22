@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5d63b7c5304f2d4f90535f5b",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T15:05:46.066597Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -245,7 +239,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -370,7 +364,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -406,6 +400,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-26T10:43:17.800Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "For Quest users, panorama is loaded upon entry of instance but it will not refresh/load additional data from web once completed.\nIn most of cases, loading of panorama itself failed upon entry of the instance.\nIf there is additional load function associated with panorama, it will not do the job.\n\nEx. Video Player, Photo Frame, Presentation...\n\nQuestユーザーがVRC_Panoramaのあるインスタンスに入った場合、\n最初の読み込み時にデータを取得できる場合はありますが、失敗することも多く\nそこで読み込まれたとしても追加で何かを読み込む機能がある場合、正常に動作しません。\n\n例えばVide Player, Photo Frame,プレゼン資料を活用するワールドは\n正常に機能しません。",
   "error": null,
@@ -424,11 +419,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d63b7c5304f2d4f90535f5b/602892939.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 35,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-12-22T20:11:05.422Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "worlds"
+  ],
   "title": "[842] VRC_Panorama not function properly for Quest Users",
   "trendingScore": 2951.475196003638,
   "urlName": "842-vrcpanorama-not-function-properly-for-quest-users",

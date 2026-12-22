@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d34f2e280389001898d811f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T05:50:46.255702Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-07-21T23:18:58.444Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I really think it would be great to see an optional toggle on the avatar descriptor or a new component to synchronize avatar physics. I have seen as well as made quite a few avatars that have made heavy use of rigidbodies and joints which work properly for the user but can sometimes break for others from something as simple as moving or respawning. Additionally, rather than just synchronizing the physics, you could possibly implement something similar to networked IK (except please don't break it like you did with IK) where your client sends the transforms of the physics objects every x milliseconds to everyone else  to make physics better on performance too.",
   "error": null,
@@ -98,11 +94,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d34f2e280389001898d811f/1695944671.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-07-21T23:18:58.444Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics",
+    "sdk.vrcsdk"
+  ],
   "title": "Synchronized avatar physics",
   "trendingScore": 2951.262808027447,
   "urlName": "synchronized-avatar-physics",

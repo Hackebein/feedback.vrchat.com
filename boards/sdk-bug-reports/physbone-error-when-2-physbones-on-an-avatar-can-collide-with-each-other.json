@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67f7b1a4c82dabbc2044c675",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T23:34:00.557857Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -235,6 +231,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-10T11:55:16.374Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After updating to the latest sdk 3.8.0 I've been getting a new error on two physbone scripts \"Cyclic dependency found for component VRCPhysbone\"\n\nIt looks like the error is because the two physbones can interact with each other via coliders placed on each bone.\n\nPhysbone A can collide with Phsybone B\n\nPhysbone B can collide with Phsybone A\n\nAs far as I know the components behave as expected so I am not sure why there is an error warning against it nor does the error provide too much info on how to keep the functionality and remove the error.",
@@ -253,14 +250,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67f7b1a4c82dabbc2044c675/477202216.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67f7b1a4c82dabbc2044c675/2079391620.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 43,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-04-14T18:00:16.616Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Physbone Error when 2 physbones on an avatar can collide with each other",
   "trendingScore": 2951.2977472486773,
   "updatedBy": null,

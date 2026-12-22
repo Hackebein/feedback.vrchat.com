@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5fbc0f68a08dbe7ede454912",
-  "aiCategories": [
-    "loc.loading-screen",
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T16:09:35.203563Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -448,6 +443,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-23T19:37:12.739Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "After selecting and loading a new instance of a world, the player remains stuck on the Initializing World page. In desktop mode, the screen remains black. \nSteps to reproduce: \n• Load into home world.\n• Select a new public world instance. \n•Load into that world.\n•If issue does not occur, repeat one extra time.",
   "error": null,
@@ -466,11 +462,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5fbc0f68a08dbe7ede454912/185663260.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 42,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-11-23T19:37:12.739Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Cannot get past Initializing world page",
   "trendingScore": 2951.5560859490743,
   "urlName": "cannot-get-past-initializing-world-page",

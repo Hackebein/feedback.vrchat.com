@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5cda0b2f074c68150b468476",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.world-building",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T01:00:56.206845Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-14T00:26:23.810Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Most of the common Video Player prefabs are using a combination of UI elements' OnClick or OnEndEdit events to add the URL to a video player, and VRC_Triggers to clear/stop the player.\n\nThe problem is that the order of the UI events is not respected so it creates a race condition between which can trigger faster: \n\nIf the VRC_Trigger wins the race, it works because it clears, then the new URL is added.\n\nIf the UI Event wins the race, then the URL is added, then immediately cleared along with whatever else was in the player.\n\n\nhttps://answers.unity.com/questions/1398221/how-to-re-arrange-button-onclick-event-in-unity.html\n\nhttps://forum.unity.com/threads/solved-unityevent-invoke-calling-order.265292/#post-1753393\n\nNot sure if this is a bug or a feature request, but it would be nice to have a way to consistently add a URL to the video player without having to keep trying until the trigger wins the race.",
   "error": null,
@@ -135,11 +131,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T18:13:26.299Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.world-building",
+    "sdk.udon"
+  ],
   "title": "Race Condition in Video Player prefabs",
   "trendingScore": 2951.4516535631615,
   "urlName": "race-condition-in-video-player-prefabs",

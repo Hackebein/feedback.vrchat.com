@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "657449728b584e2fb04a93ee",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T13:36:32.419439Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-09T11:03:14.432Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I suggest prominently placing an option in the game to guide users to set whether they are sensitive to VR motion sickness. Enable all available anti-motion sickness measures in the game by default. This can significantly increase the retention rate for VR users because, in my conversations with new users, many have no idea how to set up anti-motion sickness features, and some cannot smoothly play the game or wait for others to teach them, leading to game deletions.\n\nAdditionally, certain situations in the game, including bugs and being grabbed, may cause drastic shaking and trembling of the models, including UI jitter and distortion. This could induce severe dizziness in VR users, resulting in nausea or several hours of recovery time. I propose adding vibration and rotation to the viewpoint sphere, with rotation speed detection. For players who have activated advanced motion sickness protection, if exceptionally intense shaking beyond the threshold is detected, the viewpoint sphere will be forcefully stabilized, detached from the avatar to maintain relative stability, and a warning will pop up. Users can click to disable or adjust sensitivity.\n\nAfter detecting the cessation of shaking, a countdown will begin, reminding users to close their eyes. The protection system is disengaging, and the viewpoint sphere moves back to the correct position relative to the avatar. After playing a notification sound, users are prompted to open their eyes.",
@@ -53,11 +49,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-09T11:03:14.432Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings",
+    "client.controls"
+  ],
   "title": "Vertigo protection",
   "trendingScore": 2951.420436436839,
   "updatedBy": null,
@@ -88,7 +90,7 @@
       "alias": "Elaborate Swordtail",
       "aliasID": "65c26ed9ed6eefce4c854ff1",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/76d584a58bbb6a2eca29ddfc76815d46.png",
+      "avatarURL": "https://canny-assets.io/images/c8929b532f616bed826fd2187547dbbe.png",
       "companies": [],
       "name": "Jasper Raine",
       "urlName": null,

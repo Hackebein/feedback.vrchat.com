@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ed580cee985a71132b5fa43",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:11:52.667246Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-01T22:27:26.042Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I am well aware that you can't have space in Variable names in C#, but if a beginner is using the visual editor they might not know.\nIf you add space to the variable name, it will throw a exception at you.\n---\nParseException: Expected ':', found 'variable' instead. Line: 4\n---\nSo, any variable name should just be either converted to a non space version or replace space with _\n\nEdit: This can be expanded to any special characters really.",
   "error": null,
@@ -141,11 +138,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-06-02T23:57:21.117Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "(Beginner case) Space in Variable name result in exception (disallow special characters)",
   "trendingScore": 2951.6691860945766,
   "urlName": "beginner-case-space-in-variable-name-result-in-exception-disallow-special-charac",

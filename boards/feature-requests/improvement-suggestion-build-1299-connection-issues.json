@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64495e9df5f1b459137cb071",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T07:22:29.162193Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -170,6 +166,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-26T17:25:49.313Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It's clear that build 1299 changed the way disconnects were handled. But I feel they are being handled incorrectly.\n\nI am getting disconnected more frequently. And every time I'm stuck at a prompt until I interact with it, and then after I click, \"Retry\" I am forced back to my home world. \n\nIt feels the behavior of disconnects should be:\n\n1. It should appear that you are disconnected the immediate that it's detected, but should attempt reconnecting.\n\n2. If a reload of the world must occur, then the user should be reloaded in place (Return the user to the position and orientation they were after reconnecting)\n\n3. Returning to Home should be an option, never forced.",
   "error": null,
@@ -187,11 +184,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-26T17:25:49.313Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "Improvement suggestion Build 1299 Connection Issues",
   "trendingScore": 2951.4491864732145,
   "urlName": "improvement-suggestion-build-1299-connection-issues",

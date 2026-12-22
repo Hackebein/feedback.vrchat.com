@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e05627853d4f45ca45908d5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:57:22.196338Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -177,6 +173,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-27T01:46:32.712Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Anytime the Udon Graph compiles, it unlocks any locked inspector window.\nIt's a bit annoying when you need a inspector window to stay locked so you  can get the info/set info for what it's  locked to.\n\nNOTE: Fixes itself after Unity restart. So odd bug that can happen.\n\n---\n\nRepo steps;\n- (Not required; Add a new inspector tab)\n- Lock the inspector tab to a gameObject\n- Open any graph\n- Make changes\n- Wait for/hit manual compile\n- See the locked inspector window become unlocked and return to a deselected state.\n\n---\n\nI do feel this is more of a Unity issue than Udon code issue, but reporting it here anyway.",
   "error": null,
@@ -195,11 +192,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e05627853d4f45ca45908d5/87990074.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-07-17T00:36:50.101Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Locked inspector windows become unlocked when the graph compiles",
   "trendingScore": 2951.6615886458335,
   "urlName": "locked-inspector-windows-become-unlocked-when-the-graph-compiles",

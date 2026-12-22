@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67388038e21c920f9cd9ac1e",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:05:34.340862Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -525,6 +520,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-16T11:21:28.062Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After I update my player data by PlayerData.SetXxx, OnPlayerDataUpdated is called every frame.\n\nThe minimum U# code I can reproduce it:\n\n```\n\nusing UdonSharp;\n\nusing UnityEngine;\n\nusing VRC.SDK3.Persistence;\n\nusing VRC.SDKBase;\n\npublic class SimpleStorageRegistererTest : UdonSharpBehaviour\n\n{\n\n  private const string Key = \"RespawnCount\";\n\n  public override void OnPlayerDataUpdated(VRCPlayerApi player, PlayerData.Info[] infos)\n\n  {\n\n    Debug.Log($\"PlayerData updated for player[{player.playerId}]\");\n\n    for (var i = 0; i < infos.Length; i++)\n\n    {\n\n      var info = infos[i];\n\n      Debug.Log($\"Player[{player.playerId}] Key=[{info.Key}] State={info.State}\");\n\n    }\n\n  }\n\n  public override void OnPlayerRespawn(VRCPlayerApi player)\n\n  {\n\n    if (player.isLocal)\n\n    {\n\n      if (!PlayerData.TryGetInt(player, Key, out int currentCount))\n\n      {\n\n        currentCount = 0;\n\n      }\n\n      PlayerData.SetInt(Key, currentCount + 1);\n\n    }\n\n  }\n\n}\n\n```\n\nPlace a GameObject with SimpleStorageRegistererTest and PlayerObject components, as well as the minimum objects & components (VRCSceneDescriptor, PipelineManager, and BoxCollider for the floor). (See embed image)\n\nAfter I respawn, the log spam starts. Logs read\n\n* \"PlayerData updated for player[1]\"\n\n* \"Player[1] Key=[RespawnCount] State=Added\"\n\nNote: This doesn't occur in ClientSim.",
@@ -544,14 +540,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67388038e21c920f9cd9ac1e/98245516.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67388038e21c920f9cd9ac1e/1584420664.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-12-02T14:58:38.418Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence",
+    "sdk.udon"
+  ],
   "title": "OnPlayerDataUpdated is invoked every frame",
   "trendingScore": 2951.2380530968917,
   "updatedBy": null,

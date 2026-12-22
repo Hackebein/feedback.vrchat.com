@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "5d7ca3a5a173b66b063e9a41",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:02:05.777979Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -225,6 +218,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-14T08:24:05.098Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you disable full body, by for example opening the steamvr menu, the seated/standing play toggle is not available in 3 point vr.\n\nEDIT\nAs I discuss the unsupported steamvr method I fear this report will get ignored. Let me explain it like this:\nIf for any reason vrchat is missing the required trackers to initiate the FBT calibration, after FBT was previously detected, it will enter 3PT tracking and the seated/standing toggle that works in the live version of vrchat is missing because the calibrate button has replaced it even though you are no longer in 4/6PT tracking.\n\nI would consider this a UI bug because 3PT tracking is officially supported in vrchat and has a functioning seated/standing toggle. Needing to restart the game just to get a UI button back sounds like a bug to me or potentially a poorly implemented calibrate button that does not return to the seated/standing toggle when FBT is not detected.\n\nYou can go from an officially supported 3PT tracking session to the game correctly identifying 4/6PT tracking that then switches the UI, but the current beta does not switch the UI back to the original 3PT tracking session when FBT is no longer detected. This is the whole reason I posted this report, no matter how minor it is, as I noticed functionality from the 3PT session just goes missing in favour of a game restart instead of the UI just silently changing back.",
   "error": null,
@@ -243,11 +237,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d7ca3a5a173b66b063e9a41/87013252.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-09-14T08:24:05.098Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls",
+    "open-beta"
+  ],
   "title": "[858] [Bug] No seated/standing toggle after disabling full body",
   "trendingScore": 2951.691175315807,
   "urlName": "858-bug-no-seatedstanding-toggle-after-disabling-full-body",

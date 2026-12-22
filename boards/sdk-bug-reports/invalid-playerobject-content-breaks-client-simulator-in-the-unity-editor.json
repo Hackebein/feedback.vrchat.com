@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67bc098b8aff64bedc11675e",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-14T03:10:52.042567Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-24T05:54:19.519Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "While I'm not exactly sure what the problem is that was occurring, the following JSON file content was created by the Client Simulator while I was working on adding persistence, and it corrupted the Client Sim and caused the game window to be unusable, stating there were no cameras in the scene even though there still were.\n\nJSON File content:\n\n\"100187\": [\n\n\t\t[\n\n\t\t\t{\n\n\t\t\t\t\"SaveExists\": true,\n\n\t\t\t\t\"MapSeed\": 8631391,\n\n\t\t\t\t\"SavedMapTileTags\": [\n\n\t\t\t\t\tnull,\n\n\t\t\t\t\tnull,\n\n\t\t\t\t\t\"\"\n\n\t\t\t\t],\n\n\t\t\t\t\"allowedRulerNames\": [\n\n\t\t\t\t\t\n\n\t\t\t\t],\n\n\t\t\t\t\"allowedRulerCoins\": [\n\n\t\t\t\t\t\n\n\t\t\t\t]\n\n\t\t\t}\n\n\t\t]\n\n\t]\n\nI had to manually locate and delete this file from the Client Sim folder in order to continue using the Game Window to test the game.\n\nAlso note: the SavedMapTileTags array was actually a length of 1765 instead of 3, but the format is the same with all entries null except for final index, which was an empty string.\n\nSDK Version 3.7.5",
@@ -57,14 +53,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67bc098b8aff64bedc11675e/1503601890.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67bc098b8aff64bedc11675e/1052991946.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-24T05:54:19.519Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim",
+    "worlds.persistence"
+  ],
   "title": "Invalid PlayerObject Content Breaks Client Simulator in the Unity Editor",
   "trendingScore": 2951.311614389881,
   "updatedBy": null,

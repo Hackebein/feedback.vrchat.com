@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64f9bdec4ad14a809b2fb7a2",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T14:46:51.922553Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-07T12:11:24.519Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When avatar scaling, your constraints only get correct from absolute to relative when you **start** scaling. So if you use scaling they'll be noticeably in the wrong position until you tap the scaler again. Though it works as expected for remote users.\n\nI swear this wasn't the case until recently? Or have we all just been unlucky and missed this? *(Also present on the 2022 Open beta)*\n\n![Issue Example](https://cdn.discordapp.com/attachments/475755800078319629/1149316783203954779/Offset_correction.gif)\n\nIn the above example, the red cube is a child of \"Armature\" and parent constrained to the green cube which is a child of \"Chest\"",
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-08T15:05:40.896Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "[1344] Constraint offset fixes only execute when you START scaling",
   "trendingScore": 2951.439284928902,
   "updatedBy": null,

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "64e560f529ccbd097e819911",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.main-menu",
-    "client.settings",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T03:00:08.074561Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-23T01:29:25.003Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Lower volume in settings. Go to different instance. Volume sounds to be max yet in settings it is lowered. Changing volume again in settings changes the volume in the current world. Doesn't apply in next instance unless manually applied again, but it's still visually set in settings.",
@@ -54,11 +49,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-23T01:29:25.003Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.main-menu",
+    "client.settings",
+    "audio.voice"
+  ],
   "title": "Volume settings are not applied in next instance",
   "trendingScore": 2951.4432239451057,
   "updatedBy": null,

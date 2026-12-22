@@ -1,10 +1,5 @@
 {
   "_id": "690a6b1dce643257b8a1f8f7",
-  "aiCategories": [
-    "loc.quick-menu",
-    "avatars.upload-performance",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T20:31:37.782499Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-04T21:07:41.958Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Issue: Current shader safety settings are only based on trust level. This means enabling shaders for all Trusted Users can still cause significant lag if some are using unoptimized avatars.\n\nSolution: Add an additional filter based on avatar performance rank. For example: \"Show for Trusted Users, but only if their current avatar is ranked Good or Medium.\" If a trusted friend joins in a Very Poor avatar, their shaders would automatically be hidden.\n\nBenefit: This reduces the need to manually show/hide shaders on users one by one. It also encourages optimization, as users know their shaders are likely visible if their avatar has a good performance rank.\n\n(tl;dr: let me filter shader settings based on drawcalls)",
@@ -98,11 +94,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/690a6b1dce643257b8a1f8f7/880184225.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-04T21:07:41.958Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "avatars.upload-performance",
+    "client.settings"
+  ],
   "title": "Filter shaders by avatar performance rank in safety settings",
   "trendingScore": 2951.2450393386243,
   "updatedBy": "681b26ea65ee6843217a9163",

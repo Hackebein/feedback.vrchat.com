@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d54488550db980d2e108db7",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-09-10T21:55:51.507741Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-14T17:44:37.317Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Because VRChat is not very stable and crashes will still happens. Which means you must do it over again or lose game progress with friends if you crash in the middle of the game. Especially long RPG worlds need feature to store game data in special cache file, so you don't worry if you have crash and can join again to last remembered spot in the world.\n\nSome online games have this feature, so why not in VRChat? Crashes are no fun and it sucks big balls, because you don't want spend again hours do it again.\n\nCan it stored in the cache file? This cache file can also have limited time before it's invalid and will erased (log back inside 10 minutes for example). But it should nice if it stays there and if you log back in world, you get question to restore the game progress or start over again. If you want continue with progress, it will load again and you're teleported to last stored position.",
   "error": null,
@@ -233,11 +230,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d54488550db980d2e108db7/1595080556.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-08-14T17:44:37.317Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "Save / Store game progress worlds (crash backup)",
   "trendingScore": 2958.079681820741,
   "urlName": "save-store-game-progress-worlds-crash-backup",

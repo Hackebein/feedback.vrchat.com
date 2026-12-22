@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "672fcf5a3f1ebe7bd9ef9263",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T14:49:23.626879Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-09T21:08:42.078Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The Big Menu will recenter to be in front of you in VR when you are teleported, regardless of how that teleport was made. \n\nFor game worlds that use teleporting to assist with movement or attach you to an object it becomes annoying with the Big Menu stuck to your face since the world is performing teleports every frame.\n\nSuggestion:\n\nThere is a Lerp On Remote flag that can be enabled to allow a player to slide to their next position over the network. It would be handy if this also disabled the recentering of the Big Menu.\n\nI do understand that there is a possibility of a world to abuse this and \"soft lock\" the player by teleporting them in a spinning motion but this could be resolved a bit by having the Big Menu follow the teleport motion. I feel that these issues would be small in comparison to the removal of the annoyance that is to use the Big Menu while in a world that uses teleporting multiple times a second.",
@@ -62,11 +59,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672fcf5a3f1ebe7bd9ef9263/1187028639.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-11-09T21:08:42.078Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings"
+  ],
   "title": "Have Teleports with Lerp On Remote Enabled not Recenter the Big Menu",
   "trendingScore": 2951.337846102844,
   "updatedBy": "60ee9e81572cc51ad4e847e6",

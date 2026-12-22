@@ -1,9 +1,5 @@
 {
   "_id": "6952f8fe20f0ded1c00801b3",
-  "aiCategories": [
-    "loc.pc-client",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-26T23:49:42.353360Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -395,6 +391,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-29T21:56:14.867Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have been suspicious and become fairly certain for a longer while now (almost) every \"Moderation Report Closed\" notification gets duplicated. For example, these two notifications created today at 13:40:56 UTC:\n\n```\n\n2025.12.29 21:44:37 Debug      -  Received Notification: <Notification from username:, sender user id: to usr_6fa4abc5-9952-4a0a-97de-b3598fbf6a5c of type: moderation, id: not_ad184441-20a7-42cc-bfd7-b3e41c7d7f53, created at: 12/29/2025 13:40:56 UTC, details: {{}}, type:moderation, m seen:False, message: \"The group associated with a report you submitted was actioned by the moderation team. This may be as a result of a report you submitted or from the report of another user. Thank you for helping to keep VRChat safe!\">\n\n2025.12.29 21:44:37 Debug      -  Received Notification: <Notification from username:, sender user id: to usr_6fa4abc5-9952-4a0a-97de-b3598fbf6a5c of type: moderation, id: not_863a241f-2fe2-4369-aa21-a5ae8f9967f7, created at: 12/29/2025 13:40:56 UTC, details: {{}}, type:moderation, m seen:False, message: \"The group associated with a report you submitted was actioned by the moderation team. This may be as a result of a report you submitted or from the report of another user. Thank you for helping to keep VRChat safe!\">\n\n```\n\nWhen viewing closed reports in the VRChat client, only 1 recently reported group had its report closed and actioned (the group was deleted or set private). Then this notification appeared twice, some hours later.\n\nI think these duplicate notices also occur with avatars, emojis and stickers. I think I've observed this to have been occurring mostly since November 2025.",
@@ -414,14 +411,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6952f8fe20f0ded1c00801b3/1114222382.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6952f8fe20f0ded1c00801b3/577751810.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-29T21:56:14.867Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "moderation.safety-system"
+  ],
   "title": "\"Moderation Report Closed\" notifications are duplicated",
   "trendingScore": 2951.175514790724,
   "updatedBy": "68098a4626271974ef4d2775",

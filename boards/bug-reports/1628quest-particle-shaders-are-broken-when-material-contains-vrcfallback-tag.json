@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6825e6e9c8ce3a3b25cf6100",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T14:55:13.539865Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -224,6 +219,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-15T13:06:49.874Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If a material contains the VRCFallback tag and the fallback type is not set to \"Particle\", then the VRChat/Mobile/Particle/(Multiply|Additive) shader on Quest will be forcibly replaced with a white, opaque, single-sided shader.\n\n* This issue does not affect PC builds.\n\n* it AFFECTS older avatars that contain the same type of materials.\n\nSteps to Reproduce:\n\n1. Create a new material and assign the Poiyomi Toon shader.\n\n2. Set the VRCFallback shader to Toon/Fade/DoubleSided.\n\n3. Click \"Lock in Optimized Shader\".\n\n4. Change the shader to VRChat/Mobile/Particle/Multiply.\n\n5. Assign a texture to the material.\n\n6. Apply this material to a particle renderer.\n\n7. Add the particle system to an avatar.\n\n8. Build the avatar for Android.\n\n⇒ On Quest, the particle will render as a single-sided white billboard with front-face culling and no visible texture.\n\nnote: This issue is reproducible with any shader that allows setting a VRCFallback tag and fallback type.",
@@ -240,14 +236,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6825e6e9c8ce3a3b25cf6100/1811993540.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6825e6e9c8ce3a3b25cf6100/392887832.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-02-05T13:02:37.118Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.upload-performance"
+  ],
   "title": "[1628]Quest Particle Shaders are broken when material contains VRCFallback Tag",
   "trendingScore": 2951.219356053241,
   "updatedBy": null,

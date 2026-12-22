@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "663169a08683b6bd2c3da39f",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "loc.website",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T15:03:19.684873Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -248,6 +242,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-30T21:58:56.542Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I am not sure what exactly is the problem but worlds uploaded on 5.3 seem to have all their shaders broken so they are bright pink and not rendered correctly in both eyes. \n\nSome worlds put you into a infinite reload loop showing you the world for a second before reloading it again.\n\nThe worlds seem to report 0B download size on the website as well as when downloading  in the game client it says the total size is 0B while still downloading normally.\n\nOddly some of these worlds seem to have strange world ID and the two tested where the ones that kept causing you to reload\n\nA list of worlds I tested where the following\n\nComedy Club by Vrchat\n\nhttps://vrchat.com/home/world/wld_b4fc88e5-d4d9-4452-a620-6b2ba0429fb1\n\nForest Campsite by cubedparadox\n\nhttps://vrchat.com/home/world/wld_c95b8313-8607-4437-a808-57bd86eef5a1\n\nTed Stage by cubedparadox (This world puts you into a reload loop)\n\nhttps://vrchat.com/home/world/o_talXe1rHTt\n\nWindlands by cubedparadox (This world also puts you into a reload loop)\n\nhttps://vrchat.com/home/world/o_nHz5AQOmi9",
@@ -269,14 +264,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/663169a08683b6bd2c3da39f/1351105541.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/663169a08683b6bd2c3da39f/1099230769.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-14T14:38:26.416Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "loc.website",
+    "worlds"
+  ],
   "title": "5.3.4p1 Worlds are completly broken",
   "trendingScore": 2951.387680236442,
   "updatedBy": null,

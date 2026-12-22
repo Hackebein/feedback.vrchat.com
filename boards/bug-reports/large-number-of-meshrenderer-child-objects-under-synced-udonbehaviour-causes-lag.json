@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "65ff7f5098341c60c163f4aa",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.cross-platform",
-    "sdk.udon",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T05:36:54.416458Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -268,6 +262,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-24T01:18:08.932Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If there are a large number of GameObjects with MeshRenderer components in the child hierarchy of a synced (Continuous or Manual) UdonBehaviour, even if the child GameObjects are all disabled/inactive, all players who DON'T own the synced UdonBehaviour will experience poor FPS. The FPS will decrease the more MeshRenderers there are.\n\nLink to reproducer scene unitypackage, helper script to generate gameobjects, and demo video: https://drive.proton.me/urls/JZW3SPS5MR#APbuVgwi0Wy9\n\nSteps to reproduce:\n\n1. Create a new empty world project\n\n2. Make an empty GameObject called \"Example\"\n\n3. Add a blank UdonBehaviour to Example, and set it to Continuous or Manual sync\n\n4. Import the GenerateCubes.cs helper script from the link above to the project and run Tools > Generate Cubes to generate 60,000 default cube child objects. (The script just creates 60,000 cubes without Box Colliders, all set to inactive. You can do it manually too.)\n\n5. Build & Test the project with two VRChat instances. Desktop is fine, enable Unlimited fps.\n\n6. Observe that whoever the instance master is will get great FPS (around 500 fps on my machine), and whoever is not the master will get much worse FPS (40-70 fps for me). You can have the master rejoin the instance to swap masters, and the new master will instantly have much much better FPS.\n\nBackground:\n\nThis problem was originally encountered in development of xCirrex's WIP project, which has a randomized hexagon map containing about 60,000 mesh renderers (not all active at once) for all the possible variants of all the tiles. xCirrex found that framerates were horrible (~30 fps for people who would normally get 90+) for everyone except the instance master. Of course, it's uncommon for worlds to have 10s of thousands of Mesh Renderers in a scene under a UdonBehaviour, but it still could be a source of performance loss / a point of optimization, to fix this for worlds that have fewer, but still many, Mesh Renderers.\n\nExtra info:\n\n- The issue happens on live build 1407 and the current open beta 1433. I was using SDK 3.5.1 .\n\n- The problem is not limited to just the instance master, but whoever is the owner of the object.\n\n- The 60,000 number is arbitrary, but it's around how many MeshRenderer objects xCirrex has in their project map.\n\n- Setting the cube GameObjects to inactive is not necessary for the bug, but it just removes the rendering performance cost from the equation. In xCirrex's world, the MeshRenderers are spread out over many hundreds of meters, and the main camera is set to a far clipping plane of 100m, so the rendering cost isn't a major factor. Deactivating the cubes also shows that they don't need to be active for the issue to occur, which is interesting.\n\n- I've only tested with a Graph UdonBehaviour, but it probably happens with a U# behaviour too.\n\n- I also noticed a related issue where in ClientSim, and possibly also in the actual game, if an interaction is added to the UdonBehaviour on Example, looking at the collider to click on it will result in massive lag. In ClientSim it takes me down to only a few FPS! In the actual game it was much less significant, but still appeared to happen. For ClientSim, looking at the profiler, it's clear that all the lag is coming from the UdonBehaviour searching for child objects with colliders or mesh renderers to show the highlight on. This issue is probably related to the main issue somehow -- it seems like something is searching the hierarchy for mesh renderers every frame, but only for non-owners.\n\n- In xCirrex's original project, there was a very strange thing, that turning ON a significant percent of the mesh renderers would cause the lag to stop. I was not able to reproduce that locally. In my reproducer, the lag seemed to be unchanged whether the objects were on or off, as long as they're not actually being rendered (e.g. getting frustum culled).",
@@ -286,14 +281,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65ff7f5098341c60c163f4aa/1051756648.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65ff7f5098341c60c163f4aa/2044936252.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-04-02T14:08:59.168Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.cross-platform",
+    "sdk.udon",
+    "avatars.upload-performance"
+  ],
   "title": "Large number of MeshRenderer child objects under synced UdonBehaviour causes lag for non-owners",
   "trendingScore": 2951.399370545635,
   "updatedBy": null,

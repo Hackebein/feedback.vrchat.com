@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62bbdeae7106ef3bf88bdda7",
-  "aiCategories": [
-    "loc.creator-companion",
-    "sdk.vpm"
-  ],
   "aiTaggedAt": "2026-06-10T15:37:26.081288Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-29T05:10:06.605Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As it stands right now a repository listing for VPM contains the entire contents of all package.json files of all versions of all packages listed.\nThis adds a lot of redundant information, most of which isn't even needed until the package itself is being downloaded, at which point the package.json file can be used to obtain that information instead.\nThis introduces potential issues when information in the repository and package.json differ. Be it due to error by the repository maintainer or malicous action.\nThus I suggest changing the repository listing from\n```\n\"packages\": {\n  <package-name>: {\n    \"versions\": {\n      <version-number>: {\n         <contents of package.json>\n      },\n      ...\n    }\n  },\n  ...\n}\n```\nto\n```\n\"packages\": {\n  <package-name>: {\n    \"displayName\": <user readable name>,\n    \"description\": <description>,\n    <any other informative fields that won't change between versions>,\n    \"versions\": {\n      <version-number>: {\n        \"url\": <git-compatible url to fetch the package itself>,\n        <other version specific information that should be available before installation of the package>,\n        \"dependencies\": {\n          <vpm-package-name>: <minimum required version>,\n          ...\n        }\n      },\n      ...\n    }\n  },\n  ...\n}\n```\nDifferences of note is that non-version specific information (such as the package's display name) was hoisted to the scope of the package's entry, as opposed to being repeated for each version, and that most information (that is presumably not useful until the package itself is to be installed) was stripped from the version specific information.\nThe biggest change is that dependencies to other vpm packages are now referred to by version as opposed to a git compatible url. This is mostly because packages from a repository generally shouldn't depend on packages outside of repositories. And if a package is within a repository, it is best referred by its identifier and version, as opposed to the git-compatible url to install it.\nIdeally dependencies of dependencies wouldn't need to be listed in a repository listing, but that's besides the point of this post.\nThank you or your time.",
   "error": null,
@@ -95,11 +92,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62bbdeae7106ef3bf88bdda7/922010760.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-12T23:45:49.172Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.creator-companion",
+    "sdk.vpm"
+  ],
   "title": "Reduce Redundancies in VPM Repositories",
   "trendingScore": 2951.541183420966,
   "urlName": "reduce-redundancies-in-vpm-repositories",

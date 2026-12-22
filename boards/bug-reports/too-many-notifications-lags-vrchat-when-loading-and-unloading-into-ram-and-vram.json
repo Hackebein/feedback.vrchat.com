@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67ab775922cd86e87604207a",
-  "aiCategories": [
-    "loc.main-menu",
-    "social.friends",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-13T02:12:35.374589Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-11T16:14:17.702Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open VRChat\n\n2. Open your large VRC Menu\n\n3. [REQUIREMENT: 200, 500, 700 or 100 notifications, in this case, friend requests]\n\n4. Click the \"Notifications\" tab.\n\n5. Your game should buffer, proportionally to the amount of notifiactions and the time it takes for each notifiaction to load into memory. Time can vary:\n\nPC: \n\n200 Notifs - ~1 seconds freeze\n\n500 notifs - ~2 seconds freeze\n\n700 notifs - ~5 seconds freeze\n\n1000 notifs - ~8 seconds freeze\n\n(Phone -, relative to each phone's processor.)\n\nProposed solution would be buffering notifications in packets of 50's instead of all 700 or 1000 at once. I cannot count the amount of times I've ended up accidentally pressing the notification tab, greeted with the 'great freeze.'\n\nHere is a clip on android phone of the \"great freeze,\" I was currently standing at 730 notifiactions:",
@@ -143,14 +139,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ab775922cd86e87604207a/1439797760.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ab775922cd86e87604207a/233047980.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-02-13T17:21:25.931Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "social.friends",
+    "platforms.cross-platform"
+  ],
   "title": "[Too many notifications lags VRChat] when loading and unloading into RAM and VRAM; VRChat loads all notifications instead of what can be seen.",
   "trendingScore": 2951.3142681944446,
   "updatedBy": null,

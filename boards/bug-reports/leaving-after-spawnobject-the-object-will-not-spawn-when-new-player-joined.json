@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d5d541d2d16646e24c6dc65",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-12T23:07:33.130776Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-21T14:24:29.261Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Reproduction steps:\n0. Two players A, B join same instance.\n1. Player A triggers SpawnObject.\n2. Player A leaves the instance.\n3. Player B can see spawned object.\n4. New player C joins.\n5. Player C cannot see the spawned object. (Reproduced)\n\nExpected behaviour:\nWhen step 5, player C can also see the spawned object.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-08-21T14:24:29.261Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "Leaving after SpawnObject, the object will not spawn when new player joined",
   "trendingScore": 2951.693140669643,
   "urlName": "leaving-after-spawnobject-the-object-will-not-spawn-when-new-player-joined",

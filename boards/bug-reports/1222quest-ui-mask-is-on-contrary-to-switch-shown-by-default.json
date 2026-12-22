@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63049219ca78f944b0520459",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T14:27:02.164994Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-23T08:38:49.429Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "On Quest OpenBeta build #1222, If I spawn camera, UI toggle of Mask is off but UI will be shown in camera and taken picture.\nAfter turning UI toggle of Mask on then off, the UI will not be shown in camera.\n**Additional Information**\nOn Quest Live build #1221, this is not reproduced\nAccording to my friend, PC OepnBeta build #1226, this is not reproduced.",
   "error": null,
@@ -55,11 +51,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63049219ca78f944b0520459/1349927589.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-23T08:38:49.429Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.camera"
+  ],
   "title": "[1222][quest] UI mask is on contrary to switch shown, by default",
   "trendingScore": 2951.535176430225,
   "updatedBy": null,

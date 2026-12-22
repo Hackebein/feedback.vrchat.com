@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6777fd5c2580059dac31948d",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-08-01T22:53:27.040368Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-03T15:08:12.521Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "TLDR :\n\nWhen playing on VRC on Quest, the in-game text boxes do not detect inputs from bluetooth keyboards.\n\nTo reproduce the experiment :\n\n1. From Quest (tested on 3 and 3s), link your headset with a compatible bluetooth keyboard (tested on Anker Ultra-Compact A7726, Logitech MX Keys S, and Logitech Unify keyboards). \n\n2. Launch VRChat from the Quest headset.\n\n3. For any text inputs (log-in, search, chatbox), use the keyboard to type.\n\nWhat happens:\n\n- The keyboard works in the game, even while browsing other apps in the meantime. The game detects the keyboard, as I can move (WASD), rotate (, .), open the menu (esc) and the contextual menu (R), only the text inputs (chatbox, log in, search) don't.\n\n- Although I could move, rotate and interact in game with our keyboard, I couldn't use the keyboard anymore unless exiting out of the chatbox keyboard input.\n\nConclusion:\n\n- Fixing this bug would benefit overall VR experience for Android Quest users.",
@@ -97,14 +92,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6777fd5c2580059dac31948d/1838305141.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6777fd5c2580059dac31948d/1468583991.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-01-03T15:08:12.521Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.chatbox"
+  ],
   "title": "[Quest 3 Android Standalone] VRC text inputs do not recognize bluetooth keyboards.",
   "trendingScore": 2952.6788981481336,
   "updatedBy": null,

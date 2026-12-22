@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "640f483e1bbb9a451a1188df",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-12T23:23:43.602875Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -164,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-13T15:58:54.913Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Creating a world portal with a roomId containing a valid worldId but with unexpected whitespace characters (space, newline, etc) appended or prepended causes the portal to create a \"403 - Forbidden\" error popup and then become non-interactable after one use. Visually, however, the portal displays the world correctly. \n\nWhen trying to use such a portal, the log indicates that the client tries to fetch a destination of \"worldid:worldid\", instead of \"worldid:instanceid\" as it's supposed to. Sometimes, a few seconds after using the portal you can also get an \"Unusual Client Behaviour\" popup, followed by a disconnect from the instance. So far I've only seen it happen to people in VR, but it happens with random frequency so it's difficult to test.\n\nI've created a test world that has different combinations of whitespace characters appended to the roomId of portals, as well as some other things like ownership transfer on portal refresh to test whether ownership is involved with the disconnect. To use, pick a test from #2-#7 (#1 is a regular portal with nothing altered) & hit the \"Refresh Portal\" button, then attempt to use the portal. \n\nhttps://vrchat.com/home/world/wrld_6dae494a-be77-4d63-9309-f28c22b708ce",
   "error": null,
@@ -181,11 +177,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-03-13T17:46:06.782Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "worlds.travel"
+  ],
   "title": "Malformed worldId in world portal causes 403 popup and occasional network disconnect",
   "trendingScore": 2951.476036035053,
   "updatedBy": null,

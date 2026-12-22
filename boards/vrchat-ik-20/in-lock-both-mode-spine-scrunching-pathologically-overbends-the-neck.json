@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "621a53f48484c5192db40fa8",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:21:35.424022Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -873,6 +869,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-02-26T16:23:16.285Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Obviously bending the spine is required to have both head and hips match tracker positions, but VRIK out of the box uses FABRIK to solve the spine. FABRIK, while working great for long chains with uniform bone lengths (i.e. tails), performs rather poorly on spine rigs - there, it has a nasty tendency to overbend shorter bones, which includes the neck.\nOne solution for this would be throwing out FABRIK out of spine solver and writing something custom that bends the spine with more sensible limits to avoid overbending any single joint. This would also solve the unwanted ability of FABRIK to elongate the spine by undoing bends that are present in T-pose, though those bends will likely pose difficulties in a custom solver too.\nBy an extent, avatars with old \"inverted hips\" rig hack (aka zero length hip bone) similarly suffer from this - FABRIK bends the hip-spine joint arbitrarily due to it being short, and on some avatars the direction is incredibly sensitive to minor changes, hinting at likely numerical instability.",
   "error": null,
@@ -891,14 +888,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/621a53f48484c5192db40fa8/698735534.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/621a53f48484c5192db40fa8/1586096090.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 94,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-09-01T03:05:47.050Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "In \"lock both\" mode, spine scrunching pathologically overbends the neck",
   "trendingScore": 2951.4407536755953,
   "urlName": "in-lock-both-mode-spine-scrunching-pathologically-overbends-the-neck",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63644cd79d7ab14ee80d6475",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T14:38:34.859837Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-03T23:20:55.499Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When using finger tracking in VRChat on Meta Quest standalone, the player's movement speed is drastically reduced if the app is launched without turning on any Meta Quest Touch controllers. This issue is corrected if controllers are connected, but launching the app with your hands alone will reduce movement speed.",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-11-03T23:20:55.500Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.controls"
+  ],
   "title": "[1258] Player Locomotion speed drastically reduced if VRChat is launched without Touch Controllers connected",
   "trendingScore": 2951.5046418468914,
   "urlName": "1258-player-locomotion-speed-drastically-reduced-if-vrchat-is-launched-without-t",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "667e29bbe3557ad61eb07021",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:29:50.842394Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -147,6 +143,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-28T03:10:51.874Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In current l-test (1468) and live (1470), MM > Settings > Control are using string 97186 as the Escape key name. \n\nHowever, it is the name of a key on the keyboard, in many localized translations it has kept in the original language as \"Esc\", which is different from the logic of 97186, \"abort and return\". So it should be 23359.\n\n- 97186: In-world purchases, creator economy\n\n- 23359: Escape key name, MM QM Settings",
@@ -169,11 +166,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/667e29bbe3557ad61eb07021/1209271015.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-07-11T14:59:54.162Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "Control menu \"Escape\" are using a wrong string",
   "trendingScore": 2951.3569293766536,
   "updatedBy": null,

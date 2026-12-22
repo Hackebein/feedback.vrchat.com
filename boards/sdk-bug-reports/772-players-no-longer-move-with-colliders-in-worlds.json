@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ce9f133be59ce0c09fde6eb",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T13:06:44.681695Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-26T01:51:47.895Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you have a moving platform, before the update, players would move with it. After the update, players do not move and just slide off. This makes all obstacle courses with moving platforms near impossible. \n\nExample world:\nwrld_e63339ad-ff50-45c9-ae68-cb68f39f6b0a\n\nWorld contains two moving platforms. Both use the same animator. The one to the left does not have a rigidbody. The one to the right has a rigidbody and the animator will animate physics.",
   "error": null,
@@ -176,14 +173,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ce9f133be59ce0c09fde6eb/1143447139.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ce9f133be59ce0c09fde6eb/1223335735.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 172,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-05-26T01:51:47.895Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[772] Players no longer move with colliders in worlds",
   "trendingScore": 2951.4503269824736,
   "urlName": "772-players-no-longer-move-with-colliders-in-worlds",

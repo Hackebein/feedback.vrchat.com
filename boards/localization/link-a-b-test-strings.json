@@ -1,9 +1,5 @@
 {
   "_id": "695fed733d25087a5f4792c0",
-  "aiCategories": [
-    "loc.website",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:33:02.409287Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-01-08T17:46:27.698Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I propose that A/B test strings should have their counterpart also included in the description.\n\nFor now, it's relatively easy to figure out each pair of strings, since their string IDs are adjacent. But in the future, after couple of itterations, that connection may quickly get lost, as well as the context of the pair of strings. Without knowing what the string is testing against, localizations may accidently change the core difference of the strings and mess up the test. So I think the easiest fix is just to also include the other string in the description.",
@@ -95,14 +92,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/695fed733d25087a5f4792c0/1700369401.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/695fed733d25087a5f4792c0/155896397.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-01-20T16:08:28.449Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "localization"
+  ],
   "title": "Link A/B Test Strings.",
   "trendingScore": 2951.224332298285,
   "updatedBy": null,

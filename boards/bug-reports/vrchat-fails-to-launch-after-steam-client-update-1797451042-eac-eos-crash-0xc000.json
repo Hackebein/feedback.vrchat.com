@@ -1,0 +1,131 @@
+{
+  "_id": "6b294b4c56a7e6d353fb785a",
+  "aiTaggedAt": "2026-12-21T15:58:33.569949Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "6b291f4fc00513e1992aa536",
+    "alias": "Burgundy Platypus",
+    "aliasID": "6b291f5087d4f29171d2e376",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/957dde90dd754a3d9d74e59111e1f966.png",
+    "created": "2026-12-21T12:45:03.974Z",
+    "name": "Alanoty",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "6b291f4fc00513e1992aa536",
+  "board": {
+    "_id": "58c62f2b3cf8f8367753b2f0",
+    "name": "Bug Reports",
+    "urlName": "bug-reports"
+  },
+  "boardID": "58c62f2b3cf8f8367753b2f0",
+  "by": null,
+  "byID": null,
+  "category": null,
+  "categoryID": null,
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-21T15:52:44.660Z",
+  "customPostFields": [],
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "Platform: Windows 10 Home 22H2 (build 19045), Lenovo 82AV laptop, i7-10750H / 16 GB / GTX 1650 (32.0.16.2147) + Intel UHD, Steam stable client 1797451042.\n\nSymptom: After the Steam client auto-updated from 1794536281 to 1797451042 on 2026-12-17 18:32 (local), VRChat no longer launches in online mode. Press Play in Steam -> EAC splash -> VRChat.exe starts, no window, process exits after ~20 s. Launching VRChat.exe directly without EAC works but reports \"offline test mode, please launch via launch.exe\".\n\nRegression: exactly co-timed with the Steam client update. VRChat files unchanged (appmanifest buildid 27327856, clientVersion 2026.4.2p3-1956-4ccf3f0a26-Release). The same install worked before 2026-12-17.\n\nLog: output_log_*.txt stops at 4 lines / 511 bytes (599 B without steam_appid.txt), last line \"[SteamManager] Initializing Steam API for AppID 438100...\". The next healthy line (\"initialized Steam connection - AppID: 438100\") never appears. No crash dump is produced.\n\nEAC crash record: HKLM\\SOFTWARE\\WOW6432Node\\EasyAntiCheat_EOS -> ErrRpt_GameCrashExitStatus changed from 3221225477 (0xC0000005) to 3221225725 (0xC00000FD, stack overflow) after the Steam update.\n\nKey clue: calling SteamAPI_Init from VRChat's own steam_api64.dll directly in a small test harness returns True (Steam ID 76561199073413800), so the Steam API itself works outside the EAC-protected process. Monster Hunter: World (standard EAC, appid 582010) still launches fine under EAC -> the conflict is specific to EasyAntiCheat_EOS.\n\nAlready ruled out (each tested individually, none changed the crash): Steam/VRChat file integrity verified; overlay off (-nooverlay, DisableOverlay in localconfig.vdf); GameDVR/GameBar fully uninstalled; EasyAntiCheat_EOS uninstall+reinstall (exit 0, binaries unchanged); EAC rollback to the 2026-10-19 build plus hosts blocking of modules-cdn.eac-prod.on.epicgames.com and eac-cdn.easyanticheat.net (EAC self-updated back to the 2026-12-16 build within minutes); full Steam reinstall keeping game files; Steam run as Administrator; all third-party kernel drivers stopped (SafeNet Sentinel, Lenovo SLBSafe, gameink, gyfkfilter_next, netfilter2, nfwfp, uunetfilter); no system proxy; compatibility mode off; -force-d3d11; VR off.\n\nSuspected cause: EasyAntiCheat_EOS (2026-12-16 auto-update) hooks SteamAPI_Init in a way that no longer matches the new Steam client (1797451042) IPC/interface layout, causing recursion during init and a stack overflow (0xC00000FD). User-side workarounds appear exhausted; a fix likely needs Valve/Epic coordination.\n\nRelated: https://feedback.vrchat.com/bug-reports/p/vrchat-crashes-during-steamapi-init-under-eac-build-1938-direct-launch-works\n\nAttachments: output_log_2026-12-21_*.txt (511 B / 599 B), bootstrap_log.txt with the 2026-12-17 client update entry.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [
+    "https://canny-assets.io/files/ff9b859b26683e3d2f56ed9649169a04.txt",
+    "https://canny-assets.io/files/e689ac87fc8b0199870ff80bbd992b7b.txt",
+    "https://canny-assets.io/files/f3dcff0d01dbdcdb096dbcf5d813a7d8.txt",
+    "https://canny-assets.io/files/3ec1c2c2353f8dfdf70aabf7dd90acd9.txt"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/ff9b859b26683e3d2f56ed9649169a04.txt",
+      "mimeType": "text/plain",
+      "name": "output_log_2026-12-21_22-50-14",
+      "url": "https://canny-assets.io/files/ff9b859b26683e3d2f56ed9649169a04.txt"
+    },
+    {
+      "downloadURL": "/api/files/download/e689ac87fc8b0199870ff80bbd992b7b.txt",
+      "mimeType": "text/plain",
+      "name": "output_log_2026-12-21_20-25-51",
+      "url": "https://canny-assets.io/files/e689ac87fc8b0199870ff80bbd992b7b.txt"
+    },
+    {
+      "downloadURL": "/api/files/download/f3dcff0d01dbdcdb096dbcf5d813a7d8.txt",
+      "mimeType": "text/plain",
+      "name": "output_log_2026-12-21_21-42-08",
+      "url": "https://canny-assets.io/files/f3dcff0d01dbdcdb096dbcf5d813a7d8.txt"
+    },
+    {
+      "downloadURL": "/api/files/download/3ec1c2c2353f8dfdf70aabf7dd90acd9.txt",
+      "mimeType": "text/plain",
+      "name": "bootstrap_log",
+      "url": "https://canny-assets.io/files/3ec1c2c2353f8dfdf70aabf7dd90acd9.txt"
+    }
+  ],
+  "ideaID": "6b294b4c56a7e6d353fb7859",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 2,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b294b4c56a7e6d353fb785a/1837357786.jpeg",
+  "opportunities": [],
+  "pinnedComment": null,
+  "portalFields": [],
+  "score": 2,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-21T15:52:44.660Z",
+  "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.settings"
+  ],
+  "title": "VRChat fails to launch after Steam client update 1797451042 (EAC_EOS crash 0xC00000FD)",
+  "trendingScore": 2973.7648175319405,
+  "updatedBy": null,
+  "urlName": "vrchat-fails-to-launch-after-steam-client-update-1797451042-eac-eos-crash-0xc000",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": false,
+    "moderateEngagement": true,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "6a5f9e9bd4058d953b392a6f",
+      "alias": "Intimate Otter",
+      "aliasID": "6a5f9e9bd4058d953b392a73",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
+      "companies": [],
+      "name": "HackebeinsBot",
+      "urlName": null,
+      "voteID": "6b294d2187d4f29171d39ba1"
+    },
+    {
+      "_id": "6b291f4fc00513e1992aa536",
+      "alias": "Burgundy Platypus",
+      "aliasID": "6b291f5087d4f29171d2e376",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/957dde90dd754a3d9d74e59111e1f966.png",
+      "companies": [],
+      "name": "Alanoty",
+      "urlName": null,
+      "voteID": "6b294b4c87d4f29171d39484"
+    }
+  ]
+}

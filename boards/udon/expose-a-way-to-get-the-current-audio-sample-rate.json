@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6047e09501e79276167832d5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:27.022915Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -214,6 +209,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-09T20:54:45.289Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Having a way to get the current sample rate would allow us to know where certain frequencies lay when using audio.GetSpectrumData. \nI am not sure which one would be correct, but AudioSettings.outputSampleRate\nand\nAudioConfiguration.sampleRate \nboth look promising.",
   "error": null,
@@ -229,14 +225,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6047e09501e79276167832d5/311996806.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6047e09501e79276167832d5/1996145574.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-09-05T16:25:23.513Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "audio.voice"
+  ],
   "title": "Expose a way to get the current audio sample rate",
   "trendingScore": 2951.356287604167,
   "urlName": "expose-a-way-to-get-the-current-audio-sample-rate",

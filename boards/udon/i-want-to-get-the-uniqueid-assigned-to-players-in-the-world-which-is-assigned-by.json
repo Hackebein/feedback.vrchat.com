@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66e9cb320a6d2a5e372b80d1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:15:10.315824Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-17T18:32:18.907Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "PlayerId can be obtained at VRCPlayerApi.\n\nThis will be given a unique ID in the order of join, including players who have joined in the past.\n\nDetails:\n\nUnlike the PlayerId above, this request is for a unique ID to be assigned to the currently joined players.\n\nExample:\n\nThere are A to E. At this time, IDs are assigned as follows.\n\n“A:1 B:2 C:3 D:4 E:5”\n\nHere, when A and D are left and F, G, and H join,\n\nI would like it to be assigned as \n\n“B:2 C:3 E:5 F:1 G:4 H:6”\n\nReason:\n\nThis is useful when granting objects to be synchronized to a player, such as game worlds.\n\nThe current PlayerId is not enough to determine exactly which objects are available at the time of Join.\n\n* PlayerId cannot be assigned an Index of a finite number of objects, because PlayerId is infinitely increasing.\n\n* If two people who enter the room at the same time get the owner of the same object, it will not be determined until the resolution is completed.\n\nWith this UniqueID, it can be used as the Index of an object at Join time, eliminating the need to deal with the difficulties of synchronization.\n\nIt would be good if it could be obtained by VRCPlayerApi in the OnPlayerJoin and OnPlayerLeft arguments.\n\n=======================\n\nOriginal text:\n\nVRCPlayerApiにて、PlayerIdを取得できます。\n\nこれは、過去にJoinしたプレイヤーを含めて、Join順にUniqueなIDが付与されていると思います。\n\n詳細：\n\n本リクエストは、上記PlayerIdと異なり、現在Joinしているプレイヤーの中でUniqueなIDを付与してほしいというものです。\n\n例：\n\nA～Eさんがいます。このとき、IDは以下のように付与されています。\n\n\"A:1 B:2 C:3 D:4 E:5\"\n\nここで、A、Dさんがいなくなり、F、G、HさんがJoinしたとき、\n\n\"B:2 C:3 E:5 F:1 G:4 H:6\"\n\nと付与してほしいです。\n\n理由：\n\nゲームワールドなど、プレイヤーに対して同期するオブジェクトを付与する時に有用です。\n\n現在のPlayerIdだけでは、Join時にどのオブジェクトが使用可能であるか、厳密に判断できません。\n\n* PlayerIdは無限に増加するため、有限のオブジェクトのIndexを割り当てることはできない。\n\n* 同時に入室した2人が同じオブジェクトのオーナーを取得する場合、その解決が終わるまでは確定しない。\n\n今回のUniqueIDがあればJoin時にオブジェクトのIndexとして使用できるため、同期の難しい対応をする必要がなくなります。\n\nOnPlayerJoin、OnPlayerLeftの引数のVRCPlayerApiにて取得できれば良いと思います。",
@@ -103,11 +100,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66e9cb320a6d2a5e372b80d1/1938880222.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-17T18:32:18.907Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "I want to get the UniqueID assigned to players in the world, which is assigned by filling in gaps from the beginning.",
   "trendingScore": 2951.3514738905424,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5be289d3b81508145771ea41",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T15:26:08.211732Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -255,6 +251,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-11-07T06:44:35.249Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Instead of only allowing blend shapes / shape keys for visemes, allow us to use a series of 1 frame animations for them; similar to the gestures.\n\nThis would allow for a lot of flexibility, and would allow for 2D visemes to look good by doing material swaps, and without being hacky and sliding extra geometry forward and back, or snapping extra geometry into place with a Shader. \n\nAlong with 2D visemes, it would allow more flexibility in general for 3D visemes as well, as people would now be able to use facial bones, if they're included in the model, to make the animations for the mouth.",
   "error": null,
@@ -272,11 +269,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5be289d3b81508145771ea41/1357929041.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 43,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-11-07T06:44:35.249Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "1 frame animations for visemes.",
   "trendingScore": 2951.6052923842594,
   "urlName": "1-frame-animations-for-visemes",

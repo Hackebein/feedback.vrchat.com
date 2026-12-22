@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "58c6b1f1fd04b1785f747adb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T23:29:55.814807Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-03-13T14:51:29.554Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "At the moment, setting the root for a pickup in Unity with the VRC SDK requires making a game object, and hoping the transforms match what VR Chat needs to make it look natural in the avatar's hand. This oftentimes requires going in and out of VR Chat to make sure things match up the way you want them to. Would love to see an option where you can actually adjust it to fit in the sample avatar's hand in the editor exactly how you want it to fit on any other VRC Avatar, and for it to record those transforms. Makes it more natural to have a visual representation of what the transforms mean.",
   "error": null,
@@ -91,11 +88,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T19:02:36.152Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Better visual representation of pickup root in Unity",
   "trendingScore": 2950.8191226041668,
   "urlName": "better-visual-representation-of-pickup-root-in-unity",

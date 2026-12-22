@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "683799a7da173273ebc59442",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T01:46:21.320142Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -184,6 +179,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-28T23:17:59.515Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I am using a pair of VR Gloves (The HIGVR gloves) that are causing VRChat's gesture controls to be enabled.  The developer says that the finger tracking data is in the form of SteamVR Skeletal input.  More specifically, it is transmitted by creating virtual Valve Index Knuckle controllers and attaching bone data to them.  The gesture controls being activated by this seems like unexpected behavior.\n\nGesture controls being activate makes the usage of the gloves very difficult.  While the movement gestures can be disabled (under Comfort & Safety), the gesture for selecting things (by pinching thumb and index finger together) can not be.  This conflicts with the glove's selection gesture (pulling index finger like pulling a trigger on a gun) and causes inconsistencies with selecting things inside menus.  At times things in menus get triggered twice, and at other times they don't get triggered at all as if VRChat is prioritizing gesture input over controller input.\n\nIt would be nice to see this get fixed, ideally by the gesture controls just not being activated by skeletal input data in the first place, but the option to fully toggle them on and off in game would also work.",
@@ -203,11 +199,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/683799a7da173273ebc59442/717211974.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-06-02T13:39:39.865Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "SteamVR skeletal input data activating hand gesture controls",
   "trendingScore": 2951.2813037285055,
   "updatedBy": null,

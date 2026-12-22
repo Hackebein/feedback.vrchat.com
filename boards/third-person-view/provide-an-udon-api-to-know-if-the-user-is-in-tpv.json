@@ -1,9 +1,5 @@
 {
   "_id": "690f1e4d683cbc7c8593c429",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:10:07.653655Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Imaginative Sloth",
     "aliasID": "65c26df1ed6eefce4c5aac1a",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+    "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
     "created": "2022-02-26T09:43:27.682Z",
     "name": "syncpulse",
     "serviceAccount": false,
@@ -80,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-08T10:41:17.832Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Background: In YTS we have a way to pop the controls out of the wall onto a tablet. This was intended primarily for VR users, but I watch people use it on desktop all the time. \n\nWhile our tablet is usable on desktop without major issues, it's basically mutually incompatible with TPV, since your avatar blocks the ability to see what you're holding (the tablet screen in this case, see attached image). Compounding this issue is the held item's distance adjustment overriding the scroll wheel, so the user is not even able to zoom into FPV to use the tablet unless they drop it and pick it up again afterwards.\n\nI would like to have a way to detect if the user is in TPV, so we could gracefully degrade the tablet and any similar pickups.",
@@ -101,11 +98,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/690f1e4d683cbc7c8593c429/1992293649.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-08T10:41:17.832Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Provide an Udon API to know if the user is in TPV",
   "trendingScore": 2951.240205752315,
   "updatedBy": null,

@@ -1,13 +1,5 @@
 {
   "_id": "69055899c206fb68d2eded90",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "audio.voice",
-    "audio.steam-audio",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T20:41:11.211458Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -331,6 +323,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-01T00:47:21.551Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In some scenarios where the avatar is moved away from its origin, the player's voice does not follow the head. This works on Live, but on the most recent Open Beta that implements Steam Audio, this is no longer the case. In the attached clip, voice audio sounds like it comes from the floor (where the head *would* be if the player were standing on the ground).",
@@ -356,14 +349,23 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69055899c206fb68d2eded90/2056338481.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69055899c206fb68d2eded90/1702158243.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-01-26T20:03:50.369Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "audio.voice",
+    "audio.steam-audio",
+    "open-beta"
+  ],
   "title": "[1748] Steam Audio: Voice does not follow head position",
   "trendingScore": 2951.222335266204,
   "updatedBy": null,

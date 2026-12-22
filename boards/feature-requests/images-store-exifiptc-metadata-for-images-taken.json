@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63021d6736de5b44a4a0b342",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-16T11:55:30.252235Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -242,6 +238,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-21T11:56:23.213Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "# Preface\nCurrently, images & screenshots taken with VRChat are lacking in key information which could help users sort & locate images later on. These include information such as:\n- Users taken\n- World taken\n- Date & time taken*\nBy embedding metadata relevant to the photo taken, users would be given greater ease of access in locating, sorting, and categorizing VRChat images.\n# Suggestion\nEmbed both EXIF & IPTC metadata for the following categories, and any others you may find relevant, when saving images:\n- Users within shot: [Person Shown](https://www.iptc.org/std/photometadata/documentation/userguide/#_person_shown_in_the_image) (IPTC)\n- User taking shot (Local Player): [Creator/Author](https://www.iptc.org/std/photometadata/documentation/userguide/#_creator_free_text) (IPTC) **or** Artist (EXIF)\n- World taken in: [Location - Legacy](https://www.iptc.org/std/photometadata/documentation/userguide/#_location_originallegacy) (IPTC) **or** [Event](https://www.iptc.org/std/photometadata/documentation/userguide/#_event) (IPTC)\n- Date & Time: DateTimeOriginal (EXIF)\n- Selfie or Screenshot: Model (EXIF) (e.g. \"VRChat Selfie Camera\")\n \n   \n \n* Some versions of VRChat include this data within filenames.\n \n# Related Feedback\n[Photos saved by virtual camera could contain some metadata with the names of the players in the photo](https://feedback.vrchat.com/feature-requests/p/photos-saved-by-virtual-camera-could-contain-some-metadata-with-the-names-of-the)",
   "error": null,
@@ -260,11 +257,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63021d6736de5b44a4a0b342/450681858.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 59,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-07-24T16:23:54.335Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "[Images] Store EXIF+IPTC Metadata for images taken",
   "trendingScore": 2951.271899690807,
   "urlName": "images-store-exifiptc-metadata-for-images-taken",

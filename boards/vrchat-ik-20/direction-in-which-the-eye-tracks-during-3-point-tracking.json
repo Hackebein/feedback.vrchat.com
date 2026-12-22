@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "621b81278c66853a523ae680",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T16:17:56.084879Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -162,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-02-27T13:48:23.625Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The pupil movement behavior is different between conventional IK and 2.0 IK.\nWith IK 2.0, if the head is close to the ground (like in a prone position), the pupils will try to look upwards, and this cannot be disabled. If you revert to traditional IK, you will be able to face the front correctly.\nI know there are few users like me who are active close to the ground, but I hope this can be improved so that I can face the front.",
   "error": null,
@@ -182,11 +178,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/621b81278c66853a523ae680/1192138826.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-02-12T18:51:17.380Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt",
+    "avatars.tracking"
+  ],
   "title": "Direction in which the eye tracks during 3-point tracking",
   "trendingScore": 2951.4095223330028,
   "urlName": "direction-in-which-the-eye-tracks-during-3-point-tracking",

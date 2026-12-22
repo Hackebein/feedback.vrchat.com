@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6893a0c4e77723419b14d513",
-  "aiCategories": [
-    "loc.quick-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T17:37:57.581350Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -82,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-06T18:36:52.201Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently if you're using hand tracking or one-handed mode the quick menu spawns at chest-height at a fixed angle. Normally this is fine, however there is a glaring oversight that currently is preventing me from using accessibility features and comfortably playing VRChat.\n\nI currently have my arm in a cast and I want to play VRChat lying down with horizon adjust. I have to lie down ahead of time to calibrate the horizon adjust angle, however since I can only physically use one controller the quick menu spawns at an awkward angle and I cannot interact with it unless I get up. However if I get up I cannot calibrate horizon adjust. See the problem?\n\nOther inconveniences like accessing the whole quick menu also applies when lying down and only using one-handed mode or hand tracking.\n\n(If there were OSC endpoints for horizon adjust and opening the main menu then I could have solved this issue myself...)",
@@ -101,11 +98,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6893a0c4e77723419b14d513/700781141.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-08-06T18:36:52.201Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "client.settings"
+  ],
   "title": "Make quick menu spawn at gaze instead of a fixed angle",
   "trendingScore": 2951.2686005142195,
   "updatedBy": null,

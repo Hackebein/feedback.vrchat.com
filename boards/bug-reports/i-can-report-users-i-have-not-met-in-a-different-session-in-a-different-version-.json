@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c088ec9d8f1bf0a0f5d5c86",
-  "aiCategories": [
-    "loc.in-world",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-12T22:30:00.651682Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-06T02:51:53.698Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Example: if I am not in a session, I should report for thumbnails/,name or text, not behavior or avatar\n\nThis lead to exploit ability by users who are not in the session, meaning it could be used to harass streamers or select individuals\n\nThis should only be used for recent users, not anyone who you can search up",
   "error": null,
@@ -93,11 +90,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c088ec9d8f1bf0a0f5d5c86/1910877977.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-19T18:37:59.225Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "moderation.safety-system"
+  ],
   "title": "I can report users I have not met, in a different session, in a different version, and report actions that wouldn't be feasable",
   "trendingScore": 2951.454441934524,
   "urlName": "i-can-report-users-i-have-not-met-in-a-different-session-in-a-different-version-",

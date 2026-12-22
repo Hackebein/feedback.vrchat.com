@@ -1,10 +1,5 @@
 {
   "_id": "68fd2ac6394d5f4399b331a6",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "client.third-person"
-  ],
   "aiTaggedAt": "2026-06-10T16:10:58.871434Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-25T19:53:42.528Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "- Allow udon to lock the distance/zoom of the camera via udon (0 being First Person)\n\n- Allow udon to define a zoom clamp to allow a user to use third person camera, but without exceeding the world creator's desired perspective they design around.\n\n- Provide an API for controlling the camera in a normalized value (0-1) that would also take into consideration any clamped range that may be enabled.\n\n- Allow the third person camera to have a translation offset to allow for \"over the shoulder\" third person perspectives that many games have. Again allow udon to lock such configurations during runtime.",
@@ -50,14 +46,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fd2ac6394d5f4399b331a6/1180368639.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fd2ac6394d5f4399b331a6/829423701.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-10-25T19:53:42.528Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "client.third-person"
+  ],
   "title": "Udon control of Third person camera settings",
   "trendingScore": 2951.2481394923943,
   "updatedBy": null,

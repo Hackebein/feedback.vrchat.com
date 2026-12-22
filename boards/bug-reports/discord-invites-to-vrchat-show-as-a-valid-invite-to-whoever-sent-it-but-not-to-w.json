@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "679ebd6993530af3146c6565",
-  "aiCategories": [
-    "loc.in-world",
-    "social.instances"
-  ],
   "aiTaggedAt": "2026-06-10T20:23:03.620235Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-02T00:33:45.030Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1: Join a (public/friends+) VRChat world instance on \"Green\" status. (Not sure if this invite system works when on \"Orange/Red)\n\n2: Go to Discord and go to a place that allows invites to be sent. (ex. friend's messages)\n\n3: Send an invite to the VRChat instance that you're in through Discord.\n\nWhat should happen: The other users receive the invite and can join that instance with that invite through Discord. All users involved see a valid invite.\n\nWhat actually happens: The other users receive the invite, but is unable to accept it because it shows as an expired invite to those users. The sender only sees the invite as valid.\n\nNow, I know people don't use this feature much, but a bug is a bug is a bug is a bug. :D",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/679ebd6993530af3146c6565/819860720.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-02T00:33:45.030Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.instances"
+  ],
   "title": "Discord invites to VRChat show as a valid invite to whoever sent it, but not to who recieved it.",
   "trendingScore": 2951.317193146495,
   "updatedBy": null,

@@ -1,9 +1,5 @@
 {
   "_id": "6950e25893d636dbf11d5918",
-  "aiCategories": [
-    "loc.loading-screen",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-10T14:58:43.676469Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-28T07:55:04.206Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I’ve been having this issue since August.\n\nHere's the log. \n\n2025.12.28 16:51:57 Error      -  [API] [179, 403, Get, -1 https://api.vrchat.cloud/api/1/analysis/file_247bd88d-5fcf-4f4b-b9f5-5d18d928a21e/23/security] Abandoning request, because - File forbidden\n\n2025.12.28 16:51:57 Error      -  World 'wrld_8d69aa5e-88a2-45ec-9c40-d2ab94b46756' did not pass initial checks and won't be downloaded: 10\n\n2025.12.28 16:51:57 Error      -  Error Downloading or Instantiating Custom Scene - Star Catalogue - 10\n\n2025.12.28 16:51:57 Error      -  [Behaviour] Downloading the room failed.\n\nI’ve tried a lot of different fixes(reuploading with new world ID, updating SDK, deleting files not being used,) but at this point I’m completely stuck.\n\nand this keep happens to another test upload of this world project:\n\n'wrld_24aef184-d7eb-452b-9e47-a530dab97d42' \n\nIt looks like others have had the same issue here:\n\nhttps://feedback.vrchat.com/open-beta/p/1675-world-fails-to-load-on-open-beta-due-to-file-forbidden\n\nThat post says all reported cases have been handled, but my worlds still won’t load. Perhaps its due to something new i guess? So I’m making a new post.",
@@ -49,14 +46,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6950e25893d636dbf11d5918/1601823918.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6950e25893d636dbf11d5918/470279682.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-28T07:55:04.206Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "worlds.content-gating"
+  ],
   "title": "[1770] World fails to load due to file forbidden. (World '...' did not pass initial checks and won't be downloaded: 10 )",
   "trendingScore": 2951.230205691138,
   "updatedBy": "642d0658964ac68f2c3c1938",

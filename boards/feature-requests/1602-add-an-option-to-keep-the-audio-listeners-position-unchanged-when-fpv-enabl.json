@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67d3884669b0af1bd272df03",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T15:56:55.939769Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-14T01:37:10.068Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, when \"FPV Enable\" is active, the player's Audio Listener moves to the drone's location, allowing you to hear audio from the drone's perspective. While this is convenient for filming, it can become problematic when chatting with friends during flight, as voices become inaudible if the drone moves far away. Therefore, please add an option to prevent the Audio Listener's position from changing when \"FPV Enable\" is active.\n\n「FPV Enable」時の音声のAudio Listenerの位置を変更しなオプションを追加する。\n\n「FPV Enable」時、プレイヤーのAudio Listenerはドローンに位置され、ドローンの場所での音声が聞こえるようになります。\n\nこれは撮影では便利な場合がありますが、友達とおしゃべりをしながら飛ばす際は、ドローンが遠くに行ってしまうと声が聞こえなくなってしまい不便です。\n\nなので「FPV Enable」時にAudio Listenerの位置を変更しないオプションも追加してほしいです。",
@@ -50,14 +47,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d3884669b0af1bd272df03/100618461.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d3884669b0af1bd272df03/1063478193.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 40,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-14T01:37:10.068Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "[1602] Add an option to keep the Audio Listener's position unchanged when \"FPV Enable\" is active.",
   "trendingScore": 2951.3074639550264,
   "updatedBy": "5b962056b037d80b53475262",

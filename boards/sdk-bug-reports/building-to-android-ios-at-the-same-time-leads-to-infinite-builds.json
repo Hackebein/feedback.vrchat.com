@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67d149ca58718d0f9cf6b7aa",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:42.071586Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-12T08:46:02.289Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "SDK 3.7.6\n\nWindows 10\n\nNot sure if able to replicate this, has only happened to me once so far, but I don't build to iOS often\n\nI was on the Android build platform and selected only iOS and Android for the build platforms, and hit upload, resulting in an infinite sequence of doing complete uploads to iOS and Android, as shown in the image\n\nI stopped this manually",
@@ -136,14 +133,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d149ca58718d0f9cf6b7aa/1991819578.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d149ca58718d0f9cf6b7aa/427934566.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-03-18T14:24:02.705Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Building to Android & iOS at the same time leads to infinite builds",
   "trendingScore": 2951.3061788343257,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bd1366b0c0c371224d8246f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T15:19:29.843985Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -223,6 +219,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-10-25T03:20:11.647Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Whenever keyframing an audio source component, it causes it to perpetually crackle and pop.  The only way around this that has ever worked is to toggle game objects with audio source objects parented to them so keyframes never touch the audio source.\n\nThrough extensive experimentation and help of friends, we've come to determine that there is no way so solve this issue.  The only time audio can be directly keyframed without breaking is when in a world with ONSP script removed.  ONSP script in a world results in crackle.  I've also tried forcefully disabling the ONSP with keyframes on an avatar, which did effectively disable the ONSP, and restore audio to SFX instead of Avatar volume, but it did not repair the crackling problem at all.\n\nThe popping crackling broken audio is absolutely horrendous and makes animating a massive pain.\n\nThe audio needs to be fixed.",
   "error": null,
@@ -239,11 +236,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-18T20:48:55.348Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "audio.voice"
+  ],
   "title": "Audio Crackle & Pop when animating",
   "trendingScore": 2951.455431474868,
   "urlName": "audio-crackle-pop-when-animating",

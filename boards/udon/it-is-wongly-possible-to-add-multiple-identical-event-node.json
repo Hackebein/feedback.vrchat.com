@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ed760b1f051e7548dc3dba1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:14:26.752948Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -177,6 +173,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-03T08:34:57.885Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "See screen shot. There's tow Start node in one graph.\nGenerated assembly have only one with no error or warning info.\nversion: VRCSDK-UDON-2020.06.02.16.23_Closed_Community_Test\n---\nIt's strange no COPY op code in the assembly. It's could be another issue.",
   "error": null,
@@ -196,11 +193,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-06-04T21:24:10.763Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "It is wongly possible to add multiple identical event node",
   "trendingScore": 2951.6686892675266,
   "urlName": "it-is-wongly-possible-to-add-multiple-identical-event-node",

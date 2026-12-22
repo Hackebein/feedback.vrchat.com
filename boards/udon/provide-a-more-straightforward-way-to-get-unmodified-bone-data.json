@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65300e7350da2067b455a01a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T23:00:46.024843Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Khaki Reptile",
     "aliasID": "65c26df1ed6eefce4c5aabef",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/d4f3b12802ce3e1561c252a02cdc9089.png",
+    "avatarURL": "https://canny-assets.io/images/b27f378743ef4ee4283db50a851e5ef2.png",
     "created": "2022-06-04T07:24:52.922Z",
     "name": "Happyrobot33",
     "serviceAccount": false,
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-18T16:57:23.702Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have an asset that needs to get the avatars bone data when players change into it. There was a issue when FBT Lock-Both was changed to squish the spine bone. This meant that checking the distance between bones wasnt consistent anymore. The ONLY saving grace was that OnAvatarChanged() is called BEFORE the FBT IK is applied. This works, however this is somewhat hidden behaviour and im worried that it is going to be broken in the future. Can we get a way to access the avatar prefabs bone structure instead?",
@@ -58,11 +55,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-18T16:57:23.702Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Provide a more straightforward way to get unmodified bone data",
   "trendingScore": 2951.430758647487,
   "updatedBy": null,
@@ -93,7 +95,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,
@@ -126,7 +128,7 @@
       "alias": "Khaki Reptile",
       "aliasID": "65c26df1ed6eefce4c5aabef",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d4f3b12802ce3e1561c252a02cdc9089.png",
+      "avatarURL": "https://canny-assets.io/images/b27f378743ef4ee4283db50a851e5ef2.png",
       "companies": [],
       "name": "Happyrobot33",
       "urlName": null,

@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "5d7be131bd11f65c2e55ebf2",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T16:00:43.087430Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-13T18:34:25.724Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When opening the menu (to browse avatars or worlds) and while calibrating for full-body tracking the controller models are not shown. I'm playing with Index HMD and controllers, the controllers are only visible when switching worlds or when SteamVR opens (either when lagging or when manually opened to access the dashboard)",
   "error": null,
@@ -53,11 +47,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-09-13T18:34:25.724Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "[Build 850] Controllers invisible when menu is open",
   "trendingScore": 2951.691332409061,
   "urlName": "build-850-controllers-invisible-when-menu-is-open",

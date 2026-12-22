@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6431fa5c2793d309eac0adcc",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T20:29:43.473637Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-08T23:35:56.148Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'd like to yank a rope and have it stretch and lock in place, but I would like to *not* lock it's rotation, so it resumes it's old pose but is now stretched, until the pose is released as normal and it returns to normal length.\n\nExample: Hoodie drawstrings that can be stretched, but continue to drape down when let go, just now longer.\n\nThis would be a new option under Posable in the Phys Bone script.",
   "error": null,
@@ -97,11 +94,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6431fa5c2793d309eac0adcc/1814903606.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-08T23:35:56.148Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Allow locking of a Phys Bone's stretchness value, but not it's pose.",
   "trendingScore": 2951.418434047619,
   "urlName": "allow-locking-of-a-phys-bones-stretchness-value-but-not-its-pose",

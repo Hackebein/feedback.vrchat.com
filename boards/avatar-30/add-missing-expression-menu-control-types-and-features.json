@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67ae2bb81efffa4765960cf7",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:43:24.339447Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -144,6 +140,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-13T17:28:24.864Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The expression menu lacks various controls types and features used by VRChat's native Action Menu, limiting our approach to creating more complex toggles that depend on one another or simply to provide clearer intent/description to users.\n\nSome of the features missing include the following:\n\n* Making a control unclickable (to indicate it depends on another function, typically another toggle, such as the various personal mirror settings only being accessible once the mirror is shown, but also some of the action menu settings depending on whether you're in VR or not).\n\n* Control tooltips (as used by the Custom Emojis and stickers controls when you're not subscribed to VRC+)\n\nAlternate toggle looks:\n\n  * On/off capsule instead of the spinning circle overlay (support for icons would be a bonus, with a smaller capsule and the option to choose whether it appears above or below the icon)\n\n  * Alternate icons (similar to the microphone and gestures toggles)",
@@ -168,14 +165,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ae2bb81efffa4765960cf7/1294658591.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ae2bb81efffa4765960cf7/1181887885.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 40,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-13T17:28:24.864Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "Add missing expression menu control types and features",
   "trendingScore": 2966.4364200806726,
   "updatedBy": "63c9760ef519ef0b8ce99165",

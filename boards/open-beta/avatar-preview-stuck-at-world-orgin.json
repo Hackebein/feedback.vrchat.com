@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631930a553d5a044aef4a54d",
-  "aiCategories": [
-    "loc.main-menu",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-14T07:34:47.778393Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -169,6 +165,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-08T00:00:37.752Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "There is an issue with putting animations in the base layer that causes the preview to be shown at world origin instead of inside the menu. This normally goes away if you close your menu but with the new UI they now stay in the world over rendering everything, and it appears that they might stack each time you open the menu, as when I open my menu avatar does a jump animation and you can see them in the provided screenshot clipping inside another copy of themselves.",
   "error": null,
@@ -190,11 +187,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631930a553d5a044aef4a54d/678492036.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-04-22T15:31:01.813Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "avatars.expressions"
+  ],
   "title": "Avatar preview stuck at world orgin",
   "trendingScore": 2951.3945598958335,
   "updatedBy": null,

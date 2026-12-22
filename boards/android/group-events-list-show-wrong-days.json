@@ -1,10 +1,5 @@
 {
   "_id": "698cbb3cf15f9ccb8236ac75",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.android",
-    "groups.calendar"
-  ],
   "aiTaggedAt": "2026-06-10T13:36:27.512540Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -88,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-11T17:24:12.889Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open the Android app\n\n2. Go to the Search tab\n\n3. Search for a group\n\n4. Open the group\n\n5. Go to the Events tab\n\n6. Notice the week starts on a Sunday (Danish weeks start on a Monday)\n\n7. Notice that today (2027-02-11) is a Wednesday, but the app shows it as a Tuesday\n\nTony said they couldn't reproduce it. So it could be related to which day the week starts on. Which, here in Denmark is a Monday.\n\nversion 2026.1.1p1-1785-5dae3c02f0-Release",
@@ -109,11 +105,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/698cbb3cf15f9ccb8236ac75/149070532.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-02-11T18:43:02.403Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.android",
+    "groups.calendar"
+  ],
   "title": "Group Events List Show Wrong Days",
   "trendingScore": 2951.2175373481223,
   "updatedBy": "610d538d5303a82960a415b4",

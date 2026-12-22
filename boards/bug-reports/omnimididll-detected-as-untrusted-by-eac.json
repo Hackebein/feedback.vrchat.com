@@ -1,10 +1,5 @@
 {
   "_id": "6935c0990f875822bff8ed43",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T00:12:42.436562Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -127,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-07T17:59:53.875Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I'm getting a false positive from Easy Anti-Cheat\n\n```\n\n---------------------------\n\nEasy Anti-Cheat\n\n---------------------------\n\nUntrusted system file (\\\\?\\GLOBALROOT\\Device\\HarddiskVolume4\\Windows\\System32\\OmniMIDI.dll)\n\n---------------------------\n\nOK\n\n---------------------------\n\n```\n\nThis DLL should already be whitelisted by EAC, but it's still being flagged in this game.\n\nhttps://github.com/KeppySoftware/OmniMIDI/issues/54",
@@ -143,14 +139,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6935c0990f875822bff8ed43/1162473683.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6935c0990f875822bff8ed43/729247833.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-07T17:59:53.875Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.settings"
+  ],
   "title": "OmniMIDI.dll detected as untrusted by EAC",
   "trendingScore": 2951.2357209358465,
   "updatedBy": "6889005f076be5baa67a91c6",

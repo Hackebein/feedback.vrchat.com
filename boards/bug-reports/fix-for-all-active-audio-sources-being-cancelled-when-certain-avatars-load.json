@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ce46c1769558a44dde71617",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:44:08.547308Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -345,6 +341,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-21T21:22:31.314Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Avatars with a number of audio sources (More than 10? I haven't tested) seem to cancel all audio currently active when the avatar loads in, including world audio and other avatars' audio that's currently active. It doesn't matter if the number of audio sources on an avatar is all active or disabled by default, if it has a high count of Audio Sources, it cancels everything else for some reason.\n\nWondering if there is a planned fix for this, this started happening after the latest patch with networked IK and such. Scared to use some of my avatars now in other worlds that rely on world audio since it just breaks those audio sources.",
   "error": null,
@@ -360,14 +357,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ce46c1769558a44dde71617/124815756.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ce46c1769558a44dde71617/40567328.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 79,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-08-06T20:36:55.746Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Fix for all active Audio Sources being cancelled when certain avatars load",
   "trendingScore": 2951.6113945320767,
   "urlName": "fix-for-all-active-audio-sources-being-cancelled-when-certain-avatars-load",

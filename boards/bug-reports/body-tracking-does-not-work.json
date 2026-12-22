@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c10ecf31d526e4ffa4c3395",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T15:51:17.668257Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-12T11:11:47.085Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "After 2018.4.3 update, my avatar loaded in T-pose but does not move align to tracking and I can't move by trackpad on controllers.\nThis occurs both my original avatars and public avatars.\nMenu panel in VR is working fine.\nIn desktop mode, same avatar works fine.\nI Use VIVE HMD + two controllers.\n---\n\n2018.4.3のアップデート後、私のアバターはTポーズでロードされますが、トラッキングに合わせて動かず、コントローラのトラックパッドで移動することはできません。\nこれは私のオリジナルのアバターとパブリックアバターの両方に発生しています。\nVRのメニューパネルは正常に動作しています。\nデスクトップモードでは同じアバターがうまく動作します。\n私はVIVE HMD + 2つのコントローラーを使用しています。\n---\n\nUpdate:\nI found that this can be solved by removing  usb gamepad from my pc.\n",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2018-12-13T06:59:12.588Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "Body tracking does not work",
   "trendingScore": 2951.7145240443124,
   "urlName": "body-tracking-does-not-work",

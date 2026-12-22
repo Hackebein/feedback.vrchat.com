@@ -1,9 +1,5 @@
 {
   "_id": "68c85505cf538e4aa60fb25b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T09:13:23.617265Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -294,6 +290,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-15T18:03:49.756Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Motivation\n\nIn Udon Sharp, syntactically, the following is nonsensical:\n\n```\n\nvar players = new VRCPlayerApi[VRCPlayerApi.GetPlayerCount()];  \n\nVRCPlayerApi.GetPlayers(players);\n\n```\n\nWhy doesn't `GetPlayers()` just… return a preconstructed array of players in the instance already? Why do *I* need to first create an empty array? In Udon Sharp, at least, one can easy *replace* or *initialize* an array with something else like so:\n\n```\n\nint[] arrayOfNumbers;\n\nvoid someFunction() {\n\n    arrayOfNumbers = someClassInstance.AFunctionThatReturnsAnIntArray()\n\n}\n\n```\n\nThere is **no need** to preset the size of the array, as the actual array construction is handled by another function.\n\nBut in the VRCSDK we are required to pass a prebuilt array to this function??? Make it make sense.\n\n# Solutions\n\nOne, Update UDON so `GetPlayers()` no longer requires passing in an empty `VRCPlayerAPI[]` sized to the number of players when compiled with a newer SDK; The UDON VM would support both the old and the new behavior.\n\nThis would have the benefit of, at least in UDON Sharp, being syntactically valid, as the initialized `VRCPlayerAPI[]` would become effectively an *optional* variable. If passed, it would follow the current behavior. If **not** passed, the function will create an array sized to the current number of players currently in the instance automatically.\n\nTwo, create a separate `GetPlayerList()`, which would return a `VRCPlayerAPI[]` of the appropriate size (which could then be stored as a variable), and deprecate `GetPlayers(VRCPlayerAPI[] players)` in favor of the new function.\n\nThis would have the benefit of easier backwards compatibility and avoid changing default behavior of an existing function.",
@@ -310,14 +307,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c85505cf538e4aa60fb25b/1553961244.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c85505cf538e4aa60fb25b/2026185144.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-11-14T20:04:52.329Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Improve VRCPlayerAPI.GetPlayers()",
   "trendingScore": 2951.2355612903084,
   "updatedBy": "5a9b3ad0f5e0532e3ea468be",

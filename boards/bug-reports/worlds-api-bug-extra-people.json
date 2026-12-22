@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cbb8d32b07384294261d728",
-  "aiCategories": [
-    "loc.website",
-    "web.api"
-  ],
   "aiTaggedAt": "2026-06-14T03:25:45.170973Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-04-20T21:20:50.749Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It's API bug, so isn't linked to a version.\n\nHaving an issue with using Worlds API. Instance request returns all users from instance, even if they already left.\n\nSteps:\n1. Fetch world by ID (/api/1/worlds/{id})\n2. Take any instance from \"instances\" (for example, [\"1\", 5])\n3. Fetch the instance (/api/1/worlds/{id}/{instance})\n4. Look at the \"users\" array.\nEven if we have seen 5 users when requesting world, we may see more (in my attempt, 34 users) in world.\nThis number may even be more than the Hard Max -capacity * 2 (I have seen instance with like 58/22 by API)\n\nNothing extra, just reproduce steps with popular world and for example instance ID 1",
   "error": null,
@@ -134,11 +131,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T17:50:38.655Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.api"
+  ],
   "title": "Worlds api bug - extra people",
   "trendingScore": 2951.451817612434,
   "urlName": "worlds-api-bug-extra-people",

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "650b6c194d63285eedcd49f9",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.main-menu",
-    "worlds.content-gating",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T20:35:40.420436Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-20T22:03:05.189Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I strongly believe that users above the age of 18 (those unaffected by the default filters) should be able to bypass their gating preferences when invited to a gated world rather than being unable to join entirely if they're absolutely sure of the consequences.\n\nThis feature isn't currently implemented as of writing this post, but the blog post explaining it states that you will be unable to join worlds people invite you to if it's been hidden by your content filters.\n\nThere will most certainly be situations where people will feel safe trusting a friend enough to know the world is safe and join them regardless of it being hidden by their preferences. According to the way the feature is described in the blog post, the only solution to this would be to temporarily disable your filters entirely instead of just allowing for a one-time exception. This is not only very annoying, but could potentially open people up to seeing more unrelated things they don't want to see while the filter is off momentarily. (avatars, other worlds if they forget to turn it back on, etc.)\n\nAnd just for fun, here's how I picture this working:\n\nBeing sent an invite to a gated world could look like \"X would like you to join them in a world that is hidden by your content gating preferences\" and the user would only be given the option to dismiss the notification. Hidden/buried under the 3-dot menu could be an option labelled \"Join anyway\". Clicking on this would ask if you're absolutely sure and comfortable joining the world, and agreeing would then load you into the world as normal.",
@@ -55,11 +50,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/650b6c194d63285eedcd49f9/874788348.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 36,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-09-20T22:03:05.189Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.main-menu",
+    "worlds.content-gating",
+    "worlds.travel"
+  ],
   "title": "Allow users to override their own content filters when being invited to a gated world",
   "trendingScore": 2951.437020289352,
   "updatedBy": null,

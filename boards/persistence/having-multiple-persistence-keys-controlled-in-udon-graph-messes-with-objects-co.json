@@ -1,10 +1,5 @@
 {
   "_id": "6969a9f970796c9c59de95b6",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:05:06.316492Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -170,6 +165,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-01-16T03:01:13.009Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I made 2 Udon Graph scripts with 2 Persistence Keys\n\nOne is to not show the disclaimer again when rejoining the world,\n\nAnd one saves and enables the tablet if rejoined.\n\nIn one scenario, when toggling the \"don't show again\" toggle and leaving the tablet, sometimes when rejoining, either you see the disclaimer again, or the tablet gets disabled despite the toggle for it (and persistence key) being still on.\n\n+ Sometimes when despite the disclaimer being set to don't show again, and toggling the tablet, the disclaimer shows up again.\n\nIt works fine in Unity with Client Sim, but is messed up in game. Tested in Open Beta and Stable.",
@@ -186,14 +182,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6969a9f970796c9c59de95b6/3652822.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6969a9f970796c9c59de95b6/808056406.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-01-16T16:21:02.522Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence",
+    "sdk.udon"
+  ],
   "title": "Having multiple Persistence keys controlled in Udon Graph messes with objects controlled by other keys created in Udon Graph.",
   "trendingScore": 2951.225353057227,
   "updatedBy": "63197c5950a74f44b5892015",

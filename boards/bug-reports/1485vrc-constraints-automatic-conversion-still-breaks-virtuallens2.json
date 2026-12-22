@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66ac3e43c8a0f0464e4a561b",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T14:51:03.327599Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -282,6 +277,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-02T02:02:43.448Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Since the start of the beta test, several related issues have been fixed, but [VirtualLens2](https://logilabo.booth.pm/items/2280136) still behaves differently from the live environment.\n\nAs of build 1485, at least the following features appear to be broken:\n\n- Stabilizer: There is almost no difference in behavior between different strength settings.\n\n- Drone: Control via the 3-axis positional controller does not function correctly (e.g., it cannot remain stationary).\n\nDue to its complexity, VirtualLens2 may not be suitable for direct use in problem analysis. I will attempt to divide the problem into smaller test cases and create posts about them, but this may take some time. I want to inform you that VRC Constraints still do not have full compatibility with Unity Constraints for now.\n\n- Avatar: avtr_ca5456a5-779a-498a-a4a9-4c01ebac0eac (built with VirtualLens2 v2.10.4)\n\n- Documentation: https://vlens2.logilabo.dev/en/docs/\n\n- Video about how to use drones (in Japanese): https://youtu.be/8C7amsRDSXw?t=390",
@@ -301,11 +297,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66ac3e43c8a0f0464e4a561b/1111014514.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-02T09:23:17.917Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics",
+    "open-beta"
+  ],
   "title": "[1485][VRC Constraints] Automatic conversion still breaks VirtualLens2",
   "trendingScore": 2951.3675122189156,
   "updatedBy": null,

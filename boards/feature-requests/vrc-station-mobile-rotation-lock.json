@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60db88da85a8b416dcbce6b0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-15T22:03:47.066185Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-29T20:55:54.769Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "We have three options for station player mobility, immobilize, immobilize for vehicle, and mobile. A feature I would love to see added to the SDKs, (preferably sdk3) is a setting that would act similar to Mobile, where the player can move around freely, but the rotation of the station would apply to the player/avatar wherever they are in the world. Which would open up a lot of opportunities for things like faux gravity and changing player orientation in the world through the station.",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-06-29T20:55:54.770Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.persistence"
+  ],
   "title": "VRC Station \"Mobile Rotation Lock\"",
   "trendingScore": 2951.617332671248,
   "urlName": "vrc-station-mobile-rotation-lock",

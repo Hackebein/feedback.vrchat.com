@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67af44b6bca3fa614698adf3",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-07-09T22:55:44.137730Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -168,6 +164,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-14T13:27:18.698Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. only the \"active\" dolly camera (the one on your viewfinder) will have look-at functioning, no matter what the waypoints were set to. the look-at offsets break when the dolly animation starts (changes from a vertical offset to horizontal offset?).\n\n2.  Setting a single point for a path breaks dolly system, requiring a restart\n\nEDIT: it wasn't pins that broke the dolly. i've made a short video showing the issues here: https://www.youtube.com/watch?v=PnrrSz24Foc",
@@ -187,11 +184,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67af44b6bca3fa614698adf3/596232514.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:59:32.057Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.camera"
+  ],
   "title": "[1583] [Dolly] \"look at\" doesn't function properly. Setting a single point for a path breaks dolly system",
   "trendingScore": 2951.1633580704365,
   "updatedBy": null,

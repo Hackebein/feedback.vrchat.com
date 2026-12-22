@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61a93740eb3f052393205ac5",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T14:22:53.205060Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-12-02T21:14:40.390Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the newest update, cameras which render to \"Target Eye = None (Main Display)\" seem to be broken \nExample avatar id: avtr_2ec12510-58ac-4267-8890-8f1c7de58c43 - to reproduce, play VR and activate ShaderMotion -> Record from the radial menu.\n \nAlso here in twitter: https://twitter.com/Hibihira_Mii/status/1466304394228486144\nAttached is an example of a Camera component which incorrectly causes the VR HMD to flip upside down.\nIt's not just avatars: I am able to confirm that some worlds are also broken.",
   "error": null,
@@ -138,11 +135,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/61a93740eb3f052393205ac5/1960522250.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-12-02T21:14:40.390Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "[1156] VRCLens, ShaderMotion broken in VR",
   "trendingScore": 2951.5902157126325,
   "urlName": "1156-vrclens-shadermotion-broken-in-vr",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67104a556908b47094920428",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-17T09:52:25.091580Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-16T23:20:53.544Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The ability to focus individually a layer (world layer, player layer) has its benefits for two reasons.\n\nDepth error - depth of field uses (obviously) the depth buffer. This leads to ghosting around edges of objects and can make photographs appear \"smudgy\" or emphasize aliasing issues.\n\nFocusing the camera takes effort - wouldn't it be cool if you could just take a selfie and have the focus work blurring the background every single time without needing to click a bunch of sliders to alleviate the issues mentioned above? ^^",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67104a556908b47094920428/1011485754.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-16T23:20:53.544Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "focus individual layers photo / stream camera",
   "trendingScore": 2951.3432715145505,
   "updatedBy": null,

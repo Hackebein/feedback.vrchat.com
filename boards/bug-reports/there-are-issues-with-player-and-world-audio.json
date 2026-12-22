@@ -1,10 +1,5 @@
 {
   "_id": "68f45cb143eba1d24b172292",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice",
-    "audio.steam-audio"
-  ],
   "aiTaggedAt": "2026-06-13T02:08:36.568721Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -295,6 +290,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-19T03:36:17.729Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In worlds with player voice control features (such as transceiver functions) from UDON, issues are occurring at random intervals with players' voices or sounds emitted within the world.\n\nSpecifically, distant players' voices may sound unusually loud, audio may appear extremely skewed to one side, or conversely, players standing right in front of you may be inaudible.\n\nRejoining the world temporarily fixes this issue, but it does not provide a permanent solution.\n\nWe have observed this symptom even in worlds that previously had no such problems.",
@@ -311,14 +307,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68f45cb143eba1d24b172292/1115572325.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68f45cb143eba1d24b172292/1169602631.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2025-10-24T16:19:04.476Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice",
+    "audio.steam-audio"
+  ],
   "title": "There are issues with player and world audio",
   "trendingScore": 2951.246887518188,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e1965a754240651bbff511e",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T02:48:49.320234Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-01-11T06:05:27.924Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Video Player is broken for most clients due to \"429: Too Many Requests\". This obviously breaks the video player because its effectively being \"spammed\" by requests. The simplest way to fix it is to rate limit the number of requests that are done.\n\"Just use a VPN\" is not option as YouTube blocks VPNs from the API all the time and that's a unnecessary cost to players",
   "error": null,
@@ -95,11 +92,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e1965a754240651bbff511e/51454640.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-01-11T06:05:27.924Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "Video Player: \"Too Many Requests\" aka IP Blocked by YouTube",
   "trendingScore": 2951.683284980159,
   "urlName": "video-player-too-many-requests-aka-ip-blocked-by-youtube",

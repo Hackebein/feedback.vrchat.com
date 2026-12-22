@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66bd6de0e883664ce31f1774",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.ios",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T15:52:35.390716Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -129,6 +124,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-15T02:54:24.725Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Even if the avatar is built for Android and is light enough to be set as a fallback avatar, it seems that it cannot be displayed without a separate build for iOS.\n\nI thought that avatars that can be set as fallback avatars should be able to be set without having to build for iOS.",
@@ -148,11 +144,17 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-08-22T14:44:06.311Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.ios",
+    "avatars.upload-performance"
+  ],
   "title": "Cannot display avatar that can be set as fallback avatar",
   "trendingScore": 2951.362353771495,
   "updatedBy": null,

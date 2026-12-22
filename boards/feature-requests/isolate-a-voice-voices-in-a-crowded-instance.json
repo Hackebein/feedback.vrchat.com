@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66794b00733c9df5fb0b796e",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T13:40:30.293768Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-24T10:31:28.111Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Say that you want to listen to a particular voice amongst a crowd, such as an announcer in a world with a lot of people and no in-world global voice feature. It would be useful to have an option to \"Isolate\" the voice, or lower the volume/mute all voices except for the user or users you specify, regardless of your distance from that user. Effectively, you could achieve this by muting or lowering the volume of every person in the instance, but in large groups, this would be extremely tedious.",
@@ -97,11 +94,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-06-24T10:31:28.111Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "Isolate a voice/voices in a crowded instance.",
   "trendingScore": 2951.3770804646165,
   "updatedBy": null,

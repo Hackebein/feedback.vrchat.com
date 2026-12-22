@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6714b7042b3f1f266e055dad",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-10T16:05:37.100996Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -269,6 +265,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-20T07:53:40.269Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "OnPlayerRestored isn't firing when joining an empty world alone (Build 1518).\n\nGo to my test world and try to run the tests on the left side, at least the test \"TestPlayerData\" should pass, the test \"TestPlayerDataPersistence\" should pass after rejoining once.\n\nThe udon log should also mention OnPlayerRestored events (currently doesn't).\n\nhttps://vrch.at/v55dab33\n\nworld ID: wrld_97e871ed-7bd7-4c7c-8f10-7886ec26e53d",
@@ -293,11 +290,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6714b7042b3f1f266e055dad/1467581571.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-10-31T20:39:27.306Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "OnPlayerRestored not firing",
   "trendingScore": 2951.3399601603837,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6523cb5222e67feeec58714d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:31:41.010186Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -200,6 +196,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-09T09:43:46.049Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Repro: Attached Udon graph or `Debug.Log($\"x = {4.0}\");` in UdonSharp\n\nExpected: `x = 4`\n\nResult: `x = 0`\n\nNote: Double-type variables and operations are working as expected. Constants (like `__const_SystemDouble_XX`) seems to be problematic.\n\nNote: Valid on 1355 (PC or Quest), 1354 (PC)",
@@ -221,11 +218,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6523cb5222e67feeec58714d/1983014791.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-01-08T16:23:35.053Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1351] Double-type constants always become 0 in Udon",
   "trendingScore": 2951.416616618717,
   "updatedBy": null,

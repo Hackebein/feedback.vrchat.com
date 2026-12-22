@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6343596f2f554444a699074b",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T00:18:43.286853Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-09T23:29:51.720Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "So I've been working on an in-game gamepad powered by OSC that I can use while using hand tracking. However I've run into a pretty big issue that appears to be an issue inherent to how the game handles the OSC gamepad inputs. \n\nIt appears that the gamepad inputs from OSC briefly override the VR inputs. For instance: when sending a signal to move forward continuously via /input/Vertical, the player's vr-tracked hands will briefly jitter/jump ever second or so at a regular interval. It looks as if the hands are going from tracked to not-tracked and back as if perhaps the two input methods are conflicting. This does not appear to affect desktop mode.\n\nMy guess is that this is caused by the client going into a sort of half-desktop gamepad-mode where it is assuming im using a gamepad instead of vr controllers. Backing this theory up is the interesting quirk that while the issue is happening the in-game tooltips show the desktop tooltips (right click to use with a picture of a mouse, etc)\nLet me know if there is anything I can do to help gather more info about the issue.\n\nTested on build 1245",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-09T23:29:51.721Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc",
+    "client.controls"
+  ],
   "title": "OSC as Input Controller inputs cause jittering in VR",
   "trendingScore": 2951.515292308201,
   "urlName": "osc-as-input-controller-inputs-cause-jittering-in-vr",

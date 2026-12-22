@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d9ce4fea6279d668c9b48ed",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T05:53:15.281905Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-10-08T19:35:26.657Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Similar to how avatars can be set to private, being able to set a previously public world to private would be nice.\n\nAt the moment, the only way to set a world to private is to create a new world ID and delete the previous one. Though if the user doesn't have access to the previous world files or other worlds link to it via portal, there's no safe way to change the privacy setting.",
   "error": null,
@@ -92,11 +89,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-10-08T19:35:26.657Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "World Private Toggle in SDK",
   "trendingScore": 2951.6888820882937,
   "urlName": "world-private-toggle-in-sdk",

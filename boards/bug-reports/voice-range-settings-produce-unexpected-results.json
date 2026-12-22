@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6507484d209fa909955ae52c",
-  "aiCategories": [
-    "loc.website",
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T02:59:56.690793Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-17T18:41:17.062Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Go to https://vrchat.com/home/launch?worldId=wrld_7ec7bbdd-ba81-4564-985a-c79dfc9eaca7 with at least two accounts/players\n\n2. have the player who is listening configure the menu as shown in the images\n\n3. have the speaking player position themselves as shown and speak\n\n4. listen for voice activity\n\nIf followed correctly:\n\nIn case of the example of being out of range it is currently possible to hear the player (shouldn't be happening I assume).\n\nThe opposite happens in case of being inside range: I can't hear the other player at all even though based on the set range values I expect it and the icon also shows voice activity.\n\nThe shown world uses\n\nSetVoiceDistanceFar (green sphere)\n\nSetVoiceDistanceNear (red sphere)\n\nSetVoiceVolumetricRadius (light blue sphere)",
@@ -57,11 +53,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6507484d209fa909955ae52c/439303770.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-09-17T18:41:17.062Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "Voice range settings produce unexpected results",
   "trendingScore": 2951.4376741369047,
   "updatedBy": null,

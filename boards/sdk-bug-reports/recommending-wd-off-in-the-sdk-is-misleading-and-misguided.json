@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65e5fd0922076142a94595c5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T19:37:49.345602Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -823,6 +819,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-04T16:55:37.453Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Even though the default base controllers provided by VRC are written with WD off, the VRCSDK should not warn when controllers are using WD on.\n\n1. Most users don't understand the consequences of changing between the two, and should use whatever controllers were provided by the creator of the avatar base they are uploading. Seeing the additional warning is confusing and can lead the user to breaking their perfectly functional avatar.\n\n2. WD off actually leads to more obscure issues than WD on. We've documented all of the currently known WD-related bugs in https://vrcfury.com/technical/wd/ , but the requirement to use masks on all fx layers when the gesture controller contains any transform animations is really a killer, and impossible to solve in many cases (due to the unrelated unity masking bugs).\n\nPlease consider removing this warning. Thanks.",
@@ -842,11 +839,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65e5fd0922076142a94595c5/113499668.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 146,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-03-12T09:30:48.205Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Recommending WD off in the sdk is misleading and misguided",
   "trendingScore": 2951.4037333895503,
   "updatedBy": "5fa08ddb2644fb4c5a3dfe75",

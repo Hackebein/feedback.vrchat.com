@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cf4c34ed1d13909bcf0f981",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T01:13:47.662347Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-03T06:50:54.066Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I noticed very weird behavior when entering a moving VRC Chair in VR.\nWhile sitting in a VRC_Station that is rotating (for example, an animated car or roller coaster), the camera can detach from your true head position relative to the chair in strange and disorienting ways.\nThis seems to be caused by the offset between your head and the center of your VR play space when initially entering the station; when standing exactly at the center of your play space and entering a station, the camera does not sway in the wrong direction as much as if you entered the chair from the corner of a large play space, which it seems to do now.",
   "error": null,
@@ -93,11 +90,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T19:13:16.102Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Rotating VRC_Stations (Chairs) cause strange camera behavior",
   "trendingScore": 2951.4511602281746,
   "urlName": "rotating-vrcstations-chairs-cause-strange-camera-behavior",

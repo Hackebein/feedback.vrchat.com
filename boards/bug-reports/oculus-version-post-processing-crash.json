@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5fcc8277e537ea3780714e0c",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T00:11:08.567337Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -201,6 +195,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-12-06T07:04:23.424Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version: 2020.4.3\n\nThis crash happens randomly -- frequently within the first 10 minutes of play -- and appears exclusive to the Oculus store version of VRChat. I have submitted logs for two instances in which I have crashed, the following errors are consistent with both of them:\n\n2020.12.05 11:28:07 Error      -  Kernel 'KEyeHistogramClear' not found\n2020.12.05 11:28:07 Exception  -  ArgumentException: Kernel 'KEyeHistogramClear' not found.\n2020.12.05 11:28:07 Error      -  Error assigning 2D texture to Invalid texture property '_HighlightRT': Dimensions must match\n2020.12.05 11:28:07 Error      -  Error assigning 2D texture to Invalid texture property '_BlurredRT': Dimensions must match\n2020.12.05 11:28:07 Error      -  Error assigning 2D texture to NONE texture property '_BlurRT1': Dimensions must match\n2020.12.05 11:28:07 Error      -  Error assigning 2D texture to NONE texture property '_BlurRT2': Dimensions must match",
   "error": null,
@@ -218,11 +213,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-12-09T00:05:27.449Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.settings"
+  ],
   "title": "Oculus version Post Processing crash",
   "trendingScore": 2951.6435502959657,
   "urlName": "oculus-version-post-processing-crash",

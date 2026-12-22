@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6695b8f1c57bfe8266fe11db",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T14:47:56.969930Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-16T00:04:01.119Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "One limitation of Unity's constraint system was the lack of multiple offsets for Rotation and Position Constraints. Meanwhile, Parent Constraints can have multiple offsets.\n\nI noticed that you followed Unity's template and only Parent Constraints have offsets for each Source.\n\nI would like to recommend that the new VRC Rotation and Position Constraints are allowed multiple offsets as well.\n\nThe work around for this particular issue is to add a copy of your Target object inside of each Source, then constrain to those duplicates with a 0 offset.\n\nOnce again, thank you so much for your work in getting these systems implemented!",
@@ -98,14 +95,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6695b8f1c57bfe8266fe11db/372483960.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6695b8f1c57bfe8266fe11db/1791589668.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-07-16T00:04:01.119Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[VRC Constraints] Rotation and Position Constraints Allow for Multiple Offsets",
   "trendingScore": 2951.336213212632,
   "updatedBy": null,

@@ -63,6 +63,7 @@ try {
     { ...authorPost, post_id: "author-absent", status: "tracked", postAuthorFacet: NO_AUTHOR_VALUE },
     { ...authorPost, post_id: "author-literal", author: { name: "No author" }, postAuthorFacet: literalAuthor },
     { ...authorPost, post_id: "author-alice", author: { name: "Alice" }, postAuthorFacet: postAuthorFacetValue("Alice") },
+    { ...authorPost, post_id: "author-alice-2", author: { name: "Alice" }, postAuthorFacet: postAuthorFacetValue("Alice") },
     { ...authorPost, post_id: "author-other-board", board: { urlName: "another-board" }, postAuthorFacet: NO_AUTHOR_VALUE },
   ]);
   const boardFilter = "board_slug:author-fixtures";
@@ -78,6 +79,15 @@ try {
     { indexName: index, params: { facetName: POST_AUTHOR_FACET, facetQuery: "NO AUTHOR", facetFilters: [boardFilter] } },
     { indexName: index, params: { facetName: POST_AUTHOR_FACET, facetQuery: "/", facetFilters: [boardFilter] } },
     { indexName: index, params: { hitsPerPage: 0, facetFilters: [boardFilter, "status:open"], facets: [POST_AUTHOR_FACET], excludeFacet: { attribute: POST_AUTHOR_FACET, values: [NO_AUTHOR_VALUE] } } },
+    {
+      indexName: index,
+      params: {
+        hitsPerPage: 0,
+        facetFilters: [boardFilter, "status:open"],
+        facets: [POST_AUTHOR_FACET],
+        maxValuesPerFacet: 1,
+      },
+    },
   ]);
   const authorResults = (authorResponse.body as unknown as { results: Array<{
     hits: Array<{ post_id: string }>;
@@ -85,9 +95,9 @@ try {
     facetHits: Array<{ value: string; count: number }>;
   }> }).results;
   assert.deepEqual(authorResults[0]?.facets[POST_AUTHOR_FACET], {
-    [NO_AUTHOR_VALUE]: 2, [literalAuthor]: 1, [postAuthorFacetValue("Alice")]: 1,
+    [NO_AUTHOR_VALUE]: 2, [literalAuthor]: 1, [postAuthorFacetValue("Alice")]: 2,
   });
-  assert.deepEqual(authorResults[0]?.facets.author_name, { "No author": 1, Alice: 1 });
+  assert.deepEqual(authorResults[0]?.facets.author_name, { "No author": 1, Alice: 2 });
   assert.deepEqual(authorResults[1]?.hits.map((hit) => hit.post_id), ["author-null"]);
   assert.deepEqual(authorResults[2]?.hits.map((hit) => hit.post_id).sort(), ["author-literal", "author-null"]);
   assert.deepEqual(authorResults[3]?.hits.map((hit) => hit.post_id), ["author-literal"]);
@@ -95,8 +105,42 @@ try {
     { value: NO_AUTHOR_VALUE, count: 2 }, { value: literalAuthor, count: 1 },
   ]);
   assert.deepEqual(authorResults[5]?.facetHits, []);
-  assert.deepEqual(authorResults[6]?.facets[POST_AUTHOR_FACET], { [literalAuthor]: 1, [postAuthorFacetValue("Alice")]: 1 });
+  assert.deepEqual(authorResults[6]?.facets[POST_AUTHOR_FACET], { [literalAuthor]: 1, [postAuthorFacetValue("Alice")]: 2 });
+  assert.deepEqual(authorResults[7]?.facets[POST_AUTHOR_FACET], {
+    [postAuthorFacetValue("Alice")]: 2, [NO_AUTHOR_VALUE]: 1,
+  }, "Keep the exact missing-author count when the board and status facets push it below the bucket limit");
   assert.equal((await analytics({ query: "fixture", facetFilters: combinedScope }, false)).total, 2);
   console.info("Post author facets passed against OpenSearch, including literal names, facet search and analytics");
+
+  const tagBoard = { name: "Tag fixtures", urlName: "tag-fixtures" };
+  await bulkIndex(index, [
+    { ...authorPost, board: tagBoard, post_id: "ai-tag", tags: ["groups.calendar"] },
+    { ...authorPost, board: tagBoard, post_id: "template-tag", tags: ["inclient.report"], category: { name: "Client" } },
+  ]);
+  const tagScope = "board_slug:tag-fixtures";
+  const reportTag = "tags:inclient.report";
+  const tagResponse = await search.search(false, [
+    { indexName: index, params: { facetFilters: [tagScope], facets: ["*"] } },
+    { indexName: index, params: { facetFilters: [tagScope, reportTag], facets: ["tags", "category_name"] } },
+    { indexName: index, params: { facetFilters: [tagScope], facetName: "tags", facetQuery: "inclient" } },
+    { indexName: index, params: { facetFilters: [tagScope], facets: ["tags"], excludeFacet: { attribute: "tags", values: ["inclient.report"] } } },
+  ]);
+  const tagResults = (tagResponse.body as unknown as { results: Array<{
+    hits: Array<{ post_id: string; tags: string[] }>;
+    facets: Record<string, Record<string, number>>;
+    facetHits: Array<{ value: string; count: number }>;
+  }> }).results;
+  assert.deepEqual(tagResults[0]?.facets.tags, { "groups.calendar": 1, "inclient.report": 1 });
+  assert.deepEqual(tagResults[1]?.hits.map((hit) => [hit.post_id, hit.tags]), [["template-tag", ["inclient.report"]]]);
+  assert.deepEqual(tagResults[1]?.facets.category_name, { Client: 1 });
+  assert.deepEqual(tagResults[2]?.facetHits.map(({ value, count }) => ({ value, count })), [{ value: "inclient.report", count: 1 }]);
+  assert.deepEqual(tagResults[3]?.facets.tags, { "groups.calendar": 1 });
+  const tagLucene = await search.search(true, [{ indexName: index, params: { query: 'tags.keyword:"inclient.report"' } }]);
+  const tagHitList = tagLucene.body.results[0];
+  assert.ok(tagHitList && "hits" in tagHitList);
+  assert.deepEqual(tagHitList.hits.map((hit) => hit.objectID), ["template-tag"]);
+  assert.equal((await analytics({ facetFilters: [tagScope, reportTag] }, false)).total, 1);
+  console.info("Tags passed against OpenSearch, including facet search, Lucene and analytics");
+
   console.info("analytics / Posts filter parity passed against OpenSearch (11 cases, 610 tickets); exact totals verified above 10,000 tickets");
 } finally { await deleteIndex(index); }

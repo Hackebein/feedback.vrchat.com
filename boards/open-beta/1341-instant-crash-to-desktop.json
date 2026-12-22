@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "64eda16de7682b09982c79a3",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.in-world",
-    "loc.main-menu",
-    "platforms.pc.steam",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:25:52.924202Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -493,6 +486,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-29T07:42:37.080Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In the spirit of \"If it's not in posted in canny, it doesn't exist\" even though there's very little information that can be provided.\n\nSome people are experiencing instant crashes where the game just shuts down in open beta. It has only happened twice for me.\n\nThe game was not slowing down, stuttering or experiencing anything special before simply shutting down. I thought I might have seen the Unity crash popup for literally 0.1 seconds (I was looking at my OVR toolkit overlay at the time) before I was already in the SteamVR environment and the game and popup were gone. There are no entries in Windows Event Viewer although I'm not sure if there even should be?\n\nIn my case it didn't seem to be anyone using a crasher as both times it has happened to me I joined back to the instance and it was only me who had crashed.\n\nLog from my previous crash: https://pastebin.com/vvgJD7RH. The original log is 135 megabytes probably because I have --log-debug-levels=API enabled, so I had to cut it down to the last minute before the crash.\n\nOther comments from 3 different people in the open beta discord channel:\n\n\"But yeah, 0 warning at all or a slight lag hitch and then VRChat force close to my SteamVR grid playspace I have setup.\"\n\n\"Im having this same issue, its a crash with 0 warning or lag before happening.\"\n\n\"Anyone else havign random Insta Crashes on open beta\n\nwith no crash dump ?\n\nBeen getting one per hour as well as with 1 of my friends, same kind of crash\"",
@@ -511,11 +505,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-01-11T15:38:00.911Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.in-world",
+    "loc.main-menu",
+    "platforms.pc.steam",
+    "open-beta"
+  ],
   "title": "[1341] Instant crash to \"desktop\"",
   "trendingScore": 2951.416105062831,
   "updatedBy": null,

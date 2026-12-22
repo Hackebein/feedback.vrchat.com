@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67e642509bc32a152d882910",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T21:16:53.920690Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -412,6 +407,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-28T06:31:44.749Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Regardless of which avatar you attempt to load (only personal uploaded should work) it will instantly reject the request to download and refuse to load from cache if already in cache.\n\nTried clearing cache and downloading from regular live client (which works fine in live).\n\nOptional cleaning for test\n\n1. Clear content cache in live client.\n\n2. Restart live client and allow avatars you've uploaded to load.\n\nSteps\n\n1. Launch Build & Test by any means into a test world.\n\n2. Instantly shows error robot and presents the attached error for any attempts at loading avatars.",
@@ -430,14 +426,20 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67e642509bc32a152d882910/1965393987.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67e642509bc32a152d882910/43691543.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 46,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-04-01T16:54:59.063Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "avatars.upload-performance"
+  ],
   "title": "Avatar loading always fails in Build & Test clients",
   "trendingScore": 2966.781850055071,
   "updatedBy": null,

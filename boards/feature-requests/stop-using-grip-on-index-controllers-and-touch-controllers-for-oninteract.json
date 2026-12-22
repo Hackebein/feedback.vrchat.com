@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d1bb42e580122539dabb166",
-  "aiCategories": [
-    "loc.in-world",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-15T05:50:38.039556Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -415,7 +411,7 @@
         "alias": "Cerulean Walrus",
         "aliasID": "65c2c188ed6eefce4c8dca22",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/41ca2a005a3748c1b23845bb678bce80.png",
+        "avatarURL": "https://canny-assets.io/images/8c0ad2fb8da4f6107d9120911096bf2b.png",
         "created": "2017-10-01T10:07:41.630Z",
         "name": "MotoFckr9k",
         "serviceAccount": false,
@@ -848,6 +844,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-07-02T19:44:46.043Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The grips on the Index Controllers and Oculus Touch Controllers are used for holding VRC_Pickup objects, this is logical. But, for some reason, OnInteract triggers can be activated with either the Controller Trigger or the Controller Grip. This is confusing, as the act of picking something up and the act of interacting with something (generally buttons and switches) are very different. OnInteract should be restricted to only working with the Controller Trigger to ensure that these actions are activated deliberately.",
   "error": null,
@@ -863,14 +860,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d1bb42e580122539dabb166/707768534.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d1bb42e580122539dabb166/1642201174.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 89,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-08-22T22:43:14.676Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.controls"
+  ],
   "title": "Stop using grip on Index Controllers and Touch Controllers for OnInteract",
   "trendingScore": 2951.6924850628307,
   "urlName": "stop-using-grip-on-index-controllers-and-touch-controllers-for-oninteract",

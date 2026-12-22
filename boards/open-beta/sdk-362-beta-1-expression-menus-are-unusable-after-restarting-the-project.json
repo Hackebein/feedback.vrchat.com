@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66a178409f45b23709415c0d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-08-01T21:40:50.135215Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -164,6 +160,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-24T21:55:12.667Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nThe new Expression Menu seems to be quite buggy and tend to break a lot for me. They also produce quite a lot of Error Logs.\n\nThe only way I found to repeatability break them was by restarting Unity, I tried this in multiple new Projects.\n\nOne thing to note is that as soon as it's broken the Icon for it in the Project Tab is also gone.\n\nAnother thing to note is that another person had the same issue but it just randomly started working for them and others don't have this issue at all.\n\n**Reproduction Steps:**\n\n1. Make a new Project using the beta SDK\n\n2. Create a new Expression Menu with a few things in it\n\n   - should still work as normal at this point\n\n3. Restart Unity\n\n   - Expression Menu is now broken\n\nCreating a new Expression Menu also works even after the first restart, but as soon as I restart again it breaks.\n\n# Expected Behaviour:\n\nThey should still work normally, even after restarting the Project.\n\n# Attachments:\n\nHere is a download link to a project with broken Expression Menus inside. If you can't download this due to security reasons please let me know what else I can do to provide examples.\n\nhttps://drive.google.com/file/d/1A88zvYjWdBuRgPPzrhfdUUMWJi__r6Ct/view?usp=sharing\n\nHere are a few screenshots showing the broken Menus and Error messages:",
@@ -188,11 +185,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66a178409f45b23709415c0d/836348187.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-31T19:48:26.449Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "[SDK 3.6.2, beta 1] Expression Menus are unusable after restarting the Project",
   "trendingScore": 2951.3723943353175,
   "updatedBy": null,
@@ -278,7 +280,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

@@ -1,9 +1,5 @@
 {
   "_id": "69841de467b5b148d89bb664",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-12T21:51:18.501627Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-05T04:34:44.062Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "VRChat Contact Receivers do not consistently fire their trigger parameters if a Contact Sender is already within the receiver's radius upon initialization (e.g., when an avatar first loads, or when an object is enabled). The contact is only recognized after the Sender exits and re-enters the radius.\n\nReproduction Steps:\n\nSetup an avatar with a Contact Receiver (Type: Proximity or Constant) and a Contact Sender.\n\n- Ensure the Sender is positioned inside the Receiver's radius by default.\n\n- Load the avatar in-game or toggle the game object containing the Contact Sender 'ON'.\n\n- Observed Result: The Animator parameter associated with the Receiver does not update/trigger. The contact is ignored until movement occurs.\n\n- Expected Result: The Contact system should perform an immediate check on OnEnable to see if a valid Sender is already present and update the parameter accordingly.\n\nImpact: This breaks \"passive\" avatar features, such as clothing that reacts to the wearer's own body or props that should be \"attached\" or \"active\" by default based on proximity. It requires users to move their limbs or toggle objects twice to get the system to \"wake up.\"",
@@ -94,14 +91,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69841de467b5b148d89bb664/1599291401.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69841de467b5b148d89bb664/1059458123.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-02-05T04:34:44.062Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Contact Receivers fail to trigger OnEnter if starting in an overlapped state with a Sender",
   "trendingScore": 2956.3684300332143,
   "updatedBy": null,

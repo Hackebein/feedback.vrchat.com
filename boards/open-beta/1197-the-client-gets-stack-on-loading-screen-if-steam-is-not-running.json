@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6283a10577bedf0b6e12077c",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.loading-screen",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:11:22.435222Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-17T13:20:05.337Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The client gets stack on loading screen if you haven't run `steam.exe` before launching `VRChat.exe` directly.\n- For example, this can happen doing \"Local Testing\" with the SDK.\n- Live version can run without running `steam.exe`.\n\n# Log\n```\n2022.05.17 20:50:20 Error      -  [Always] Failed to initialize Steam connection!\n2022.05.17 20:50:20 Error      -  [Always] Caught Exception: SteamApi_Init returned false. Steam isn't running, couldn't find Steam, App ID is ureleased, Don't own App ID.\n  at Steamworks.SteamClient.Init (System.UInt32 appid, System.Boolean asyncCallbacks) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Steam.SteamManager.ÏÎÌÍÏÎÍÌÎÎÎÍÏÌÌÌÎÍÏÌÎÌÌ () [0x00000] in <00000000000000000000000000000000>:0 \n  at ÌÍÍÍÏÏÍÍÍÎÎÌÌÍÌÎÌÎÍÏÌÌÍ+ÎÏÌÌÏÏÏÌÏÌÍÎÍÌÌÏÎÍÏÌÌÌÎ.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 \n  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <00000000000000000000000000000000>:0 \n2022.05.17 20:50:20 Exception  -  Object reference not set to an instance of an object.\n  at Steamworks.SteamUtils.get_IsRunningOnSteamDeck () [0x00000] in <00000000000000000000000000000000>:0 \n  at ÌÍÍÍÏÏÍÍÍÎÎÌÌÍÌÎÌÎÍÏÌÌÍ+ÎÏÌÌÏÏÏÌÏÌÍÎÍÌÌÏÎÍÏÌÌÌÎ.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 \n  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <00000000000000000000000000000000>:0 \n```",
   "error": null,
@@ -139,11 +135,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-05-25T00:56:31.888Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.loading-screen",
+    "platforms.pc.steam"
+  ],
   "title": "[1197] the client gets stack on loading screen if steam is not running",
   "trendingScore": 2951.5705838078707,
   "urlName": "1197-the-client-gets-stack-on-loading-screen-if-steam-is-not-running",

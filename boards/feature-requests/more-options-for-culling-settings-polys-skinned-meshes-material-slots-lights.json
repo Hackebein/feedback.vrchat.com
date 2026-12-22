@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68b88b981142224fb9f910ce",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T17:40:42.739991Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-03T18:40:24.122Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I'd like to have more options for avatar hiding, being able to hide based on criteria other than just rank or texture memory:\n\n>Number of polygons\n\n>Number of skinned meshes\n\n>Number of material slots\n\n>Number of lights \n\nAll of these would be adjusted the same way as the existing compressed/uncompressed texture memory, where you can set the specific number threshold in increments.\n\nThis would make it easier to differentiate avatars that are barely over the very poor limit from those who are just horridly unoptimized.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68b88b981142224fb9f910ce/117375828.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-09-03T18:40:24.122Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "client.settings"
+  ],
   "title": "More options for culling settings (polys, skinned meshes, material slots, lights)",
   "trendingScore": 2951.2612868948413,
   "updatedBy": null,

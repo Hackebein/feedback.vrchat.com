@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5fe757150207c14114d9d8c9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:27.413261Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -493,6 +489,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-12-26T15:30:29.550Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It should be possible to set a variable on an animator controller that is assigned to a station. This way, a character could for example procedurally change the pose on a vehicle using blend trees or we could switch between different poses on demand while the player is in the station. \nThis would also be very useful to circumvent a lot of restrictions that make the use of stations very limited right now, like rotating an avatar on a station without rotating the viewpoint to deliver a motionsickness-free experience.\nThose are the functions that should be available on a VRCStation:\nVRCStation.SetAnimatorFloat(\"floatVariableName\",floatValue);\nVRCStation.SetBool(\"boolVariableName\",boolValue);\nVRCStation.SetTrigger(\"triggerName\");",
   "error": null,
@@ -508,14 +505,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5fe757150207c14114d9d8c9/1825252373.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5fe757150207c14114d9d8c9/1962186775.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 109,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-09-06T15:43:17.414Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose Animation Parameters on Stations",
   "trendingScore": 2966.9699332807622,
   "urlName": "expose-animation-parameters-on-stations",
@@ -941,7 +943,7 @@
       "alias": "Binding Cricket",
       "aliasID": "65c28339ed6eefce4cc2dcf3",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1073f79e016fa25d4a0331ec2205102d.png",
+      "avatarURL": "https://canny-assets.io/images/d98f83fb10eb70ad3168cdc7d9ddbce7.png",
       "companies": [],
       "name": "Avislime",
       "urlName": null,

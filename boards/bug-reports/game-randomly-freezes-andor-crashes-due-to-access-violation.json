@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60e34dd54dd51315011a7d6b",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-11T00:32:01.171263Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-05T18:22:13.833Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I could never actually find out why before, as nothing ever showed up upon crashing, it just closed, but this time for some reason it showed a window that let me open visual studio for debugging and the cause appears to be an access violation in unityplayer.dll.\n\nMy hard drive is not full.\nMy memory is not being maxed out (I have 24gb).\nIt happens in both vr and desktop (ruling out steamvr as the cause as someone else had suggested).\nIt specifically appears to happen when any event in game is triggered. A current list of things that have had my game crash right after are:\nPlaying an animation\nOpening the menu\nWhen the menu loads more items\nChanging avatars (myself or anyone else)",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-07-05T18:22:13.833Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "Game randomly freezes and/or crashes due to access violation.",
   "trendingScore": 2951.616333422619,
   "urlName": "game-randomly-freezes-andor-crashes-due-to-access-violation",

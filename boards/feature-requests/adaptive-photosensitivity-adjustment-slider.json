@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66cd42f33eb25a83bc8d961d",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T16:18:41.652152Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-27T03:07:31.329Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "So we've got the color-blind filters, and the brightness and bloom sliders, which are all wonderful accessibility features. However, it's still possible to have rapidly flashing lights show up unexpectedly (either via avatars, worlds, or video feeds).\n\nNow, while the existing sliders help significantly, they also take away from the visuals of static worlds that aren't trying to strobe the users. And, because the effect is constant, it's something people may react with instead of use constantly. If there was a more adaptive safeguard, it could stay on without affecting the visuals of most worlds and avatars.\n\nPost-Processing Stack v2 has the Auto Exposure effect, which mimics our pupils dilating in response to changing light conditions. A similar effect could be made to mimic squinting in response to flashing lights. Auto Exposure generates a histogram of the average luminance value on the screen, and this histogram could be used to calculate the rate of change, whose smoothed maximum could drive a brightness & contrast adjustment. This would allow the effect to stay invisible until rapidly changing light is detected, where the screen would fade the filter in, darkening the screen and lowering the contrast to lessen impact of harsh and repeated color changes.\n\nSo, worlds with high contrast, static visuals would keep their full color range, while worlds with flashing effects would be toned down to the user's comfort level. It'd be a bit more work than a color remap , and require fine-tuning and feedback from the community, but the benefit of safeguarding against headaches & seizures seems worth the effort:)",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66cd42f33eb25a83bc8d961d/372577982.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-27T03:07:31.329Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings"
+  ],
   "title": "Adaptive Photosensitivity Adjustment Slider",
   "trendingScore": 2951.359698807871,
   "updatedBy": null,

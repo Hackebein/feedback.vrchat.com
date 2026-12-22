@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "610c9479e1293d02c5435d69",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T19:14:44.534623Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-06T01:46:33.420Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Editor version: 2019.4.29f1\nSDK version: VRCSDK3-WORLD-2021.08.04.15.07_Public\n'UnityEngine.UI.ColorBlock.defaultColorBlock' is no longer exposed to Udon. This causes Udon graphs and U# scripts that were previously using 'ColorBlock.defaultColorBlock' to throw errors.",
   "error": null,
@@ -144,11 +141,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-08-17T18:47:52.241Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "'ColorBlock.defaultColorBlock' no longer exposed to Udon.",
   "trendingScore": 2951.6092412665344,
   "urlName": "colorblockdefaultcolorblock-no-longer-exposed-to-udon",

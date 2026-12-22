@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "644318985c84720923ea61ac",
-  "aiCategories": [
-    "loc.in-world",
-    "client.chatbox",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-12T21:33:47.026857Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -216,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-21T23:13:28.655Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If open chatbox in some VRCStation, \"Gounded\" turn to false and VelocityY start to increase.\n\nI confirmed this issue occur in movable VRCStation (in https://vrchat.com/home/world/wrld_e055f1a3-6fcb-4d19-9945-f0a1c92cc19b), VRCStation in Avatar, and hight changable VRCStation.\n\nVRCStation in \"VRChat Home\" does not occur this issue.\n\nThis issue does not directly affect to avatar pose (normaly , avatar pose is controled by Sitting layer or VRCStation's Animator), but it has occur unintentionally tracking control setting by some layer, and unintentionally tracking causes strange pose.",
   "error": null,
@@ -234,14 +230,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/644318985c84720923ea61ac/496298440.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/644318985c84720923ea61ac/1045579892.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-04-24T18:39:59.249Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.chatbox",
+    "client.controls"
+  ],
   "title": "Chatbox is make disable \"Grounded\" and VelocityY stopper",
   "trendingScore": 2951.404217299934,
   "updatedBy": null,

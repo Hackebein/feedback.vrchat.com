@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63822e490c04e0436edee51c",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:17:36.589419Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -252,6 +248,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-26T15:18:33.457Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The Ik is bad for remote players with FBT in sdk2 avatars. It's a bit hard to describe, but it seems very 'floaty' like legs aren't connected to floor.\nSmall video example:\nhttps://clips.twitch.tv/SlipperyFunnyPassionfruitTheTarFu-PGkO4T_5SmY6arKh\nThe 'nanachi' type avatars are sdk2. \nLocal ik for sdk2 avatars seemed to be ok.",
   "error": null,
@@ -269,11 +266,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-12-07T02:26:36.168Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "[1261]Network Ik for players in SDK2 avatars with fullbody tracking is quite bad",
   "trendingScore": 2951.4958490476192,
   "updatedBy": null,

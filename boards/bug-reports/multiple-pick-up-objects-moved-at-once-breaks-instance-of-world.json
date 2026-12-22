@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c02ff8085e6af69b6275949",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-12T23:43:29.004855Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -211,6 +207,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-01T21:39:12.057Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Essentially, when you have multiple objects with pick-up scripts move all at once (Example being using another object with collision to force move them all), it breaks the instance of the world.\n\nWhen the instance of the world breaks, you get the tooltip that your able to pick up something even if nothing is in range, and you can 'grab', but nothing is grabbed. It seems that any interactable objects no longer become interactable as well due to this.\n\nI've had this happen on my world, and another world as well, both results happened when the stated above situation happened.\n\nHeres a slight picture so you can see what I sorta mean, or atleast, just imagine all these pickups being moved at one time by another pickup. That's essentially what broke the world.",
   "error": null,
@@ -229,11 +226,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-18T22:08:47.888Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "Multiple Pick-up objects moved at once breaks instance of world",
   "trendingScore": 2951.454917142857,
   "urlName": "multiple-pick-up-objects-moved-at-once-breaks-instance-of-world",

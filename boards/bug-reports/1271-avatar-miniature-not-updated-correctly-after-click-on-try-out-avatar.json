@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "638b7758858193584c980fd5",
-  "aiCategories": [
-    "loc.main-menu",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T14:40:20.846262Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-03T16:20:40.891Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In older versions, i know the avatar miniature preview will updated what you have now using on yourself.\n\nBut click on try-out avatars (like on vket booths) i noticed when i open the avatar page, the preview is not updated and still show earlier used avatar.\n\nThis problem is not seen in earlier versions (old Menu system works correctly) but this newer Menu system at version 1271 seems forgot update it immediately.\n\nIt will show correct miniature if i click on other avatar group tab. But it's not nice done, kinda less good result. We cant also check immediately avatar details this way.\n\nYou cant also favorite the just clicked try-out avatar, because there is still wrong avatar.\n\nI know if you click on other avatars, it will show own preview. The point is more if you picked another avatar on world, it should show preview of it when open avatar page, and buttons below should give me option to check details or favorite it. Extra clicks around feels bit weird to show correct avatar miniature. It just doesn't feel right what is supposed (from my years experience with menu system). I will see it as update bug because i am forced to click around to get correct miniature.\n\nIt's small \"less nice\" bug, it should showed immediately correct miniature, not previous used.\n\nI suggest fix this \"not nice done\" bug so it works what is supposed. :)",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-03T16:20:40.892Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "avatars.descriptor"
+  ],
   "title": "[1271] Avatar miniature not updated correctly after click on try-out avatar.",
   "trendingScore": 2951.4971240790346,
   "urlName": "1271-avatar-miniature-not-updated-correctly-after-click-on-try-out-avatar",

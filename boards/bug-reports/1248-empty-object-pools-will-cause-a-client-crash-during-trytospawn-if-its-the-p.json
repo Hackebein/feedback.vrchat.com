@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "634e06a64dcf3c03a6fb9b72",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T14:37:26.913430Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Aegean Llama",
     "aliasID": "65c2756eed6eefce4c9617c7",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/1c41927d2ba4dcf40bf1256cbb065426.png",
+    "avatarURL": "https://canny-assets.io/images/f0e47e1defffb0b599c8dc8eeaaa6330.png",
     "created": "2020-04-05T12:35:14.620Z",
     "name": "Whaddageek",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-18T01:51:34.153Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "To reproduce;  Enter, or make, a world with an ObjectPool of PickUp objects in it and have two players in the world (eg; push button, a ball spawns).  Have player one spawn the entire compliment of objects in the Pool without player two attempting to do so at all.  If Player two's first interaction with the pool is while it's empty, their client will immediately crash.\nIf Player two has previously successfully spawned an object from the Pool and either attempt to spawn from an empty Object Pool, a crash will not occur.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-18T01:51:34.153Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "[1248] Empty Object Pools will cause a client crash during TryToSpawn if it's the player's first time interacting with the ObjectPool.",
   "trendingScore": 2951.512778730159,
   "urlName": "1248-empty-object-pools-will-cause-a-client-crash-during-trytospawn-if-its-the-p",
@@ -85,7 +87,7 @@
       "alias": "Aegean Llama",
       "aliasID": "65c2756eed6eefce4c9617c7",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1c41927d2ba4dcf40bf1256cbb065426.png",
+      "avatarURL": "https://canny-assets.io/images/f0e47e1defffb0b599c8dc8eeaaa6330.png",
       "companies": [],
       "name": "Whaddageek",
       "urlName": null,

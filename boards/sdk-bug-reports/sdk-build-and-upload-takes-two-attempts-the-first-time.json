@@ -1,9 +1,5 @@
 {
   "_id": "69d83ffff6b6572d8815601b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-10-24T22:58:23.063055Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -121,6 +117,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-10T00:10:39.601Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When trying to build and upload a world, it'll often fail the first time silently as though you'd never asked it to build at all. It fails after having done everything bar the upload and just drops back to the normal Unity state with no popup errors and nothing in the SDK window itself to imply any problems.\n\nThe only indication of any issue are the following errors that remain in the console after the silently failed build. All subsequent builds will work fine, without issue. The issue is specifically with the first attempted build.\n\nThe errors in the console are attached as an image.",
@@ -139,14 +136,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69d83ffff6b6572d8815601b/1429502951.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69d83ffff6b6572d8815601b/1978784403.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-04-14T16:13:38.099Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "SDK \"Build and Upload\" Takes Two Attempts the First Time",
   "trendingScore": 2951.1998513242233,
   "updatedBy": null,

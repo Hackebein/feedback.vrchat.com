@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "637e3449e99204212198f601",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T13:59:11.763259Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-23T14:55:05.236Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When using a station and the value of Upright is above 0.65, the body twist weirdly.\nBut entering a station with an Upright value below 0.65 will not do that.\nUpright 0.65 is the threshold when auto-footsteps turn on & off.\nWhen using a station, it should act the same way as if the auto-footsteps is disable in the avatar descriptor.\n\nA sync parameter could be added, so we could disable auto-footstep on the fly.",
   "error": null,
@@ -57,11 +54,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-11-23T14:55:05.237Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "[FEEDBACK] Disable auto-footsteps when using a station",
   "trendingScore": 2951.500406939484,
   "urlName": "feedback-disable-auto-footsteps-when-using-a-station",

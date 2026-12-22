@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e1ff1b4f298e06935936545",
-  "aiCategories": [
-    "loc.in-world",
-    "open-beta",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T01:52:28.820989Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -268,6 +263,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-01-16T05:16:36.254Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As of the Udon additions to the beta, Teleport Player will randomly get deferred and break portals in my world. \nYou get warnings like this printed to the log:\n2020.01.15 20:49:56 Warning    -  [VRC_TriggerInternal] ExecPortalTeleport deferred event TeleportPlayer type Custom because waiting for TeleportTarget to ready\nRepro: go to my Camera Test world wrld_91805f98-fd56-497a-bf7e-772e434efb84\nTurn on portals, and turn to the right and go through one of the portals while facing it. You will probably be left at the portal and see the stars instead of having gone through it. \nThe deferred teleports don't seem to happen as much if you go through the portals sideways.",
   "error": null,
@@ -286,11 +282,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e1ff1b4f298e06935936545/176828882.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-31T22:53:26.427Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "open-beta",
+    "sdk.udon"
+  ],
   "title": "[894] Teleport Player action randomly gets deferred and breaks things",
   "trendingScore": 2951.635993444114,
   "urlName": "894-teleport-player-action-randomly-gets-deferred-and-breaks-things",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e94a893019d2f253b881162",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-15T06:00:07.072995Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-13T17:59:47.375Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently the falling animation only plays when the user is locomoting when falling, and if you stand still while falling it plays the idle animation instead.\nI think it would look better if this wasn't the case.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-13T17:59:47.375Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "Play falling animation properly",
   "trendingScore": 2951.6752200611772,
   "urlName": "play-falling-animation-properly",

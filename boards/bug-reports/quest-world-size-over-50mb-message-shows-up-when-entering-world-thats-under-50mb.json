@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5cea31c4349c7f6b0836db55",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "loc.loading-screen",
-    "platforms.standalone-vr.quest",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T00:58:28.515585Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-26T06:27:16.163Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The message will pop up occasionally when loading into worlds that are under 50MB. \n\nIt usually happens after several consecutive world changes or when loading larger worlds(~40+MB).",
   "error": null,
@@ -98,11 +93,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-05-26T06:27:16.163Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "loc.loading-screen",
+    "platforms.standalone-vr.quest",
+    "worlds.travel"
+  ],
   "title": "[Quest] \"World size over 50MB\" message shows up when entering world that's under 50MB",
   "trendingScore": 2951.700762703373,
   "urlName": "quest-world-size-over-50mb-message-shows-up-when-entering-world-thats-under-50mb",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d3bdde2f1996f0926ed1b14",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "audio.voice",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-14T01:50:49.144256Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -202,6 +197,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-07-27T05:15:14.948Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When an avatar with an audio source with an ONSPAudioSource component enters a VRC_Player Audio Override region with the default settings for avatar audio, the audio seems to become quieter. This should not happen, as the documentation states that these settings are the default that is applied when no VRC_Player Audio Override is in effect.\n\nONSPAudioSourceのあるアバター音源が、アバター音源設定がデフォルトのままのVRC_Player Audio Overrideに入ると、音が小さくなる。資料によると、このデフォルト値はどのVRC_Player Audio Overrideに入ってない状態と同じ値のはずなので、この現象はバグだと思われます。\n\nSample video: https://www.youtube.com/watch?v=MsS-ZE8H-lA&feature=youtu.be\nTest world: https://www.vrchat.net/home/world/wrld_03f17561-5b91-4472-90e6-4ef148da2d6b\nAudio configuration: First image in https://twitter.com/Aetoriz_in_VR/status/1154976117389848576",
   "error": null,
@@ -220,11 +216,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d3bdde2f1996f0926ed1b14/2100313160.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-07-30T06:16:57.884Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "audio.voice",
+    "platforms.cross-platform"
+  ],
   "title": "[820] Avatar audio sources with an ONSPAudioSource become quieter with the default VRC_Player Audio Override settings",
   "trendingScore": 2951.6950412020506,
   "urlName": "820-avatar-audio-sources-with-an-onspaudiosource-become-quieter-with-the-default",

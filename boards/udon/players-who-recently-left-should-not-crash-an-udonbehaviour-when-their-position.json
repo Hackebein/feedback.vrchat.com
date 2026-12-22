@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5fb45ef751ac373b8feddac9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:52:04.704035Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -165,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-17T23:38:31.921Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, VRCPlayerAPI::GetPosition and VRCPlayerAPI::GetRotation are unsafe calls.\nThese two calls are to dummy API objects and should be safe at all times.\nIf a player has recently left, it should return their last position or last rotation, or the default values for Vector3 and Quaternion.",
   "error": null,
@@ -182,11 +179,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-02-23T21:11:55.662Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Players who recently left should not crash an UdonBehaviour when their position or rotation is checked.",
   "trendingScore": 2951.6328523511906,
   "urlName": "players-who-recently-left-should-not-crash-an-udonbehaviour-when-their-position",

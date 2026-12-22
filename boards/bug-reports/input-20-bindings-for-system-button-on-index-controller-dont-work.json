@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66c3c84f4339f90246d2ab8e",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-12T22:48:39.835851Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -122,6 +117,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-19T22:33:51.858Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open VRChat\n\n2. Open VRChat SteamVR Bindings\n\n3. Bind the left (or right) \"System\" button to a function (such as Earmuffs Toggle)\n\n4. Open Steam Dashboard SteamVR Bindings\n\n5. Disable the left (or right) \"System\" button bindings (to avoid conflictions with VRChat)\n\n6. In VRChat, attempt to press the left (or right) \"System\" button to turn on Earmuffs.\n\n--- Nothing happens.",
@@ -141,11 +137,17 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 0,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-19T22:33:51.858Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "Input 2.0 bindings for \"System\" button on Index controller don't work.",
   "trendingScore": 2951.346947025463,
   "updatedBy": null,

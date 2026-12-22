@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "609faf00f2700c19cf088985",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T03:13:54.445865Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-15T11:22:40.521Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I have a few avatars in my scene, that are all based on one prefab and have only minor changes.\nWhenever I upload them I need to upload all.\nhowever they are not sorted in the order they should be in, which makes it harder to see which one the last was I uploaded, and which one the next would be.\nTherefore I dug a bit into C# list sorting and added this line to VRCSdkControlPanelAvatarBuilder.cs\nallAvatars.Sort((descriptor1, descriptor2) => string.Compare(descriptor1.gameObject.name, descriptor2.gameObject.name, StringComparison.CurrentCultureIgnoreCase));\nI hope you can implement it in the SDK, so that everyone can enjoy a sorted avatar list.\nbefore and after attatched",
   "error": null,
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-15T11:22:40.521Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[Feature request] [VRCSDK(3)] Sort avatars in builder panel (code provided)",
   "trendingScore": 2951.6225241352513,
   "urlName": "feature-request-vrcsdk3-sort-avatars-in-builder-panel-code-provided",

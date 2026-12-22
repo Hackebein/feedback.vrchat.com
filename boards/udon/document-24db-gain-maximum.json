@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "668201a3309517e7e88b85a6",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "web.docs"
-  ],
   "aiTaggedAt": "2026-06-14T03:14:01.819885Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -88,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-01T01:08:51.859Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've been wondering why turning up the gain on a VRCSpatialAudioSource in a world didn't seem to be doing anything, when the documentation page says that there's only a limit for avatars, of 10db:  https://creators.vrchat.com/worlds/components/vrc_spatialaudiosource/\n\nHowever, after googling around some more, I found an old Medium article that says there's a limit for worlds too, of 24db:  https://medium.com/vrchat/vrchat-the-sound-of-progress-3c4ab4fb5472\n\nIf that's accurate, please put it in the actual documentation!  (In fact, maybe have the component automatically set its gain value back down to the limit when a world creator tries to set it higher in the inspector?)",
@@ -107,11 +103,17 @@
   "ogImageURL": "https://canny.io/images/og/58c62e995865713647a7115d/posts/668201a3309517e7e88b85a6/1874505821.jpg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-07-17T16:57:36.145Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "web.docs"
+  ],
   "title": "Document 24db gain maximum",
   "trendingScore": 2951.3759694775135,
   "updatedBy": null,

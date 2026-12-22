@@ -1,10 +1,5 @@
 {
   "_id": "68d599a608e4f225ea751805",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-11-27T22:42:31.787146Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-25T19:36:06.979Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "For the past couple of days, YouTube links in AVPro-based video players all seem to load fine. However, in Unity-based video players, a YouTube link will produce the following error in the log:\n\n- 2025.09.25 15:22:24 Warning    -  [Video Playback] ERROR: [youtube] 6Vpsum1DBCM: Requested format is not available. Use --list-formats for a list of available formats\n\n- 2025.09.25 15:22:24 Debug      -  [Video Playback] URL 'https://www.youtube.com/watch?v=6Vpsum1DBCM' resolved to 'https://www.youtube.com/watch?v=6Vpsum1DBCM'\n\nThe video will then, of course, fail to play at all.\n\nIt seems this is not the first time this issue has occurred. What is it about the Unity player that causes it to have this issue? If it resolves URLs using the same method as the AVPro player, why do those links break only with Unity? It seems weird, but if there's a technical reason behind it, I'd be interested to know.",
@@ -95,14 +91,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68d599a608e4f225ea751805/169157729.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68d599a608e4f225ea751805/1404952845.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-09-25T19:36:06.979Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.video"
+  ],
   "title": "UdonSyncPlayer (Unity) won't play YouTube videos, AVPro appears fine",
   "trendingScore": 2951.2560649074076,
   "updatedBy": null,

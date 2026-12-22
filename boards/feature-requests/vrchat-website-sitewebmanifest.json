@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "666a9e549986e5aebe1b295b",
-  "aiCategories": [
-    "loc.website",
-    "web.home"
-  ],
   "aiTaggedAt": "2026-06-13T14:48:04.076803Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-13T07:23:00.011Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Please point the parameter of start_url of \"https://assets.vrchat.com/www/favicons/site.webmanifest\" to `https://vrchat.com/home` rather than `https://vrchat.com`. \n\nBecause of the root level redirect of `vrchat.com` to `hello.vrchat.com`, creating a home screen shortcut on iOS will only ever open hello.vrchat.com, rather than the logged in homepage at https://vrchat.com/home.\n\nhttps://developer.mozilla.org/en-US/docs/Web/Manifest/start_url\n\nBy making this change, those that create a home screen shortcut while on their dashboard should load into the correct area. You already have logic that will send them to the login page if they aren't logged in, so this should function as expected.",
@@ -143,11 +140,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/666a9e549986e5aebe1b295b/331534240.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-07-30T16:03:30.962Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.home"
+  ],
   "title": "VRChat Website site.webmanifest",
   "trendingScore": 2951.3730720122358,
   "updatedBy": "63c648149bba110bcfb03313",

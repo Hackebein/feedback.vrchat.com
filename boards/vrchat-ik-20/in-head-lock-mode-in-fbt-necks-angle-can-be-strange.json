@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "621db7a93c09e73bb732d027",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:21:33.953989Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -252,6 +248,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-01T06:05:29.259Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In head lock mode, the neck can sometimes default to bending at a strange angle. As you can see by how the choker looks in these screenshots, in the first image its bent back in head lock mode. The second is the default position in t-pose mode.\nI believe this happens when the neck isn't straight in the rig. I tried straightening out the neck in blender (image 3 pre-straighten, image 4 post-straighten, top bone is head, middle is neck, bottom is chest) and it appeared to resolve the issue, but I assume not all avatars with this potential problem can easily be fixed simply because the author doesn't have the know how nor uploaded it.",
   "error": null,
@@ -272,14 +269,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/621db7a93c09e73bb732d027/172247290.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/621db7a93c09e73bb732d027/92358694.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-09-01T03:03:56.701Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "In head lock mode in FBT, neck's angle can be strange",
   "trendingScore": 2951.440758139881,
   "urlName": "in-head-lock-mode-in-fbt-necks-angle-can-be-strange",

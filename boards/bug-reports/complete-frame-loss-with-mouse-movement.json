@@ -1,10 +1,5 @@
 {
   "_id": "69704c637a44b790cb268658",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-09-11T16:48:27.221986Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -485,6 +480,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-01-21T03:47:47.332Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Desktop mode, started happening maybe last or recent update and my only clue I've heard it's something to do with EAC or mouse sensitivity. I use 3.2K DPI, but changing the value did not appear to help. The effect is unnoticeable when you begin existing, but it just gets worse. It appears to happen on any world. After a while of existing, the symptoms manifest in full effect.\n\nExample: I join any random world, game operates at 40–60 fps, I shake my mouse really fast side to side and the frames drop completely when the mouse is in motion and the frames are updated only in the far left and right positions of shaking, or the displayed fps goes to 10 or worse. Walking around is entirely smooth but if panning your view with your mouse is introduced to the locomotion, the frame is completely frozen and waits until I stop moving it, and it is updated again, making the effect look like teleporting.\n\nI hope I explained this well. \n\n(attachment size limit) I also recorded and uploaded an unlisted YT video to showcase the effect: https://www.youtube.com/watch?v=8N7BRIOS5mU\n\nNot recording game or using discord overlay.\n\nI don't think gpu is a problem here, but I did update it not so long ago and maybe the up-to-date one was just caca, so I decided to just try lowering to older gpu driver (from rtx 4060 591.74 game ready driver to 581.57 studio driver.) The issue still manifests the same way within some minutes.\n\nHopefully any of this info is useful and I would provide more if needed.",
@@ -501,14 +497,20 @@
   "mergeCount": 2,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69704c637a44b790cb268658/1877870516.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69704c637a44b790cb268658/970600184.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-09-11T16:43:32.791Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "Complete frame loss with mouse movement.",
   "trendingScore": 2951.1914848291726,
   "updatedBy": null,

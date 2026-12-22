@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60cead52ea6fc44f224f3760",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:55:13.933865Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-20T02:52:02.958Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When the player is grounded, setting velocity is extremely inconsistent and results in it not working as intended. The only solution I have found for this is to teleport the player upwards slightly before applying the velocity, which makes me believe it is the IsGrounded bug that was marked as complete last year.\nExample World: https://vrchat.com/home/launch?worldId=wrld_992e65f2-8024-417c-977c-50e03b36175b\nIn this example world you can double jump, but for the first jump you'll notice that the player seems to stick to the ground.",
   "error": null,
@@ -96,14 +93,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60cead52ea6fc44f224f3760/1713756423.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60cead52ea6fc44f224f3760/711947813.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-06-20T02:52:02.958Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "SetVelocity extreme inconsistent when the player is grounded, causing it to not work.",
   "trendingScore": 2951.617499462632,
   "urlName": "setvelocity-extreme-inconsistent-when-the-player-is-grounded-causing-it-to-not-w",

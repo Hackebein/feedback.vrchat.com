@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f1080ee485c0f444e5cb594",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T13:53:13.645821Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -165,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-16T16:31:42.724Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Even when avatar's mouth is moving, Viseme parameter isn't changed.\nIt's maybe a bug. (or Viseme is not lipsync parameter?)",
   "error": null,
@@ -183,11 +180,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f1080ee485c0f444e5cb594/1273972526.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-07-16T16:31:42.724Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "[BUG] Viseme parameter is always 0 in debug window",
   "trendingScore": 2951.6607615195107,
   "urlName": "bug-viseme-parameter-is-always-0-in-debug-window",

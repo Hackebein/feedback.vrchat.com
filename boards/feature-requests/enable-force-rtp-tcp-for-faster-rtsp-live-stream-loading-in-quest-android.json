@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "674c94db1f4c98e8483d26a8",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "worlds.video",
-    "platforms.standalone-vr.quest"
-  ],
   "aiTaggedAt": "2026-07-28T18:05:55.332898Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -464,6 +458,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-01T16:54:51.068Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "AVPro Video has an option \"Force RTP TCP\" to force Android ExoPlayer to play RTSP live stream with TCP.\n\nThis is disabled by default. So currently it seems that underlying ExoPlayer tries to connect with UDP firstly, then fallback to TCP. This fallback causes about 10 seconds delay to play our TopazChat live stream (and also VRCDN).\n\nEnabling this option will skip UDP connection trying, so the time to start playback could be faster.\n\nPlaying RTSP source with UDP will not be used commonly, because most users connect Quest to their routers with NAT enabled. RTSP itself has no mechanism to connect UDP over NAT, so RTSP over UDP will be used only in LAN which is not a main usage of VRChat.",
@@ -485,11 +480,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/674c94db1f4c98e8483d26a8/514107346.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 151,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-07-27T19:06:31.197Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "worlds.video",
+    "platforms.standalone-vr.quest"
+  ],
   "title": "Enable \"Force RTP TCP\" for faster RTSP live stream loading in Quest/Android",
   "trendingScore": 2960.6903210467863,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "676c0dc307d4f2192eca8e71",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-16T03:11:43.269420Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-25T13:50:59.382Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When changing an avatar, modifying the pose causes the Tracking Control for all avatars used by the player to be incorrectly assigned.\n\nAttached is a video demonstrating the issue: \n\nhttps://www.youtube.com/watch?v=wWZs3PQU13Y\n\n1. At the start of the video, the bug is already present.\n\nEven after changing to a different avatar or using the Reset Avatar menu, the Tracking Control remains in an abnormal state.\n\nThe Debug window does not show any issues.\n\n2. At 00:24, the VRC Station function is used to reassign the Tracking Control.\n\n-> Once the Tracking Control is reassigned, the pose returns to normal.\n\n3. From 00:24 to 00:52, changing avatars does not reproduce the issue.\n\nHowever, from 00:52 to 00:54, when changing the avatar, the Tracking Control bug reappears.\n\n* All other players are experiencing the same issue as well.\n\nPlease look into this.",
@@ -97,14 +94,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/676c0dc307d4f2192eca8e71/155318908.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/676c0dc307d4f2192eca8e71/393486160.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-01-06T18:29:38.862Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "When the avatar is changed, modifying the pose results in the Tracking Control being incorrectly assigned for all avatars used by the player.",
   "trendingScore": 2951.3222706762567,
   "updatedBy": null,

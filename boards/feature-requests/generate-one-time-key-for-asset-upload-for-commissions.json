@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5db37bfd39af7a49317c672d",
-  "aiCategories": [
-    "loc.website",
-    "monetization.creator-economy",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T03:15:06.115403Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -172,6 +167,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-10-25T22:49:33.420Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Issue: Creators and users find it difficult to co-ordinate the commission of asset creation, and copyright holders find it difficult to trace transactions. Currently, some users share account credentials to upload assets. \n\nProposal: A solution to the account sharing problem for creators who wish to upload content for other users is a one time key. \nThe account holder could generate a private key (and one time password) to give to a creator to allow them to upload an asset to their account. \nOnce the content is uploaded, this key is revoked, allowing no further changes. This would allow 3rd party uploads to your vrchat account without giving user credentials. \nThis would also give users a safety net if relationships with authors sour, and provide a traceable transaction for the artists providing the asset. \n\nThese actions could be publicly logged. If DMCA action is taken on the asset, these logs can be used by all parties to protect artists.\n\nAn additional implementation suggestion, In the opposite direction: \nSimilarly, generating a purchase key to COPY permanently an uploaded asset from another user's account would provide a method to trace transactions between users, just as the above does.",
   "error": null,
@@ -190,11 +186,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5db37bfd39af7a49317c672d/2032239705.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 45,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-10-25T22:49:33.420Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "monetization.creator-economy",
+    "avatars.upload-performance"
+  ],
   "title": "Generate one time key for asset upload for commissions",
   "trendingScore": 2951.6538246544314,
   "urlName": "generate-one-time-key-for-asset-upload-for-commissions",

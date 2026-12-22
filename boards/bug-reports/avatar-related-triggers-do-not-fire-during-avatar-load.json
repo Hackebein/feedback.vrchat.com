@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e7e5f4e82edb3758a9cc88e",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T15:32:23.514891Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-03-27T20:17:18.967Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've discovered that during the loading period (when you avatar is the blue diamonds), several avatar related triggers do not fire. OnAvatarHit and OnPickup are the two that I've noticed that do not work during the loading period, but I suspect onEnterTrigger and OnDrop also do not work, but I haven' tested those.",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e7e5f4e82edb3758a9cc88e/1261433150.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-03-27T20:17:18.967Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Avatar related triggers do not fire during avatar load",
   "trendingScore": 2951.6789133449074,
   "urlName": "avatar-related-triggers-do-not-fire-during-avatar-load",

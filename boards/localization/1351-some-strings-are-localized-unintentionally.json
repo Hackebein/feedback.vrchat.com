@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6517af0f24ab0c09b409d362",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.in-world",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:26:05.802888Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -219,6 +214,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-30T05:15:59.490Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Open beta 1351 shows some localized strings that should not be localized right now (we, localization contributors, heard so).\n\nWe find two places. See the attached images.\n\n1. The section title of `MM > Settings > Comfort & Safety > Safety` (1st image)\n\n2. In the Camera UI, the focus parameters and the flying mode instructions (only in the case of VR mode) (2nd image)\n\nNote for the camera UI:\n\nIt seems not to reflect language selection immediately. To reproduce the issue, select a language and restart the app.\n\nAlso, it shows not-approved strings. See the Korean case (3rd, 4th image). I've reported not-approved strings issue here https://feedback.vrchat.com/open-beta/p/1351-showing-not-approved-tooltip )",
@@ -242,11 +238,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-03-08T14:53:34.228Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.in-world",
+    "localization"
+  ],
   "title": "[1351] some strings are localized unintentionally",
   "trendingScore": 2951.4042240277777,
   "updatedBy": null,

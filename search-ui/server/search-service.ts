@@ -7,7 +7,16 @@ import { rankBilingualCandidates } from "./bilingual-ranking";
 import { applyExcludeFacets } from "./facet-exclusion";
 import { buildLuceneQueryBody } from "./lucene-query";
 import { type PhraseMode, withPhraseFallback } from "./phrase-mode";
-import { degradedPlainQuery, instantSearchStrictQuery, isAudioDevicePairQuestion, rejectTooManyNestedClauses, retryWithoutNestedClauses, searchkitConfig } from "./searchkit-config";
+import {
+  degradedPlainQuery,
+  instantSearchStrictQuery,
+  isAudioDevicePairQuestion,
+  rejectTooManyNestedClauses,
+  restorePostAuthorBuckets,
+  retryWithoutNestedClauses,
+  searchkitConfig,
+  withPostAuthorFacetCount,
+} from "./searchkit-config";
 
 export function extractElasticsearchBadRequestDetail(err: unknown): string | undefined {
   if (!(err instanceof Error)) return undefined;
@@ -47,7 +56,7 @@ export function createSearchService(target: OpenSearchTarget, resolveIndex = asy
         beforeSearch: async (requests: SearchRequest[]) => {
           // Full comments/voters are already retrieved from _source. Searchkit's
           // unnamed inner_hits collide when several filters use the same nested path.
-          const filtered = applyExcludeFacets(requests).map((request) => ({
+          const filtered = applyExcludeFacets(requests).map((request) => withPostAuthorFacetCount({
             ...request,
             indexName: pinned && request.indexName === target.index ? pinned : request.indexName,
             body: { ...request.body, track_total_hits: true, query: withoutInnerHits(request.body.query) as ElasticsearchQuery },
@@ -61,7 +70,10 @@ export function createSearchService(target: OpenSearchTarget, resolveIndex = asy
           candidates.forEach(({ position }, index) => { filtered[position]!.body.query = ranked[index]!; });
           return transform ? transform(filtered) : filtered;
         },
-        afterSearch: async (_requests: SearchRequest[], responses: ElasticsearchResponseBody[]) => rejectTooManyNestedClauses(responses),
+        afterSearch: async (_requests: SearchRequest[], responses: ElasticsearchResponseBody[]) => {
+          const checked = await rejectTooManyNestedClauses(responses);
+          return checked.map(restorePostAuthorBuckets);
+        },
       },
     };
   }

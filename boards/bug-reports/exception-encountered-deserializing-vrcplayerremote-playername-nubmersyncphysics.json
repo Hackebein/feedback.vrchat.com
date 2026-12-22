@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ce1b1cfd6cf7a197a8b17a6",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:35:54.604138Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -213,6 +209,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-19T19:43:11.349Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Getting spam bursts of this error for different players after they joining the instance and loading avatar. Also happens sometimes when players in instance for a long time and doesnt change avatar. I see no unusual messages around this error, so I don;t have additional context for this. Here some fragments from logs, with stacktrace, I hope this help solve issues:",
   "error": null,
@@ -231,14 +228,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ce1b1cfd6cf7a197a8b17a6/873071338.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ce1b1cfd6cf7a197a8b17a6/158580158.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "interested",
   "statusChanged": "2019-05-30T02:02:56.577Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Exception encountered Deserializing VRCPlayer[Remote] (PlayerName) (Nubmer).SyncPhysics with observed components [VRCPlayer[Remote] (PlayerName) (Nubmer).PlayerNet, VRCPlayer[Remote] (PlayerName) (Nubmer).SyncPhysics, AnimationController.PoseRecorder, Indicator.SyncPhysics]: System.IndexOutOfRangeException: Array index is out of range.",
   "trendingScore": 2951.6890833113966,
   "urlName": "exception-encountered-deserializing-vrcplayerremote-playername-nubmersyncphysics",

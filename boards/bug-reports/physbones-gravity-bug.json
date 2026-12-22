@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6268cf1ce1bf305291d99274",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-11T11:43:39.671820Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-27T05:05:32.606Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I found an issue with physbones and gravity when they get grabbed. After being grabbed, gravity resets to 0 and doesnt get affected until resetting or changing avatars.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-27T05:05:32.606Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Physbones gravity bug",
   "trendingScore": 2951.5769510185187,
   "urlName": "physbones-gravity-bug",

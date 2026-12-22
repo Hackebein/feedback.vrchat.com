@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6334c10991d7b644c1aed1ec",
-  "aiCategories": [
-    "loc.main-menu",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-13T01:42:45.144562Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-28T21:47:53.007Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The VRChat status message has a built in censor/profanity filter---unfortunately, it doesn't work terribly well, at times, and can result in false positives.\nI had a status message set of \"oh my gosh, it's the Thing.\"\nThis got censored to \"ohmypoopsthething\"\nHilarious? ABSOLUTELY. Needless to say, I kinda doubt that \"gosh, it's\" or anything that ends in \"sh\" followed by \"it's\" should wind up censored. It also shouldn't jam all the characters together and lowercase them, either.\nI really think there's a compromise that likely should be had here. I know people find ever more creative ways to circumvent basic profanity filters, but typical, normal, non-offensive statements shouldn't be caught as false positives.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-28T21:47:53.007Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "moderation.safety-system"
+  ],
   "title": "Status Message Censor/Filter False Positive",
   "trendingScore": 2951.518265947421,
   "urlName": "status-message-censorfilter-false-positive",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66c9dd36ae7f7bdc5c47d6a8",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T03:12:25.198054Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-24T13:16:38.518Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When the Unity editor is in Prefab Mode, the SDK should show an error and some guide in the Builder tab.\n\nFor beginners, trying to upload their avatar in Prefab Mode is a common mistake. They seem to encounter this situation by double-clicking on an avatar prefab they purchased.\n\nEven in Prefab Mode, the SDK shows the Builder tab and allows you to press the \"Build & Test\" and \"Build & Publish\" buttons. If the user presses the buttons, SDK shows \"Building Avatar\" Progress (see attached image) and does nothing after that. Also, there are no errors on the Console.\n\nOverall, the SDK doesn't care about this situation at all. It should be improved.\n\nTested with SDK 3.7.1\n\n~~~ (Japanese translation) ~~~\n\nタイトル：プレハブモードでアバターをビルドした時にエラーを表示するようにする\n\nUnity エディターがプレハブモードの時に、SDK は Builder タブにエラーと案内を表示するべきです。\n\n初心者にとってプレハブモードでアバターをアップロードしようとするのは、よくある失敗です。彼らは購入したアバターのプレハブをダブルクリックすることで、この状況に遭遇するようです。\n\nプレハブモードでも SDK は Builder タブを通常通り表示し、「Build & Test」と「Build & Publish」ボタンは押せるようになっています。ユーザーがボタンを押すと、SDK は「Building Avatar」の進行状況を表示し（添付画像を参照）、その後は何も行いません。また、コンソールにエラーはありません。\n\n全体的に見て、SDK はこの状況をまったく考慮していません。改善すべきです。\n\nSDK 3.7.1 で検証しました。",
@@ -102,14 +99,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66c9dd36ae7f7bdc5c47d6a8/1625903013.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66c9dd36ae7f7bdc5c47d6a8/2112297903.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 37,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-24T13:16:38.518Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Show an error when building an avatar in Prefab Mode",
   "trendingScore": 2951.3603734755293,
   "updatedBy": "5a983204a1528d415c5ced46",

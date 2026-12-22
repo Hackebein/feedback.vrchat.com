@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6880d19f01b98e44a43c885c",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-07-09T23:35:29.854792Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -625,6 +620,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-23T12:12:15.953Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When joining VRChat using the Open Beta, the world version loaded is different from the one loaded when using the non-beta (live) version of VRChat.\n\nSpecifically, the non-beta version correctly loads the latest version of the world, while the Open Beta client loads an older version.\n\nDespite this mismatch, both beta and non-beta users can coexist in the same instance, but what each user sees differs depending on the client version.\n\nNotably, avatar appearances seem unaffected and are consistent across both versions.\n\nSteps to reproduce:\n\n1. Open VRChat using the Open Beta version.\n\n2. Join the following world \"カフェ・オリビア\" (any instance type is fine):\n\nhttps://vrchat.com/home/launch?worldId=wrld_00787c18-ae0b-416f-90b0-39ae297159e2",
@@ -641,14 +637,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6880d19f01b98e44a43c885c/1285557040.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6880d19f01b98e44a43c885c/1492191228.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:58:09.855Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel",
+    "open-beta"
+  ],
   "title": "Different World Versions Loaded in Open Beta vs. Live Version",
   "trendingScore": 2951.165135188492,
   "updatedBy": null,

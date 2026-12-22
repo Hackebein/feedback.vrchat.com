@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "636497b0045938769640e00a",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T14:38:56.517401Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-04T04:40:16.838Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version: Build 1258 (even before that)\n\nDescription of the bug:\nAfter launching VRChat, when the World tab is opened from MM and the Favorite List is opened, the list is sometimes displayed in a different order (as far as I can see, in the order of \"Date Added\") even though the \"SORTED BY\" in the upper right corner is \"Name\".\n\nSo far, some listings occur and some do not, but the ones that do are reproduced almost 100% of the time. (Even when it does occur, the listings are sorted in the correct order when \"SORTED BY\" is specified again with \"Name\").\n\n\nSteps to reproduce (how did you encounter the bug?):\nAs above.\n\nAs far as I can see, it reproduces in PC Desktop and PC VR modes.\nI am not sure in other modes.\n\n\nAny extra files? (output logs, screenshots):\nAttached.\n\n\n\nI translated it from Japanese to English using DeepL, so I apologize if it is difficult to read.",
   "error": null,
@@ -97,11 +92,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-11-04T04:40:16.839Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "worlds.travel"
+  ],
   "title": "[1258]When VRChat is launched, worlds may be displayed in incorrect sort order in MM's Favorite World List.",
   "trendingScore": 2951.501835090939,
   "urlName": "1258when-vrchat-is-launched-worlds-may-be-displayed-in-incorrect-sort-order-in-m",

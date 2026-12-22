@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ffb8c63ea584234d4e7a65d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:56:17.007580Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-10T23:23:15.139Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I would like a way to mark stations as \"local\" which prevents stations from doing their own internal \"seated\" player tracking. This allows us to reuse 1 station for all custom world locomotion systems.\nCurrently stations have their own special handling for making sure that late joiners see a specific person sitting in a station that they were sitting in prior. This handling also prevents you from sitting in a station if your client thinks someone else is already in it. However, if two players enter the same station at the same time, locally they will both be registered as being in the station which means the lock out provided by VRC does not guarantee anything and is essentially useless in practice for much more than a chair that's there for aesthetics since it's trivial to break unintentionally and by extension break any systems that depend on it. Anything involving stations has historically been bug prone and liable to break subtly at the drop of a hat. When issues have been fixed, they have been liable to regress a patch or two later and then get left for months or years. The same goes for the implicit syncing behaviour of stations.\nPutting aside bugs with station sync aside, even if it worked perfectly 100% of the time, there are many cases where people want to implement their own locomotion in worlds which requires absolute control over the player position and rotation locally. But at the same time does not require a \"vehicle\" that the player is in and directly attached to.\nAs far as I have heard from VRC staff, stations are the supported way to do this since we cannot control the exact position of the player, only the derivative of it (the velocity), which is janky at best, and we cannot rotate the player on any other axis than Y because the player controller is not made to work correctly with any rotation off the Y axis outside of the context of stations.\nOn the other side, we should also be able to locally assign a remote player to a local station. Many worlds have used this to control the local perception of the location of remote players. Allowing for non-euclidian worlds, worlds where locomotion does not behave exactly the same as VRC where people can stand on walls for instance, or more practically, large \"vehicles\" where everyone can be located on the vehicle which is \"moving\" through the world when the world is actually moving around it, but players outside the vehicle see the remote players attached to it properly.\nThis is all possible with how stations are currently synced, but it means that you need to have an object pool for every station in the world which is handled consistently between all clients, and it leaves stations subject to the worryingly common bugs with station sync. I have seen many people try using stations for locomotion and such only to stop because it's way more complex than it should be even though it's the way VRC tells you to do custom locomotion. There are also many worlds that you're leaving to use the jank method of pooling them which is liable to break, and on many of these worlds *has* broken when the station sync has broken. Despite it being more complex, people will make prefabs, people will make instructions for how to deal with station pooling\nBecause every VRC employee seems to be of the mindset of \"man, should we support this basic thing that takes maybe a couple of hours to implement and should be basic to support?\" I will reiterate: people already do these things, as time goes on, more people will do these things, you are increasing technical debt by *not* adding this. And it will only get worse the longer you do not act. When you run a content creation platform, lack of basic things like this pushes technical debt onto your creators, which means they use systems in ways they should not need to be used. This in turn means you need to support these further abstracted systems\nStations are the established and supported way to override VRC's built-in locomotion, and they should be able to be treated as such without hacking around to make them kinda work and leaving them subject to sync bugs.\nRelated bug about one of the ways station sync breaks currently:\nhttps://feedback.vrchat.com/bug-reports/p/random-user-gets-stuck-in-station-for-new-joiners",
   "error": null,
@@ -96,14 +93,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ffb8c63ea584234d4e7a65d/1125259414.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ffb8c63ea584234d4e7a65d/47951254.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 48,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-01-10T23:23:15.139Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add option to mark VRCStation as local-only",
   "trendingScore": 2951.6170054216273,
   "urlName": "add-option-to-mark-vrcstation-as-local-only",

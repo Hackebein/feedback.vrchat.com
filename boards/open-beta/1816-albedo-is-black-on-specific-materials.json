@@ -1,9 +1,5 @@
 {
   "_id": "69c355ce7d7a746657df77a9",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-07-09T23:35:15.539267Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -265,6 +261,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-25T03:26:06.480Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I loaded in to my home world and noticed there's a few meshes with black albedo. Normals and reflections seem ok but the albedo is black. Going back to live fixes this.\n\nI don't know what other details would be helpful to track this one down, but I tested with both normal loading screen and the cubes. Lmk if any other details would be helpful. I can include the world id if needed.",
@@ -287,11 +284,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69c355ce7d7a746657df77a9/543275644.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:50:32.787Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers"
+  ],
   "title": "[1816] Albedo is black on specific materials",
   "trendingScore": 2951.1678305794667,
   "updatedBy": null,

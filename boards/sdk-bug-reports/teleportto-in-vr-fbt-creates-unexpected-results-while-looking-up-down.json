@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65a8d5edd2bb56b19df3f406",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T20:00:46.510957Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-18T07:40:29.860Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "A VR FBT player which looks up/down/sidewards during it is teleported will end in an unexpected rotation.\n\nThe bug can be reproduced here (Bug Booth 3):\n\nhttps://vrchat.com/home/launch?worldId=wrld_108e4f73-c158-46c2-9889-660e8fb49889",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65a8d5edd2bb56b19df3f406/152810568.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-01-18T07:40:29.860Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt",
+    "worlds.travel"
+  ],
   "title": "TeleportTo in VR FBT creates unexpected results while looking up/down",
   "trendingScore": 2951.4214481055938,
   "updatedBy": null,

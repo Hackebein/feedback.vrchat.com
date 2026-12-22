@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "617bd5da66d7137503a2e8bc",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-15T19:23:36.457916Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1345,6 +1340,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-29T11:07:06.145Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "My name is Greg and I am the author of Driver4VR. Software that provides a way for body tracking with other devices than Vive, like for example Kinect or NoloVR Controllers.\n\nBody Tracking is now possible only on PC version but we could get it easily for Quest with some simple socket protocol over wi-fi. It can be either open source or dedicated to VRChat. Of course, developers would not need to bother with protocol directly but we would write some wrapper for that for c++, c#. Same as currently OpenVR API.\n\nI am working currently with SlimeVR team to use their protocol based on websockets with other methods of tracking like Vive Trackers, Kinect, Nolo VR, Webcam, PS Move in VRWorkout app. Once demo is done we will try to formalize those and make available to everyone.\n\nWhat do you think about that? Perhaps someone from VRChat team would like to be engaged in this?\n\nBest,\nGreg",
   "error": null,
@@ -1360,14 +1356,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/617bd5da66d7137503a2e8bc/125671691.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/617bd5da66d7137503a2e8bc/1670144695.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 260,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-12-29T21:11:41.559Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.fbt"
+  ],
   "title": "Body Tracking on Quest",
   "trendingScore": 2951.491037921627,
   "urlName": "body-tracking-on-quest",

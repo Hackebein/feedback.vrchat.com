@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63e3c4703c25e04504ea96ba",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T22:33:47.438884Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-08T15:49:04.011Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The [CinemachineVirtualCamera.m_Lens] script stopped working with an error after VRChat 2023.1.1.\n\nThe error message now reads\n\n\"\"\"\n\nNo AOT serializer was pre-generated for the type 'Cinemachine.LensSettings'. Please use Odin's AOT generation feature to generate an AOT dll before building, and ensure that 'Cinemachine.LensSettings' is in the list of supported types after a scan. If it is not, please report an issue and add it to the list manually.\n\n\"\"\"",
   "error": null,
@@ -58,11 +55,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63e3c4703c25e04504ea96ba/1192684664.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-08T15:49:04.011Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Cinemachine.LensSettings not working",
   "trendingScore": 2951.4838766617063,
   "urlName": "cinemachinelenssettings-not-working",

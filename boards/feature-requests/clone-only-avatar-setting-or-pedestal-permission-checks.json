@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ccd01d42c66a648c7e882a5",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-14T21:31:06.637122Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-04T03:07:00.793Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Some model authors have started using license terms that forbid the use of pedestals but permit distribution of derived avatars by cloning only. To make it easier to comply with these terms, it would be useful if an avatar could be configured to limit which world authors can place pedestals, and/or disable pedestal usage entirely.",
   "error": null,
@@ -92,11 +89,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-05-04T03:07:00.793Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "Clone only avatar setting (or pedestal permission checks)",
   "trendingScore": 2951.7027585863098,
   "urlName": "clone-only-avatar-setting-or-pedestal-permission-checks",

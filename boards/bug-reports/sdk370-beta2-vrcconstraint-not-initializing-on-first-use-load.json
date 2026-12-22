@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66bfb86aa2564cfc9bc433fd",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "sdk.vrcsdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T01:21:04.074756Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -206,6 +200,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-16T20:36:58.519Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've been working on a project with various constructions of constraints. One of them is a contact tracker that tracks players when it comes in contact with someone.\n\nThe problem presists in when after using it for the first time on someone and it loses tracking, it freezes in place. Even though I didn't animate to do that. But the moment I toggle it and try again after the manual reset, it seems to work as intended, without a problem. The moment I reset / reload my avatar, that first time using it will break, until i toggle it on and off.\n\nI can recreate this happening like 90% of the time.\n\nThis problem does not happen in Unity itself, since I'm still using the normal Constraints from Unity. I assume it happens ingame, since it converts them to the VRCConstraints.\n\nThe link below leads you to an unlisted video\n\n(The white cube is attached to the Contact tracker for debugging)\n\n(The ID of the avatar used in the video is: avtr_f5c9a520-da6f-48ee-a92b-dcf2284e9af9)\n\nhttps://www.youtube.com/watch?v=tMgNoY0gcU0",
@@ -225,11 +220,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66bfb86aa2564cfc9bc433fd/284056251.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-08-21T19:19:01.390Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "sdk.vrcsdk",
+    "avatars.dynamics"
+  ],
   "title": "[SDK3.7.0-beta.2] VRCConstraint not Initializing on first use / load",
   "trendingScore": 2951.362956559193,
   "updatedBy": null,

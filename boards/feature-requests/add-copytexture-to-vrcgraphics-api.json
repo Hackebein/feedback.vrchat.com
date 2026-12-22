@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67cdafbd7efdc86fa2f4c67c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-07-09T20:33:40.576162Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Temporary Flamingo",
     "aliasID": "65c2a1fbed6eefce4c5e71c0",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/77cf97537c232d9f160e7ca6d9f4e0c7.png",
+    "avatarURL": "https://canny-assets.io/images/ebb90588b7b0fcf0fd4402b7f64d8c68.png",
     "created": "2023-01-13T10:47:01.807Z",
     "name": "Mіcca",
     "serviceAccount": false,
@@ -40,7 +36,7 @@
         "alias": "Ivory Ostrich",
         "aliasID": "65cd4a3aed6eefce4ccf9ff7",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/8ac947342b91435c310757ce62d20024.png",
+        "avatarURL": "https://canny-assets.io/images/19d3d8d20a8b41f95c8900e723509236.png",
         "created": "2022-04-05T02:39:54.153Z",
         "name": "okgold",
         "serviceAccount": false,
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-09T15:11:57.492Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "https://docs.unity3d.com/2022.3/Documentation/ScriptReference/Graphics.CopyTexture.html\n\nGraphics.CopyTexture is one of the few ways that Unity allows you to draw to Cubemaps without the use of a Custom Render Texture.\n\nIt also allows direct access to mip levels, allowing world creators to construct Custom Reflection Probe shaders with correct metallic and diffuse mips.\n\nThird, CopyTexture can be placed anywhere in the render chain similar to Blit, ie. after an individual camera renders, vs a Custom Render Textures that only update at the start of the frame.\n\nThis also makes handling Texture Arrays and texture cropping far easier.",
@@ -98,11 +95,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67cdafbd7efdc86fa2f4c67c/946417153.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 103,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-09T15:11:57.492Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add CopyTexture to VRCGraphics API",
   "trendingScore": 2961.0304505789472,
   "updatedBy": null,

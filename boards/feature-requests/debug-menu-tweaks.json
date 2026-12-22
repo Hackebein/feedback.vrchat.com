@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "628f5956df91460b6a9e26fe",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings",
-    "sdk.udon",
-    "client.osc",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-16T00:45:53.510138Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -37,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-26T10:41:26.576Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I think it would be neat if you could get the logs for udon and other stuff in the game like we have it for avatar debug or OSC. Where the window is a grabbable object that follows you around. \nRight now it's possible to get the view up in game. But we get the curved window that might spawn across the map. And can only be moved with the quick menu.\nHaving easy access to this would help when you debug stuff that only apply to vr players. So you don't have to have screen overlays open and looking at the unity logs.\nWould also be nice if scrolling in the avatar and OSC debug was not on keyboard only. But either through joystick, a button to scroll up and down on the panel or similar.",
   "error": null,
@@ -57,11 +51,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/628f5956df91460b6a9e26fe/860886002.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-26T10:41:26.576Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings",
+    "sdk.udon",
+    "client.osc",
+    "avatars.dynamics"
+  ],
   "title": "Debug menu tweaks",
   "trendingScore": 2951.5700942939816,
   "urlName": "debug-menu-tweaks",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6262bcb55bd545528f80223b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T13:51:10.246457Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-22T14:33:25.135Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Physbones will snap animated bones to a unexpected pose when activated. I've tryed with all parameters, even limiting all movement and it still snaps animated bones. video of a test https://youtu.be/OBhCWrbE9BU\n\nupdate: this snapping happens when the phys bone component is added to a empty at the avatar's root for organization 4rth pic, ther's only one animation playing with one frame posing the tongue bones. \nIf the component is added at the bone doesnt snap in unexpected ways 3rd picture.\n2nd Update :\nI've isolated the issue to just one animation, animates position rotation and scale of the second bone in the chain affected by the phisbone component, snaps it to another position when the physbone is enabled. \n I can provide the minimal proyect with just the avatar and the two animations that do the blep and reset it.\nNew video test https://youtu.be/3ZyFAFy1paw",
   "error": null,
@@ -148,11 +145,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6262bcb55bd545528f80223b/1212008113.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-22T14:33:25.135Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[BUG] Physbones won't respect animated bones positions.",
   "trendingScore": 2951.399756200397,
   "urlName": "bug-physbones-wont-respect-animated-bones-positions",
@@ -215,7 +217,7 @@
       "alias": "Navy Impala",
       "aliasID": "65c2b99ded6eefce4c87b5e6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/7599db397d33d8cabcb519f29f4c8c74.png",
+      "avatarURL": "https://canny-assets.io/images/1bf93fb1cfaf841b80ac3e579dee882c.png",
       "companies": [],
       "name": "alareis",
       "urlName": null,

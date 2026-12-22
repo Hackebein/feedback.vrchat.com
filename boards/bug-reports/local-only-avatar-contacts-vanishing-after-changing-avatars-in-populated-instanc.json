@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67541ba0a194ea997f476bd9",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T23:13:30.090338Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -709,6 +704,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-07T09:55:44.179Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Enter a popular instance with any avatar with lots of local-only contacts (the one I was testing is avatar ID: [avtr_c701d721-8543-4f4e-a524-d34c52eb545b]. If you do use this, be sure to enter the expressions menu, enable the \"Combat\" setting, and choose the Guardian Sword/Shield weapon option to most easily see the contacts. That is what the pictures attached are of).\n\n2. Enable your debug overlay so you can see contacts (the avatar above, if you have the Guardian Sword/Shield equipped, should have a receiver on the hilt of the sword on your left hip).\n\n3. Swap to any other avatar (I swapped into both [avtr_afa9d203-c185-4eb1-8933-b37eb75ae711] and [avtr_3a96e532-d5bd-4925-a92b-ab55a1d0b45e], both avatars with high local-only contact counts due to a cross-interactive health system. Both were afflicted by the bug).\n\n4. Swap back into the avatar with lots of local-only contacts.\n\n5. Repeat steps 3 and 4 until you can no longer see local-only contacts. \n\nThe more people with contact-heavy avatars, the faster the bug seems to happen (a friend testing with duplicates of the avatar ID in step 1 had only 4 people in the instance and the bug happened immediately). Sometimes only some of the local contacts vanish, not all of them. Strangely all nonlocal contacts remain present. This only affects local contacts.\n\nRejoining the instance will return the local contacts, but only while you are in the avatar. They begin vanishing when you start swapping avatars again. \n\nFirst image is alone in a home world. The second image is of the same avatar after swapping out of and then back into it while in a populated Black Cat instance.\n\nThis bug seemed to be happening in the previous build as well, but much less consistently. I was unable to reproduce it then and only encountered it a couple of times until the current build 1553.\n\nOn a personal note: My whole gimmick as a creator is touch and motion-based avatars that have high amounts of cross-interaction using lots of local contacts, so having the very backbone of my entire creation style become completely unusable after swapping avatars is infuriating, to say the least. I hope this is resolved soon.",
@@ -731,11 +727,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67541ba0a194ea997f476bd9/969575636.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 94,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-01-07T19:07:45.577Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics",
+    "avatars.upload-performance"
+  ],
   "title": "Local-only avatar contacts vanishing after changing avatars in populated instances",
   "trendingScore": 2951.320774690807,
   "updatedBy": null,

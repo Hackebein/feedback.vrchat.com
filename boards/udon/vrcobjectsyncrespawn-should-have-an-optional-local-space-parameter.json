@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60ae15b8471e1f6bfb120dbe",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:55:31.670719Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-26T09:32:40.790Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRCObjectSync.Respawn() currently only respawns the object in world space. It should have an optional parameter (bool localSpace = false) which allows to respawn the object in localSpace (relative to it's parent) instead of worldSpace.",
   "error": null,
@@ -56,11 +53,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-26T09:32:40.790Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRCObjectSync.Respawn() should have an optional local space parameter",
   "trendingScore": 2951.6210933928573,
   "urlName": "vrcobjectsyncrespawn-should-have-an-optional-local-space-parameter",

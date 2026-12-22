@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67c2aa410162a33908f93d3c",
-  "aiCategories": [
-    "loc.in-world",
-    "moderation.bans"
-  ],
   "aiTaggedAt": "2026-06-12T21:34:52.504765Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-01T06:33:37.299Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The VRChat does not really limit amount of objects that single user can pickup in same time and objects on big amount of maps (that have pickup-able objects) have the collisions with each other enabled, so it can be used by the (custom/cheat) client users that have ability to pickup a lot of objects in same time and cause the lag or crash the entire instance. \n\nThe example case: \n\nPlayer with client logged into the instance, his Limb ID was set to the 147\n\n2025.02.28 23:52:42 Debug      -  [Behaviour] Initialize Limb Avatar VRCPlayer[Remote] 147 False 5\n\n2025.02.28 23:52:42 Debug      -  [Behaviour] Will use Job system for Avatar on VRCPlayer[Remote] 71194331 147\n\n2025.02.28 23:52:42 Debug      -  [Behaviour] Initialized PlayerAPI \"112ヅ\" is remote\n\nHe activated his custom client and most of the object owner status on the map got transferred to his Limb ID - 147:\n\n2025.02.28 23:52:56 Debug      -  [NetworkProcessing] Transferred ownership of Stage Microphone to 147\n\n2025.02.28 23:52:56 Debug      -  [NetworkProcessing] Received ownership transfer of 250 from 147 to 147\n\n2025.02.28 23:52:56 Debug      -  [NetworkProcessing] Transferred ownership of Knife (1) to 147\n\n2025.02.28 23:52:56 Debug      -  [NetworkProcessing] Received ownership transfer of 251 from 147 to 147\n\n2025.02.28 23:52:56 Debug      -  [NetworkProcessing] Transferred ownership of Knife (2) to 147\n\n2025.02.28 23:52:56 Debug      -  [NetworkProcessing] Received ownership transfer of 276 from 147 to 147\n\n2025.02.28 23:52:56 Debug      -  [NetworkProcessing] Transferred ownership of MBoard Menu R01 to 147\n\nThe user got banned from the instance and objects owner status got reset to 0 (map default):\n\n2025.02.28 23:54:03 Debug      -  [Behaviour] OnPlayerLeft 112ヅ (usr_b057939b-acc5-41d7-9ec9-58a147e3b9cb)\n\n2025.02.28 23:54:03 Debug      -  [NetworkProcessing] Transferred ownership of DJ Microphone to 0\n\n2025.02.28 23:54:03 Debug      -  [NetworkProcessing] Transferred ownership of Manager Microphone to 0\n\n2025.02.28 23:54:03 Debug      -  [NetworkProcessing] Transferred ownership of Security Microphone to 0\n\n2025.02.28 23:54:03 Debug      -  [NetworkProcessing] Transferred ownership of Stage Microphone to 0\n\nThe \"full\" logs are in attachments.\n\nThe only fix is to limit amount of objects that can be held by single person at same time and enforce ban on crashers/client users. And map creator should disable objects collision with each other.",
@@ -59,14 +56,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67c2aa410162a33908f93d3c/352477213.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67c2aa410162a33908f93d3c/1634347703.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-01T06:33:37.299Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "moderation.bans"
+  ],
   "title": "Client users and Physics enabled objects on maps.",
   "trendingScore": 2951.3106374090607,
   "updatedBy": null,

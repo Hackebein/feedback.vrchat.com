@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6407ab2813cd540275bf9949",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-13T09:05:20.840637Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-07T21:22:48.062Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It'd be nice for there to be some data persistence mechanism made available by VRChat, for the purpose of storing a small amount of data per user per world.  This way a world could save state information for individual users (like say, how many credits you've earned in the video game world, which items you've unlocked, etc).\n\nPlayers should have the ability to manage what data that is linked to their account that is being persisted (that is, they can delete data associated with themselves with a world).  Especially if the max data limit (because data storage isn't infinite) forces players to delete data, it's better for them to chose to lose data from worlds they don't care about, instead of randomly deciding to delete data including worlds they do care about.\n\nI wouldn't expect storage use to be a big concern, as I'd think a normal usecase for a world persisting data for a player should be handful of integers, floats, booleans, and maybe a few strings.  A couple of kilobytes at best.",
   "error": null,
@@ -52,11 +49,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6407ab2813cd540275bf9949/193911065.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-03-07T21:22:48.063Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "VRChat Provided World Data Persistence",
   "trendingScore": 2951.478526329365,
   "urlName": "vrchat-provided-world-data-persistence",

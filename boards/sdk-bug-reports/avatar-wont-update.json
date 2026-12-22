@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6595c73d5f73db83bc50269d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T19:36:16.483543Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-03T20:44:45.672Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When updating a preexisting avatar, it reports being updated from both the SDK and in-game. However, when wearing the avatar in-game, the updates applied to the avatar do not show up. The avatar works perfectly fine, but the only way to update it that i've found is to instead remove the avatar's blueprint ID and upload it as a completely new avatar.",
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-01-03T20:44:45.672Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Avatar won't update",
   "trendingScore": 2951.4164362632278,
   "updatedBy": null,

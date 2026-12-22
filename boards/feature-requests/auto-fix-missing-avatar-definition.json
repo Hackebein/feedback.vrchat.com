@@ -1,9 +1,5 @@
 {
   "_id": "69c2a4c5d7af4c8f650c446f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-12T22:27:48.031761Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-24T14:50:45.933Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When uploading an avatar, a warning could appear: \"Avatar Definition is missing - This could prevent animations or expressions menus from functioning properly.\" The Auto-Fix button would function differently depending on the following conditions:\n\n1. If the descriptor's object has an associated FBX asset, then load the avatar-definition from that asset\n\n2. If the descriptor's object has no associated asset, then load a Generic dummy-avatar-descriptor included in the SDK (this will fix the missing expression menu from such projects, with no repercussions that i've found. The descriptor doesn't matter, so long as it is generic.)\n\nThis solves 2 separate issues that can be very confusing for creators. Issue 1 can happen when you start working on a humanoid avatar before setting its rig. Issue 2 can happen when creating a PNGTuber avatar that is simply a flat plane. Both should have no repercussions. One case this might not be helpful for are users whose avatar-descriptor object is made of nested prefabs (maybe this could still be auto-fixed? I know it breaks other unity scripts). With the popularity of PNGTubers, this may be very useful.",
@@ -96,14 +93,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69c2a4c5d7af4c8f650c446f/332355459.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69c2a4c5d7af4c8f650c446f/352256209.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-03-24T14:50:45.933Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "Auto-Fix Missing Avatar-Definition",
   "trendingScore": 2951.198557266567,
   "updatedBy": null,

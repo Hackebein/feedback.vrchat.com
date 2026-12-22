@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6702b0e6d15c340b93ca17dc",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-12T23:08:45.720337Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-06T15:46:46.269Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "whenever i use a asset like a flash light or a spotlight attached to my avi it breaks entirely regardless of world. be it a basic local flashlight, Pointless's advanced flashlight or the vrc lighting booth asset.\n\nIve tested this in worlds like Victory Mine and Shadow Factory.\n\nvictory mines own internal flashlight system breaks as well.\n\nShadow factory a dynamic light heavy world works but my own assets still fail.\n\ntl;dr\n\nsymptoms of the bug: Some world and all avatar light assets do not properly illuminate a area instead illuminating entire mesh's of either all visible avatars or on all surfaces near.",
@@ -167,11 +163,17 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-10-07T00:30:23.506Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking",
+    "worlds.layers"
+  ],
   "title": "lighting bug error",
   "trendingScore": 2951.3465965443124,
   "updatedBy": null,

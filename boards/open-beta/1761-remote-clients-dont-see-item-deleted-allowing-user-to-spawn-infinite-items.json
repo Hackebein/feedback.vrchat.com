@@ -1,11 +1,5 @@
 {
   "_id": "69128bb5ab8b0798b8f0eec6",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "open-beta",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-07-09T22:58:14.443093Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -263,6 +257,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-11T01:04:53.119Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Requires two people to see this happen.\n\nRepro: \n\n1. Player one spawns an item.\n\n2. Player one deletes their item.\n\n3. Player one spawns their item again.\n\n4. Player two sees two copies of the item.\n\n5. Repeat for many items.\n\nVideo of this occuring:\n\nhttps://www.youtube.com/watch?v=Nu7YywKUiKo",
@@ -279,14 +274,21 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69128bb5ab8b0798b8f0eec6/1571069205.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69128bb5ab8b0798b8f0eec6/1005417193.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 27,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:51:24.409Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "open-beta",
+    "worlds.persistence"
+  ],
   "title": "[1761] Remote clients don't see item deleted allowing user to spawn infinite items.",
   "trendingScore": 2951.166752116402,
   "updatedBy": null,

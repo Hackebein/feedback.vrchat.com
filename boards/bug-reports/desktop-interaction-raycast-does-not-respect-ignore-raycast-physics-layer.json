@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "656c209bc15283f5068f893d",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-10T20:18:53.571770Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -132,6 +128,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-03T06:30:51.656Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Create an object with a collider and an Udon script that uses the Interact event (hereby referred to as \"button\"). \n\n2. Place the object behind a wall (mine's set to not render) with a collider. set the GameObject to the Ignore Raycast physics layer. (hereby referred to as \"wall\")\n\n3. On Desktop, attempt to click on the button with the wall in the way. Despite the wall's physics layer being set to Ignore Raycast, the Desktop Interaction Raycast does not ignore the collider.",
@@ -151,11 +148,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/656c209bc15283f5068f893d/411123317.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-12-03T08:09:02.729Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers"
+  ],
   "title": "Desktop Interaction Raycast does not respect Ignore Raycast physics layer",
   "trendingScore": 2951.422023045635,
   "updatedBy": null,

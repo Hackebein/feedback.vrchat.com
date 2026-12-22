@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "670965bb9703157f2c0f015f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-10T16:05:23.165203Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-11T17:51:55.908Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When clearing / regenerating Network IDs for worlds Player Object Data gets cleared (due to the difference in Network ID) and if the creator doesn't know the original Network ID of the Player Object they don't really have a way to know what it would have been.\n\nMaybe something like logging the Network IDs of all Player Object Data when the world loads and also logging if the ID attached to it is missing would be helpful for recovering the ID in a situation like that.  \n\n(Not quite sure this is how the Persistence systems works 100% internally so I'm not sure if this implementation would work like this)",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/670965bb9703157f2c0f015f/954987409.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-11T17:51:55.908Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Logs For Detached Player Object Data",
   "trendingScore": 2951.344925089286,
   "updatedBy": null,
@@ -99,7 +101,7 @@
       "alias": "Quicksilver Bovid",
       "aliasID": "65c2b4d5ed6eefce4ce77dea",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/9e2cdb4d18a8180589ecb8661419c507.png",
+      "avatarURL": "https://canny-assets.io/images/b31d34b1a27d49c0e7bd409bc8d5b8c4.png",
       "companies": [],
       "name": "LiveDimensions",
       "urlName": null,

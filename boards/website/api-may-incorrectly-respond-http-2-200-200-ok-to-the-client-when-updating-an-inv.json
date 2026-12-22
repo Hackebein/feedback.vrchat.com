@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "688a3e6278ceeb9361850fb0",
-  "aiCategories": [
-    "loc.website",
-    "web.api"
-  ],
   "aiTaggedAt": "2026-06-14T11:01:38.764147Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -87,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-30T15:46:42.366Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There's an isolated issue with invm_95b3441b-308a-4083-bd26-e3b57dc61cf3 on my account usr_6fa4abc5-9952-4a0a-97de-b3598fbf6a5c which prevents one specific invite message (message slot 6, \"Let's party!\") from being updated, due to the [June 8, 2025 API instability/outage incident](https://status.vrchat.com/incidents/jsv0xj6rztl3). (Full details are available in the support ticket: #591843)\n\n## Expected behavior on message slot 6 update (success scenario)\n\nThe invite message is updated, canBeUpdated is set to \"false\", updatedAt date is updated, remainingCooldownMinutes is set to 60, and the API responds 200 OK.\n\nIn the VRChat client, the message \"Updated message text\" should appear, and the message is expected to be updated.\n\n## Alternative expected behavior on message slot 6 update (failure scenario)\n\nThe API should respond with a HTTP response code 500 Internal Server error or similar, or returns an error message in the body JSON response. I don't expect the API to respond 200 OK in this scenario.\n\n## Actual behavior on message slot 6 update (failure scenario)\n\nThe invite message is not updated, canBeUpdated remains \"true\", updatedAt date is not updated (remains at old value \"2025-06-08T01:12:29.649Z\"), remainingCoolDownMinutes stays at its previous value 0, and the API responds 200 OK.\n\nIn the VRChat client, the message \"Updated message text\" appears, and the message in the UI resets to the previous message from 2025-06-08T01:12:29.649Z (the old message received from the API). (Video: https://files.catbox.moe/co6xpw.mp4)\n\n---\n\nUnofficial API reference:\n\n- https://vrchat.community/openapi/get-invite-messages\n\n- https://vrchat.community/openapi/update-invite-message\n\n- https://vrchat.community/openapi/get-invite-message\n\nAPI requests and responses are attached as text files (with small redactions to personal data relating to login cookies and User-Agent identity for the public; unredacted versions are in the support ticket).\n\n- Message slot 5 update (`4 - Update message 5.txt`) is included for a demonstration of the expected PUT behavior.\n\n- Message slot 6 update (`5 - Update message 6.txt`) is included for a demonstration of the unexpected PUT behavior.\n\n- `7 - Get Invite Message 6.txt` contains the singular GET response from the API for message slot 6.",
@@ -126,14 +123,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/688a3e6278ceeb9361850fb0/1278550440.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/688a3e6278ceeb9361850fb0/1314781948.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-08-13T21:33:00.274Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.api"
+  ],
   "title": "API may (incorrectly) respond HTTP/2 200 (200 OK) to the client when updating an invite message fails silently in the API server backend",
   "trendingScore": 2951.266399879299,
   "updatedBy": "68098a4626271974ef4d2775",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60ae103045af89682765239b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:55:17.131329Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-26T09:09:04.720Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Udon allows SphericalHarmonicsL2 variables, but calling functions on them doesn't seem to modify them.\nIn testing, SphericalHarmonicsL2.AddAmbientLight and SphericalHarmonicsL2.AddDirectionalLight have no effect on variables when called from Udon. When evaluating the probe from Udon, the result is black.\nNo errors are produced in the log. \nSample script (for U#): https://gist.github.com/s-ilent/4a6ffbba19674c9910919340cc1a785d",
   "error": null,
@@ -59,11 +56,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60ae103045af89682765239b/572635532.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 32,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-26T09:09:04.720Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "SphericalHarmonicsL2 variables can not be updated from Udon",
   "trendingScore": 2951.621095634921,
   "urlName": "sphericalharmonicsl2-variables-can-not-be-updated-from-udon",

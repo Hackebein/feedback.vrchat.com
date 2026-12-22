@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c2cd1829234c75b82e5d7c8",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-14T14:59:45.123296Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-01-02T14:58:10.298Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "a long time ago someone requested, that we should be able to upload several CustomOverrides for one avatar. I voted on that, but... now that I get back into making animations I got a better idea.\n\nMy idea is to let us upload the animations seperately and then combine them into animationsets / -profiles\n\nThat means, that we would have a menu, where we would see the controller we are using and a list (folder structure) with all animations uploaded by us.\n\nThe animations would then be dragged onto the controller to bind it to that button.\n\nAlso if a custom override is uploaded with the model vrchat automatically creates a folder for that avatar containing the animations and the override.\n\nwhen clicking on \"load animationset\" all custom overrides will be displayed in the main area.\n\nwhen hitting \"edit animationset\" all seperate animations will be displayed in the main area.\n\n\nEDIT: this menu could also be only a animationset selector and all the configuration happens in the SDK.",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-01-02T14:58:10.299Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "avatars.expressions"
+  ],
   "title": "in game gesture and emotes menu",
   "trendingScore": 2951.712067377646,
   "urlName": "in-game-gesture-and-emotes-menu",

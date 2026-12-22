@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "68ac9bdd157af36bd59db7c7",
-  "aiCategories": [
-    "loc.website",
-    "account.merging",
-    "monetization.shop",
-    "monetization.vrc-plus"
-  ],
   "aiTaggedAt": "2026-06-11T02:27:38.766914Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -350,6 +344,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-25T17:22:37.586Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "TL;DR / Reproduction steps:\n\n1. Have a VRChat account that has claimed at least one bundle pack.\n\n2. Create a brand new Steam (or other platform?) account that is eligible to receive and claim the same bundle pack that was already claimed by the VRChat account, and do NOT claim that bundle.\n\n3. Merge the accounts.\n\n4. You now have a fully functional merged VRChat account, but it has notifications reminding you to claim packs that you already claimed, and won't let you claim them again. An error appears when you attempt to claim the packs. \n\n4a. Item packs do actually seem to be claimable twice, but you will not actually be able to place two of the same item. The second item just takes up space. Sticker packs cannot be claimed twice and will give an error.\n\n5. Also it seems like the broken summer sticker pack which can't be claimed still hasn't expired despite it being the 25th today...\n\nFull story:\n\nI recently, and somewhat accidentally, logged in to VRChat using Steam rather than my well-used veteran level VRChat account. Therefore, I decided to merge this brand new account into my existing VRC account so that I could more easily login via the \"steam\" option (and not have to type my password in VR). That part worked 100% fine and they're merged, but before I merged them the Steam account was given access to the Summer Bundle and starter sticker packs, along with the starter items, which I did NOT claim before merging.\n\nNow, my main, merged VRChat account has persistent notifications reminding me to claim the sticker pack and the summer bundle... which I cannot claim because I already claimed them. I was actually able to claim the starter item pack, leading me to now have two Reference Cubes(tm) in my inventory! Unfortunately (for me, fortunately for you) I can't actually place two cubes at the same time, since they both appear as placed when one is placed. Shame.\n\nOh, and despite the summer sticker pack expiring yesterday, my broken pack is still there, taunting me....",
@@ -371,14 +366,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68ac9bdd157af36bd59db7c7/2049581975.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68ac9bdd157af36bd59db7c7/1740449259.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-08-26T14:14:32.313Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "account.merging",
+    "monetization.shop",
+    "monetization.vrc-plus"
+  ],
   "title": "Merging accounts can cause broken, un-claimable bundles to persist in the final merged account",
   "trendingScore": 2951.1860813938492,
   "updatedBy": null,

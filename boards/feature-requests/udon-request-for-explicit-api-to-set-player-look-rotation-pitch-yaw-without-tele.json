@@ -1,9 +1,5 @@
 {
   "_id": "69430d296c714f5be6cd8fd5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T21:41:02.040063Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-17T20:06:01.229Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Summary: We urgently need a dedicated Udon function (e.g., VRCPlayerApi.SetLookRotation) to forcefully set a player's view direction (both Pitch and Yaw) reliably on Desktop/PC mode, without the side effects of TeleportTo or Stations.\n\nThe Problem: Currently, forcing a Desktop player to look at a specific angle (especially Up/Down Pitch) is extremely inconsistent.\n\nTeleportTo limitations: Using TeleportTo with SpawnOrientation.AlignPlayerWithSpawnPoint often fails to override the X-axis (Pitch) on Desktop clients, or it fights with client-side input smoothing, causing the camera to snap back to the horizon.\n\nStation/Chair workarounds: Putting a player into a Station just to rotate their camera is a \"hacky\" solution. It interrupts gameplay, requires resetting player velocity, and often creates a jarring experience when exiting the station.\n\nImmersive Cutscenes: Creators cannot make proper cutscenes or \"horror look-at\" events because we cannot reliably force the player's head to tilt up or down via script.\n\nProposed Solution: Please add a simple API to the VRCPlayerApi class:\n\n// Sets the player's camera rotation immediately\n\n// \"force\" : if true, ignores current input interpolation\n\nvoid SetLookRotation(Quaternion rotation, bool force);\n\nOr ensure that TeleportTo consistently respects the rotation parameter for Pitch (X-axis) on Desktop clients when AlignPlayerWithSpawnPoint is used.\n\nWhy this is important: This is crucial for narrative worlds, horror maps, and cinematic experiences where guiding the player's attention (including verticality) is essential. We have been asking for a reliable way to do this for years.",
@@ -97,11 +94,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69430d296c714f5be6cd8fd5/1320272645.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-17T20:06:01.229Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[Udon] Request for explicit API to set Player Look Rotation (Pitch/Yaw) without Teleport quirks",
   "trendingScore": 2951.232702002315,
   "updatedBy": null,

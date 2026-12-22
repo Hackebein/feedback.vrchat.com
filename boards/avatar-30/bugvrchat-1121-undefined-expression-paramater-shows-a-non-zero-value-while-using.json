@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "610c30caaea6186aec9a0c95",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:54:28.250619Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -135,6 +131,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-05T18:41:14.859Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "#Problem content\nIf the Expression Parameter defined in Online Publishing Avatar is not defined in Offline Testing Avatar, an unexpected value is assigned.\n#Execution environment\n--Unity 2019.4.29f1\n--VRChat Build 1121\n--VRCSDK3-AVATAR-2021.08.04.11.23_Public\n#Reproduction procedure\n1. Upload Online Publishing Avatar and Build Offline Testing Avatar.\n2. After changing to Online Publishing Avatar, change to Offline Testing Avatar.\n3. Ask someone other than yourself to see it.\n4. In the image example, the value other than the value expected by Clothes_Preset is taken, and an unexpected animation is played.\n  --Assumed value, Clothes_Preset: 0-3,10-13,20,21\n#What to fix\nUndefined Expression Parameters should be unchanged or assigned 0 or default values.",
   "error": null,
@@ -156,11 +153,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/610c30caaea6186aec9a0c95/1417466345.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-08-05T18:41:14.859Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "[BUG][VRChat 1121] Undefined Expression Paramater shows a non-zero value while using Offline Testing Avatars.",
   "trendingScore": 2951.6120526537698,
   "urlName": "bugvrchat-1121-undefined-expression-paramater-shows-a-non-zero-value-while-using",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ad2a93780660b6b8a89a673",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T15:10:51.454392Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-04-15T01:21:59.574Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Activating pickup objects that are disabled by default in a new instance causes lag for users in a world when someone new joins after awhile.\n\nIt is substantial and very bothersome.\n\n\n1. World has deactivated pickup game objects that are deactivated by default when a new instance is made\n2. Triggers activate those game objects.\n3. After some time, (Possibly 30-60 minutes, or a lot of new joiners) new joiners cause everyone to lag and stall as the new joiner syncs up with the world.",
   "error": null,
@@ -93,11 +90,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ad2a93780660b6b8a89a673/2053524199.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T21:06:42.306Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "Activating Pickup Objects Causes Lag after a Time",
   "trendingScore": 2951.152340274471,
   "urlName": "activating-pickup-objects-causes-lag-after-a-time",

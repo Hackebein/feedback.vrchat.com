@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "58c6cd74ff44e44ada7178e2",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T23:32:23.416436Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -557,6 +553,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-03-13T16:48:52.645Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "To help promote a more interconnected world it would be great if portals could carry a variable that will be used in the destination room to select where the user will spawn.\n\nExample:\nA street with multiple buildings with portals leading to other rooms that contain the interiors of those buildings.\n\nWhen exiting those rooms to come back to the street, it would be ideal if you were spawning not at a default spawn, but actually in front of the representation of the building you were just in.\n\n--- \n\nI think something like this is fundamental for building an interconnected metaverse that is something you can traverse and explore more naturally. \n\nA list of rooms does not provide the same sense of exploration/discovery.\n\n-OwlBoy",
   "error": null,
@@ -574,11 +571,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/58c6cd74ff44e44ada7178e2/1142018016.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 392,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T19:03:11.965Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Give Portals the Ability to Set a Destination Spawn Location",
   "trendingScore": 2950.8289189864417,
   "urlName": "give-portals-the-ability-to-set-a-destination-spawn-location",

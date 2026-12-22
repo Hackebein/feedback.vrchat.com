@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "64be4957abee4309585d63da",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T14:46:00.444172Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-24T09:50:15.448Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When using my index and a xbox 360 controller You get into the mode where you can click on menu items depending on where you look. That selection cursor seems to render behind the menu. And interacting weirdly with some elements like the We're hiring banner.\n\nI can reproduce this every time by plugging in a controller with my headset and get that selection.\n\nVideo showing problem: https://youtu.be/thIQKPjiW6k",
@@ -57,11 +52,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-07-24T09:50:15.448Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.settings"
+  ],
   "title": "[1315] Menu selection dot renders behind menu when using vr and controller",
   "trendingScore": 2951.450347872024,
   "updatedBy": null,

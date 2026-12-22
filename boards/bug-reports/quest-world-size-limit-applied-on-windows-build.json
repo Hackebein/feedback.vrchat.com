@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6881680e029a3dfdc5b37aa0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T00:58:26.066061Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-23T22:54:06.459Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When uploading a world to PC platform it sometimes gives the world size exceeded error (the one that usually appears on quest builds if you pass 100mb) and cancels the build, this happens even tho the build setting of unity AND the target platforms on the sdk control panel are set to windows only.\n\nI was not able to find steps to reproduce, but changing target platform to android and then comming back to windows seems to fix it.",
@@ -97,14 +93,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6881680e029a3dfdc5b37aa0/489263714.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6881680e029a3dfdc5b37aa0/1926208882.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-07-23T22:54:06.459Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.travel"
+  ],
   "title": "Quest World size limit applied on windows build",
   "trendingScore": 2951.2720549278342,
   "updatedBy": null,

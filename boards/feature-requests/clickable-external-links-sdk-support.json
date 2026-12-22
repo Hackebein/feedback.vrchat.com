@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63875e352fc25f1ea548dde5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-16T19:20:05.138732Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-30T13:44:21.370Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Recently a world was published with the ability to click a UI button that would open a browser to an external non-VRChat site. I would like to see if an update could be made to the SDK in the future to allow support for these types of UI as long as the user has enabled to allow untrusted links. This could dynamically change the ability how users are able to create in the platform and share.  This should be easy to do since it was already completed on someone else's SDK.",
   "error": null,
@@ -94,11 +90,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-11-30T13:44:21.371Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.content-gating"
+  ],
   "title": "Clickable External Links SDK support",
   "trendingScore": 2951.4968173164684,
   "urlName": "clickable-external-links-sdk-support",

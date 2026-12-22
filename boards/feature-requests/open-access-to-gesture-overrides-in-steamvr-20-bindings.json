@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66522af87f74a713244f756c",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-13T13:43:23.204671Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-25T18:16:24.719Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "During the Developer Update on May 2, 2024 it was announced that VRChat is going to implement SteamVR 2.0 Input. As nice as it's great that we have skeletal input support and now official documentation on the skeletal input drivers for SteamVR as of yesterday from the time this is posted (source: https://creators.vrchat.com/platforms/pc/steamvr-drivers/) it would be nice to have any official confirmation on being allowed to rebind gesture override functions. As it stands from reading the update things like holding world props or grabbing things in VRChat will be made available via SteamVR 2.0 inputs, which is a big improvement for those that do not have Vive Wands, but besides this for index users they have to manually pose their fingers to do gesture overrides, which can be really annoying at times and was the reason why VRChat put a gesture lock button in the game. If VRChat is allowing people to bind gestures to specific toggles in game, then they should also allow gesture overrides to be rebindable as well",
@@ -55,11 +50,18 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-25T18:16:24.719Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls",
+    "avatars.expressions"
+  ],
   "title": "Open access to Gesture Overrides in SteamVR 2.0 Bindings",
   "trendingScore": 2951.385633349868,
   "updatedBy": null,

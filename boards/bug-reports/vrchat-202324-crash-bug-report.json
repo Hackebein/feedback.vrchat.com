@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64c913606d3981647021f96e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-15T16:01:22.595101Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-01T14:14:56.874Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have tested that the game will crash if two \"VRC Animator Temporary Pose Spaces\" are triggered simultaneously in locomotion moments after the model is loaded, before Tpose is over. Hopefully the techies can fix this, otherwise the 100 or so similar models I uploaded will all fail",
@@ -54,11 +51,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-01T14:14:56.874Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "vrchat 2023.2.4 crash bug report",
   "trendingScore": 2951.4490143402777,
   "updatedBy": null,

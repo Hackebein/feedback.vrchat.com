@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "5fb839a33ca2af729bd50ed9",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.upload-performance",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T15:49:28.405998Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -251,6 +244,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-20T21:48:19.461Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Old 2.0 avatars with the multiple animators inventory system are now broken. This system is very widely used, and a large number of 2.0 avatars are now broken.\nFor reference, the inventory system works by having multiple animators that effect the avatar in different ways, most usually turning on or off gameobjects. These animators are set to off by default, so their animations do not play immediately. The avatar's main animator can turn these animators on in either emote or gesture animations using the \"Behavior\" keyframe (which turns on/off the first component of a gameobject). Once the emote/gesture stops playing the animator is set to off again, and this freezes the animation in its current state. So if the animator turned on a gameobject, then it will stay on until another animator turns it off.\nWhat appears to be happening now is that on loading an avatar, all the animators on an avatar are briefly turned on even if they were off by default. This causes every inventory toggle to go off at once. Unity executes animations in order that their animators appear in the hierarcy. If the animator to set the avatar back to its default state is last in the hierarchy, everything will be fine. However, in most cases this isn't true and avatar will have a bunch of stuff toggled on/off that shouldn't be. Also, the toggling of everything on at once could potentially break some inventory systems entirely.",
   "error": null,
@@ -268,11 +262,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-11-25T03:21:10.919Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.upload-performance",
+    "open-beta"
+  ],
   "title": "[1019] AV2 Inventory systems broken",
   "trendingScore": 2951.645469679233,
   "urlName": "1019-av2-inventory-systems-broken",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67886c176ec6512b3b5399a9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T17:45:41.357463Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-16T02:16:55.259Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Feature:\n\n**The ability the set a \"priority\" number on physbones.**\n\n# Applications:\n\n***Quest Limits***\n\nI originally thought of this feature as a way to prevent Quest avatars from having *all* their physbones removed if you go over the Quest limit. The idea is that it can remove the last `n-limit` physbones, but keep the rest under the limit.\n\n***Safety/Performance Settings***\n\nHowever, I realized this could double as a way to set physbone limits in dense instances.\n\nTo my understanding, physbones scale very well. Nearly to the point that each avatar could have 100 components of 8 transforms each in an 80 person instance and *still probably run just fine*. \n\nThis could double as a way for a user to define which physbones are \"important\" and in what order. This way, other users can toggle a \"limiter\" for dense instances, or non-friends, or even based on distance. Priority could be super helpful for enabling both *very* complex avatar interactions, as well as to properly manage performance.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67886c176ec6512b3b5399a9/677322527.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-01-16T02:16:55.259Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Physbone Priority",
   "trendingScore": 2968.3366761154007,
   "updatedBy": "62df013246e66844a84a8ef1",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "655d26006faacc6871ddd41a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T11:44:20.416751Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-21T21:49:52.528Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I would love to see systems that would offer either static or real-time baking of assets for avatars.\n\nSay for example you have an avatar that is a body, and on that body are multiple texture swaps. There may also be a variety of different clothing meshes and textures for those.\n\nI believe that there should be a system in place where only the low resolution/quality versions of the textures are actually downloaded, and high quality textures can be streamed to the avatar (and this should only apply selectively, so that things like continuously animated textures do not waste bandwidth).\n\nThere should also be a system for either statically or dynamically baking meshes. For example, you could assign all of the clothing meshes of the avatar to a single mesh name, and when uploading the avatar, it can upload combinations of clothing as different meshes and stream the appropriate one to the client. Another way could be to bake the mesh in real-time at a cost to a potential performance hitch.\n\nThis can be combined with systems to bake *like* or *similar* materials, as if one object uses Standard Shader (or a merged mesh uses Standard Shader), you should be able to merge those materials together into a single material which contains all necessary textures to function. This might also require new components to be able to handle things like texture swapping due to the generation of a dynamic material.\n\nThe idea is that performance on customizeable avatars can be greatly reduced, by being able to bake stable states of the avatar to a much more graphically optimized format, and by being able to stream the bits and pieces of the avatar dynamically, so the entire avatar is not constantly loaded to disk or memory.\n\nThis can also come with a benefit of being able to statically compute performance ranking, such that each object that is already kept track of for streaming can apply negative performance impacts dynamically, resulting in avatars that can be Very Poor in one configuration, but Poor or less in another. This can allow avatars to swap dynamically between their fallback/impostor and current versions based on the current total performance impact based on all of the assets currently requested.\n\nBlend shapes can also be merged in this scenario, such that blend shapes with the same name can be adjusted for all the meshes when merged to handle information such as different body shapes efficiently.",
@@ -96,11 +92,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-11-21T21:49:52.529Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[Feature Request] Material and Mesh Baking",
   "trendingScore": 2951.4245688872356,
   "updatedBy": "5f2cba5631807b34c94a38e1",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64350e02a4127e8e64e94c67",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-12T20:58:35.643675Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -202,6 +198,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-11T07:36:34.890Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you have an avatar where contacts constantly collide with receivers, they will not function upon joining a new instance.\n\nFor example, I use contacts attached to eye bones and two proximity-based receivers to do material swap or UV offset eye tracking. Upon joining a new instance, both contact receivers do not recognize the sender until they fully exit the proximity of said contact receivers. This only happens locally too. Remote players can still see the parameters updating, but the local player cannot.",
   "error": null,
@@ -219,11 +216,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-08-01T13:54:28.081Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "[1293] Avatar contacts broken upon joining instance",
   "trendingScore": 2951.405047556217,
   "updatedBy": null,

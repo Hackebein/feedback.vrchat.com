@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66777a41733c9df5fb0e7e0a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:49.180326Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -328,6 +323,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-23T01:28:33.039Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "VRChat's internal quality settings were recently adjusted for Android, most notably by changing Anisotropic Textures from Forced On to Per Texture. This setting is still set to Forced On in the editor's Mobile quality level which can make it difficult to understand why the same textures have an observable loss of quality when viewed from in-game on mobile devices.\n\nThe SDK needs to be updated to apply these new anisotropic quality settings to the mobile quality level",
@@ -347,11 +343,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66777a41733c9df5fb0e7e0a/1399428656.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2024-08-22T20:00:52.098Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.layers"
+  ],
   "title": "Editor Quality Settings Outdated",
   "trendingScore": 2951.3575410830026,
   "updatedBy": null,

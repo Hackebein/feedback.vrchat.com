@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5f5082c85730f34fb873f2e8",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.in-world",
-    "loc.loading-screen",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T13:52:26.501648Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -221,6 +215,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-03T05:44:40.719Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Repro:\nSeems to happen when you try loading into a test avatar before the version of it in the avatar menu loads in. If you wait for the avatar to pop up on the turntable in the menu, things seem to work fine, but when you try to load into a test avatar before the menu version has time to load in, that's when the issue occurs.\nWhat happens is once you try switching to the test avatar, you're permanently stuck as the loading diamond avatar until you restart VRChat and not only that but the game hangs on the loading screen when switching between worlds, requiring you to have to restart VRChat.",
   "error": null,
@@ -242,11 +237,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-09-25T19:11:49.276Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.in-world",
+    "loc.loading-screen",
+    "avatars.upload-performance"
+  ],
   "title": "[BUG] Switching into test avatars is broken and affects loading worlds as well.",
   "trendingScore": 2951.6518439632937,
   "urlName": "bug-switching-into-test-avatars-is-broken-and-affects-loading-worlds-as-well",

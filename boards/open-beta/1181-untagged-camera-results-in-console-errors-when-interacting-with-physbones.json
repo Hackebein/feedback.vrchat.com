@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6224173d17b26374d727c07f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T16:09:27.722014Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-06T02:06:53.584Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "So I was having an issue with console errors while in play mode trying to test Phys Bones and it seems to be related to the camera tags!\nCreating a camera marks it as Untagged by default which gives these errors in the console while clicking, changing the Tag on the camera to \"Main Camera\" fixes this issue and allows the user to test their bones as intended\nI'm mostly posting this to inform of the issue the only fix I could see is the console spitting out that there is no camera set to main camera in the scene, which seems like a duct tape fix",
   "error": null,
@@ -139,11 +136,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6224173d17b26374d727c07f/1219325334.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-03-30T20:41:28.853Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[1181] Untagged Camera results in console errors when interacting with PhysBones",
   "trendingScore": 2951.5810632390876,
   "urlName": "1181-untagged-camera-results-in-console-errors-when-interacting-with-physbones",

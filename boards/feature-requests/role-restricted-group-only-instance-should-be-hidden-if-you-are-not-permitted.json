@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "64e40df6d5ee3709dd54bda2",
-  "aiCategories": [
-    "loc.website",
-    "web.groups",
-    "groups.roles",
-    "groups.instances"
-  ],
   "aiTaggedAt": "2026-06-13T11:52:26.923091Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-22T01:23:02.386Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, Group Only instance is always shown regardless of role permission settings. The permissions are only affects if the member can join the instance and cannot recognize until they tried to join it to get 403 error. It confuses group members why they cannot join the shown instance.\n\nIf Group Only instance has role-restricted instance, it should be shown only for permitted members and hidden for the others.",
@@ -55,11 +50,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64e40df6d5ee3709dd54bda2/109636430.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-22T01:23:02.386Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.groups",
+    "groups.roles",
+    "groups.instances"
+  ],
   "title": "Role-restricted Group Only instance should be hidden if you are not permitted",
   "trendingScore": 2951.4437174834657,
   "updatedBy": null,

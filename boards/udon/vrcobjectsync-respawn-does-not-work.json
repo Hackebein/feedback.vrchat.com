@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6803c0c92f968a46230cccf2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:25:01.415126Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -756,6 +752,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-19T15:27:05.997Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I tried this both with udon graph and udon sharp. Both times, when calling the Respawn function, the udon script throws an error and halts. It says that the reference is not set to an instance of an object, even though every time, I check, and there *is* an object with a VRCObjectSync attached to it that `Respawn()` is called from. And `Respawn()` *is* called from the VRCObjectSync, and not the GameObject.\n\nThis is the error I get from udon graph:\n\n```\n\n[UdonBehaviour] An exception occurred during Udon execution, this UdonBehaviour will be halted.\n\nVRC.Udon.VM.UdonVMException: The VM encountered an error!\n\nException Message:\n\n  An exception occurred during EXTERN to 'VRCSDK3ComponentsVRCObjectSync.__Respawn__SystemVoid'.\n\n      Parameter Addresses: 0x00000000\n\n  \n\n  Object reference not set to an instance of an object\n\n----------------------\n\nProgram Counter was at: 28\n\n----------------------\n\nStack Dump:\n\n----------------------\n\nHeap Dump:\n\n  0x00000000: Microphone (VRC.SDK3.Components.VRCObjectSync)\n\n  0x00000001: Microphone (VRC.SDK3.Components.VRCObjectSync)\n\n  0x00000002: VRCSDK3ComponentsVRCObjectSync.__Respawn__SystemVoid\n\n----------------------\n\nInner Exception:\n\n ---> VRC.Udon.VM.UdonVMException: An exception occurred during EXTERN to 'VRCSDK3ComponentsVRCObjectSync.__Respawn__SystemVoid'.\n\n    Parameter Addresses: 0x00000000\n\n ---> System.NullReferenceException: Object reference not set to an instance of an object\n\n  at VRC.SDK3.ClientSim.ClientSimObjectSyncHelper.RespawnObject (VRC.SDK3.Components.VRCObjectSync sync) [0x00000] in .\\Packages\\com.vrchat.worlds\\Integrations\\ClientSim\\Runtime\\Helpers\\ClientSimObjectSyncHelper.cs:18 \n\n  at VRC.SDK3.Components.VRCObjectSync.Respawn () [0x00009] in <6ff4ff48394b436282bb70dc0ff277c2>:0 \n\n  at VRC.Udon.Wrapper.Modules.ExternVRCSDK3ComponentsVRCObjectSync.__Respawn__SystemVoid (VRC.Udon.Common.Interfaces.IUdonHeap heap, System.Span`1[T] parameterAddresses) [0x0001d] in <b001fa9908f1453c979dae8b67f4c4f7>:0 \n\n  at VRC.Udon.VM.UdonVM.Interpret () [0x00273] in <62e4a0d35446446b8fa1f8e5755bcfaa>:0 \n\n   --- End of inner exception stack trace ---\n\n  at VRC.Udon.VM.UdonVM.Interpret () [0x0033c] in <62e4a0d35446446b8fa1f8e5755bcfaa>:0 \n\n   --- End of inner exception stack trace ---\n\n  at VRC.Udon.VM.UdonVM.Interpret () [0x00436] in <62e4a0d35446446b8fa1f8e5755bcfaa>:0 \n\n  at VRC.Udon.UdonBehaviour.RunProgram (System.UInt32 entryPoint) [0x00063] in .\\Packages\\com.vrchat.worlds\\Runtime\\Udon\\UdonBehaviour.cs:1098 \n\nUnityEngine.Debug:LogError (object,UnityEngine.Object)\n\nVRC.Core.Logger:LogError (string,string,UnityEngine.Object)\n\nVRC.Udon.UdonBehaviour:RunProgram (uint) (at ./Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs:1112)\n\nVRC.Udon.UdonBehaviour:RunEvent (string) (at ./Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs:1306)\n\nVRC.Udon.UdonBehaviour:ManagedUpdate () (at ./Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs:551)\n\nVRC.Udon.UdonManager:Update () (at ./Packages/com.vrchat.worlds/Runtime/Udon/UdonManager.cs:354)\n\n```",
@@ -772,14 +769,19 @@
   "mergeCount": 2,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6803c0c92f968a46230cccf2/573194847.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6803c0c92f968a46230cccf2/321320075.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-11-10T21:11:12.851Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRCObjectSync Respawn does not work",
   "trendingScore": 2951.2055305114854,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "621a47ec8484c5192daec331",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:15:53.184000Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -327,6 +323,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-02-26T15:31:56.436Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The upper body is currently a spot that dancers cannot fully express.\nWhile the chest area may covered by some other canny posts ( https://feedback.vrchat.com/vrchat-ik-20/p/chest-trackers ), I believe it would be beneficial to also consider how to allow dancers to better express their shoulder movements.\nUsing this video as an illustration among others, which could also apply for chest trackers: https://www.youtube.com/watch?v=7p66tDCchmM&t=75s\nThe approach to achieve this up to you to consider or figure out, but here are some possible interpretations of mine:\n- Use the elbow trackers to estimate and strongly influence the shoulder.\n- or, Allow OSC to control the animation of the shoulder, and solve the arm IK after based on the animated shoulder position. It would be up to the dancer to decide how to use OSC, using SteamVR hardware or other types of DIY shoulder tracking solutions.\n- or, Add 13-pt tracking (shoulders + chest), but that would be pretty extreme.",
   "error": null,
@@ -347,11 +344,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/621a47ec8484c5192daec331/1236951864.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 53,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-11-07T09:57:49.858Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Allow dancers to express their shoulders (using OSC or other method with elbow trackers)",
   "trendingScore": 2951.50363953373,
   "urlName": "allow-dancers-to-express-their-shoulders-using-osc-or-other-method-with-elbow-tr",

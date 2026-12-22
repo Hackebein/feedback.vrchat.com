@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6044bfdcc66d9a49b4a8cb35",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:36.406151Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -165,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-07T11:58:20.145Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you group up nodes in graphs it will noticeably reduce the response time of the graph.\nQuickest way to reproduce: open up the Udon Graph \"Projectile\" (included in the SDK) and try adding a new variable. Note how long it takes for the variable to show up. Now select all the nodes in the graph and Remove from Group, then try adding a new variable again. It'll be noticeably faster. This can additionally be tested in the UdonSyncPlayer graph for a more extreme example of how much groups can slow things done.\nTested on SDK3 2021.02.23.11.40",
   "error": null,
@@ -182,11 +179,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-03-12T00:24:21.337Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Grouping nodes in Udon Graphs significantly impacts graph performance",
   "trendingScore": 2951.6313753720237,
   "urlName": "grouping-nodes-in-udon-graphs-significantly-impacts-graph-performance",

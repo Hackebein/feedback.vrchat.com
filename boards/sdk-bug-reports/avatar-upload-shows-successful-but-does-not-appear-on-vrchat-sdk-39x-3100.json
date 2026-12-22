@@ -1,10 +1,5 @@
 {
   "_id": "69307923a4342ddab509a489",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T09:13:17.021286Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +7,7 @@
     "alias": "Intense Armadillo",
     "aliasID": "693078b24927a96e58603868",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/b2cff33b72fabc01d57e3afda3067db3.png",
+    "avatarURL": "https://canny-assets.io/images/63e427e66ddf08e025e32ddae0cd0b14.png",
     "created": "2025-12-03T17:51:45.496Z",
     "name": "bye-",
     "serviceAccount": false,
@@ -86,6 +81,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-03T17:53:39.760Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Description:\n\nWhen using VRChat SDK versions 3.9.x up to 3.10.0, avatar uploads appear to succeed (“Upload Successful”), but the avatar never appears in VRChat (in the Avatar menu or the website).\n\nThe Build & Publish process completes without errors, but it seems that the internal content info generation step fails, resulting in the final upload request not being sent to the VRChat servers.\n\nThis prevents avatars from being uploaded correctly for creators using the latest SDK versions.\n\nSteps to Reproduce:\n\nCreate a Unity project with VRChat SDK 3.9.x or 3.10.0.\n\nAdd an avatar.\n\nBuild & Publish.\n\nSDK shows “Upload Complete”, but the avatar does not appear in VRChat.\n\nCheck Unity console:\n\n→ A NullReferenceException appears related to CreateContentInfoGUI.\n\nExpected Behavior:\n\nAvatar should upload normally and appear in the VRChat avatar list after the SDK reports a successful upload.\n\nActual Behavior:\n\nSDK reports successful upload, but\n\nAvatar does not appear on VRChat.\n\nConsole shows errors related to content info UI generation.\n\nError Log (from Console):\n\nNullReferenceException: Object reference not set to an instance of an object\n\nVRC.SDK3A.Editor.VRCSdkControlPanelAvatarBuilder+<>c.<CreateContentInfoGUI>b__100_0 (System.String selected)\n\nUnityEngine.UIElements.PopupField`1[T].GetValueToDisplay ()\n\nUnityEngine.UIElements.BasePopupField`2[TValueType,TValueChoice].SetValueWithoutNotify ()\n\nUnityEngine.UIElements.PopupField`1[T].SetValueWithoutNotify ()\n\nUnityEngine.UIElements.BaseField`1[TValueType].set_value ()\n\nUnityEngine.UIElements.PopupField`1[T].set_value ()\n\nVRC.SDK3A.Editor.VRCSdkControlPanelAvatarBuilder.HandleAvatarSwitch ()\n\nNotes:\n\nThe issue occurs in any project using SDK 3.9.x ~ 3.10.0.\n\nUsing SDK 3.7.x or 3.8.2 allows avatars to upload normally.\n\nThis appears to be a compatibility problem in SDK 3.9+ affecting avatar upload content info generation.\n\nA hotfix would help creators who are currently unable to upload avatars using the latest SDK.",
@@ -102,14 +98,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69307923a4342ddab509a489/1796765549.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69307923a4342ddab509a489/1932549735.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-12-11T16:37:23.935Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Avatar upload shows “successful” but does not appear on VRChat — SDK 3.9.x ~ 3.10.0",
   "trendingScore": 2951.234419940476,
   "updatedBy": null,
@@ -140,7 +142,7 @@
       "alias": "Intense Armadillo",
       "aliasID": "693078b24927a96e58603868",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b2cff33b72fabc01d57e3afda3067db3.png",
+      "avatarURL": "https://canny-assets.io/images/63e427e66ddf08e025e32ddae0cd0b14.png",
       "companies": [],
       "name": "bye-",
       "urlName": null,

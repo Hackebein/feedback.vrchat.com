@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c3ae67465739834763c4486",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-10T20:33:37.066420Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-01-13T07:19:16.256Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In worlds with custom layer setups, some objects that are meant to be hidden on layers are visible in the photo camera.  This is prominently displayed in worlds like the MMD Dance Stage and MMD Nightclub, which both make extensive use of layers to hide their \"stages\" except in mirrors or render target cameras.\n\nThe photo camera presumably controls some layers itself for its various effects, so the reference camera should not be able to dictate all of the photo camera's layer settings, but it should at least be able to inherit some of the custom reference camera layer settings. Alternatively, there could be settings in the VRCWorld descriptor to specify the layers of the photo camera independent of the reference camera.",
   "error": null,
@@ -92,11 +88,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-01-13T07:19:16.256Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers",
+    "sdk.world-building"
+  ],
   "title": "Allow the photo camera to inherit some reference camera layer settings",
   "trendingScore": 2951.7095844444448,
   "urlName": "allow-the-photo-camera-to-inherit-some-reference-camera-layer-settings",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "636fe6b175dbb0598c6d01cf",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T22:33:25.688643Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -144,6 +140,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-12T18:32:17.359Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you change the Placement transform in a 'VRC Avatar Pedestal component', the pedestal will stop working. Interacting with it will only give the error, \"EXCEPTION: Object reference not set to an instance of an object.\" and the avatar image will stop displaying properly.\nReproduction: Take the AvatarPedestal prefab included in the SDK, drag it into the scene, and change the Placement transform to something else. Build & Test and click on the pedestal. Your avatar will not change and the log will give an error.\nAttached is a screenshot of the setup in Unity. Note that only the Placement transform has been changed and nothing else.\nTest world: wrld_7c6d630d-a7a2-4050-97e2-7fec4519e5a1",
   "error": null,
@@ -164,11 +161,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/636fe6b175dbb0598c6d01cf/956261070.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2024-11-22T18:16:34.062Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1260] Avatar Pedestal with a custom Placement transform refuse to work",
   "trendingScore": 2951.31927411045,
   "urlName": "1260-avatar-pedestal-with-a-custom-placement-transform-refuse-to-work",

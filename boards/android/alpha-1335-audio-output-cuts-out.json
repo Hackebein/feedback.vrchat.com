@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64df63645442f109eb550f17",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.android"
-  ],
   "aiTaggedAt": "2026-06-10T13:33:36.815125Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -301,6 +297,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-18T12:26:12.928Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Trying out the new alpha-release for Android I've mostly had issues with audio output. I'm trying to use Bluetooth headphones and I frequently have to restart the game for them to work. I've occasionally gotten the \"rejoin world to switch outputs\" message but not consistently.\n\nMy guess is that the Bluetooth headphones have a transient connection issue and that breaks the game's connection with them without triggering the output device switch message. I hope that rejoining worlds when you switch output devices is a temporary workaround for some internal issue and fixing that will probably fix my issue as well.",
@@ -320,11 +317,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64df63645442f109eb550f17/1625559055.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-08-21T14:41:04.988Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.android"
+  ],
   "title": "[Alpha 1335] Audio output cuts out",
   "trendingScore": 2951.260442524802,
   "updatedBy": null,

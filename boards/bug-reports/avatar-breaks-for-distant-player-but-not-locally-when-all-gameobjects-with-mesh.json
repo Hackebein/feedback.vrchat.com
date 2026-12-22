@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65f31274eb4a3fc775de2a0e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.impostors",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T15:23:14.545409Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -168,6 +163,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-14T15:06:28.232Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Make a VRChat avatar with Mesh Renderers\n\n2. Make a menu animation to disable the gameobjects holding the Mesh Renderers (not just the Mesh Renderers) so the avatar becomes invisible\n\n3. Start VRChat and ask some players to witness the animation\n\n4. For you as a local player everything works fine, but for the distant players the gameobjects does not re-enables\n\nA fix to this issue is to place an empty cube in the avatar scaled down to almost zero, but this lowers the performances rank",
@@ -187,11 +183,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f31274eb4a3fc775de2a0e/708679124.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-03-14T15:06:28.232Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.impostors",
+    "avatars.upload-performance"
+  ],
   "title": "Avatar breaks for distant player but not locally when all gameobjects with Mesh Renderer are disabled",
   "trendingScore": 2951.248284277447,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f4d198e430eaf5e371c9bd4",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-15T08:01:18.758312Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-31T15:38:54.062Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When you taking shots from screen or camera game usually hangs for a little, but it's really annoying. Especially when making a series of shots.\nI suggest to re-do screenshot capturing with following features:\n- Use RenderTexture.GetTemporary instead of new RenderTexture because it can be much faster in most situations.\n- Use AsyncGPUReadback.Request() instead of laggy Texture2D.ReadPixels() to tansfer GPU->CPU w/o stall, .\n- Use off-thread data encoding to PNG or JPG, may be with alternative libs if Unity API is not thread safe.\n- Use async or off-tread file write operations as it can cause significant hangs if your Pictures folder not on SSD.",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f4d198e430eaf5e371c9bd4/2115248527.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 27,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-31T15:38:54.062Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Optimize and async screenshot capture",
   "trendingScore": 2951.654315089286,
   "urlName": "optimize-and-async-screenshot-capture",

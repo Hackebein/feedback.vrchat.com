@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "642e03ec4c0e8a09daa0a1ed",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-15T00:37:37.169303Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -166,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-05T23:27:40.780Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When a move input is made in OSC,\n\nThe arm swing of the walk animation takes precedence over the INDEX controller tracking, overriding the avatar's movement.\n\nSince this phenomenon does not occur when moving with the INDEX controller stick, is this a bug in the implementation of the OSC input?\n\nOSC Massage : /input/Vertical\n\nhttps://twitter.com/Dream_Drive/status/1643638990317445122",
   "error": null,
@@ -184,11 +180,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/642e03ec4c0e8a09daa0a1ed/1428408371.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-02-23T20:27:43.440Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc",
+    "avatars.fbt"
+  ],
   "title": "When a move input is made by OSC, the tracking is overridden by the walk animation.",
   "trendingScore": 2951.214707485119,
   "updatedBy": null,

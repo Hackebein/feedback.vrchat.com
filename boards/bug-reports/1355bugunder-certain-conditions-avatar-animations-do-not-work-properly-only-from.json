@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6522b8c3aff1394161cec941",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T14:47:34.600084Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -171,6 +167,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-08T14:12:19.619Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Description\n\nIf Blendtree is included in the FX layer, while all the meshes included in the avatar are hidden due to animation etc., some Transitions may not transition even if they meet the transition conditions, and the Blendtree animation will no longer work. These problems occur only from the other person's perspective (i.e., Remote environment), and everything works fine from own perspective (i.e., Local environment).\n\nFor example, if you play a Blendtree animation that hides all of the avatar's meshes and then returns the meshes to the visible state, the meshes will remain hidden because the Blendtree animation will not work from the other person's perspective.\n\nI would like to add that this bug has also been confirmed to occur in Unity2022 Build 1354, which is currently in open beta.\n\nFXレイヤーにBlendtreeが含まれていると、アニメーションなどによってアバターに含まれるすべてのメッシュが非表示になっている間、一部のTransitionが遷移条件を満たしていても遷移しなくなり、またBlendtreeのアニメーションが動作しなくなります。これらの不具合は他人視点（つまりRemote環境）でのみ発生し、自分視点（つまりLocal環境）ではすべて正常に動きます。\n\n例えば、アバターのメッシュすべてを非表示にするBlendtreeのアニメーションを再生しメッシュを表示状態に戻しても、他人視点ではBlendtreeのアニメーションが動作しなくなるのでメッシュが消えたままになります。\n\nこのバグは、現在オープンベータ版のUnity2022 Build 1354でも発生が確認されていることを付け加えておきます。\n\n--------------------\n\nReproduction steps\n\n1, On the avatar's FX layer, create an animation that switches the display state of all the avatar's meshes by Blendtree.\n\n2, Upload the avatar.\n\n3, Change the avatar to the one shown above.\n\n4, While other people are watching the avatar, hide all the meshes of the avatar once using the animation described in Step 1, and then return them to the visible state.\n\n1、アバターのFXレイヤーに、Blendtreeによってアバターの全てのメッシュの表示状態を切り替えるアニメーションを作る\n\n2、アバターをアップロードする\n\n3、上記のアバターに着替える\n\n4、他人が見ている状態で、再現手順1のアニメーションによりアバターの全てのメッシュを1度非表示にしたあと表示状態に戻す\n\n--------------------\n\nAttachment\n\nI have compiled the avatar where the bug occurs in the unitypackage along with the Prefab. Uploading this avatar will make it very easy to understand the phenomenon.\n\nhttps://www.dropbox.com/scl/fo/rbnwiltx1lnq7vth2uyfd/h?rlkey=j7irkp8fkez9b4w0catv5qlh1&dl=0\n\nバグが発生するアバターをPrefabとともにUnitypackageにまとめました。このアバターをアップロードすると現象が非常にわかりやすいと思います。",
@@ -190,11 +187,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6522b8c3aff1394161cec941/1848594592.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 51,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-11T15:12:15.805Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "[1355][BUG]Under certain conditions, avatar animations do not work properly only from other people's point of view.",
   "trendingScore": 2951.42966879795,
   "updatedBy": null,

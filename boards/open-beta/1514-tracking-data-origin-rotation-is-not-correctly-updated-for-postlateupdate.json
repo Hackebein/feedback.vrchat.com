@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66fbc6195e71f64c0e134b3b",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T20:19:52.173727Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -272,6 +268,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-01T09:51:21.002Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The Origin tracking point seems to be providing data from before handling the player's rotation in PostLateUpdate. Scripts that rely on TeleportTo and need to apply the post-rotated orientation to allow for player motion are now freezing players in place rotation-wise as a result.\n\nThis has also not been properly tested for Position, nor other tracking points, but may apply there too. I also have not tested on Desktop as of yet, only in VR.",
@@ -291,11 +288,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66fbc6195e71f64c0e134b3b/911402108.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-10-02T19:15:45.917Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[1514] Tracking data Origin rotation is not correctly updated for PostLateUpdate",
   "trendingScore": 2951.347939039352,
   "updatedBy": null,

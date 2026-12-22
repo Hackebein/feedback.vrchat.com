@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6627670023bde0cc54555b65",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:39.177904Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -274,6 +269,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-23T07:45:04.282Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've always tagged \"EditorOnly\" to unused bone objects for optimization. \n\nBut one day, I realized the amount of bone in validations in the Builder tab includes GameObjects tagging \"EditorOnly\".\n\nBone validation shouldn't refers GameObjects tagging \"EditorOnly\".\n\nThe attached image shows that bone validation in SDK is calculated with refers GameObjects tagging \"EditorOnly\".",
@@ -295,11 +291,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6627670023bde0cc54555b65/521543954.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2024-08-21T18:32:13.183Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.dynamics"
+  ],
   "title": "Bone validation refers to GameObjects tagging \"EditorOnly\"",
   "trendingScore": 2951.3592242261907,
   "updatedBy": null,

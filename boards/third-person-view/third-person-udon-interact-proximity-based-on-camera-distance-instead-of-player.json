@@ -1,10 +1,5 @@
 {
   "_id": "694123abea8d70f5e8d68570",
-  "aiCategories": [
-    "loc.in-world",
-    "client.third-person",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T22:32:15.703206Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-16T09:17:31.742Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If I zoom out the 3rd person camera, I seem to loose the ability to interact with objects that have an Interact event. It works as I zoom in more closer again. I think the Interact Proximity is based on the camera distance rather than the player distance.",
@@ -53,11 +49,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/694123abea8d70f5e8d68570/1801920966.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-16T09:17:31.742Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.third-person",
+    "sdk.udon"
+  ],
   "title": "Third Person Udon Interact Proximity based on camera distance instead of player",
   "trendingScore": 2951.233214346892,
   "updatedBy": null,

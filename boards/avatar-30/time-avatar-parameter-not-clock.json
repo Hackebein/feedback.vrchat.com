@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6632399ea65c88562bb1bf77",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T14:09:21.622673Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-01T12:46:22.349Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "An increasing number of systems and avatars are adding a Time parameter, primarily to measure frametime (relevant canny https://feedback.vrchat.com/avatar-30/p/framerate-frametime-global-parameter) but also for other features (copying time to a parameter, then subtracting it from the current time to get the time since the copy, which can be used to trigger delayed actions, especially in blendtrees).\n\n* A native \"avatar time\" (time since the avatar loaded) would be appreciated to enable these systems to perform these actions without each one of them adding their own implementation of the parameter.\n\n* A parameter indicating how long an avatar has been worn overall would also be cool to have (stored server side, does not reset when the avatar is reset), it could be used to allow \"trials\" for avatars, enabling avatar features for a limited time (though this might be better served as a feature in the client).",
@@ -59,11 +56,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6632399ea65c88562bb1bf77/1316189720.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-01T12:46:22.349Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "Time avatar parameter (not clock)",
   "trendingScore": 2951.391144580027,
   "updatedBy": null,
@@ -94,7 +96,7 @@
       "alias": "Binding Cricket",
       "aliasID": "65c28339ed6eefce4cc2dcf3",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d1f373667328112de94943a54e6186c6.png",
+      "avatarURL": "https://canny-assets.io/images/d98f83fb10eb70ad3168cdc7d9ddbce7.png",
       "companies": [],
       "name": "Avislime",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ba7cd2ca8f73179ede0ad61",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T13:08:00.067674Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -203,6 +199,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-09-23T17:28:12.607Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I deleted a material using a large texture and complex shader, and noticed that the size of my map didn't decrease at all. After some debugging I found out that the VRC_SceneDesciptor on the VRCWorld object still had a reference to the material in it's 'Dynamic Materials' despite no object in the scene using it. A few of the slots were also set to None.\n\nRecreating the VRCWorld object removed the reference and the map was smaller now.",
   "error": null,
@@ -217,14 +214,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ba7cd2ca8f73179ede0ad61/1821567067.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ba7cd2ca8f73179ede0ad61/909515217.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-10-08T21:49:33.570Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK]Scene Descriptor can keep references to unused materials alive",
   "trendingScore": 2951.220731954365,
   "urlName": "sdkscene-descriptor-can-keep-references-to-unused-materials-alive",

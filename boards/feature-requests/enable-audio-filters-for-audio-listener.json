@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e72045bc8c0b43243e30937",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-15T03:08:43.767701Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-03-18T11:22:03.267Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Unity documents say that \"You can modify the output of Audio Source and Audio Listener components by applying Audio Effects.\" However audio filters don't work for an audio listener on VRC.\nI want to make Yamabiko(echo) mountain world or cave with the reverb world. They need an audio filter that applies to an audio listener, right?\nSummary, I need audio filters that affect any player listens. Could you enable audio filters for an audio listener?",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-03-18T11:22:03.267Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "audio.voice"
+  ],
   "title": "Enable Audio filters for Audio listener",
   "trendingScore": 2951.699987677003,
   "urlName": "enable-audio-filters-for-audio-listener",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cefb4a34883af34343090c3",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T02:22:16.360766Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -158,6 +154,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-30T10:46:59.969Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I have a world which for some reason cannot be entered.\nNot displayed instances and picture of the world. After pressing the GO button, nothing happens.\nIn the console, I get this error: \n2019.05.30 13:51:26 Error      -  Coroutine couldn't be started because the the game object 'Active-MyPlatform' is inactive!\n2019.05.30 13:51:26 Error      -  Coroutine couldn't be started because the the game object 'Active-XPlatform' is inactive!\n2019.05.30 13:51:26 Log        -  World Instance was null, selecting best instance\n2019.05.30 13:51:26 Exception  -  Argument is out of range.\nParameter name: index\n2019.05.30 13:51:27 Error      -  Coroutine couldn't be started because the the game object 'Labs' is inactive!\n2019.05.30 13:51:27 Error      -  Coroutine couldn't be started because the the game object 'Featured' is inactive!\n2019.05.30 13:51:27 Error      -  Coroutine couldn't be started because the the game object 'Spotlight' is inactive!\n\nWorld: wrld_c5796060-01b4-49af-a555-1ee3a4af8503\nBuild 772",
   "error": null,
@@ -177,11 +174,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-07-20T19:09:27.148Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Unable to enter the world",
   "trendingScore": 2951.4513098842594,
   "urlName": "unable-to-enter-the-world",

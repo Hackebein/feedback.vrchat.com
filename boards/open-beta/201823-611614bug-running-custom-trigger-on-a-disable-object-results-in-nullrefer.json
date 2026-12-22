@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b776bc0417f6727e8e87b7f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-11T17:15:32.138951Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -201,6 +196,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-18T00:43:44.778Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you try to run a custom trigger that is on a disabled object, you will get NullReferenceException. \n\nIt does work on live.\n\nExample scene; https://cdn.discordapp.com/attachments/449386885299830794/480172900804984833/run-custrom-trigger-on-disabled-object.unity\n\nhttps://gist.github.com/PhaxeNor/d0e56d90250486559590e40cbced7a3a\n\n\nTo recreate;\n\nAdd a game object, set it to be disabled and add a VRC_Trigger that has a custom trigger.\n\nThen have a OnInteract call that custom trigger.\n\nThis will give you the error.\n\nIn the image example. The \"ThisWillBeEnabled\" is never enabled because the code stops on the OnInteract",
   "error": null,
@@ -219,11 +215,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2018-08-22T22:18:31.549Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "open-beta"
+  ],
   "title": "[2018.2.3 611/614][BUG] Running custom trigger on a disable object results in NullReference",
   "trendingScore": 2951.72515817791,
   "urlName": "201823-611614bug-running-custom-trigger-on-a-disable-object-results-in-nullrefer",

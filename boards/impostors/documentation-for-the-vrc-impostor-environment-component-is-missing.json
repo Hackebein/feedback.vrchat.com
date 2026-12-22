@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65f73106ef0ccb1a24a9296b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-10T15:46:08.515059Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -47,7 +43,7 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
         "name": "Rozenix",
         "serviceAccount": false,
@@ -176,6 +172,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-17T18:05:58.902Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nThe (relatively) newly added \"VRC Impostor Environment\" component has no documentation for it listed in the docs.\n\nThis makes it relatively hard for people to:\n\n1. Find out that this component exists \n\n2. Know what this component even does\n\n# Expected Behaviour:\n\nThere should be documentation for the \"VRC Impostor Environment\" component that explains what it does / what it is for.\n\nI assume that it is supposed to change the Skybox used during the Impostorization process, but [as this component currently isn't working](https://feedback.vrchat.com/impostors/p/vrc-impostor-environment-component-causes-impostorization-to-fail), I have no way of actually knowing that this is the case.",
@@ -195,11 +192,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f73106ef0ccb1a24a9296b/777744327.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 41,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-03-18T13:40:42.957Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Documentation for the VRC Impostor Environment component is missing",
   "trendingScore": 2952.9967052054812,
   "updatedBy": null,

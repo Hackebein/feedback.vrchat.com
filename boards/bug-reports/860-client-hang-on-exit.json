@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "5d96b9948dc3e93a6fddf34c",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.main-menu",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-12T21:07:59.996958Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -984,6 +977,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-10-04T03:16:36.307Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When closing the client (tested closing from in-game menu) VRChat seems to go through the motions of a proper shutdown (avatars despawn for a few frames and then I'm kicked back to SteamVR) but the app remains unresponsive on the desktop. It requires a manual task kill to fully exit.\n\nProbably a known issue but just adding it here for issue tracking.",
   "error": null,
@@ -999,14 +993,22 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d96b9948dc3e93a6fddf34c/453880895.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d96b9948dc3e93a6fddf34c/135498989.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 175,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-17T18:49:43.354Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.main-menu",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client"
+  ],
   "title": "[860] Client Hang on Exit",
   "trendingScore": 2951.470761058202,
   "urlName": "860-client-hang-on-exit",

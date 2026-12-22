@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "644aa93e9ab1cc09165efba4",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:19:49.936012Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -64,7 +60,7 @@
           "alias": "Toffee Tortoise",
           "aliasID": "65c26da3ed6eefce4c4d0863",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+          "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
           "created": "2020-12-04T16:04:04.984Z",
           "name": "Rozenix",
           "serviceAccount": false,
@@ -95,7 +91,7 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
         "name": "Rozenix",
         "serviceAccount": false,
@@ -185,6 +181,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-27T16:56:30.196Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "# Issue: \n\nWith Phys Bones Version 1.1 Gravity was changed to only apply at resting position according to the change log. This works fine in most scenarios, but when you don't have any pull on a Phys Bone, Gravity just does nothing. This results in the bone just being static at what ever position your movement or someone grabbing it moved it to.\n\n**Reproduction Steps:**\n\n1. Create a bone chain in Unity made out of 3 elements.  \n\n2. Apply the Phys Bone settings as shown in the Attachments (you can ignore the Max Angle Curve)  \n\nIf you do this you will notice that even if you move the Phys Bone away from their origin by either spinning it around or by grabbing it, Gravity will not have an affect on it and it will not be pulled down.\n\n# Expected Behavior:\n\nIf there is no Pull to bring a bone back into it's resting position (so Pull being at 0), Gravity should just always be applied.\n\nOther than that I have to say that I don't think changing the way Gravity behaves in general is a good decision. It made sense with how it worked before (it would always be applied as a force no matter what) since... well... that's how gravity works. Because if something has pull on it, I would expect gravity to try and fight against that pull. (depending on the orientation obviously)\n\nI do think that the change Stiffness received makes though as the new behavior is closer to (at least in my opinion) how you expect it to work.\n\n# Attachments:\n\nHere is a video showcasing the issue:\n\nhttps://files.catbox.moe/19uvty.mp4\n\nHere is a picture of the used Phys Bone settings:",
   "error": null,
@@ -205,11 +202,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/644aa93e9ab1cc09165efba4/1147130654.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-04-28T16:30:22.173Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "[1301] Phys Bone 1.1 Gravity does not work at all with 0 Pull",
   "trendingScore": 2951.468297141204,
   "updatedBy": null,

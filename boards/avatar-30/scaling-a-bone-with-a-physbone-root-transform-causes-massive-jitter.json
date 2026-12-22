@@ -1,9 +1,5 @@
 {
   "_id": "6928a32ded54d608740807c9",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T14:08:08.524536Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-27T19:14:53.953Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Follow up to previous post - issue now 100% determined. \n\n- Scaling a bone in y axis (along bone length) that is a bone for a physbone root transform will cause physbone Jitter. \n\n- This was introduced with the update that made boops public. Avatar was previously fine. \n\n- Tested on multiple bones (ears, whiskers, hair, tongue) on a fresh upload default Awtter avatar, as well as another avatars ears - issue was repeatable in both avatars. \n\n- It appears to be only the Y axis.\n\n- I have not tried negative scaling values. \n\n- physbone parameters not at fault. Impossible to get natural motion and eliminate jitter. \n\n- Jitter frequency is high in VR, and less noticeable in desktop mode. \n\n- See attached video of issue replicated on all root transform bones on Awtter.",
@@ -100,14 +97,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6928a32ded54d608740807c9/1447195348.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6928a32ded54d608740807c9/1283886936.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-01-06T16:04:03.158Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Scaling a Bone with a Physbone Root Transform Causes massive Jitter",
   "trendingScore": 2951.295051487549,
   "updatedBy": null,

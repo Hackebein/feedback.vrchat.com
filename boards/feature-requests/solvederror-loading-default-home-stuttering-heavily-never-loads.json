@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "62e4ca0ac9b4cc44b83806a7",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-16T11:51:53.920488Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-30T06:04:58.865Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "tl;dr at the bottom\nMy default home world was set to the VRChat default home (wrld_ecefd6f8-726e-4321-bdb1-730636df484e). \nWhile in loading screens, I would stutter very bad and never load in. \nI tried the following steps to resolve the issue.\nReinstalling VRChat\nDeleting all files (including in LocalLow, etc)\nBooting to a separate fresh Windows installation which had never had VRC run on it.\nUltimately the issue was that I had the default VRChat world as my home world, thus being stuck in a loop of the game trying to check the platform of the world. \nThe solution!:\nLog in on live, change your default home to anything *except* the vrchat default home, then log back in on open beta.  \nJust to try and reproduce this, I went back and changed my default home to the vrchat home, then logged in back on Open Beta, and it worked just fine. \ntl;dr: first time loading into open beta, if your home world is set to VRC Default home, you'll get stuck in a loading screen (look at logs). Change home world on live to any other world, then load back into open beta, now you can reset your home world safely and the game will continue to work. \nThe log below is what loops until I closed the game.",
   "error": null,
@@ -54,11 +50,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-07-30T06:04:58.865Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "open-beta"
+  ],
   "title": "[SOLVED]Error loading default home (stuttering heavily, never loads)",
   "trendingScore": 2951.554121483135,
   "urlName": "solvederror-loading-default-home-stuttering-heavily-never-loads",

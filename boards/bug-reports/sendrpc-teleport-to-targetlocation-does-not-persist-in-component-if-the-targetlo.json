@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5ae206b314c16642dc416440",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T01:23:45.713563Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-04-26T17:04:51.017Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If object set as targetLocation in SendRPC TeleportTo component is not currently active, the change in the component is not saved. The field is blank after deselecting and selecting object with VRC_Trigger again.\n\n1. Create a scene and add Object Sync component to any object\n2. Create any object and addd VRC_Trigger, set SendRPC action - TeleportTo\n3. Create any empty and make it inactive in Unity\n4. Drag and drop inactive empty into targetLocation field in VRC_Trigger component \n5. Select any object in scene, but the one with VRC_Trigger\n6. Select the object with VRC_Trigger again and inspect tragetLocation window - notice that changes to tragetLocation are not saved\n\nExpected Result: Changes are saved whether or not the objects in scene are set as active\n\nRepro Rate: 100%",
   "error": null,
@@ -134,11 +130,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ae206b314c16642dc416440/355253472.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T21:08:14.861Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[SendRPC] Teleport To targetLocation does not persist in component if the targetLocation object is not currently active",
   "trendingScore": 2951.5099569626323,
   "urlName": "sendrpc-teleport-to-targetlocation-does-not-persist-in-component-if-the-targetlo",

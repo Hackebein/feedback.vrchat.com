@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62456a069cf7ea4b062d7eeb",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-11T12:03:53.611409Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-31T08:44:54.707Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Let me explain how this works.\nWhen someone loads in your world VRChat will **locally** load the avatar to calculate the avatar stats of it. This means any normal or crasher avatar will be loaded in even if you have your safety setup to show no avatar at all.\nThis means any crasher avatar can just crash you the moment they load in this avatar without you knowing who it is?!\nThe avatar stats aren't saved in the database or in any json format to receive. It's just get calculate every single time (also performance heavy to do this in the first place).\n(There is nothing in the VRChat API that would show this 'avatar stats')\nCorrect me if I am wrong but I got multiple times that I am chilling with friends someone joins the world and everyone crashes/laggs/game freezes even if no one is friends with them or have them shown...\nReporting is **impossible** when you dont know who just joined if your crashing.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-03-31T08:44:54.707Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "VRChat crashes from crasher Avatars without them shown",
   "trendingScore": 2951.5810519014553,
   "urlName": "vrchat-crashes-from-crasher-avatars-without-them-shown",

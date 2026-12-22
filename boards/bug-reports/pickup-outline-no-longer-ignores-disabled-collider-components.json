@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66fed617ff6ef1611f6b53c8",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-13T00:33:27.357307Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -203,6 +199,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-03T17:36:23.567Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Until recently, you could have a disabled collider component on or as a child of your pickup object and it would not be part of the outline. This was nice.\n\nVRChat made an update that broke existing content.\n\nNow, the disabled state of the collider component is no longer respected by VRChat. Instead, the gameObject's enabled/disabled state is the only thing VRChat looks at now.\n\nIf the object is enabled, all colliders on it are now part of the outline, regardless of the collider component's active state. This new outline is not only wrong, it also blocks the raycast in my setups now.\n\nIt seems VRChat forgot to also check the component's active state in their recent change.\n\nTest world: https://vrchat.com/home/world/wrld_d9b8fc4b-b595-4f25-9420-117c51983e17\n\n(after picking up the book and opening it, then dropping it in the open state, there should be no giant pickup outline as seen in the attached image)",
@@ -225,11 +222,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66fed617ff6ef1611f6b53c8/1694740330.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-10-07T21:26:48.464Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "Pickup outline no longer ignores disabled collider components",
   "trendingScore": 2951.342259272487,
   "updatedBy": null,
@@ -282,7 +284,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,

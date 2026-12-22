@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65555b4d01b2bd403379b8a7",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-10T15:54:45.322803Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-15T23:59:09.188Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, the avatar culling radius allows users outside a set distance to display as gray diamonds to save performance.\n\nSometimes, I am willing to still see an avatar at a set distance, but not render the entire avatar when they're far away.\n\nCould we have an option to have any avatar outside a set radius to display as their set impostor, or fallback?",
@@ -98,11 +95,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65555b4d01b2bd403379b8a7/605350720.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 68,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-11-15T23:59:09.188Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.impostors"
+  ],
   "title": "[1381] [Request] Avatar distance culling, but with impostors",
   "trendingScore": 2952.305194530905,
   "updatedBy": null,

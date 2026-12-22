@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "606a8bed2fd9075933406b85",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:56:14.634315Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -297,6 +293,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-05T04:02:53.814Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As I am creating a world, I wanted to add a votekick and ban feature, but all I can do is teleport the offending player to a far away location, but that would not get the \"seat\" opened for the next player.\nI am creating a team oriented map, and it needs all players to participate and not troll during the gameplay.\nWhen there is a player who does not participate, the team should have the right to kick them out of the team.",
   "error": null,
@@ -314,11 +311,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-04-05T04:02:53.814Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add Kick/Disconnect Methods for Udon/Worlds",
   "trendingScore": 2951.6275975644844,
   "urlName": "add-kick-disconnect-methods-for-udon-worlds",

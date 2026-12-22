@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6782c7c34166ebe3bfc67cca",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T17:40:40.882708Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-11T19:34:27.586Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I would like if the SDK had a drop down for commonly used \"custom\" Collision tags, for example having things like Ice, Fire, Water, ect. \n\nI have had a few cases people have neat intractables on their avatar that in theory could and honestly should interact with one another but our tags dont match. In an example someone had a candle that could be lit using the tag \"Flame\" But the sparks off my scythe use the tag \"Fire\" and another friends fireball spell used the tag \"Blaze\" In theory my fire starter as well as their magic system should of lit the candle but it cannot due to mismatched tags.\n\nMy proposal would just have a commonly used drop down in the custom tag setting or such that has a list of \"common\" tags which would be more generic tags that you can use to increase the chances your avatars can have interactions with others.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6782c7c34166ebe3bfc67cca/2103523809.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-01-11T19:34:27.586Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "More Default Collision Tags for Senders/Recivers",
   "trendingScore": 2951.3209371990743,
   "updatedBy": null,

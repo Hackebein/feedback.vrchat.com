@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "67ba8f2d74b1be9e4852ab4d",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.loading-screen",
-    "platforms.pc.steam",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:12:08.184035Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-23T02:59:57.675Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After hours of troubleshooting frequent crashes, I figured that, if I have Logging DISABLED in Settings > Debug, my game will crash during world loading after doing just 2-3 world hops after the start of my VRC session. \n\nThe crash is silent. It drops me to SteamVR without errors, warnings, and there are no entries in Event Viewer.\n\nTroubleshooting attempts: Cleared all Cache in-game, Verified files on Steam.\n\nI can replicate this crash consistently in less than 5 minutes, and, while logs are indeed shown as \"OFF\" in the toggle, the game still generates what seems to be an incomplete log file, that I've attached on this report.\n\nAgain, that happens when Logging is OFF and the game experiences the crash described above. \n\nHowever, if I have Logging ON, the crashes cease to occur completely. I am totally unable to replicate the issue when Logging is ON, no matter if I follow the exact steps that would otherwise work at crashing the game when Logging is OFF.\n\nIs something broken with Logging? Should I perform a full reinstall of the game?\n\nThanks.",
@@ -64,11 +59,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ba8f2d74b1be9e4852ab4d/773108840.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-23T02:59:57.675Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.loading-screen",
+    "platforms.pc.steam",
+    "client.settings"
+  ],
   "title": "After latest update, VRChat will crash after jumping 2-3 worlds if Debug > Logging is DISABLED",
   "trendingScore": 2962.4577551154275,
   "updatedBy": null,

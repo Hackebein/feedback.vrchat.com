@@ -1,11 +1,5 @@
 {
   "_id": "68fe93862435e7f86a194468",
-  "aiCategories": [
-    "loc.website",
-    "web.profiles",
-    "moderation.safety-system",
-    "account.age-verification"
-  ],
   "aiTaggedAt": "2026-06-13T21:31:29.369631Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -864,6 +858,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-26T21:32:54.403Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've seen a lot of people complaining about minors in the game for a while — from a child safety perspective — so I'll make a suggestion.\n\nCreate a parental mode in VRC. When enabled, it prevents the account from joining private instances unless there is a whitelisted player to accompany the child, such as a father, uncle, teacher, and so on. You could also limit which maps the account is able to see and join. For that, VRChat could suggest a list of cool maps for children or let the parents manually customize the list. The same concept could be applied to avatars, but since most avatars are not curated, it would rely on hiding the sexual and aggressive-tagged ones initially. As the shop grows, you could limit visibility to only shop-approved or whitelisted avatars.\n\nEverything would be managed on the website and would require a PIN to manage or turn it off.\n\nI think this is the essential part. It could have a lot more options, such as limiting microphone and text usage, but even as it is, I think this would significantly reduce the amount of complaints about child safety in the game. Everyone could still join the same public instances to play games or watch out for any suspicious new user acting like a child to pursue them.\n\nOver time, the VRC team could improve this system to become more seamless and practical for new users.\n\nI've just made two simple concept images to show how it would work: \n\n1º - When you open the \"Parental control\" tab\n\n2º - The actual Parental Manager screen\n\nEdit (10/27/2025):\n\nSince the post was made, I've gotten into some discussions about it, so let me address some key points:\n\nLegal issues:\n\nFor the simplest version, which just hides worlds and avatars, there is absolutely no need to involve the handling of personal data. All configuration would be done on the same PC and account that the player uses—it doesn't involve third-party accounts to manage. It could even work as a client-side function that only changes how the user interacts with the game interface. Maybe, since the configuration is made through the website, it would need to be stored online—but I'm sure there's a way around that, or a simple ToS change would be enough to protect VRC's legal standing.\n\nDeviation from VRC's purpose: \n\nIt's well known among players that VRC stands for a freedom-based approach, and this idea has no direct impact on that. This parental tool is meant to facilitate a self-imposed restriction on certain accounts. Nobody will be forced to use it, so it won't affect anyone's experience—except for kids whose parents are seeking to restrict their interactions. If VRChat aims to reflect real-life freedom values, then kids should have restrictions, because in the real world they are under their parents' guidance until they reach adulthood.\n\nTechnical issue: \n\nThese tools already exist in the game. We already have group instances with restricted entry; we just need to adapt that system to check for map ID instead of group role. And the list of allowed maps would work just like a favorite worlds list, but instead of the user choosing the worlds, their account manager would do it. It could even work client-side, so it wouldn't need to check the servers constantly to allow the user into a world.\n\nModeration overload: \n\nLet's suppose this feature increases the number of cases handled by the moderation team. If the most common issue comes from parents trying to understand the parental tool—since it's a basic interaction—it could be handled through simple Q&A or AI agents. If it leads to an increase in actual violations being detected in the game, that means it's become easier to identify infractions—which doesn't necessarily mean every report will be valid, but it's better to have lots of false positives than to let true violations slip through under the current system. Also, since it won't be a mandatory mode, not everyone would enable it, so it wouldn't cause an immediate impact on the moderation workflow.\n\nParenting education: \n\nIf the goal is truly to educate parents and maintain a safe space for their children, this tool should also log which maps the child visited and how much time they spent playing on each one in VRChat. That way, parents could better understand and guide how their child should behave in the virtual environment. Certain VRC worlds already perform this kind of data tracking, so it should be possible to implement while still remaining aligned with VRC's Terms of Service. In the current state of VRChat, there are no such tools. Therefore, there's no way for a parent to properly educate their child, other than blindly relying on strangers to report any suspicious interactions involving them.\n\nI remind you, all of this is only a suggestion. I hope someone on the VRC team gets to read this and comes up with good ideas to improve child safety in the game. We all just want a better game for everyone.",
@@ -883,14 +878,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fe93862435e7f86a194468/1747598560.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fe93862435e7f86a194468/2041065100.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-10-26T21:32:54.403Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.profiles",
+    "moderation.safety-system",
+    "account.age-verification"
+  ],
   "title": "Parental Mode to Increase Child Safety",
   "trendingScore": 2951.244860666552,
   "updatedBy": "655f11b765ab5f14c69132d1",

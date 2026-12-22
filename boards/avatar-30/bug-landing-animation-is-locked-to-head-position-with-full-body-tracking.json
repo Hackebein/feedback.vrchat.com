@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f0a6fee66f3521192ce6a3f",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T13:50:19.319859Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -140,6 +136,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-12T02:05:34.840Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When using an avatar with a landing animation (in this case, the Nikei avatar in the avatar 3.0 beta hub) in full body tracking mode, the position of the head is locked to the viewpoint when landing. This results in the feet leaving the ground after landing.\nhttps://www.youtube.com/watch?v=0fRUTeZtFq4\nNote that the behavior is the same for local vs remote here.",
   "error": null,
@@ -157,11 +154,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2020-07-13T20:45:15.450Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "[BUG] Landing animation is locked to head position with full body tracking",
   "trendingScore": 2951.626788346561,
   "urlName": "bug-landing-animation-is-locked-to-head-position-with-full-body-tracking",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631dfd03323f4144d19fde57",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T14:33:38.563590Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-11T15:21:39.906Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the new UI, there are various regions where an image is used as a button to advance a screen, return to a previous screen, or initiate an action. However, in many cases, these buttons only work if the cursor is placed directly on the image. \nThis is a problem for buttons where the selectable area has thin regions, like the back button in the top left of some menus, or buttons indicated primarily by text. It makes these buttons behave in an unreliable manner. \nThe most notable button I've found this on is the aforementioned back button, which seems difficult to click.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-11T15:21:39.906Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.controls"
+  ],
   "title": "[1238] When a button uses an image or text, the cursor only seems responsive if the image/text is directly clicked.",
   "trendingScore": 2951.5244270486114,
   "updatedBy": null,

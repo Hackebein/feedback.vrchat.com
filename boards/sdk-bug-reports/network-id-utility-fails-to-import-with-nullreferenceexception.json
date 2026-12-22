@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66c269aabefcfcae3a793887",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:10:58.835305Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -199,6 +195,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-18T21:37:46.202Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Many `NullReferenceException` happens during the import process. You will fail to do even a simple \"loop back test\".\n\n# Repro steps\n\n1. Create a scene having a `VRCSceneDescriptor` and an `UdonBehavior` at the minimum. \n\n2. Open `Network ID Import and Export Utility` https://creators.vrchat.com/worlds/udon/networking/network-id-utility/#network-id-import-and-export-utility\n\n3. Press `Regenerate Scene IDs` and confirm the dialog\n\n4. Press `Export` and save it to a file\n\n5. Press `Clear Scene IDs` and confirm the dialog\n\n6. Press `Import` and select the file you have just saved. The utility shows the object(s).\n\n7. Press `Accept All` or `Select`\n\n8. Then, the Console shows `NullReferenceException` errors\n\n# Environment\n\nTested with SDK 3.7.0 Worlds. This seems to happen from 3.5.2\n\n# Log\n\nThe head part of the exception:\n\n```\n\nNullReferenceException: Object reference not set to an instance of an object\n\nVRCNetworkIDUtility.<DetectConflicts>g__DoTypesMatch|28_6 (VRCNetworkIDUtility+NetworkObjectRef scene, VRCNetworkIDUtility+NetworkObjectRef loaded) (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCNetworkIDUtility.cs:550)\n\nVRCNetworkIDUtility.DetectConflicts (System.Collections.Generic.Dictionary`2[TKey,TValue] loadedRefs, System.Collections.Generic.List`1[T] conflictList) (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCNetworkIDUtility.cs:520)\n\nVRCNetworkIDUtility.OnGUI () (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCNetworkIDUtility.cs:297)\n\n```\n\n# Note\n\n- The `NullReferenceException` happens when accessing `NetworkObjectRef.typeNames`.\n\n- Some implementation of `INetworkIDContainer` has the issue, maybe, `UdonBehavior`.\n\n- `INetworkIDContainer.NetworkIDCollection` is typed `List<NetworkIDPair>`\n\n- Some element of it has the null as `NetworkIDPair.SerializedTypeNames`",
@@ -215,14 +212,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66c269aabefcfcae3a793887/69810748.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66c269aabefcfcae3a793887/141039640.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-08-11T07:26:43.984Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Network ID Utility fails to import with NullReferenceException",
   "trendingScore": 2951.291441347409,
   "updatedBy": "5a983204a1528d415c5ced46",

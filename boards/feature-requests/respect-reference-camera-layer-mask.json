@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c5e26a1e736e74a8adcb17e",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-14T21:36:04.786636Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -248,6 +243,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-02-09T01:02:25.415Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I have found through my testing that the reference camera's layer mask is completely ignored. Unfortunately, this limits what map makers can do. I have run into this limit in a map I'm trying to make, which uses cameras rendering to render textures to implement effects; I'd like to be able to have different pens that do different things, by having an object in a layer that is invisible to all but my render-to-texture camera, but that seems to currently be impossible.\n\nI realize that giving full control over the layer mask could cause problems, but there's ten  unused layers (22-31) and I can see no reason why the reference camera shouldn't at least be able to disable those for player vision.",
   "error": null,
@@ -266,11 +262,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c5e26a1e736e74a8adcb17e/216180806.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 57,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-02-09T01:02:25.415Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "client.camera"
+  ],
   "title": "Respect Reference Camera Layer Mask",
   "trendingScore": 2951.4312614252644,
   "urlName": "respect-reference-camera-layer-mask",

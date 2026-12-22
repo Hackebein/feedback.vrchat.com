@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6073ef3146f94e0f0350cccb",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:28:09.783672Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-12T06:56:49.147Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "To reproduce as it occurs for me, start VRChat with two trackers turned on and assigned to the left and right feet in SteamVR. While in the initial 4PT calibration state, turn on the hip tracker. Attempts to calibrate in this state will result in locked controls and a stuck avatar that does not follow your movement. This occurs even after turning off all Vive trackers.\nReporting on VRChat 2021.1.5p2, but I've encountered the bug beforehand for many versions.",
   "error": null,
@@ -94,11 +89,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-04-12T06:56:49.147Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "Changes to tracker count in 4PT calibration disables locomotion",
   "trendingScore": 2951.6274305787038,
   "urlName": "changes-to-tracker-count-in-4pt-calibration-disables-locomotion",

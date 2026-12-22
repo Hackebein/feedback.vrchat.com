@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "680ddf1f0c2d765937ec1382",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T15:55:31.996138Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-27T07:39:11.870Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Headset used:\n\n   Meta Quest Pro (Software v76)\n\nUsed wirelessly:\n\n   WiFi 7 (5G Band)\n\nSoftware:\n\n   Steam Link 2.9.6 & Beta 2.10.2\n\n   VRCFT 5.2.3.0\n\nVRChat Build:\n\n   Persists on stable and beta branch (1610 & 1623)\n\nI've talked with some people that also use a Quest Pro and face tracking and they all have the same symptoms. It could be an issue with the latest VRC update or the headset itself, but speciffically the eye look parameter are not transmitted properly from the headset over OSC to vrchat. The eyes are tracking as usual, but they sometimes get stuck on their values or switch back to an already older rotation state than they were before resulting in uncontrolled hitching of the eyes when moving the eyes from left to right and up and down.\n\nCan be visually reproduced by looking into the mirror and turning your head slightly from left to right while keep looking at your eyes.\n\nIt feels like the parameters are transmitted over TCP instead of UDP resulting in outdated frames arriving later than the newest frame overwriting the actual state of the eye rotation state for about a split second.",
@@ -52,14 +47,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680ddf1f0c2d765937ec1382/492734395.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680ddf1f0c2d765937ec1382/1583641615.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-27T07:39:11.870Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.tracking"
+  ],
   "title": "[BUG] Eye Tracking glitchy",
   "trendingScore": 2951.296121545966,
   "updatedBy": null,

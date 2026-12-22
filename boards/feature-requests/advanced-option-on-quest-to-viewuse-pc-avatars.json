@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "61ca836bc3a6e274e2599588",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:22:20.666541Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -130,6 +125,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-12-28T03:24:27.412Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I’d like to be able to see and use PC/PCVR avatars on Quest 2. Thing is, I lag a bit sometimes even without it, but it’s just some simple dynamic bones.\nSolution: add a option in the “advanced options” menu for seeing/using PC/PCVR avatars even if it means lag, warn the user about intense lag on their Quest as a possibility too.\nSome of us Quest users have modified our Quests slightly to give the CPU and GPU a bit more power at the cost of more heat, because you can do two more options besides the default power level:\nLevel 2, and Level 4.\nDue to these mods, we could have decent performance even using/seeing PC avatars on Quest.",
   "error": null,
@@ -147,11 +143,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-12-28T03:24:27.412Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.upload-performance"
+  ],
   "title": "Advanced option on Quest to view/use PC avatars.",
   "trendingScore": 2951.5846558349867,
   "urlName": "advanced-option-on-quest-to-viewuse-pc-avatars",

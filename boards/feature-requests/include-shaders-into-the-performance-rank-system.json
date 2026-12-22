@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "626198ee30202f529ec3ad45",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-16T01:59:36.356419Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-21T17:48:30.474Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Shower thought: What good is an excellent ranked PC avatar if it has a grab-pass/screen-grab on it?\n\nFor each material slot you have, you have its respective shader, however, since shaders are not included into performance rankings, and only for fallbacks. They are not accounted for, otherwise.\n\nShaders take GPU time, so if a shader from a material slot took an extra 1 ms to render at 90fps, it would decrease the framerate to 82fps. A shader fallback system in the case a shader is too expensive to run in a material would assist in having a more effective performance rank medium. \n\nShader GPU time could be calculated in the SDK by simply having a hidden camera render each shader/material on a sphere in a different/hidden scene. This method would also prove performant as materials could be evaluated for their frame time. GPU time limits (e.g. 0.02 ms or 0.2 ms) could be implemented on a per-shader or per-avatar basis to help better calculate how optimized an avatar is or how optimized its material slots/shaders are. \n\nA more functional system would to test for certain shader features such as tessellation, grab-pass (screen-space reflections/refractions) and raymarching, and put those in their respective performance ranks for shaders specifically.",
   "error": null,
@@ -94,11 +91,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/626198ee30202f529ec3ad45/767880883.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-21T17:48:30.474Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Include Shaders into the Performance Rank System",
   "trendingScore": 2968.6978823978507,
   "urlName": "include-shaders-into-the-performance-rank-system",
@@ -117,7 +119,7 @@
       "alias": "Ivory Ostrich",
       "aliasID": "65cd4a3aed6eefce4ccf9ff7",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/8ac947342b91435c310757ce62d20024.png",
+      "avatarURL": "https://canny-assets.io/images/19d3d8d20a8b41f95c8900e723509236.png",
       "companies": [],
       "name": "okgold",
       "urlName": null,

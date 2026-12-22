@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "6441eb8bfcc10b1ed9251953",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.standalone-vr.quest",
-    "platforms.pc.steam",
-    "avatars.expressions",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-13T00:16:21.367001Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +117,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-21T01:48:59.738Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "1. Open VRChat on PC.\n\n2. Go to The Black Cat (where this bug was discovered).\n\n3. [PC] Equip an Avatar that has either those options in the Expression Menu. Must be a Synced float Parameter used on the Puppet (PC-only Avatars work too).\n\n4. Two players on opposite platforms must do the following:\n\n- [PC] Open a Two Axis, Four Axis, or Radial Puppet in the Expression Menu.\n\n- [Quest] Look at the user on PC who is opening it.\n\nThe user on Standalone Quest should notice a significant amount of frame drops. They will continue to have their frames dropped until the PC user closes their Puppet.",
   "error": null,
@@ -139,14 +133,22 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6441eb8bfcc10b1ed9251953/120064182.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6441eb8bfcc10b1ed9251953/43306486.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-22T19:16:35.997Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.standalone-vr.quest",
+    "platforms.pc.steam",
+    "avatars.expressions",
+    "avatars.tracking"
+  ],
   "title": "Opening a Two Axis, Four Axis, or Radial Puppet on PC causes significant frame drops on Standalone Quest",
   "trendingScore": 2951.361858045635,
   "updatedBy": null,

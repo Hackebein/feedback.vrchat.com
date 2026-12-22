@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "681a411303292b7f9f6a6338",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "loc.mobile-app",
-    "platforms.mobile.android",
-    "social"
-  ],
   "aiTaggedAt": "2026-06-10T13:34:45.535656Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -137,6 +130,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-06T17:04:19.600Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I was in an instance with a user that had me blocked. I was confused when I tapped the screen where the person was supposedly standing and the quick menu popped up with their profile. It seemed to happen when I tapped where the person's feet supposedly were.\n\nIt was a group public instance where I had instance moderation powers, and I don't know if that is related to reproducing this issue.\n\n1. Be in group instance with instance moderation powers.\n\n2. Have a user, that has you blocked, stand somewhere you can find\n\n3. Tap the screen where their feet would be\n\nI will see about testing it without instance moderation powers.",
@@ -156,11 +150,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/681a411303292b7f9f6a6338/782616998.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-12T14:50:24.420Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "loc.mobile-app",
+    "platforms.mobile.android",
+    "social"
+  ],
   "title": "Can Tap Blocked Users",
   "trendingScore": 2951.292291112765,
   "updatedBy": "610d538d5303a82960a415b4",

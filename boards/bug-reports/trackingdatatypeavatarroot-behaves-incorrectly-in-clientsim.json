@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66979687229482bd8cc1d707",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim"
-  ],
   "aiTaggedAt": "2026-06-13T02:14:48.699859Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-17T10:01:43.191Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When calling Networking.LocalPlayer.GetTrackingData(VRCPlayerApi.TrackingDataType.AvatarRoot).position, the result is always (0, 0, 0) in ClientSim. This used to be equivalent to the origin tracking point, and causes divergent behavior between the editor and in-game.\n\nThis bug has appeared as far back as world SDK 3.5.1 with unity 2022.3.6f1, but may exist earlier than that.\n\nThis also happened around the same time as https://github.com/vrchat-community/ClientSim/issues/118 started popping up - these are likely related in some way, even if not directly.\n\nReproducible in SDK 3.6.1, Unity 2022.3.22f1",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66979687229482bd8cc1d707/937362184.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-07-17T10:01:43.191Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim"
+  ],
   "title": "TrackingDataType.AvatarRoot behaves incorrectly in ClientSim",
   "trendingScore": 2951.376242582672,
   "updatedBy": null,
@@ -88,7 +90,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

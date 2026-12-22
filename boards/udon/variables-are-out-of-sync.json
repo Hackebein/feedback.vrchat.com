@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "628f94e45f3da20b6f992488",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T09:10:13.410981Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-26T14:55:32.968Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The world I have created has the following class structure\n(a) A class that stores variables for each user and contains many [UdonSynced] variables\n(b) A class that controls synchronization variables between users using variables that are arrays of the class in (a) above\nIt was working properly around 2022/05/25 23:00 JST.\nIt stopped working properly around 2022/05/26 18:00 JST.\nVariables defined in class (a) above, may not be synchronized to other users.\nAs a trial, we moved some of the variables defined in class (a) to class (b), and only those variables are now synchronized.\nThis suggests that the system modification implemented near 2022/05/26JST has restricted the target of variables to be synchronized by [UdonSynced] to the class that references the variable.\nHowever, this modification does not seem to be explained in the official modifications.\n(Supplemental)\nThe world I produced uses U#.\nAlso, this text has been translated into English using DeepL translation. Sorry if it is difficult to read.",
   "error": null,
@@ -58,11 +55,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/628f94e45f3da20b6f992488/1466673360.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-26T14:55:32.968Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Variables are out of sync.",
   "trendingScore": 2951.570085272818,
   "urlName": "variables-are-out-of-sync",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a6d16849b9d8d15514fd1d7",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-11T10:30:54.150152Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-01-28T00:17:08.266Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Lights parented to the head of an avatar get rendered a second time from the position of the head bone. This is likely a side effect of the head tracking system as it happens regardless of where you place the light or whether it is nested inside a subchild of the head.\n\nThis is mainly a problem because the second light will illuminate an ugly little circle on your avatar's chin as it passes through the head mesh.\n\nIn the example image, a single red spotlight is parented to the head of the sdk avatar. However, 2 lights are emitted. The upper light coming from the white sphere is the correct one. The bottom one coming from the head itself is incorrect.",
   "error": null,
@@ -95,11 +92,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a6d16849b9d8d15514fd1d7/1484007064.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-08-12T09:34:25.681Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "Head Mounted Lights Render Twice",
   "trendingScore": 2951.093492146164,
   "urlName": "head-mounted-lights-render-twice",

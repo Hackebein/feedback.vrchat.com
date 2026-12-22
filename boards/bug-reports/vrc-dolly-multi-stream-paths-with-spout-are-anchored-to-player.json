@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "680d5eec4ccde05840b47c40",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-16T03:11:31.868017Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-26T22:32:12.168Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Setup Multi-cam streaming with streaming video player using Dollys\n\n2. Set up to 4 paths and select the \"Multi\" option (I used all four paths)\n\n3. Enable Spout\n\n4. Capture all spout streams in OBS\n\n5. Press play to start Path animation, and spout routing to OBS\n\n6. One or more paths will follow the player location/head position (I've had different variations of this)\n\nI've included a video recording of this to help explain! You can see the dolly icons moving when I move around, even though they're set to a path and do not have the \"follow player\" enabled. \n\nThanks",
@@ -62,11 +59,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680d5eec4ccde05840b47c40/309048187.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-26T22:32:12.169Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "VRC Dolly Multi-Stream paths with Spout are anchored to player",
   "trendingScore": 2951.296284389881,
   "updatedBy": null,

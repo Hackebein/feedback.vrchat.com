@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e8127b5206da6376a915b11",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:58:32.850358Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -386,6 +382,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-03-29T22:56:53.624Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In SDK3, the player audio override component do not work.\nYou enter the trigger area and no changes get applied to you.\nTest world:\nLong Range\nGain 24\nFar 200\nShort Range\nGain 1\nFar 1\nhttps://vrchat.com/home/launch?worldId=wrld_4ec91e61-d1f5-4e00-af79-0a7399eceee5&instanceId=47840\nI would also hope that it will get put into Udon as a node.\nPosting this because we are using this on the Community Meetup and would like to switch the world over to using Udon, but without this component we cannot do it.",
   "error": null,
@@ -401,14 +398,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e8127b5206da6376a915b11/1000869332.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e8127b5206da6376a915b11/1715690240.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 84,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-11-16T22:59:14.408Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Player Audio Override not working",
   "trendingScore": 2951.646475563823,
   "urlName": "player-audio-override-not-working",

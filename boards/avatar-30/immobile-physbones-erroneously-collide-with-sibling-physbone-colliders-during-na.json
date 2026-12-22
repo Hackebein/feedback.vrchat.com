@@ -1,9 +1,5 @@
 {
   "_id": "692267c0813b4ac1ffbf249e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T14:04:21.828758Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-23T01:47:44.117Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Place a physbone chain somewhere on an avatar, and set its immobile state to \"all\" and 100%. Place a physbone collider close to it (within ~20 cm), on the same transform on the avatar, so that the chain and collider are siblings, and set the physbone chain to collide with that collider.\n\nOne would assume that, if the physbone chain is immobile, and a sibling to its collider, there is no way the two could ever collide without a force pushing the chain against the collider. However, if an avatar moves too much or the framerate is too variable, you can observe that the physbone chain will 'react' as if it were colliding with its otherwise unreachable collider.",
@@ -103,11 +100,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/692267c0813b4ac1ffbf249e/1204951915.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-23T01:47:44.117Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "Immobile physbones erroneously collide with sibling physbone colliders during natural movement",
   "trendingScore": 2951.2367216288567,
   "updatedBy": null,
@@ -149,7 +151,7 @@
       "alias": "Binding Cricket",
       "aliasID": "65c28339ed6eefce4cc2dcf3",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d1f373667328112de94943a54e6186c6.png",
+      "avatarURL": "https://canny-assets.io/images/d98f83fb10eb70ad3168cdc7d9ddbce7.png",
       "companies": [],
       "name": "Avislime",
       "urlName": null,

@@ -1,9 +1,5 @@
 {
   "_id": "69271a4b1732e3bb80d24334",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-13T20:24:39.176745Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1106,6 +1102,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-26T15:18:35.638Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "VRChat’s Avatar SDK still supports only 256 bits for parameters in late 2025 and likely even going into 2026. This is far from sufficient, especially with current face-tracking technologies. We now have new capabilities such as eye tracking, mouth tracking, and more. Many upcoming headsets will include these features, and there are also external VR face tracking modules on the way.\n\nI have created face tracking setups for Karin, Rusk, Manuka, and several other avatars. To achieve even remotely good face tracking, you already need around 210 to 240 bits. After allocating that, there are no remaining bits for any toggles at all, no clothing switches, no material changes, no animation triggers. Even installing systems like GoGo Loco becomes nearly impossible because there are simply no bits left.\n\nBy the end of 2025, VRChat should finally increase the limit to 512 bits on PC, while Quest can stay at 256 if necessary. We are living in the future, not the past.",
@@ -1122,14 +1119,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69271a4b1732e3bb80d24334/70362491.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69271a4b1732e3bb80d24334/606833063.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 170,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-26T15:18:35.638Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "Avatar SDK 512 Bits instead of 256 Bits (Face Tracking)",
   "trendingScore": 2969.5308431677527,
   "updatedBy": null,
@@ -1171,7 +1173,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,
@@ -1303,7 +1305,7 @@
       "alias": "Different Landfowl",
       "aliasID": "6937d7974927a96e584337e4",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/da02e4561674484271b150d8b79ad1fa.png",
+      "avatarURL": "https://canny-assets.io/images/4f3a1cbac914388407476b15ae90fa83.png",
       "companies": [],
       "name": "__Ray",
       "urlName": null,

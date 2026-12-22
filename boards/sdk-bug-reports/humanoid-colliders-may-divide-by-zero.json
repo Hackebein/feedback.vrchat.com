@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68376c1607127028c8ec6c59",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:56.984276Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -74,6 +69,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-28T20:03:34.743Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The SDK has \"automatic\" configuration for humanoid colliders (Head, Torso, Hand, Foot, and Fingers), the automatic radius calculation assumes that the transform scale in any axis will be greater than 0, when that isn't the case a divide by zero occurs, causing Radius to become Infinity.",
@@ -93,11 +89,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68376c1607127028c8ec6c59/583420572.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-06-02T16:11:05.103Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.dynamics"
+  ],
   "title": "Humanoid Colliders may divide by zero",
   "trendingScore": 2951.2852418237435,
   "updatedBy": null,

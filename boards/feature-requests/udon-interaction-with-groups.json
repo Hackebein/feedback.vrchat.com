@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "638832690cf0f97be0491d37",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "groups.roles"
-  ],
   "aiTaggedAt": "2026-06-13T05:46:47.843972Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -297,7 +292,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -454,7 +449,7 @@
           "alias": "Flame Swan",
           "aliasID": "65c2913aed6eefce4ce43005",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+          "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
           "created": "2018-09-23T08:08:19.901Z",
           "name": "100の人",
           "serviceAccount": false,
@@ -482,6 +477,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-01T04:49:45.724Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I think it would be a neat feature to allow Udon to have some interaction with groups. \n\nFor example, you could have a user click a button in your map, and be sent a group invite or be brought to a group's page. This would be easier than having a sign with your group's join link/code.\n\nIt would also be interesting to allow Udon to check if a player is a member/staff of a specific group. (However, this might be somewhat exploitable? Could lead to a 'join X group to enter the world/room' type thing.)\n\nAnother idea could be a button to give the player a role in a specific group, such as a \"completionist\" role for completing a long map? (For security, maybe the world owner would need to be a staff or owner of the group?)\n\nAll of these are just ideas, but I think it would be really interesting to see some kind of Udon and Group interaction.",
   "error": null,
@@ -493,20 +489,26 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 122,
+  "maxScore": 123,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/638832690cf0f97be0491d37/1798561517.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 122,
+  "portalFields": [],
+  "score": 123,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-01T04:49:45.724Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "groups.roles"
+  ],
   "title": "Udon interaction with Groups",
-  "trendingScore": 2967.1221352155717,
+  "trendingScore": 2972.4227991863554,
   "updatedBy": null,
   "urlName": "udon-interaction-with-groups",
   "viewerIsAuthor": false,
@@ -519,6 +521,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "5b94161e133a204bf180d8bb",
+      "alias": "Bisque Pinniped",
+      "aliasID": "65f4f492a63714bcb38b1af5",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/0facd98308d0f824db2f5590532809b8.png",
+      "companies": [],
+      "name": "Ian Calle",
+      "urlName": null,
+      "voteID": "6b27010c87d4f29171b6ae7f"
+    },
     {
       "_id": "6a6692bd12d9cf9762ab72a6",
       "alias": "Tuscany Weasel",
@@ -590,7 +603,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,
@@ -733,7 +746,7 @@
       "alias": "Flame Swan",
       "aliasID": "65c2913aed6eefce4ce43005",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+      "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
       "companies": [],
       "name": "100の人",
       "urlName": null,
@@ -997,7 +1010,7 @@
       "alias": "Raffia Catshark",
       "aliasID": "65c27bd8ed6eefce4c9b5259",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/05e075aec389d2b0ec4c4971538f93f8.png",
+      "avatarURL": "https://canny-assets.io/images/742bf6c285ed7bf0df0fbc795b877c17.png",
       "companies": [],
       "name": "Nidonocu",
       "urlName": null,
@@ -1057,17 +1070,6 @@
       "name": "Karet",
       "urlName": null,
       "voteID": "63ea5cbeaf785f2c5e692490"
-    },
-    {
-      "_id": "5bcf79a3af58c636572519ec",
-      "alias": "Quinacridone magenta Barracuda",
-      "aliasID": "65c29139ed6eefce4ce419c5",
-      "anonymized": false,
-      "avatarURL": "https://canny.io/images/9bbfd59a0ba51cdb34bed93487e323ce.png",
-      "companies": [],
-      "name": "Grisdon",
-      "urlName": null,
-      "voteID": "63e1683d29bc6f4041aa71fb"
     }
   ]
 }

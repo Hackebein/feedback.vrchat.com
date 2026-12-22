@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "604c3b234d94d9743120790e",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T14:15:24.227867Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-13T04:10:11.524Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat version:\nv2021.1.4[1061] / current / any after MIDI implementation\n \nDescription of the bug:\n>>>The following bug is describing behaviour of worlds created without/before udon. Udon specific details are described further below<<<\n\nMIDI note-on messages with a velocity of 0 should always be treated as a note-off, as par the MIDI spec: \"A receiver must be capable of recognizing either method of turning off a note, and should treat them identically.\".\n    Currently, only note-off messages are treated correctly. With the current \"On Note On/On Note Off\" separation in the SDK, note-on messages with a velocity of 0 must always be interpreted as note-off instead to comply with the MIDI spec.\n    Because of this bug, or maybe rather missing standardized element, many MIDI devices cannot be used correctly in VRChat, causing both the press and release of a key to be interpreted as \"On Note On\" in the SDK.\nI put this here instead of SDK bugs as the error occurs within VRChat, however it may fit into SDK-bugs as well.\n\nSteps to reproduce: \nuse any MIDI device that sends note-on messages with a velocity of 0 instead of note-off messages (e.g. in my case all keyboards by icon pro audio) in a world with MIDI features.\n\n>>>Udon<<<\nUdon now supports MIDI, which is cool, but here, a 0-velocity-note-on is still a note-on. While this is technically \"correct\" and can be manually set up to perform the desired behaviour, it would be greatly appreciated if these messages were directly translated to note-off messages to ensure MIDI-spec compliance, even for less experienced map makers.\nIf you do this, please do not forget to have the Note On: Velocity 0 message never reach the creator's control in its original state, otherwise people who do know to mind this peculiarity may experience additional errors.",
   "error": null,
@@ -93,11 +90,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/604c3b234d94d9743120790e/404212418.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-03-13T04:10:11.524Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[1061] Missing MIDI-off interpretation / Double OnNoteOn messages",
   "trendingScore": 2951.6310450628307,
   "urlName": "1061-missing-midi-off-interpretation-double-onnoteon-messages",

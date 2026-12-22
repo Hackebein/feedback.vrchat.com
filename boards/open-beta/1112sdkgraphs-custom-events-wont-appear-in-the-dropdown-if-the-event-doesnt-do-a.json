@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60eb8cd33dff44160be4962f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T15:54:19.069073Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-12T00:29:07.022Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "SDK: 2021.07.08.15.57\nWhen using any version of SendCustomEvent, an event will not appear in the dropdown list unless it actually does something.\nThe attached screenshots make it much clearer:\nThe first screenshot shows that the custom event is not attached to the SetActive node and therefore does nothing. Because of this all of the SendCustomEvent nodes have their dropdowns grayed out.\nIn the second screenshot the event now does something and all of the SendCustomEvent nodes have dropdowns.\nWhile I understand that in most cases this isn't an issue (because why would you have an event node that doesn't do anything?) it could still be potentially confusing.",
   "error": null,
@@ -98,11 +95,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-07-12T17:01:25.823Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1112][SDK][Graphs] Custom events won't appear in the dropdown if the event doesn't do anything",
   "trendingScore": 2951.61600099041,
   "urlName": "1112sdkgraphs-custom-events-wont-appear-in-the-dropdown-if-the-event-doesnt-do-a",

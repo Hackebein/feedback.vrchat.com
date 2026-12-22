@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "610b7a7537b10969d9a1effb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:07:55.088973Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -249,6 +245,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-05T05:43:17.975Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "With the introduction of 2019 we gained access to local shader keywords, which should not be subject to the warnings from the SDK as they don't contribute to the global limit. To prevent users from clearing these (and breaking their materials) this should be addressed.",
   "error": null,
@@ -267,11 +264,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/610b7a7537b10969d9a1effb/1755302517.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 65,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-02-12T18:44:18.649Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "SDK displays custom keyword warning for local shader keywords",
   "trendingScore": 2951.409682743056,
   "urlName": "sdk-displays-custom-keyword-warning-for-local-shader-keywords",

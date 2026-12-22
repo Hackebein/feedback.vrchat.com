@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6243c98a50b8c05275e2710d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:36:38.015563Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-30T03:07:54.847Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Please expose layout based key checks so creators can provide better user experience in worlds.\nUnity's input system has methods for checking keyboard keys based on the location of the keyboard rather than the specific letter. VRChat has a global player base which means users can have any possible keyboard layout. Most world creators assume the user will have the qwerty keyboard layout, but any other layout may cause issues with the selected input key checks. World creators currently have no way to resolve this. \nAs an example, the French keyboard layout swaps the A and Q keys from the qwerty layout. This means that using the Q key would always fire when the user tries to move left. The Q key is near the wasd movement keys and seems like a good option, but creates a bad experience for users using the French keyboard layout.",
   "error": null,
@@ -93,14 +90,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6243c98a50b8c05275e2710d/532631976.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6243c98a50b8c05275e2710d/1870613804.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-09-05T17:00:04.026Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose Keyboard location based input keys",
   "trendingScore": 2951.3560917592595,
   "urlName": "expose-keyboard-location-based-input-keys",

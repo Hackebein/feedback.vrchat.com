@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e85a029f4eb53792ca0bda1",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T01:54:46.494155Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -240,6 +235,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-02T08:19:53.803Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the latest update, the SyncVideoStream audio don't function properly if you're audio set up isn't correct.\nWhat I mean with isn't correct is that if the current audio output isn't set as windows default output, then the SyncVideoStream will use the default instead of the current active. (Thank you Temporal finding this)\nNot sure if it will affect everyone having multiple outputs, but different depending on what one is doing.\nSo if you have another output set as default before you start VRChat, then switch while loading/in-game, then go to a world with the stream player and play a youtube video, you'll notice that the audio doesn't work. However, if you switch back to the default audio output, then back again it will work. But only till the video ends.\nOnce you start a new video, you'll have to redo the steps again.\nIt's a very strange one and does not affect everyone. But there are some.\n\nIt might also not be the case for the default audio, but not actually getting the output at all for the player?\n\nRepo (Still not sure if this will work for everyone);\n- Set another output as default audio.\n- Load up VRChat\n- Switch to primary audio output\n- Start a youtube video in a Video Stream player\n- No audio being played.\n- Switch audio back to the default one\n- Switch back to primary output\n- Audio will now play",
   "error": null,
@@ -258,11 +254,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e85a029f4eb53792ca0bda1/184953376.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-02T08:19:53.803Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video",
+    "audio.voice"
+  ],
   "title": "SyncVideoStream audio not functioning properly for some (various setups)",
   "trendingScore": 2951.659111544312,
   "urlName": "syncvideostream-audio-not-functioning-properly-for-some-various-setups",

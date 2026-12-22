@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65505a6e782b0cb06efc88b8",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T14:03:56.642770Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-12T04:54:06.615Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "-- Summary of the Issue --\n\nGestureRightWeight and GestureLeftWeight only work with Fist gesture. For all other gestures, they return fixed values (Neutral: 0.0, others: 1.0).\n\nAdditionally, GestureRightWeight and GestureLeftWeight return the amount of Grip button pressed, not Trigger.\n\n-- Request --\n\nI would like to be able to obtain the pull amount of the Trigger (the button on the index finger side of the Quest 2 controller) as a float value.\n\n-- Environment --\n\nQuest 2 (PCVR)\n\nVRMode: 1\n\nTrackingType: 3 (HMD + hand controllers)\n\n---\n\nTo validate the behavior of these parameters, I displayed the Debug window and tested various gestures.\n\nExtra menu > Options > Config > Debug\n\nWhile testing hand gestures, observe the values of Parameters > GestureLeftWeight and GestureRightWeight.\n\nThe results were as follows:\n\nGesture\n\n0 (Neutral): Fixed at 0\n\n1 (Fist): Varies between 0 and 1\n\n2 (HandOpen): Fixed at 1\n\n3 (FingerPoint): Fixed at 1\n\n4 (Victory): Fixed at 1\n\n5 (RockNRoll): Fixed at 1\n\n6 (HandGun): Fixed at 1\n\n7 (ThumbsUp): Fixed at 1\n\n---\n\nThe weight parameters responded to the Grip (button pressed with the middle finger on the Quest 2 controller).\n\nEven if we obtain the weight of Grip, it is unnatural that parameters do not change based on pressing for gestures other than the fist (FingerPoint, HandGun and ThumbsUp). Additionally, the fact that the press amount is fixed at 1.0 for gestures where the button is not touched (HandOpen, Victory and RockNRoll) is contradictory to the documentation. Despite not pulling the Trigger, the parameters treat it as if the Trigger is pulled, which is inconsistent.\n\nAs a request, I would like the ability to obtain the Weight for the Trigger on the index finger side, irrespective of the type of gesture, while maintaining the ability to obtain the Grip parameter on the middle finger side. Being able to obtain the Trigger's Weight would enable the implementation of actions equivalent to \"Use\" in world gimmicks in avatar gimmicks.\n\n---\n\n(原文)\n\n-- 不具合の概要 --\n\nGestureRightWeight, GestureLeftWeightはfistのモーションでのみ機能しています。\n\nそれ以外のジェスチャーでは固定値(Neutral: 0.0, others: 1.0)を返します。\n\nまた、GestureRightWeight, GestureLeftWeightはTriggerではなくGripの押し込み量を返します。\n\n-- 要望 --\n\nトリガー(Quest2コントローラーにおける人差し指側のボタン)の押し込み量もパラメータで取得できるようにしてほしい\n\n-- 環境 --\n\nQuest 2 (PCVR)\n\nVRMode: 1\n\nTrackingType: 3 (HMD + hand controllers)\n\n---\n\nこれらのパラメータの動作を検証するためにDebugウィンドウを表示して一通りジェスチャーを試しました。\n\n1. Extra menu > Options > Config > Debug\n\n2. ハンドジェスチャーを試しながらParameters > GestureLeftWeight, GestureRightWeightの値を観察します\n\n結果は以下の通りでした。\n\nGesture\n\n0(Neutral): 0固定\n\n1(Fist): 0 -- 1の間で変化\n\n2(HandOpen): 1固定\n\n3(FingerPoint): 1固定\n\n4(Victory): 1固定\n\n5(RockNRoll): 1固定\n\n6(HandGun): 1固定\n\n7(ThumbsUp): 1固定\n\nweightはGrip(Quest2コントローラーの中指で押すボタン)の方に反応していました。\n\n---\n\nGripの重みを取得するとしてもfist以外(FingerPoint, HandGun, ThumbsUp)では押し込み具合に応じてパラメータが変化しないのは不自然です。\n\nまた、そもそもボタンに触れていないジェスチャー(HandOpen, Victory, RockNRoll)において押し込み量が1.0に固定される点も、トリガーを引いていないのにも関わらずパラメータ上はトリガーを引いている状態として扱われ、ドキュメントの記載内容に反します。\n\n要望としては中指側のGripのパラメータ取得を残したうえで、ジェスチャーの種類に関わらず人差し指側のTriggerでもWeightを取れるようにしてほしいです。\n\nTriggerのWeightが取得できることによりワールドギミックにおける\"Use\"にあたる動作がアバターギミックに搭載できるようになります。",
@@ -99,14 +96,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65505a6e782b0cb06efc88b8/707199070.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65505a6e782b0cb06efc88b8/280879094.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-11-12T04:54:06.615Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "GestureLeftWeight and GestureRightWeight refer Grip and only works on Fist gesture",
   "trendingScore": 2971.071694569998,
   "updatedBy": null,

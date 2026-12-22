@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "616137ca1aa3687d6f0183d6",
-  "aiCategories": [
-    "loc.in-world",
-    "social.nameplates"
-  ],
   "aiTaggedAt": "2026-06-10T14:19:57.075862Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-09T06:33:46.683Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When taking a photo with the Gallery camera in VR, and then applying it, and then selecting it as a profile picture:\nObserved:\n- The image is cropped to be smaller than the preview picture prior to saving\n- The image is square\n- Applying the image as a profile picture results in either a squished picture or a further cropped picture\nExpected:\n- The image should match the area chosen when applying the picture\n- The image should not be square\n- The displayed profile picture should match the original picture without deformation or cropping\nAttached:\n- A square picture taken in 1137 (with cropped text, which shouldn't have been)\n- A normal picture taken in live",
   "error": null,
@@ -139,11 +136,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-11-16T19:13:39.187Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.nameplates"
+  ],
   "title": "[1137] Photos taken with gallery camera is incorrectly cropped into a square",
   "trendingScore": 2951.501509799934,
   "urlName": "1137-photos-taken-with-gallery-camera-is-incorrectly-cropped-into-a-square",

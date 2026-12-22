@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68839c2778d602f708e488bf",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T23:14:30.795551Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -402,6 +397,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-25T15:00:55.144Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There is an issue where both VRCConstraint and VRCPhysBone unexpectedly stop functioning locally at an unknown timing.\n\nWhile the exact reproduction steps are still unclear, this bug occurs under certain conditions and has the following characteristics:\n\n・The bug only occurs locally — meaning that even if one user observes the issue, other users often still see everything working normally.\n\n(In some cases, the opposite occurs: everything appears normal to the affected user, but others observe the bug.)\n\n・Once the bug occurs, all avatars (including other users’ avatars) will appear to lose all VRCConstraint and VRCPhysBone functionality from the affected user's perspective.\n\n・Changing avatars, switching worlds, or rejoining does not resolve the issue.\n\nEven after switching avatars, the bug persists on the new avatar.\n\nThe only reliable workaround is to restart VRChat entirely.\n\nThis bug seems to occur most frequently when I wear the avatar I created:\n\n(https://vrchat.com/home/avatar/avtr_eae3a743-c04d-4580-844e-4119ea9828d2)\n\nand visit crowded and heavy worlds.\n\nThe first and second images show the bug occurring.\n\nThe third image is a reference of how the avatar should look when displayed correctly.\n\nPlease excuse any mistakes—I used a translation tool since my English is limited.",
@@ -425,11 +421,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68839c2778d602f708e488bf/280087731.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-07-31T21:12:01.197Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics",
+    "avatars.upload-performance"
+  ],
   "title": "Local-Only Breakdown of VRCConstraint and PhysBones",
   "trendingScore": 2951.2700688905425,
   "updatedBy": null,

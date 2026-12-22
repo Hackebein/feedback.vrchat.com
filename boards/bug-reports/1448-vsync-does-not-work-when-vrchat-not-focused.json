@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6637b8a25702b7cbbeb9799a",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T21:03:28.557439Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-05T16:49:38.559Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have VSync enabled in VRChat settings and when VRChat window not focused it does not work - framecap of background VRChat window not working putting high load on CPU and GPU (getting around 400-500 fps according to vrchat fps counter). Only Desktop mode affected.\n\nSometimes VSync does not work even with VRChat window focused but I can't reliable reproduce it.\n\nWindows 11 23H2 latest version, RTX 2080, Nvidia driver 552.22, all application settings default in the driver. Monitor running at 120Hz with Freesync/Gsync enabled only for Fullscreen apps.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6637b8a25702b7cbbeb9799a/1282316908.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-05T16:49:38.559Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "[1448] VSync does not work when VRChat not focused",
   "trendingScore": 2951.3906408796297,
   "updatedBy": null,

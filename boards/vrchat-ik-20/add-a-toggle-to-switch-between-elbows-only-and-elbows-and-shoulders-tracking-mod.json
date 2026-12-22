@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "623928080030ab6b9772ba58",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:15:27.112398Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -627,6 +623,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-22T01:36:08.686Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The new beta version of the IK 2.0 introduced shoulder tracking when using elbow trackers on your upper arms\nHowever, using elbow trackers on your forearms would break your avatar's shoulders.\nWhile this wouldn't be a problem for people using Vive or Tundra trackers, people using SlimeVR would suffer greatly from this.\nSlimeVR (a cheap FBT solution using IMUs) estimates your elbows positions from your controllers and a single tracker  on your forearm. The tracker *must* be on the user's forearm (I would know, I developed it :p). This would effectively make SlimeVR elbow tracking unusable in VRChat.\nA simple solution for this would be to add a toggle somewhere to switch between \"Elbows-only\" and \"Elbows and Shoulders\" tracking mode.",
   "error": null,
@@ -645,11 +642,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/623928080030ab6b9772ba58/2123894750.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 349,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-06-03T03:59:56.400Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Add a toggle to switch between \"Elbows-only\" and \"Elbows and Shoulders\" tracking modes (SlimeVR)",
   "trendingScore": 2951.56764625,
   "urlName": "add-a-toggle-to-switch-between-elbows-only-and-elbows-and-shoulders-tracking-mod",

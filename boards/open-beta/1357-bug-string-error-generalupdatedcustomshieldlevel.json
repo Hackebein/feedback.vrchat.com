@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "652c8412de501dec69866c96",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T16:32:20.437391Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -241,6 +236,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-16T00:30:10.510Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Very similar to this error: https://feedback.vrchat.com/open-beta/p/1350-string-error-generaluserisprivateworld\n\nThis bug is easy to reproduce, here's how it happened...\n\n1. Open the QM, and click on Change Shield Level.\n\n2. Expand the menu into the main menu, so that it takes you to the Safety Tab.\n\n3. Alter your custom shield level, and instead of clicking \"Use This Shield Level\", press Escape, or close out of the menu with the QM button.\n\n3. The message displays instead as \"+General/Updated_Custom_Shield_Level\" instead of the intended string.\n\nVideo embed: https://discord.com/channels/189511567539306508/449386885299830794/1163272503578345583\n\nVideo file: https://cdn.discordapp.com/attachments/449386885299830794/1163272503091802182/2023-10-15_19-26-33.mp4?ex=653ef8f1&is=652c83f1&hm=5f3dcdcf11bfe69526a90260cad45238a2cfa3fdc110c558a8b2dbd8905108ee&",
@@ -261,11 +257,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-12-14T14:55:08.804Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "[1357] [BUG] String error \"+General/Updated_Custom_Shield_Level\"",
   "trendingScore": 2951.4196057804234,
   "updatedBy": null,

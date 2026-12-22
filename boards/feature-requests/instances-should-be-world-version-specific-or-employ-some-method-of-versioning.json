@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c81a462c419794fa016f8b2",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-14T21:32:34.478587Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +116,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-07T23:08:18.858Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently when a world is updated, anyone who joins that world will load the new version even if they are joining an old instance that has been running for a while before that update. This can result in people in the same instance running different versions of the map. Depending on how much was updated by the world author this can cause quite a bit of desync between players due to the existence of objects and triggers that exist in one version and do not in the other, resulting in a poor user experience that visitors might simply attribute to the world itself.\n\nWith the introduction of Community Labs and public worlds no longer turning private upon update, the opportunity of this happening increases as users visit public  maps just as they are updated and end up on a different version than those currently in the instance.\n\nI would suggest some manner of version controlled instancing being implemented. Upon updating a world the author can check a box indicating that this new version of the world is incompatible with instances of older versions. If players want to join instances made with the older incompatible version, indicate to the user that they're joining an older versioned instance and have vrchat download the older version, assuming vrchat keeps older versions of world uploads. If older world versions are not archived then simply inform the user that they cannot join the older version of the instance that is not compatible with the new version.",
   "error": null,
@@ -137,11 +134,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 26,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-03-07T23:08:18.859Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Instances should be world version specific or employ some method of versioning",
   "trendingScore": 2951.7078012781085,
   "urlName": "instances-should-be-world-version-specific-or-employ-some-method-of-versioning",

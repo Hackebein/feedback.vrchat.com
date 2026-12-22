@@ -1,10 +1,5 @@
 {
   "_id": "699e804e5b13bf8302ce4150",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T01:52:19.782560Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -257,6 +252,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-25T04:53:34.272Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Hi VRChat Team,\n\nI’m experiencing sudden VRChat closures, and after testing, I’ve ruled out hardware stress (CPU, RAM, and GPU temps are normal). I cleared cache, reinstalled, and updated drivers, but the issue persists. I’ve checked recent logs, and I see patterns:\n\nMissing resource references (like Atlas and UI images) appear frequently.\n\nAn API request sometimes fails (though not always before a crash).\n\nNo obvious fatal error, but occasional “Object reference not set” warnings.\n\nCrashes happen in multiple worlds, even simpler ones. I’ve tested with default avatars too. I have a strong suspicion the crashes may be related to video players. I know there’s an ongoing issue with YouTube or media players in some worlds. In worlds without video players, I rarely experience crashes. However, in worlds that do have video players, crashing seems more frequent. This pattern might be coincidence, but I thought it worth flagging in case video-related issues are known.\n\nSometimes I can play for five minutes before a crash, other times I instantly crash upon entering a world, and occasionally I can play up to 30 minutes. It’s not even a typical crash. The entire game freezes or everything stops moving, and then it instantly closes, returning me straight to the Steam home with no error message. Any suggestions on deeper troubleshooting or known issues that align with these patterns?\n\nOutput Log key points \n\nMissing resource references:\n\n\"2026.02.25 04:15:42 Error - StyleEngine: Missing resource reference: Atlas\"\n\n\"2026.02.25 04:15:42 Warning - StyleEngine, Unable to find resource: images/background_layer_02_lines\"\n\nAPI request issue:\n\n\"2026.02.25 04:15:45 Error - [API] [89, 404, Get, -1 https://api.vrchat.cloud/api/1/inventory/template/invt_022f4c96-c803-46bc-87da-5ec650af4994\n\n] Abandoning request, because - Not found\"\n\nObject reference error:\n\n\"2026.02.25 04:15:58 Error - Object reference not set to an instance of an object.\"\n\nVideo player issues:\n\n\"2026.02.25 04:15:57 Error - [AVProVideo] No MediaReference specified\"\n\nwindows 10 LTS \n\ni9990k \n\n32gb ram\n\n2tb m.2 \n\n3060 xc evga \n\nThanks for your time!",
@@ -273,14 +269,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/699e804e5b13bf8302ce4150/1172045998.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/699e804e5b13bf8302ce4150/345173030.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2026-02-25T15:00:35.726Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.camera"
+  ],
   "title": "Subject: VRChat Crashing – Log Analysis and Patterns Crashing",
   "trendingScore": 2951.2133488244,
   "updatedBy": null,

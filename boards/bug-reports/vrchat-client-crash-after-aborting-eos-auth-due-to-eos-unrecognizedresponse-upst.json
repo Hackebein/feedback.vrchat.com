@@ -1,11 +1,5 @@
 {
   "_id": "694c9b28359c67e026744647",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "account.auth",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T05:35:06.797410Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -89,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-25T02:02:16.641Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Be affected by Steam's weekly Thursday maintenance / Epic Online Services outage, but due to current circumstances, no response from Steam about invalid auth ticket for the VRChat client to display: https://status.vrchat.com/incidents/blsl5gj2bdqv\n\n2. Try to login to VRChat, and fail in a login loop.\n\n**Expected behavior:** Be sent to the error world in offline testing mode, after login loop.\n\n**Actual behavior:** After waiting in the login loop, the client crashed.\n\n```\n\n2025.12.25 01:53:06 Warning    -  [EOSManager] [Warning][LogEOS] Error response received from backend. Response is not JSON. ServiceName=[EOSAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[503], CorrId=[EOS-hDM5zZjb1Eilk-Y2FW_oGQ-xpQk30xZAUSL5w3HwTkISA]\n\n2025.12.25 01:53:06 Warning    -  [EOSManager] [Warning][LogEOSAnalytics] Unable to get the client auth token. Last result: EOS_UnrecognizedResponse.\n\n2025.12.25 01:53:06 Warning    -  [EOSManager] [Warning][LogEOS] SDK Config Product Update Request Failed, Result Code: EOS_UnrecognizedResponse, Retrying after 58.433483 seconds\n\n2025.12.25 01:53:06 Error      -  [EOSManager] EOS Login Failed. ResultCode: 12\n\n2025.12.25 01:53:06 Error      -  [EOSManager] Aborting EOS auth\n\n2025.12.25 01:53:06 Debug      -  [EOSManager] EOS LoginUser took '462.97'.\n\n2025.12.25 01:53:06 Warning    -  [Behaviour] Failed to join instance 'wrld_ee094638-9514-47b4-a5ac-83b810d7ff38:81029~private(usr_6fa4abc5-9952-4a0a-97de-b3598fbf6a5c)~region(eu)' due to 'You are in offline testing mode, and cannot travel to online worlds.\n\nIf you are trying to use VRChat normally, please ensure you start VRChat by starting launch.exe. You may need to update your shortcut.'\n\n```\n\nThe pop-up for offline testing mode never appeared, instead VRChat just immediately crashed.",
@@ -117,11 +112,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/694c9b28359c67e026744647/1377283833.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-25T02:02:16.641Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "account.auth",
+    "client.settings"
+  ],
   "title": "VRChat Client crash after aborting EOS auth due to EOS_UnrecognizedResponse / upstream Steam auth issues",
   "trendingScore": 2951.230714151786,
   "updatedBy": "68098a4626271974ef4d2775",

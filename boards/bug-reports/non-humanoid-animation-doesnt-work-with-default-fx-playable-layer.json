@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f9e75f283a50e47271fd664",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-13T00:01:57.977872Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-01T08:46:42.573Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I made a humanoid avatar with its non-humanoid bones (like tail) animating with Gesture Playable Layer, but they didn't animate. I found that it works when its FX Playable Layer is set None or customized.\nI assume default FX Playable is masking over all non-humanoid bones.\ntested as Offline Testing avatar in Desktop\nclient version w_2020.4.1p4 build 1008\nSDK version 2020.10.28.15.58",
   "error": null,
@@ -93,11 +90,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-10-13T05:58:06.894Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "Non-humanoid animation doesn't work with default FX Playable Layer",
   "trendingScore": 2951.5144742873676,
   "urlName": "non-humanoid-animation-doesnt-work-with-default-fx-playable-layer",

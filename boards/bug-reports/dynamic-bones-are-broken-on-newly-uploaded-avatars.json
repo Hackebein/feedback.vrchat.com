@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c905b42a364e35356e75da2",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamic-bones"
-  ],
   "aiTaggedAt": "2026-06-12T22:01:33.093837Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -305,6 +301,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-19T03:00:18.079Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Dunno what you guys did but dynamic bones are now pretty broken on newly uploaded models. After uploading a new avatar I noticed its hair kept vibrating and jittering. It was slow and subtle at first when I changed into the avatar, but over time it keeps ramping up, until my hair was going absolutely nuts and vibrating and jittering all over the place as seen in this gif: https://i.gyazo.com/15b3a9fc56dc761c6f90e6e4bae0758b.mp4\n\nTo make absolutely sure it wasn't something on my end and is a bug with VRChat, I re-uploaded an avatar that was working absolutely fine with no issues. Once it was re-uploaded, it too started vibrating and jittering.\n\nI didn't change anything or update anything in regards to Unity or dynamic bones. I have the latest 1.2.0 version of dynamic bones as well. Nothing was changed on my end, so I can only assume this is a VRChat issue.\n\npls fix, I need my fluffy hair.\n\nEDIT: With full body tracking I barely notice this issue, but when going back to regular tracking and desktop is when it gets bad. ",
   "error": null,
@@ -322,11 +319,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T16:28:02.653Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamic-bones"
+  ],
   "title": "Dynamic Bones are broken on newly uploaded avatars",
   "trendingScore": 2951.4526134424605,
   "urlName": "dynamic-bones-are-broken-on-newly-uploaded-avatars",

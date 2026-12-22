@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "59ffc61e85ee5e6a379a0592",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T02:15:01.668253Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-11-06T02:17:02.446Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I have created a repro scene highlighting these issues, which are only verifiable with multiple clients as everything works fine locally.\n\n1. When VRC_Trigger tries to disable a Collider with SetComponentActive on the same GameObject it is on  when the VRC_Trigger itself is not on the Root then the Collider will only disable locally and not for the network. This can be seen on the repro scene by right-clicking to check for Collider presence.\n\n2. When a VRC_Trigger tries to SetGameObjectActive the GameObject it is attached to it will disable the Root object, I believe, instead which can be see in the repro. Triggering it should only disable the GameObject with the VRC_Trigger and consequently the child GameObject which is a Sphere. However it will disable the root. This issue DOES NOT happen if the VRC_Trigger is on the root object. It won't have trouble disabling GameObjects other than the root when that is the case.\n\nThe world id for the repro: wrld_80e9e402-f8f4-4bc7-bd90-30f61a382000",
   "error": null,
@@ -93,11 +90,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/59ffc61e85ee5e6a379a0592/479633784.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-08-12T08:46:42.234Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Trigger SetComponentActive and SetGameObjectActive issue with VRC_Trigger depending on GameObject hierarchy layout.",
   "trendingScore": 2950.977369857804,
   "urlName": "trigger-setcomponentactive-and-setgameobjectactive-issue-with-vrctrigger-dependi",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67552fa7052a7e24a335fc73",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.fbt",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T15:41:52.874453Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-08T05:33:27.870Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently in the Avatar SDK, tracking is prioritized and the hand position is fixed to the controller, making movements such as gun recoil, which is temporarily offset from the controller position, impossible.\n\nTracking can be deactivated using VRC Animator Tracking Control, but once deactivated, motion is completely Animation-controlled and no controller or tracker position or rotation information is accessible.\n\nThis makes it very difficult to use tracking in cases such as gun recoil or sword fights, where you want to offset the position of the hands and feet while still tracking.\n\nHowever, if the tracking position (IK target) can be referenced as some kind of GameObject when the tracking is deactivated, the above behavior can be implemented using Constraint, Joint, Final IK, and so on.\n\nIt would also be possible to create a gimmick to deal with the limbs of avatars, which have priority on tracking and can penetrate through anything.\n\nThank you for your cooperation.\n\nTranslated with DeepL.com (free version)\n\n現状のアバターSDKでは、トラッキングが優先され手の位置はコントローラに貼りついているため、銃のリコイルのようなコントローラの位置から一時的にオフセットされるような動きは不可能になっています。\n\n一応VRC Animator Tracking Controlを用いてトラッキングを解除することができますが、解除すると完全にAnimation制御になってしまい、コントローラーやトラッカーの位置や回転情報は利用できなくなります。\n\nこれでは、銃のリコイルや剣でのつばぜり合いのように、トラッキングはしつつも手や足の位置をオフセットしたいようなケースが実現できません。\n\nそこで、トラッキングを解除したときになんらかのGameObjectとしてトラッキング位置（IKターゲット）を参照できれば、ConstraintやJoint、Final IKなどを用いて上記のような動作を実現できます。\n\nトラッキングが優先されなんでも貫通してしまうアバターの手足をどうにかするギミックなども作れると思います。\n\nご検討ください。",
@@ -99,14 +95,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67552fa7052a7e24a335fc73/191000628.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67552fa7052a7e24a335fc73/111112032.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 80,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-12-08T05:33:27.870Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.fbt",
+    "sdk.vrcsdk"
+  ],
   "title": "Make it possible to reference IK targets for avatars.",
   "trendingScore": 2951.3288777182543,
   "updatedBy": null,

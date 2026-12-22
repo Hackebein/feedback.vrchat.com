@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67dc18a0ef631a70f0ed6985",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-13T18:35:30.288709Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Navy Impala",
     "aliasID": "65c2b99ded6eefce4c87b5e6",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/7599db397d33d8cabcb519f29f4c8c74.png",
+    "avatarURL": "https://canny-assets.io/images/1bf93fb1cfaf841b80ac3e579dee882c.png",
     "created": "2021-06-17T02:37:23.885Z",
     "name": "alareis",
     "serviceAccount": false,
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-20T13:31:12.244Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "You should supply the depth texture when rendering Main Camera view so that any shader would be able to access it without having to go in roundabout ways and forcing it on via directional lights.\n\nDepth texture is already rendered for depth pre-passes and umbra comparison steps, and since it is rendered at native resolution, it *can* be kept for compositor/2000+ steps.\n\nCurrent workaround for getting it requires there to be an active directional light with shadowcasting enabled, but this has significant enough overhead on its own: shadowcaster may be inexpensive on its own, but it very quickly stacks up, as we render into cascades for everything that's visible.\n\nModern shaders also tend to do some runtime branch optimisations to cut out excess instructions, one such branch is used when rendering directional lights in FWDBASE, along the lines of:\n\nbool dirLightPresent = any(_WorldSpaceLightPos0.xyz);\n\nThese fail when an unnecessary directional light is introduced, but has no visual effect: this is especially important with complex shading models like PBR, even if DFG is precomputed, as you're introducing a TDR where it can be avoided (analytical DFG aside).\n\nMoreover, by removing lights from this equation entirely we can cut out a costly entity evaluation loop.\n\nIt is also crucial to note that every additional directional light will be rendered in FWDADD pass for every entity visible, as it has no attenuation, and there is no convenient way to designate an existing light source as a \"singleton\" depth emitter, outside of manual coordination. This is often an issue when considering more involved avatars or large scale events. It'd be nice to have UGC freedoms without fearing to cause or even causing performance hits. I see more and more avatars use depth buffer features, and you can do your part to help with performance.\n\nIn general, such basic feature should be enabled by default since you're allowing arbitrary shader code to be ran. You could allow it to be disabled on an individual world basis, per decision of the creator, but edge cases where it wouldn't be desirable are few and far between.",
@@ -98,11 +95,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67dc18a0ef631a70f0ed6985/1241098592.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-20T13:31:12.244Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Supply the depth texture on Main Camera",
   "trendingScore": 2970.421014449949,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66236539f22f418c84388e3b",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T10:16:50.453334Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-20T06:48:25.753Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The current way desktop personal mirror 'playspace' tracking works is a bit unintuitive from a design standpoint--it almost functions exactly the same to the head tracking however it doesn't tilt.\n\nI would like to propose a change where using your mouse doesn't move the overall position of the desktop playspace, but when using the arrow keys to turn your camera (< and >), it does move. This would mimic the way that when turning your head in VR, it stays in the same real world position, but when using the joysticks to rotate, it rotates your entire playspace. \n\nThe reason for this change is because I prefer using playspace mirror tracking in VR, and there is no real equivalent to it in desktop, forcing me to change from world -> playspace every time I play on a different platform.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66236539f22f418c84388e3b/1317396585.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-20T06:48:25.753Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.camera"
+  ],
   "title": "Desktop Play space Tracking Personal Mirror Change",
   "trendingScore": 2951.395564833003,
   "updatedBy": null,

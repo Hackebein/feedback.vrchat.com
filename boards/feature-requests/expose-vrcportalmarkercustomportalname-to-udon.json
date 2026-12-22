@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6249b93db6f35733fcabd360",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T19:27:26.156701Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -69,6 +65,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-03T15:11:57.744Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It would be neat to be able to change the CustomPortal name on the VRC Portal Marker in Udon.\nI intended to use it to be able to dial a portal in Udon without having to add a bunch of different portals that get toggles - just feed it IDs and names, etc. \nSystem.Exception: Field accessor VRCSDK3ComponentsVRCPortalMarker.__set_roomName__SystemString is not exposed in Udon",
   "error": null,
@@ -86,11 +83,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-09-06T17:50:44.579Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose VRC_PortalMarker.customPortalName to Udon",
   "trendingScore": 2951.3554276636905,
   "urlName": "expose-vrcportalmarkercustomportalname-to-udon",

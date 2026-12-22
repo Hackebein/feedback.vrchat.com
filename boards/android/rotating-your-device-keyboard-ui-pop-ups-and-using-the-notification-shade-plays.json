@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "683873cf80a5a59f07772249",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.android",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T13:39:44.821717Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -88,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-29T14:48:47.144Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This bug can (and probably will) break some world sounds because Audiosources play sounds when they aren't supposed to and doesn't stop playing them.\n\nTested with Google Pixel 9a.",
@@ -107,11 +103,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/683873cf80a5a59f07772249/1510783166.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-30T14:23:53.883Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.android",
+    "audio.voice"
+  ],
   "title": "Rotating your device, keyboard UI pop-ups, and using the notification shade plays every active Audiosource in worlds.",
   "trendingScore": 2951.2859186392197,
   "updatedBy": null,

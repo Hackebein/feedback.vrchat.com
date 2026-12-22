@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Unit tests for run_reindex_maybe.py retry logic."""
 import unittest
+from unittest.mock import patch
+
+import run_reindex_maybe
 from run_reindex_maybe import _is_transient_git_error, action_order
 
 
@@ -58,6 +61,19 @@ class TestActionOrder(unittest.TestCase):
 
     def test_neither(self):
         self.assertEqual(action_order(False, False), [])
+
+    def test_failed_ingest_postpones_mapping_deploy(self):
+        with (
+            patch.object(run_reindex_maybe, "sync_to_remote", return_value=("previous", "candidate")),
+            patch.object(run_reindex_maybe, "needs_deploy", return_value=True),
+            patch.object(run_reindex_maybe, "needs_ingest", return_value=True),
+            patch.object(run_reindex_maybe, "run_ingest", return_value=1),
+            patch.object(run_reindex_maybe, "read_state", return_value="previous"),
+            patch.object(run_reindex_maybe, "changed_paths", return_value=[run_reindex_maybe.INDEX_MAPPING]),
+            patch.object(run_reindex_maybe, "apply_runtime_stack") as deploy,
+        ):
+            self.assertEqual(run_reindex_maybe.main(), 1)
+            deploy.assert_not_called()
 
 
 if __name__ == "__main__":

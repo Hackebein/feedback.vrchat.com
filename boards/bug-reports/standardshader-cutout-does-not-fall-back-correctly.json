@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6753aeb21a4515d2f47d29e0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T01:41:25.701627Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -216,6 +212,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-07T02:10:58.898Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After applying VRChat 2024.4.2, the Standard shader set to Cutout becomes opaque due to fallback.\n\n■How to reproduce\n\n・Set StandardShader to “Cutout” and lower the transparency to make it invisible.\n\n・After uploading, apply a safety to the shader from a third-party perspective to check it. Or, turn on fallback shaders from the pie menu.\n\n・It appears opaque.\n\nIn the past, I believe this would have been applied if it were a Cutout, even if it fallback in this manner.\n\nHowever, I cannot distinguish whether this is a glitch or whether it was more of a glitch that it had been functioning correctly until now.",
@@ -232,14 +229,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6753aeb21a4515d2f47d29e0/1851339748.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6753aeb21a4515d2f47d29e0/521925104.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-12-09T15:50:19.032Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "StandardShader Cutout does not fall back correctly.",
   "trendingScore": 2951.322433602844,
   "updatedBy": null,

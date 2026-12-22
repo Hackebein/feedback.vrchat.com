@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "640bcf19c3431d4523622ca6",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T19:36:34.904923Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-11T00:45:13.778Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "one of the latest updates seems to have messed with something about the \"is animated\" parameter. as a result... an avatar of mine has very stiff legs when they were supposed to bend.\n\ni have an easy workaround for this but i figure i should report it anyway as it works just fine in-engine but not in-game... \n\nbasically the \"is animated\" option just acts as if toggled off in-game no matter what i do.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-03-11T00:45:13.778Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "inconsistency between in-engine physbones and in-game physbones",
   "trendingScore": 2951.477371175595,
   "urlName": "inconsistency-between-in-engine-physbones-and-in-game-physbones",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "685b96efc4e65e31aeba2a7d",
-  "aiCategories": [
-    "loc.in-world",
-    "client.chatbox",
-    "client.inventory"
-  ],
   "aiTaggedAt": "2026-06-10T20:30:03.188828Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-25T06:27:59.677Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When sending out an emoji(custom or not), placing a item a sticker has a good ~one second delay before fully deploying\n\nThis might be intended:tm: for network syncing, and isn't consistant with how it used to be(pre-inventory update). But mainly for emojis its sorta jarring to hit the button, and nothing to happen for a solid second or so",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/685b96efc4e65e31aeba2a7d/724739910.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-06-25T06:27:59.677Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.chatbox",
+    "client.inventory"
+  ],
   "title": "Emojis, items & stickers have a noticeable delay before they 'deploy'",
   "trendingScore": 2951.2780607771165,
   "updatedBy": null,

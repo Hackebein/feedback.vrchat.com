@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f9b463af82ac46bef7f9927",
-  "aiCategories": [
-    "loc.main-menu",
-    "social.friends",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-10T14:13:48.361906Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -405,6 +400,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-10-29T22:46:18.722Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "My friend list never update, i need to restart the game to see updates. \nI have around 526 friends, but usually around 30-60 online.\nIn logs i can see some suspicious error:\n```\n2020.10.29 22:29:13 Error      -  [All] Exception handling Finished: Index was outside the bounds of the array.\n  at VRC.Core.APIUser+<>c__DisplayClass206_0.<FetchGroupNames>b__0 (VRC.Core.ApiContainer c) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Core.APIResponseHandler.HandleResponse (System.Int32 requestId, BestHTTP.HTTPRequest req, BestHTTP.HTTPResponse resp, VRC.Core.ApiContainer responseContainer, System.Int32 retryCount, System.Boolean useCache) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Core.API+<>c__DisplayClass34_4.<SendRequestInternal>b__4 (BestHTTP.HTTPRequest req, BestHTTP.HTTPResponse resp) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.SDKBase.VRC_AnimatorLayerControl+ApplySettingsDelegate.Invoke (VRC.SDKBase.VRC_AnimatorLayerControl control, UnityEngine.Animator animator) [0x00000] in <00000000000000000000000000000000>:0 \n  at BestHTTP.HTTPRequest.CallCallback () [0x00000] in <00000000000000000000000000000000>:0 \n  at BestHTTP.ConnectionBase.HandleCallback () [0x00000] in <00000000000000000000000000000000>:0 \n  at BestHTTP.HTTPManager.OnUpdate () [0x00000] in <00000000000000000000000000000000>:0 \n2020.10.29 22:29:13 Log        -  [API] \nBad response data.\n2020.10.29 22:29:13 Error      -  Could not fetch users groups - Bad response data.\n```\nAlso I have quite a bit of friend requests, if maybe that can affect anything.\nGame is just unplayable like that...",
   "error": null,
@@ -422,11 +418,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-10-29T22:46:18.722Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "social.friends",
+    "platforms.cross-platform"
+  ],
   "title": "[1008] Friend list stopped updating at all",
   "trendingScore": 2951.645654494048,
   "urlName": "1008-friend-list-stopped-updating-at-all",
@@ -511,7 +513,7 @@
       "alias": "Flame Swan",
       "aliasID": "65c2913aed6eefce4ce43005",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+      "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
       "companies": [],
       "name": "100の人",
       "urlName": null,

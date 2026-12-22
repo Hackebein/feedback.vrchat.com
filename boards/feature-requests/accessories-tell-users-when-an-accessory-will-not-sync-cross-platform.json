@@ -1,9 +1,5 @@
 {
   "_id": "69f8874885bae77afe5f234d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.accessories"
-  ],
   "aiTaggedAt": "2026-06-10T16:17:23.695699Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-05-04T11:47:20.791Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When selecting a custom bone for an accessory to be linked to, sometimes the selected bone does not exist on the other versions of the avatar uploaded to different platforms. There should be a warning or some indicator that the selected bone does not exist on other platforms and thus the accessory will not be visible. \n\nThere could be a warning when trying to select a non syncing bone, like a pop up or banner. Or, bones that are available on all uploaded platforms can be green while bones that do not exist on all platforms can be red etc.",
@@ -52,11 +49,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-05-04T11:47:20.791Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.accessories"
+  ],
   "title": "[Accessories] Tell users when an accessory will not sync cross-platform",
   "trendingScore": 2951.192820300399,
   "updatedBy": null,

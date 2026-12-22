@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5e75ee43b65e8b4d77f74217",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice",
-    "client.settings",
-    "localization"
-  ],
   "aiTaggedAt": "2026-11-15T20:31:24.278472Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -121,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-03-21T10:36:51.452Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I propose to introduce two modes of voice communication: 1) direct communication; 2) communication through an electronic translator with voice recognition system and speech synthesis. Direct communication mode is used in VRChat now and here comments are unnecessary. Let us consider the 2nd mode in more detail. Each user in his game settings indicates his native language. If the user activates the 2nd mode, but his conversation partner has the same native language, then the \"1st mode, direct communication mode\" still works. However, if the native languages of the interlocutor are different, then at first all spoken words are converted into text, which can be edited if you want. Then, when you press the \"TRANSLATION\" button, the text is translated and spoken using a speech synthesizer for each interlocutor according to their language settings. That is, if there are several interlocutors, each of them will hear the speech in his own language, and they will not hear my real voice. Translated text, if desired, can be displayed for only one language that we choose. This will allow people who know the language to appreciate the quality of the translation. Thus, if the 2nd communication mode is enabled, my original voice will only be heard by people who have the same native language as mine. Everyone else will be able to hear the speech synthesizer. If I am sure of the reliability of speech recognition and the quality of translation, you can activate the fast translation mode in the settings. In this mode, I press and hold the talk button. During this time, speech is converted to text. As soon as I release the button, the text is immediately translated into other languages without any checks and is pronounced. If you look at the mechanism of interaction in more detail, the following happens. When I say something, the only thing that happens on my game client is to convert speech into text. Then this text is transferred to the game clients of my interlocutors, and there the text is translated into the appropriate language and converted into speech. In addition, you can add voice filters that change the timbre of the speech synthesizer voice. Then, in addition to the text, my voice settings will also be transmitted to my conversation partners. There are various free translation services. For example, Google Translate, Microsoft Translate, DeepL, etc. In the VRChat game, you just need to create the appropriate interface to use them. I want the game to remove the language barrier and so that people from different cultures can communicate with each other.",
   "error": null,
@@ -139,11 +134,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e75ee43b65e8b4d77f74217/1285241438.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-03-21T10:36:51.452Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice",
+    "client.settings",
+    "localization"
+  ],
   "title": "Using an electronic translator and speech synthesizer for communication",
   "trendingScore": 2951.679400891204,
   "urlName": "using-an-electronic-translator-and-speech-synthesizer-for-communication",

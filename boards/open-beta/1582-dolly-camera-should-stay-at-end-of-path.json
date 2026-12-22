@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67ae3155235acacd8f6e99f7",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-07-09T22:55:38.713206Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -169,6 +164,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-13T17:52:21.736Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nWhen a dolly / camera path ends and looping is disabled the camera will return to where it was before the the animation started. This can be quite annoying, as when you want to animate the path to something and just stay there you would have to either:\n\n- manually position the camera at the end (especially difficult with the fitted Path Type)\n\n- spam the end with nodes that have a high time value\n\nThis causes shots to have abrupt cuts / ends (like the one linked below)\n\n# Expected Behaviour:\n\nWhen the path animation ends the camera should stay exactly where it was when it ended and not jump to the last point.\n\n# Attachments:\n\nIn the following video you can see the jump at around 27 seconds:\n\nhttps://bsky.app/profile/drblackrat.xyz/post/3li37unymbc2v\n\nHere is the used path from the video:",
@@ -197,11 +193,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ae3155235acacd8f6e99f7/1591893058.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:59:34.477Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.camera"
+  ],
   "title": "[1582] [Dolly] Camera should stay at end of path",
   "trendingScore": 2951.1631995684525,
   "updatedBy": null,
@@ -320,7 +322,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

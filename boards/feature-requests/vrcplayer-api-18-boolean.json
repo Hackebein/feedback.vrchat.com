@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6677e05c733c9df5fb709702",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "account.age-verification"
-  ],
   "aiTaggedAt": "2026-06-13T14:48:06.089598Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-23T08:44:12.713Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Part of this necessitates other age-verification systems in VRChat, but with the recent announcement this is clearly important. At the same time, some worlds may have a lot of featured that don't need to be locked behind a player not entering the world entirely. I feel like it would be ideal if we could check a player as being 18+ or not to block younger users from accessing certain content of a world, without blocking them entirely. A single boolean checking the user as being over 18 would give us this ability.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6677e05c733c9df5fb709702/642194015.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-06-23T08:44:12.713Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "account.age-verification"
+  ],
   "title": "VRCPlayer API 18+ boolean",
   "trendingScore": 2951.3802839288105,
   "updatedBy": null,

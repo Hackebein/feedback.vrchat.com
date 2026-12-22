@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "61731b4e81b03166fb2bdfab",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:13:39.394791Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-22T20:13:02.823Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I would love it for a portal to have the option to have a set instance (changeable by Udon) such that if a world with that instance exists it will always lead to it, or create a new instance with that id. This would be super helpful in an rp to expand a map, and allow people to go between without needing to join on someone. I assume creating a portal like this will mean every time someone goes through it will go to that world even full, so maybe some options like create new instance if full, or a list of instance ids they can go to.",
   "error": null,
@@ -98,11 +94,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-10-22T20:13:02.823Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel",
+    "sdk.udon"
+  ],
   "title": "Ability to set instance ID on portals",
   "trendingScore": 2951.3303339517197,
   "urlName": "ability-to-set-instance-id-on-portals",

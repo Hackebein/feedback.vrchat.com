@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "645750568f358b70bbba34a0",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:35:32.808591Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -85,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-05-07T07:16:38.175Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "After a random period of time, some users send and receive times become exactly the same, with the total network travel time seemingly being 0.\n\nIn the attached screenshot, all relevant data is on right side. Serialization Time is result.receiveTime - result.sendTime, Send Time directly reads result.sendTime, Receive Time directly reads result.receiveTime, and Time since startup reads Time.realtimeSinceStartup\n\nHere is the world where the issue was discovered: https://vrchat.com/home/world/wrld_7fd1ba0f-4d07-4a6f-b984-e48a6d6cc7ad\n\nWhen entering the world, enable debug panel and hit start, and over time keep track of other players serialization data.",
   "error": null,
@@ -102,14 +98,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/645750568f358b70bbba34a0/143460728.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/645750568f358b70bbba34a0/2030559668.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-01-11T19:11:32.031Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1304] DeserializationResult breaks over time",
   "trendingScore": 2951.4161028323415,
   "urlName": "1304-deserializationresult-breaks-over-time",

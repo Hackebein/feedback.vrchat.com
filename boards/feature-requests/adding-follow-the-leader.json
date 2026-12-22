@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5af5fd3c8524324659200408",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "social.friends",
-    "social.instances"
-  ],
   "aiTaggedAt": "2026-06-10T20:19:46.694089Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-11T20:29:48.296Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Groups/Guilds/Circles is on the list of things being implemented as we know. \n\nIt would be nice to \"request follow\" on certain users so that when they portal/change rooms/join on someone, your group also does so. \n\nSome things that would be necessary:\nThis list of followers can be confirmed for the leader. \nThe leader should be able to toggle friend followers on and off, from the social menu, under a heading like \"following you\" \n\nHave a menu toggle for \"confirm a follow\" so that you can choose to \"go with\" automatically (or not) when the event occurs.",
   "error": null,
@@ -52,11 +47,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5af5fd3c8524324659200408/1685763229.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-05-11T20:29:48.297Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "social.friends",
+    "social.instances"
+  ],
   "title": "Adding \"follow the leader\"",
   "trendingScore": 2951.7304253257275,
   "urlName": "adding-follow-the-leader",

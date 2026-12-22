@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60f89d302ad372063b585cad",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:58:58.599550Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-21T22:18:24.481Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "SystemInfo is a read-only structure that gets graphics and performance capabilities from the system the client is running on that would be very useful in providing runtime-detection for if certain features should be enabled in a world(based on VRAM, batteryLevel, Shader capability level, etc).\nhttps://docs.unity3d.com/ScriptReference/SystemInfo.html",
   "error": null,
@@ -58,11 +55,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60f89d302ad372063b585cad/686368510.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-07-21T22:18:24.481Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Please expose SystemInfo",
   "trendingScore": 2966.029855086371,
   "urlName": "please-expose-systeminfo",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f259b5189b73236db73ba25",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-14T01:54:04.257214Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-01T16:41:53.541Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Bone positions are not really synced when well you're in fbt. I'm guessing this is caused by whatever adjustments they're being made to fbt in this new patch are not networked at all\nHow to replicate:\n-Be with someone else in any world, both in fbt\n-Have any of you shake their hip tracker. Locally you'll notice how your head stays in place but for the other person they'll see your head moving up and down like with the old fbt ik. Or simply try to touch each other's fingers and you'll notice how even if they say they are touching your fingertip for you it looks off. Here's a video demonstration I did https://www.youtube.com/watch?v=nFefweP0XD0&feature=youtu.be",
   "error": null,
@@ -94,11 +90,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-31T22:51:46.521Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "Full Body tracking adjustments not syncing up properly for other people",
   "trendingScore": 2951.6363267476854,
   "urlName": "full-body-tracking-adjustments-not-syncing-up-properly-for-other-people",

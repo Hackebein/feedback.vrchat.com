@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65f4466f9e5ee186b844664a",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:35:34.250170Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -407,6 +403,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-15T13:00:31.869Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The new feature to preview fallback shaders does not seem to work for materials that are replaced by animations.\n\nIn the attached photo, the fallback shader previewing is enabled on the avatar whose hair, face, clothing, and earmuffs materials are replaced by animations.\n\nYou can see that only the body and hair clip materials fallback to Unlit even though all materials have fallback settings.\n\nReproduction steps\n\n1. Prepare the material with fallback setting.\n\n2. Set that material by animation in default state in FX layer.\n\n3. Enable fallback shader previewing in VRChat.",
@@ -425,14 +422,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f4466f9e5ee186b844664a/1417576690.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f4466f9e5ee186b844664a/451686370.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-29T20:21:41.899Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "[1431] Fallback shader previewing is not working for materials replaced by animations",
   "trendingScore": 2951.3589036689814,
   "updatedBy": null,

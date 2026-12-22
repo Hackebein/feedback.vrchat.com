@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e6d35052e57576bdca94f9f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T01:50:46.536194Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -244,6 +240,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-03-14T19:48:21.537Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "recent update said that \n- AimConstraint\n- LookAtConstraint\n- ParentConstraint\n- PositionConstraint\n- RotationConstraint\n- ScaleConstraint\nwere whitelisted for avatars and sdk3 worlds. but they have not been added to the whilelist.\nI used the sdk3 when uploading a avatar (first image) giving the warning they will be removed. I removed the warning to get the avatar uploaded just encase it was the sdk that was the problem. \nwhen loading the avatar in sdk 2 and sdk 3 worlds i could read and see the components were being removed (image 2).",
   "error": null,
@@ -265,11 +262,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e6d35052e57576bdca94f9f/1612267640.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-03-14T21:53:20.409Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[2020.1.1] [904] [BUG] constraint whitelist not setup",
   "trendingScore": 2951.6796932357806,
   "urlName": "202011-904-bug-constraint-whitelist-not-setup",

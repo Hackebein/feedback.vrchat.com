@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "627c17a47fbe07528eccd6b9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-16T02:02:51.627218Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -235,6 +231,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-11T20:08:04.282Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "https://unity.com/releases/2022-1#platform-optimizations\nUnity 2022 just recently came out, and among other things, it brought late latching and motion vectors. Both of those things bring great performance improvements for VR users, as can be seen here: \nhttps://developer.oculus.com/blog/optimizing-vr-graphics-with-late-latching/\nand \nhttps://developer.qualcomm.com/blog/improving-vr-performance-using-motion-estimation-opengl-extensions#:~:text=In%20VR%2C%20motion%20vectors%20are,render%20at%20a%20lower%20framerate.\nSo I suggest that the next engine update be to unity 2022. It'll benefit VR users quite a bit.",
   "error": null,
@@ -252,11 +249,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-01-17T04:30:14.448Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Make the next unity update be 2022 LTS",
   "trendingScore": 2951.414976550926,
   "urlName": "make-the-next-unity-update-be-2022-lts",

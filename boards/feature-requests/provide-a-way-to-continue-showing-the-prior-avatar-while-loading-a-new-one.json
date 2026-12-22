@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631caac7323f4144d12aaebf",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-16T13:45:26.691978Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-10T15:18:31.579Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A lot of people have multiple outfits on the same avatar. There's a number of reasons for this, but one of them is to avoid the jarring transition to a blue-man loading avatar (with the world scale change that comes with it) while switching outfits. It would be nice to have a way to avoid transitioning through the blue-man avatar while loading.\nMore concretely:\n1. When you select a new avatar, locally you download the new avatar while remaining in the prior avatar. Once the download completes, the new avatar is loaded, and substituted instantaneously for the old avatar.\n2. Remotely, the new avatar is downloaded, but not loaded until the owning player indicates loading is completed. If the owning player finishes downloading first, synchronization of av3 parameters is temporarily halted until the remote player downloads and loads the new avatar.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-10T15:18:31.579Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Provide a way to continue showing the prior avatar while loading a new one",
   "trendingScore": 2951.5252480175263,
   "urlName": "provide-a-way-to-continue-showing-the-prior-avatar-while-loading-a-new-one",

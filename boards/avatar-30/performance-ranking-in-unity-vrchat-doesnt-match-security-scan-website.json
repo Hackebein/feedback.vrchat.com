@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "67db4d0b880144ff39b6ad63",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.website",
-    "loc.in-world",
-    "avatars.upload-performance",
-    "web.profiles"
-  ],
   "aiTaggedAt": "2026-06-10T14:06:37.311870Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -89,6 +82,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-19T23:02:35.680Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have an avatar that shows up as \"Good\" for PC in the Unity editor and once downloaded in VRChat, but both on the website and in game prior to downloading the avatar, the security scan shows up as \"Very Poor\". I'm not sure why there's this discrepancy, but the consequence is that the avatar is filtered out by clients who have \"Poor and Below\"/\"Very Poor\" blocked, and the opaqueness of the process means I have no way of telling how to fix the problem.\n\nRequest is either for parity between the systems, such that an avatar's performance ranking will be displayed consistently between them, or else more descriptive feedback on why the security scan returned a different ranking than Unity does.\n\nI've seen this on a few avatars in the past, but currently the one I'm having issue with it on is private, but it's here: https://vrchat.com/home/avatar/avtr_937eaecf-7d00-482d-84c5-955174244294\n\nAttached are pictures from the same avatar on PC as seen in:\n\n1) Unity Editor\n\n2) VRChat Client (avatar tile, pre-download)\n\n3) VRChat Client (avatar info, post-download)\n\n4) VRChat Website",
@@ -113,11 +107,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67db4d0b880144ff39b6ad63/1119402542.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-12-05T15:45:09.358Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.website",
+    "loc.in-world",
+    "avatars.upload-performance",
+    "web.profiles"
+  ],
   "title": "Performance Ranking in Unity/VRChat doesn't match security scan/website",
   "trendingScore": 2951.2367058746695,
   "updatedBy": "63ac197b13d3c4455e9b6768",

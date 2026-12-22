@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b35e99e0bf7a0300effe219",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-11T09:59:09.109889Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-06-29T08:11:10.778Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In order to use a synced variable, you need to manually add the VRC_Data Storage to the GameObject and then add your variable into the Data array.  If you do not add the Data storage, you will get a null exception when accessing the variable. If you have the data storage but do not have the variable added into it before uploading the world, the variable acts as a local variable.",
   "error": null,
@@ -137,14 +134,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b35e99e0bf7a0300effe219/2082198517.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b35e99e0bf7a0300effe219/887924319.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2018-06-29T19:10:27.241Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Synced Variables do not generate Data Storages",
   "trendingScore": 2951.7285041517857,
   "urlName": "synced-variables-do-not-generate-data-storages",

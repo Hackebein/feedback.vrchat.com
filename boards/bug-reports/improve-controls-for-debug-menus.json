@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "629deaae5f6ef90b747b6658",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-11T11:33:32.183229Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-06T11:53:18.863Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As it is, the current Avatar Debug menu cannot be scrolled with a virtual keyboard. I have also noticed that after using SharpKeys to remap my Page Up / Page Down keys, the Debug Menu will only scroll when pressing the *original* Page Up/Page Down keys.\nAdding regular scrolling via controllers, or allowing virtual keyboard input would go a long way to making debugging avatars a better experience.",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-06T11:53:18.864Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor",
+    "client.controls"
+  ],
   "title": "Improve controls for Debug menus",
   "trendingScore": 2951.567177096561,
   "urlName": "improve-controls-for-debug-menus",

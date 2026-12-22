@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "658d0010339f877c880a11a1",
-  "aiCategories": [
-    "loc.in-world",
-    "client.chatbox",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T12:49:04.640651Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-28T04:56:48.185Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "a number of worlds I visit have VowganVR's wonderful 3rd person camera prefab, but I suddenly hate it when I open the chatbox and I keep going in and out of third person while typing. this seems like an issue with VRChat more than an issue with that prefab though, so I'm making a note of it here.\n\nbonus: expose \"isUsingChatbox\" to the PlayerApi for extra bonus points",
@@ -53,11 +49,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-28T04:56:48.185Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.chatbox",
+    "sdk.udon"
+  ],
   "title": "prevent Udon scripts from reading keystrokes while I have the keyboard open",
   "trendingScore": 2951.418157620701,
   "updatedBy": "61665e3e7448d57ed9eb49da",

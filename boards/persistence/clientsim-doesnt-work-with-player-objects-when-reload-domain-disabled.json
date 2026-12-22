@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "676390a7023bbb966fdd510e",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim"
-  ],
   "aiTaggedAt": "2026-06-10T16:04:28.160132Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -231,6 +227,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-19T03:19:03.560Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If the Unity project settings `Reload Domain` is disabled, ClientSim doesn't properly handle Player Objects, causing exceptions and stopping work.\n\n# Repro\n\n1. Start Unity. Create a scene. Add `VRCPlayerObject` component(s).\n\n2. Enable `Play Mode Options` and disable `Reload Domain` (via Unity menu > Edit > Project Settings > Editor > Enter Play Mode Settings)\n\n3. Press the Play button to start ClientSim (it will work normally at the first launch). And exit play mode. \n\n4. Press the Play button again. Then, `MissingReferenceException` occurs (see attached). And it doesn't work correctly anymore.\n\n# Version\n\nWorld SDK 3.7.5\n\n# Analysis\n\nClientsim caches the Player Objects in `ClientSimNetworkingUtilities._playerObjectList`. And it depends on the reloading to initialize it. It should be initialized when starting the simulation.\n\n# Snipping from the log for searching\n\n```\n\nMissingReferenceException: The object of type 'VRCPlayerObject' has been destroyed but you are still trying to access it.\n\nYour script should either check if it is null or you should not destroy the object.\n\nVRC.SDK3.ClientSim.ClientSimPlayer.SetupPlayerPersistence (VRC.SDK3.ClientSim.IClientSimEventDispatcher eventDispatcher, VRC.SDK3.ClientSim.IClientSimUdonEventSender udonEventSender, VRC.SDK3.ClientSim.IClientSimBlacklistManager blacklistManager, VRC.SDK3.ClientSim.IClientSimUdonManager udonManager, VRC.SDK3.ClientSim.IClientSimSyncedObjectManager syncedObjectManager, VRC.SDK3.ClientSim.IClientSimPlayerManager playerManager) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/Player/ClientSimPlayer.cs:198)\n\n```",
@@ -249,14 +246,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/676390a7023bbb966fdd510e/967301928.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/676390a7023bbb966fdd510e/1139532588.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-01-06T22:04:44.438Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim"
+  ],
   "title": "ClientSim doesn't work with Player Objects when Reload Domain disabled",
   "trendingScore": 2951.251643428638,
   "updatedBy": null,

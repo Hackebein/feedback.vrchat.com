@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67e867083f1c9d8b871a43bb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-13T01:24:58.188892Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-29T21:32:56.169Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have made a script that creates a VRCHeadChop component and configures it directly via code. Unfortunately in game, this value is reset to the default of 1 when the flag \"defaultScaleFactorAssigned\" is reset.\n\nThis can be tested in the editor by making a small script that creates a VRCHeadChop component with two bones and sets the value of both scale factors to 0. Then in the editor after it has created this script, open the inspector and drag one of the two sliders, the other will also jump to a value of 1.\n\nThis appears to be the same result as to what is happening in game. In game the result I see is as if the value is set to 1, not 0.\n\nManually creating this VRCHeadChop component is not an option due to the complexity and modularity of the script that I need to implement.",
@@ -133,14 +130,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67e867083f1c9d8b871a43bb/291395324.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67e867083f1c9d8b871a43bb/1254255056.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-04-04T08:45:01.095Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "Setting \"Scale Factor\" on a VRCHeadChop component via script resets to the default value in game.",
   "trendingScore": 2951.301286165675,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f2818193d30002ae848a24a",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.action-menu",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:53:44.778880Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-03T13:58:49.490Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When changing a parameter through the Parameter Driver, that is changed by another menu control the Control shows the playing animation (rotating arrows), but I have to click the option twice in order to deactivate it.\nSteps to reproduce:\nAnimation Layer 1: \n- Empty State, enabled with Param1 = 0\n- some animation, enabled with Param1 = 1\n- Empty state, enabled with Param1 = 2 - This state gets a VRCAvatarParameterDriver, which changes Param1 to 1.\nNow make a menu with two controls (Param1 to 1, Param1 to 2) as toggles.\nStart the game\nHit the Param2 button and see how it changes the Param1 button visually, but requires two clicks on the Param1 button to deactivate\n\nEDIT: this was done all on the FX layer, not sure if that matters",
   "error": null,
@@ -57,11 +53,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-03T13:58:49.490Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.action-menu",
+    "avatars.expressions"
+  ],
   "title": "[BUG] When changing parameters through parameter drivers menu does not 100% update to new state",
   "trendingScore": 2951.6592683134922,
   "urlName": "bug-when-changing-parameters-through-parameter-drivers-menu-does-not-100-update",

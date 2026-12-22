@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5a75c6bc8ae6c35cda079484",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-11T09:54:06.903275Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -231,6 +226,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-02-03T14:27:08.685Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "After the SDK update on 1/26/18, there is now a bug related to the positioning of the VRC_World (and possibly other VRC prefabs) after a world is compiled or when a scene is reopened.  This is related to a scene containing objects that are parented.  If objects in the scene are unparented prior to adding the VRC_World, this fixes the issue.  Please fix for the sake of organized projects everywhere!",
   "error": null,
@@ -248,11 +244,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a75c6bc8ae6c35cda079484/602502761.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-02-03T14:27:08.686Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.travel"
+  ],
   "title": "VRC_World coordinates change after compile",
   "trendingScore": 2951.1028569940477,
   "urlName": "vrcworld-coordinates-change-after-compile",

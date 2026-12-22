@@ -1,10 +1,5 @@
 {
   "_id": "6989fd36bbd1fc7a8e15f69b",
-  "aiCategories": [
-    "loc.website",
-    "loc.pc-client",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T14:58:52.277563Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-09T15:28:54.185Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Avatars favourited through the website can't be unfavourited through the client until you restart the client. The avatar shows up in the list as expected, but it can't be edited as expected.\n\nTo repro.\n\n*Open an avatar on the website.\n\n*Have the client running.\n\n*Add the avatar to a favourite list.\n\n*When the client fetches your favourites and stuff. It will now show up in the list that you selected. But it has the wrong option when you select it. It has the option to favourite the avatar, not remove the favourite.\n\nIf you try to add the avatar to the list it's already in you just get an error.\n\nThis is persisting until you restart the client. The avatar can then be removed in the client.",
@@ -146,11 +142,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6989fd36bbd1fc7a8e15f69b/1109882944.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-02-09T16:27:31.256Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "loc.pc-client",
+    "avatars"
+  ],
   "title": "[1785] Avatar added from website can't be edited in client until restart.",
   "trendingScore": 2951.2182253177184,
   "updatedBy": null,

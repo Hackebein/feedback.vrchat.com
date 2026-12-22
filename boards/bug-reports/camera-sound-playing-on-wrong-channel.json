@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63b38b0f47f64f727495362e",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-12T21:29:05.048842Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-01-03T01:55:27.734Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Middle mouse button click on camera plays sound on \"World\" audio channel instead of \"Menu/UI\" audio channel",
   "error": null,
@@ -96,11 +92,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-01-03T01:55:27.734Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera",
+    "audio.voice"
+  ],
   "title": "Camera Sound playing on wrong channel",
   "trendingScore": 2951.4493386259924,
   "urlName": "camera-sound-playing-on-wrong-channel",

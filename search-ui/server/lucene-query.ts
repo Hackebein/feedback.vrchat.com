@@ -14,7 +14,7 @@ const POST_QUERY_STRING_FIELDS = [
   "title^2",
   "details",
   "author.name",
-  "aiCategories",
+  "tags",
 ] as const;
 
 const QUERY_STRING_COMMON = {
@@ -264,8 +264,8 @@ const ENUM_FIELDS: ReadonlySet<string> = new Set([
   "board.urlName",
   "category.name",
   "category.name.keyword",
-  "aiCategories",
-  "aiCategories.keyword",
+  "tags",
+  "tags.keyword",
   "comments.author.name",
   "comments.author.name.keyword",
 ]);

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f8b941583b3ab1711389199",
-  "aiCategories": [
-    "loc.in-world",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-10T15:46:10.305242Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-10-18T01:02:13.377Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Trying to run a moderation action in a world you don't own, will result in a error and no action being sent to the targeted player.\n```\n{{\"error\":{{\"message\":\"\\\"You Don't Own The World That User Is In!\\\"\",\"status_code\":401}}}}\n```\n\nRunning it in your own worlds (uploaded by you) will work.",
   "error": null,
@@ -135,11 +132,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-10-21T21:57:04.115Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "moderation.safety-system"
+  ],
   "title": "[1001] Moderation actions result in 401 error for worlds you don't own.",
   "trendingScore": 2951.650353979828,
   "urlName": "1001-moderation-actions-result-in-401-error-for-worlds-you-dont-own",
@@ -169,7 +171,7 @@
       "alias": "Elaborate Swordtail",
       "aliasID": "65c26ed9ed6eefce4c854ff1",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/76d584a58bbb6a2eca29ddfc76815d46.png",
+      "avatarURL": "https://canny-assets.io/images/c8929b532f616bed826fd2187547dbbe.png",
       "companies": [],
       "name": "Jasper Raine",
       "urlName": null,

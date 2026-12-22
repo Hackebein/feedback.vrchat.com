@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f5d2e27788bb25fe16ded57",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:13:00.886105Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -399,6 +395,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-12T20:23:03.940Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This seems to be related to instantiation, everything is normal in the editor\nPicture 1 error will occur in the game\nEntering the world to play two or more songs will cause the game to freeze once in about 1 second, and the console does not report an error. And this freeze will not disappear due to changing the world, unless the game is restarted. It has been tested by multiple clients.\nhttps://www.vrchat.com/home/launch?worldId=wrld_fd7feec6-e276-4626-a22e-d6c6bd787fec",
   "error": null,
@@ -418,11 +415,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-09-12T20:23:03.940Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Created Game unexpected lag&&Still Lag after switching the world",
   "trendingScore": 2951.652656757606,
   "urlName": "created-game-unexpected-lagstill-lag-after-switching-the-world",

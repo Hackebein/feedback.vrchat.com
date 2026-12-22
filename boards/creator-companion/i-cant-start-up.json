@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66511c7c13c978146be236ae",
-  "aiCategories": [
-    "loc.creator-companion",
-    "sdk.vpm"
-  ],
   "aiTaggedAt": "2026-06-10T15:34:26.882502Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -179,6 +175,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-24T23:02:20.795Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "2024-05-25 06:01:16.824 +07:00 [INF] VRCLibLogger Writing logs to C:\\Users\\yamex\\AppData\\Local\\VRChatCreatorCompanion\\Logs\\20240525T060116-b6eab1009cd5464c964ff81dd69f0090-log.txt\n\n2024-05-25 06:01:16.834 +07:00 [VRB] Starting Creator Companion\n\n2024-05-25 06:01:16.834 +07:00 [VRB] Set working directory to C:\\Users\\yamex\\AppData\\Local\\Programs\\VRChat Creator Companion\\\n\n2024-05-25 06:01:16.852 +07:00 [VRB] Launching WebApi @ 5476 and ApiServer @ 5477 at 0:00:00.0615317\n\n2024-05-25 06:01:16.995 +07:00 [INF] VCC version 2.3.1 (main)\n\n2024-05-25 06:01:16.996 +07:00 [INF] Running on Microsoft Windows 11 (10.0.22631.0)\n\n2024-05-25 06:01:17.044 +07:00 [VRB] Setting up VCC discovery at 0:00:00.2542589\n\n2024-05-25 06:01:17.093 +07:00 [VRB] Starting static server at http://localhost:5476/ at 0:00:00.3030328\n\n2024-05-25 06:01:17.104 +07:00 [VRB] Starting VCC API Server at http://localhost:5477/ at 0:00:00.3140152\n\n2024-05-25 06:01:17.125 +07:00 [INF] Advertising VCC API as VCCApi-3d5917ec on port 5477 at 0:00:00.3349078\n\n2024-05-25 06:01:17.152 +07:00 [INF] Loaded settings at 0:00:00.362577\n\n2024-05-25 06:01:17.214 +07:00 [VRB] Running setup functions at 0:00:00.4239594\n\n2024-05-25 06:01:17.218 +07:00 [VRB] Setting up VCC database\n\n2024-05-25 06:01:17.372 +07:00 [ERR] Creator Companion crashed: Object reference not set to an instance of an object.\n\n2024-05-25 06:01:17.421 +07:00 [ERR]    at VRC.PackageManagement.Core.Types.Packages.VPMProjectManifest.Load(String projectDirectory)\n\n   at VRC.PackageManagement.Core.Types.Providers.UnityProjectVPMProvider.Refresh()\n\n   at VRC.PackageManagement.Core.Types.Providers.UnityProjectVPMProvider..ctor(String projectPath)\n\n   at VRC.PackageManagement.Core.Types.UnityProject.RefreshProviders()\n\n   at VRC.PackageManagement.Core.Types.UnityProject..ctor(String path)\n\n   at VRC.CreatorCompanion.Core.Projects.SyncWithSettings()\n\n   at VRC.CreatorCompanion.Core.VCCDatabase.Initialize()\n\n   at VCCApp.Program.Setup()\n\n   at VCCApp.Program.RunVCC(String[] args)\n\n   at VCCApp.Program.Main(String[] args)",
@@ -198,11 +195,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66511c7c13c978146be236ae/1956670159.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-10-11T19:37:52.455Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.creator-companion",
+    "sdk.vpm"
+  ],
   "title": "I cant start up",
   "trendingScore": 2951.3449206233468,
   "updatedBy": null,

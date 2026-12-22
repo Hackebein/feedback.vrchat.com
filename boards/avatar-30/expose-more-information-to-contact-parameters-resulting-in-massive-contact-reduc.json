@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68b11cffbb9da4a14424f875",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-08-13T21:46:03.996330Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1002,6 +998,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-29T03:22:39.814Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In many scenarios, we could reduce the number of contacts required for systems by a factor of 8x or more if receivers exposed more information about the current collision. This is very necessary to avoid the undocumented vrchat \"hard nearby contact limit.\"\n\nThis additional information could be exposed as parameter suffixes, just like _Stretch on physbones.\n\nSpecifically, these parameters would be very, VERY useful, and allow for an ENORMOUS reduction in contacts:\n\n* X, Y, Z offset of the nearest collision in world units but LOCAL rotation (for example, z should be \"forward\" of the contact)\n\n* Whether the nearest collision is self or others (or world?)\n\n* Velocity of the proximity (change in collision proximity since last contact update / time delta, this is very difficult to calculate in animator since contacts do not always update every frame)\n\n* Velocity of the sender (change in sender position since last contact update / time delta)\n\n* Matching tags of the nearest collision. This could possibly be exposed as multiple bools <receiverparam>_Tag_<tagname> = 0,1",
@@ -1018,7 +1015,7 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68b11cffbb9da4a14424f875/1977522237.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68b11cffbb9da4a14424f875/204865047.jpeg",
   "opportunities": [],
   "pinnedComment": {
     "_id": "6a7e1d81b6e3ca687c944e50",
@@ -1065,11 +1062,16 @@
     "viewerReactions": null,
     "voteID": null
   },
+  "portalFields": [],
   "score": 838,
   "sourceFeatureExtractionItem": null,
   "status": "in progress",
   "statusChanged": "2026-08-13T19:39:45.926Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Expose more information to contact parameters (resulting in massive contact reduction)",
   "trendingScore": 2971.789989879106,
   "updatedBy": null,
@@ -1155,7 +1157,7 @@
       "alias": "Spontaneous Pelican",
       "aliasID": "65c2a20bed6eefce4c60b9d6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e30ce9db410ddd7480ee403c24bf9f16.png",
+      "avatarURL": "https://canny-assets.io/images/13067b636b24392ec53cfb94e52c65b4.png",
       "companies": [],
       "name": "kisaragi marine",
       "urlName": null,
@@ -1430,7 +1432,7 @@
       "alias": "Umber Wolf",
       "aliasID": "65d166f80129d7ae444f1915",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/32e55b948d093cc9de9c79e3ddc43fbd.png",
+      "avatarURL": "https://canny-assets.io/images/63ee2ae43d347c61833022a2eec29016.png",
       "companies": [],
       "name": "Talarubi",
       "urlName": null,
@@ -1595,7 +1597,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

@@ -1,9 +1,5 @@
 {
   "_id": "69b695e197bd80741d936ffd",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T20:24:31.725940Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-15T11:20:01.045Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After a world sets the player's height using SetAvatarEyeHeightByMeters(), running VRChat calibration does not preserve the value.\n\nWhen calibration is executed, the height set by the world is ignored and reverts to the last height value configured in the VRChat menu.\n\nSteps to reproduce:\n\n1. In a world, set the player's height using SetAvatarEyeHeightByMeters().\n\n2. Run VRChat's calibration.\n\n3. The height set by the world is lost and changes back to the last height set in the VRChat menu.\n\nExpected behavior:\n\nRunning calibration should not cause the height set via SetAvatarEyeHeightByMeters() to revert to the height value configured in the VRChat menu.",
@@ -52,11 +49,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69b695e197bd80741d936ffd/196959544.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-03-15T11:20:01.045Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Avatar height set via SetAvatarEyeHeightByMeters resets to VRChat menu value after calibration",
   "trendingScore": 2951.209456605533,
   "updatedBy": null,

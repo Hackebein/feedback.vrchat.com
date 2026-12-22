@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ee87ba8ac6d0f7bccbd7bb9",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-15T03:12:25.864371Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-16T07:58:32.506Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Whether to run leg IK or play animation seems to be based on whether the analog stick/trackpad is pushed, rather than movement speed or whether the player is in the air. This is most noticeable in SDK3 worlds with the new character controller, as aerial momentum isn't lost when the analog stick is released, so you will continue to move in a direction while IK frantically moves your legs to keep up.\nIK in the air is probably desirable behaviour for full-body, so special exception could be applied in those cases.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-06-16T07:58:32.506Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Don't IK in the air",
   "trendingScore": 2951.6672575099205,
   "urlName": "dont-ik-in-the-air",

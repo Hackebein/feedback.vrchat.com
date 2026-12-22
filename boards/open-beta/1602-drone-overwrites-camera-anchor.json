@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67d99e1a4a8a226939d0da38",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T20:29:12.279727Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -87,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-18T16:23:54.177Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When using a camera anchored to \"World\", spawning the Drone will cause the camera to lose its anchor and reset to \"Default\" i.e. in front of the player.",
@@ -106,11 +103,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d99e1a4a8a226939d0da38/1227341160.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-03-26T14:22:30.367Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "[1602] Drone overwrites camera anchor",
   "trendingScore": 2951.304314649471,
   "updatedBy": null,

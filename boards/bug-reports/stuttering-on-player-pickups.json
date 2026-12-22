@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6841378be081ef759e95ffb0",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-13T01:52:14.965265Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -447,6 +442,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-05T06:22:03.941Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When in multiple instances, when you grab an item, it looks fine for yourself and others, but as soon as you let go, behavior is erratic. \n\nFor the person who let go, movement is smooth and normal. \n\nFor everyone else in the instance, however, it is very stuttery and jumpy, while also taking 3x longer to get from point A to point B. This happens with thrown objects that float slowly or when items are dropped with gravity. \n\nWhen the item is actively held, behavior is normal until released from the grab. \n\nThis was true for all players in the instance, regardless of physical distance from one another (including two people in the same household). \n\nThis was only tested on PC.",
@@ -463,14 +459,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6841378be081ef759e95ffb0/205960057.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6841378be081ef759e95ffb0/183858139.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 111,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-06-06T19:15:13.978Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "worlds.persistence"
+  ],
   "title": "Stuttering on player pickups",
   "trendingScore": 2951.2834747238758,
   "updatedBy": null,

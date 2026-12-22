@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "5fa8ddcda7259c4dd67b72a6",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.upload-performance",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T15:48:36.709074Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -709,6 +702,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-09T06:12:29.962Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "During the community meetup on the open beta, avatar loading was much longer than normal. In some worlds, this would also result in frames below 1 per second. fpsVR would report 0 with unusual spiking behavior. As soon as avatars loaded, the worlds would perform as expected (around 30 fps with 60+ people).",
   "error": null,
@@ -726,11 +720,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-11-25T03:22:00.572Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.upload-performance",
+    "open-beta"
+  ],
   "title": "[1012] Joining a world with a large group of players would result in 1 fps until all avatars loaded",
   "trendingScore": 2951.6449866385583,
   "urlName": "1012-joining-a-world-with-a-large-group-of-players-would-result-in-1-fps-until-a",

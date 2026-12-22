@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6498cfd4290864098c025b55",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T15:53:20.958994Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-25T23:37:56.148Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Some users do not want their avatar size to change without their permission.\n\nI think we need to put stricter restrictions on changing it from the world side than we have now.\n\nMaintaining height differences between avatars (based on the avatar scale set by the user, not the size at avatar upload) should be the first item considered, and changing the height of everyone in an instance to the same height should require permission from everyone in the instance.\n\nOriginal\n\nユーザーの中にはアバターの大きさを勝手に変えられたくない人も存在します。\n\nワールド側から変更するのは今よりも厳しい制限を付ける必要があると思います。\n\nアバター間(アバターアップロード時の大きさではなくユーザーの設定したアバタースケールに基づく)の身長差の維持は一番に考えられるべき項目であり、インスタンスにいる全員の身長を同じ身長に変更するには、インスタンス内全員の許可を必要とするべきです。",
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-06-25T23:37:56.148Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "[1312]Deny avatar scaling using Udon in user settings",
   "trendingScore": 2951.4491909308863,
   "updatedBy": null,

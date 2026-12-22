@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60333a192489f457e4e2e0fe",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:55:19.142986Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-02-22T04:59:05.578Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "udon behaviour scripts on prefabs seem to not be ablle to remember certain changed settings... for one the \"syncronize possition\" and any public variables that are set to anything from the scene rather than the prefab itself will be entirely set to nothing after either building for test/upload or restarting unity\nim currently trying to find workarounds to these issues but its a pain to deal with so i hope to see this fixed somehow",
   "error": null,
@@ -57,11 +54,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60333a192489f457e4e2e0fe/2109643365.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-02-22T04:59:05.578Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "udon behaviour on instanciated prefabs reset to default values on build",
   "trendingScore": 2951.6331916732806,
   "urlName": "udon-behaviour-on-instanciated-prefabs-reset-to-default-values-on-build",

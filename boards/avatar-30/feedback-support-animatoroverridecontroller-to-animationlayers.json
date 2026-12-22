@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f0b1af42dd1cb44fb175fac",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T14:02:18.401039Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -230,6 +226,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-12T14:15:16.559Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In case of changing the AnimationClip of AnimatorController which makes the same transition and using it in some avatars, we have to reproduce AnimatorController for each avatar.\nThis problem is solved in the same way as in Avatars 2.0 and only  replacing animation Clip by Animation Override Controller will solve.\nIn current version, looks like not running AnimationOverrideController set to AnimationLayers in VRC_AvatarDescripter.\nPlease support AnimatorOverrideController.\nEnvironment\n* VRCSDK-AVATAR-2020.07.09.15.19_Public.unitypackage\n* Build 94301\n---\n同じ遷移をするAnimatorControllerをAnimationClipを変更していくつかのアバターで使用したい場合, その分だけAnimatorControllerを作成する必要があります。\nこの問題はAvatars2.0のようにAnimationOverrideControllerでAnimationClipだけ差し替えるようにすることで解決します。\n現在、VRC_AvatarDescripterのAnimationLayersにAnimationOverrideControllerを設定してもVRChatでそれが機能にしてないように見えます。\nこれをサポートするようにお願いします。",
   "error": null,
@@ -251,11 +248,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f0b1af42dd1cb44fb175fac/1512464227.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 35,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-07-12T14:15:16.559Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "[FEEDBACK] Support AnimatorOverrideController to AnimationLayers",
   "trendingScore": 2951.6614069593256,
   "urlName": "feedback-support-animatoroverridecontroller-to-animationlayers",

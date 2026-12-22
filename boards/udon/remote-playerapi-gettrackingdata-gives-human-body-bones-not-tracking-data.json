@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5ea16b9a0f62946590238f60",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-16T05:52:15.545996Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Binding Condor",
     "aliasID": "65c28068ed6eefce4c52fc90",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/70cde677671ad2efe0439d243d6dec09.png",
+    "avatarURL": "https://canny-assets.io/images/04a2e0c4ca45076ddc56efe441e07994.png",
     "created": "2018-08-24T07:39:04.453Z",
     "name": "Phasedragon",
     "serviceAccount": false,
@@ -310,6 +305,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-23T10:19:06.605Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is problematic in a few situations, and this other issue makes it even worse: https://vrchat.canny.io/vrchat-udon-closed-alpha-bugs/p/playerapi-humanbodybones-do-not-have-a-consistent-rotation-every-avatar-is-diffe\n1) It is, as far as I can tell, completely impossible to get the correct rotation of a remote user's head without syncing an object's position/rotation.\n2) generic avatars will give you positions at 0,0,0\n3) desktop users tracking data locally will give you hand positions out in front of the camera, in the position that the object would be if they were holding a pickup. This is a useful emulation and doesn't function for remote clients.",
   "error": null,
@@ -325,14 +321,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ea16b9a0f62946590238f60/893299749.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ea16b9a0f62946590238f60/61391441.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-23T10:19:06.605Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "avatars.fbt"
+  ],
   "title": "Remote PlayerAPI GetTrackingData gives human body bones, not tracking data.",
   "trendingScore": 2954.853021620653,
   "urlName": "remote-playerapi-gettrackingdata-gives-human-body-bones-not-tracking-data",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66c34ce830a94acdae026b16",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-16T00:41:48.574916Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -208,6 +203,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-19T13:47:20.350Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If you press the trigger to take a picture while holding the camera, the zoom pointer will be mistakenly pressed, resulting in a zoomed-in photo being taken.\n\nThis seems to be a common issue for players who grab the camera with their right hand, as the camera zoom is on the far right.\n\nAnd sometimes the button to erase the camera is pressed by mistake.",
@@ -227,11 +223,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66c34ce830a94acdae026b16/1221718893.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 75,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-08-21T19:17:02.207Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera",
+    "client.controls"
+  ],
   "title": "When taking a picture while holding the camera, unintended button presses occur.",
   "trendingScore": 2951.362958814484,
   "updatedBy": null,

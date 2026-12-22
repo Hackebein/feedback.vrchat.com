@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "675b6526275a38eb6c3d4284",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "sdk.clientsim",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:35:31.573420Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -134,6 +128,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-12T22:35:18.603Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After updating the world project from Worlds SDK 3.7.4 to Worlds SDK 3.7.5, we have confirmed that some UDON scripts do not work correctly in Play mode.\n\nI am using a simple UDON script that triggers OnPickup(), OnDrop(), etc. to show or hide the object specified in the SerializeField or to change the player's movement speed.\n\nAs an example, the code is as follows\n\npublic override void OnPickup()\n\n    {\n\n        ToggleObject.SetActive(!ToggleObject.activeSelf);\n\n    }\n\nThese scripts worked fine until SDK 3.7.4.\n\nHowever, after updating to SDK 3.7.5, I noticed that they were not working when I entered Play mode to check the behavior.\n\nIn addition, there are no compile errors or any other errors shown in the console.\n\nAfter some testing, it seems that this is only happening in Play mode and not in Local Test.\n\nAlso, from this state, lowering the version to SDK 3.7.4 did not improve the situation, but reverting the version back to 3.7.3 made it normal.\n\nI don't know if the same thing will happen when triggered by something other than a pickup, but I hope you can help me solve the problem.",
@@ -153,11 +148,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/675b6526275a38eb6c3d4284/1024433522.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-12-13T15:58:47.427Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "sdk.clientsim",
+    "sdk.udon"
+  ],
   "title": "[Worlds SDK 3.7.5] Some UDON scripts may not work properly when playing in ClientSim.",
   "trendingScore": 2951.3264573892197,
   "updatedBy": null,

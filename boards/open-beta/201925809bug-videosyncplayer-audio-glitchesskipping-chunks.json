@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "5d2b56166ddcbf1f987bae5f",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video",
-    "audio.voice",
-    "open-beta",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-14T01:50:44.505548Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -322,6 +315,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-07-14T16:19:34.045Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Changes in open beta audio now cause video playback to glitch/crackle and sometime skip audio, where the live version doesn't do this at all. Tested with multiple worlds, just one player, getting super solid 90fps. Affects all worlds with a videosync player, not just high bitrate videos but all videos suffer intermittent audio playback glitching.\n\nEDIT: it happens with live too now for me, maybe it's always been this sketchy, sorry I'll keep testing different clips and let others try it too, will update this when I'm sure",
   "error": null,
@@ -340,11 +334,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d2b56166ddcbf1f987bae5f/453597807.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-07-25T20:44:49.571Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video",
+    "audio.voice",
+    "open-beta",
+    "platforms.cross-platform"
+  ],
   "title": "[2019.2.5][809][BUG] VideoSyncPlayer audio glitches/skipping chunks",
   "trendingScore": 2951.6953263326723,
   "urlName": "201925809bug-videosyncplayer-audio-glitchesskipping-chunks",

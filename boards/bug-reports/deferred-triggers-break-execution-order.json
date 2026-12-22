@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c92e6c42cb28029a86bee91",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T20:17:33.194449Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -376,6 +372,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-21T01:20:04.333Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When network traffic is unsettled, it is possible for triggers to be deferred. This can happen mid execution of any trigger when activating a custom trigger. Deferred custom triggers then will execute out of order. This breaks the assumption on triggers and can happen differently on each client, unsyncing them even when things appear to be setup correctly. The most noticeable form of this is when buffering events that call into custom triggers. When a new player joins, these buffered triggers tend to execute everything on the trigger itself and defer all custom triggers, causing them to execute on a later frame. This makes it impossible to buffer triggers properly if you never know if the trigger will execute the same frame or on later frames. \n\nExample world: wrld_37443b7e-2bc5-4f1b-82e1-7c81f384b601\nWhile this world does not show deferred events in the log, it shows some triggers executing out of order. There are a large number of boxes with text. Each box does the same thing. They have an OnInteract AlwaysBufferOne that first calls into a local custom trigger to set the text to 1 and then outside of the custom trigger sets the text to 2. Clicking them in the world will show 2 for everyone. Clicking all the boxes and then having someone else join will then show some with 1 instead of 2, proving the custom trigger ran out of order. It is also possible for the entire buffer event to fail but that is a different canny post.",
   "error": null,
@@ -394,11 +391,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c92e6c42cb28029a86bee91/263886132.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 60,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-04-12T18:40:35.152Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Deferred Triggers break execution order",
   "trendingScore": 2951.704682088294,
   "urlName": "deferred-triggers-break-execution-order",

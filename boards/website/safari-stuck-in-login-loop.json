@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66b6543799e01da85e390319",
-  "aiCategories": [
-    "loc.website",
-    "web.auth"
-  ],
   "aiTaggedAt": "2026-06-15T00:35:17.926107Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -612,6 +608,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-09T17:39:03.565Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When logging in to vrchat.com/home with Safari on macOS Sonoma & up, website gets stuck in a login loop.\n\nProcess goes as follows:\n\n- User is redirected to login page\n\n- User logs in\n\n- User enters their 2FA\n\n- The home dashboard is displayed for about 1 second, complete with accurate user info\n\n- Console reports \"[AuthorizedRoutes] Failed to load user, going to /login\"\n\n- Login immediately reloads\n\nAdditional notes:\n\n- Clearing Website Data (Cookies + Cache) followed by a complete quit of the web app or Safari instance hosting the VRChat website previously provided a temporary workaround. As of macOS Sequoia this no longer works.",
@@ -628,14 +625,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66b6543799e01da85e390319/272305809.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66b6543799e01da85e390319/818601411.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-14T15:30:24.652Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.auth"
+  ],
   "title": "Safari Stuck In Login Loop",
   "trendingScore": 2960.620500813803,
   "updatedBy": "5a9b3ad0f5e0532e3ea468be",

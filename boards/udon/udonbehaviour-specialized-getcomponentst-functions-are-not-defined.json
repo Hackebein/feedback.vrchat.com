@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e51f4b5926dd4681fece42c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T23:38:04.425596Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-23T03:42:45.398Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "All Unity types that inherit from Component have specialized GetComponent<T> functions for them that return the correct type of component directly or correct array type in the case of GetComponents<T>(). The signature for getting all components of type Transform is UnityEngineTransform.__GetComponents__TArray, this returns a Transform array.\nThis is very useful behavior since it means we don't need to convert array types ourselves, but UdonBehaviour does not define any of these specializations so we can't use the specialized versions on it and need to do regular GetComponent(typeof(UdonBehaviour)) which returns a type of Component or Component[] for GetComponents.\nIt would be nice to have these specializations for UdonBehaviours as well.",
   "error": null,
@@ -54,14 +51,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e51f4b5926dd4681fece42c/47238017.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e51f4b5926dd4681fece42c/2059596499.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-02-23T03:42:45.398Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "UdonBehaviour specialized GetComponent(s)<T> functions are not defined",
   "trendingScore": 2951.681296569114,
   "urlName": "udonbehaviour-specialized-getcomponentst-functions-are-not-defined",

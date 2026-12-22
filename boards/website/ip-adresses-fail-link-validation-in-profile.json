@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6401191577a6321c7d161f34",
-  "aiCategories": [
-    "loc.website",
-    "web.profiles"
-  ],
   "aiTaggedAt": "2026-06-13T23:05:01.638455Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -116,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-02T21:45:57.641Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Repro:\n\n- go to your profile on the vrchat website\n\n- type in https://1.1.1.1 or any other valid IPv4 address into the Links field\n\n- click OK",
   "error": null,
@@ -133,11 +130,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-01-06T01:55:45.386Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.profiles"
+  ],
   "title": "IP adresses fail Link validation in Profile",
   "trendingScore": 2951.4169292741403,
   "urlName": "ip-adresses-fail-link-validation-in-profile",

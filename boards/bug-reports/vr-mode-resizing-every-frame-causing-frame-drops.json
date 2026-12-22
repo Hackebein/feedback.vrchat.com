@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63660cfff0654407c43ab1bd",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.cross-platform",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T03:02:56.109670Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-05T07:13:03.584Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Was experimenting with ways to reproduce the extreme frame drops which VR headsets experience, except on desktop and can reliable reproduce the same frame drops by resizing the desktop window, consistently resizing it leads to having the same frame rate issues VR has with only a 0.365% margin. Leading me to believe that VR headsets are attempting to resize the resolution every single frame.\nfirst photo is the window stationary, second photo is actively resizing the window. this is reproducible with the same results 100% of the time.\nI hope this helps solve the long standing performance issues. <3 -Red",
   "error": null,
@@ -98,11 +94,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-11-07T18:48:39.149Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.cross-platform",
+    "client.settings"
+  ],
   "title": "VR mode resizing every frame causing frame drops",
   "trendingScore": 2951.503310877976,
   "urlName": "vr-mode-resizing-every-frame-causing-frame-drops",

@@ -1,9 +1,5 @@
 {
   "_id": "691ec4f4924fcb5512c35b9c",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-13T01:53:47.003520Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -267,6 +263,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-20T07:36:20.370Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Replication: \n\nCreate an animator state that requires precision values in a synced float.  In my case this was for making a card deck where each frame is a different face of the card.   The animator time is set to 0 with my float parameter as the driver for animation Motion Time. \n\nTry randomizing this and syncing it.  This works perfectly most of the time, but in some cases, the remote client sees the value as 0.01 higher than the value that I see assigned locally.  It is consistent across all remote clients - they all see 0.01 higher while I see the lower value. \n\nI see that the float is randomized with 2 decimals of precision (0.00, 0.01, ... 0.99, 1.00, etc).  I'm not sure why this is consistently failing but my theory is that there is a rounding error that happens like this: \n\nThe Parameter Driver picks a random value (0.0-1.0) with the animator's float precision.  (eg:  0.777777).   For networking purposes, that is rounded to two decimals of precision (eg: 0.78).    My local parameter then animates based on the true value while theirs animates based on the synced value that has been rounded. \n\nIf that is the case, can we ensure that the float value assigned to the local animator is also the rounded value so that we get consistently synced values? \n\nIf that's not the case, then I dunno. :P",
@@ -283,14 +280,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691ec4f4924fcb5512c35b9c/1814140426.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691ec4f4924fcb5512c35b9c/1469083358.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-11-20T15:09:02.545Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "Synced Float Parameters on Avatars don't sync correctly (off by 0.01)",
   "trendingScore": 2961.3016597757437,
   "updatedBy": null,

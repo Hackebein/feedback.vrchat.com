@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d1701adffd7b2025879555b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-14T01:50:42.139394Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -224,6 +220,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-29T06:14:05.810Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "previously we had the custom falloff range in the scene descriptor to set how voice falloff should work in worlds. in this new system while adding in custom zones you've taken away global settings. while people can just make a huge box for the world it would be cleaner to have a global check box. im taking this off of how postprocessing v2 lets you choose between global or volume.",
   "error": null,
@@ -242,11 +239,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d1701adffd7b2025879555b/2097313879.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-07-08T20:48:36.313Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "audio.voice"
+  ],
   "title": "[2019.2.5] [802] [FEEDBACK] global voice falloff range",
   "trendingScore": 2951.6968363872356,
   "urlName": "201925-802-feedback-global-voice-falloff-range",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6615997235a3b9827a0c634c",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-13T01:57:20.945598Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -447,6 +443,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-09T19:39:30.793Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "UnityEngine.Text components (Not TextMeshPro) have glitched-out looking text (See picture).\n\nI have no idea why, it seems to just happen to random clients. \n\nThe only consistently seems to be that, Re-joining the world does not fix it, and it happens to all text components in the world at the same time (but not always immediately).\n\nA lot of older worlds use the regular Text components instead of TextMeshPro, I really hope you can fix this one.",
@@ -465,14 +462,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6615997235a3b9827a0c634c/93430784.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6615997235a3b9827a0c634c/345305556.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-04-15T13:45:55.347Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "Text components appearing scrambled",
   "trendingScore": 2951.392728950066,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65444dcc6879c1e089357508",
-  "aiCategories": [
-    "loc.in-world",
-    "groups.roles",
-    "groups.instances"
-  ],
   "aiTaggedAt": "2026-06-13T10:18:50.422523Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-03T01:33:00.059Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "One thing that would be extremely useful is to be able to dictate how many people from each role should be reserved in a group instance.\n\nFor example.\n\nin an 80 person instance. \n\n2 People with Role A.\n\n5 People with Role B.\n\n10 People with Role C.\n\n63 People without any of those roles. \n\nThis would allow for better control of events that are run in VRChat instances. \n\nAdditionally, these options should be able to edited at any time. It would be extremely helpful useful.\n\nCurrently, what groups end up doing is create a private instance. Then in that private instance they drop a portal to a Groups+ instance and pray that everyone gets in. If someone crashes or something they have to go back into the queue (with priority which definitely helps), but it becomes a problem still.\n\nDynamic group instance role limits would be extremely beneficial to the Group Instance experience.",
@@ -98,11 +94,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65444dcc6879c1e089357508/2054184016.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-11-03T01:33:00.059Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "groups.roles",
+    "groups.instances"
+  ],
   "title": "Dynamic Group Instance Slot reservations for Group Roles",
   "trendingScore": 2951.4274889616427,
   "updatedBy": null,

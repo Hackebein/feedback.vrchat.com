@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6547b81b9469c2d07bc0442b",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T11:51:15.355673Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-05T15:43:23.533Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This is a request to have a tab in the default menu system for 'World Features,' that can be customized by world creators, such as through Udon.\n\nAt present, if a world creator wishes to provide options to a player for lighting, sound, etc. one of three approaches is usually taken:\n\n1. Menus placed at specific locations throughout the world\n\n2. Tablet-style menus that must be carried by the player\n\n3. A menu that can be summoned through a specific controller input\n\nThe first presents an issue of players needing to find & navigate to a specific location to edit world settings; \n\nthe second can be cumbersome as it requires finding & carrying an object; \n\nand the third often conflicts with players' controller bindings, leading to menus being summoned when they aren't desired.\n\nA world creator customizable 'world features' tab in the default menu would circumvent all of these issues- features of the world could be controlled from everywhere, with an interface action that is already accommodated for by standard controls.",
@@ -53,11 +49,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-11-05T15:43:23.533Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Provide 'World Features' Menu Tab in Default Menu, Customizable by World Creators",
   "trendingScore": 2951.4271540376985,
   "updatedBy": null,

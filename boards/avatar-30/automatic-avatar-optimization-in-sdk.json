@@ -1,9 +1,5 @@
 {
   "_id": "691cd960decf72e45c157157",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-11-30T23:43:28.185548Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -315,7 +311,7 @@
         "alias": "Significant Peacock",
         "aliasID": "65c28a12ed6eefce4cca5937",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/7c2efb219a7210f208e86fc4e9bda168.png",
+        "avatarURL": "https://canny-assets.io/images/5a6d333187ad7573878fcb756f86192e.png",
         "created": "2021-08-19T08:58:35.182Z",
         "name": "DragonTamerWes",
         "serviceAccount": false,
@@ -662,6 +658,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-18T20:38:56.102Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "*(Note: This feature is still in development, so any of the details below might change before the final release.)*\n\nThe Avatar Optimizer runs automatically when you build or upload your avatar. It intelligently generates atlas textures and combines meshes and materials to reduce the number of draw calls, improving performance.\n\n- You can configure the optimization settings to preserve certain blend shapes, skip generating atlas textures, or disable the optimizer entirely.\n\n- You can preview optimized Avatars before uploading to check if the optimizations worked correctly.\n\n- At first, only the Standard Lite and Toon Standard shaders will support material merging and texture atlasing.\n\n- If you're a shader developer, our documentation will explain how to make your custom shader compatible with the avatar optimizer.\n\nOnce we're ready, our goal is to test the avatar optimizer in a closed beta to collect more data on its usefulness and to inform our next steps.",
@@ -681,11 +678,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691cd960decf72e45c157157/491142091.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 194,
   "sourceFeatureExtractionItem": null,
   "status": "in progress",
   "statusChanged": "2025-11-19T13:01:17.919Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Automatic Avatar Optimization in SDK",
   "trendingScore": 2972.242722778192,
   "updatedBy": "63691297469f06772579fe6f",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "682f9e8204478d71756c348d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-11T09:44:01.917375Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -87,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-22T22:00:34.542Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Use something like `NetworkCalling.SendCustomNetworkEvent(NetworkEventTarget.All, nameof(ReceiveNetworkEvent), /* parameters */);`\n\n2. It throws errors because it doesn't convert `NetworkEventTarget.All` and `nameof(ReceiveNetworkEvent)` correctly.\n\n3. This is fixed by deleting `NetworkCalling.` and use `SendCustomNetworkEvent(NetworkEventTarget.All, nameof(ReceiveNetworkEvent), /* parameters */);` directly.\n\n4. The documentation is wrong, or, this is a bug.\n\n```\n\nTo trigger a network event, use the SendCustomNetworkEvent method available on UdonBehaviour and UdonSharpBehaviour, or make an explicit call via NetworkCalling.SendCustomNetworkEvent. These are identical and only provided for compatibility.\n\n```\n\n--------\n\nEdit: on close inspection, it appears that`NetworkCalling.SendCustomNetworkEvent` requires the behavior `instance` (i.e. IUdonEventReceiver) input as the first argument (like what the equivalent Udon Graph node is doing/expecting) .\n\nHowever, `SendCustomNetworkEvent` (without the \"NetworkCalling.\" prefix) no longer requires this argument. The first argument becomes `NetworkEventTarget.All`, and second argument becomes `nameof( /* the custom event */ )`.\n\nIs this intentional?",
@@ -108,11 +105,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/682f9e8204478d71756c348d/1414282083.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-05-22T22:58:42.824Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[SDK 3.8.1-beta.4] NetworkCalling.SendCustomNetworkEvent does not interpret arguments 1 and 2 correctly",
   "trendingScore": 2951.2885193882275,
   "updatedBy": null,

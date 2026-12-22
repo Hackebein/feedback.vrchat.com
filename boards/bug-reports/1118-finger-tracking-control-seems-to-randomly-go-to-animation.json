@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60feed7bbf2686108f6b6f01",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.pc.steam",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T14:17:48.186261Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -646,6 +641,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-26T17:14:35.399Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When using Index controllers it seems that at random the finger tracking control will go into \"Animation\" mode causing the fingers of your avatar to lock in place. This is for avatars that haven't been set up to do this normally.\nI've only confirmed this behaviour on 3.0 avatars thus far.\nI was able to return to normal by forcing all tracking control settings to \"Tracking\" (a feature I have put in my avatar because it is useful at times). Resetting the avatar ought to also work as a workaround.",
   "error": null,
@@ -665,11 +661,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-08-04T22:23:14.783Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.pc.steam",
+    "avatars.tracking"
+  ],
   "title": "[1118] Finger tracking control seems to randomly go to \"Animation\"",
   "trendingScore": 2951.6122175214946,
   "urlName": "1118-finger-tracking-control-seems-to-randomly-go-to-animation",

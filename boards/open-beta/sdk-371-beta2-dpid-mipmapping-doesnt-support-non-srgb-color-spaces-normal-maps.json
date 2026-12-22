@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66e25cb8c74b8938297146f1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T13:47:29.536428Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -253,6 +249,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-12T03:15:04.871Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The new DPID mipmapper doesnt know how to handle Normal maps- I think its forgetting to actually unpack them. Attached are a side by side comparison of the worldSpace Normals using Box vs DPID.\n\nFurthermore, it also seems to struggle handling HDR images/non sRGB images? Example given is a 16bit .exr texture- Mip0 behaves as expected, but Mip1 and on seem to be using the wrong color space.",
@@ -274,14 +271,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66e25cb8c74b8938297146f1/763036517.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66e25cb8c74b8938297146f1/197384505.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-09-19T22:57:20.170Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK 3.7.1-beta.2] DPID mipmapping doesnt support non-sRGB color spaces/Normal Maps",
   "trendingScore": 2951.3506770988156,
   "updatedBy": null,

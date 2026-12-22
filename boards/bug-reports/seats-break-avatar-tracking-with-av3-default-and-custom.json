@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6257863aa4d803529dfe581f",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-11T11:53:46.118112Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-14T02:26:02.084Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version: On the IK-beta build and on the live build 2022.1.1p5, build 1174.\n\nDescription of the bug: When using various seat prefabs in different worlds, avatars typically lose all tracking, sometimes also no longer tracking where one's playspace is. With AV3 Default, this breaks if you wait until the avatar fully sits, whereas with custom animations with AV3, this only happens if you move during the delay before the sitting animation occurs when triggering a seat.\n\nSteps to reproduce (how did you encounter the bug?):\nhttps://youtu.be/uMgbSOoUSJY\nhttps://youtu.be/jLXuLS5cPDM\nThese two videos display a variety of scenarios of difference sized avatars both default AV3(Tireur) and custom AV3(Raven).\nhttps://discordapp.com/channels/189511567539306508/946881839400882196/963937487556862062 - This begins the discussion on this issue as well in the beta channel.\n\nSince the video is a bit unclear:\nIf default AV3 avatar:\n1. Sit down in a toggleable seat.\n2. Wait until the avatar has fully sat down.\n3. Move the joystick to get out of the seat, and tracking will be broken.\n\nIf custom AV3 avatar:\n1. Sit down in a toggleable seat.\n2. Immediately move the joystick before the avatar gets properly sat down in the seat.\n\nTo fix the tracking in both cases, you do the opposite. Move immediately after sitting for default, wait until fully sat down for custom.\n\nAny extra files? (output logs, screenshots):\nhttps://drive.google.com/file/d/1o4BhSEvHCE_WfhsensPn1n1MfCzhMy-l/view?usp=sharing - Snippets of the output log during the time I was testing.",
   "error": null,
@@ -50,13 +46,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6257863aa4d803529dfe581f/1128438759.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-14T02:26:02.084Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking",
+    "avatars.fbt"
+  ],
   "title": "Seats break avatar tracking with AV3 default and custom",
   "trendingScore": 2951.5797361243385,
   "urlName": "seats-break-avatar-tracking-with-av3-default-and-custom",

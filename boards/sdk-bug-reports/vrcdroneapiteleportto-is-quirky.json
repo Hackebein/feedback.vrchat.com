@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67f370344f377827438b422f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T03:12:38.621936Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -98,6 +93,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-07T06:27:00.978Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've been fiddling around with new drone API since it is public, but I found out sometimes it is quirky when calling `VRCDroneApi.TeleportTo()` with Udon(sharp).\n\nWhatever what coordinate you want to teleport the drone to, the drone will always drift back to the same y-level it was.\n\nI don't know if this should consider a SDK bug or drone bug.",
@@ -117,11 +113,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67f370344f377827438b422f/965692805.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-07T06:27:00.978Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "sdk.vrcsdk"
+  ],
   "title": "VRCDroneApi.TeleportTo is quirky",
   "trendingScore": 2951.2941954646167,
   "updatedBy": "5a9771b629063f562b8807ac",

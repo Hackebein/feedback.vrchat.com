@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5a2b50ae9803aa6242b5f332",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop"
-  ],
   "aiTaggedAt": "2026-06-12T23:27:32.593046Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -513,6 +508,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-12-09T02:55:42.173Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "During an event with 50-60 people in a room for 1.5 hours my framerate was very low so i took a screenshot of my memory usage which was rather absurdly high:\nhttps://i.imgur.com/jFAHg97.png\n\nAfter event was over and people left the room my framerate was still shit (15-25FPS) so i'm certain of a memory leak:\nhttps://i.imgur.com/kWQbWgg.png\n\nNote that before the event started filling up i was doing 91 frames easily, the room is super optimized and has a single light source, baked lights and lightprobes.\n\nRoom was \"Community MMD Club.\n\nI was in desktop mode.\n\nMessage me on discord @Lather#1003 if you want my logs, i've saved them but there seems to be no upload function for canny. (pastebin has a 512 something limit, cant paste it there)",
   "error": null,
@@ -527,14 +523,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a2b50ae9803aa6242b5f332/376915696.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a2b50ae9803aa6242b5f332/462121404.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 440,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-03-23T04:10:27.271Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop"
+  ],
   "title": "Memory leaks",
   "trendingScore": 2950.998436836971,
   "urlName": "memory-leaks",

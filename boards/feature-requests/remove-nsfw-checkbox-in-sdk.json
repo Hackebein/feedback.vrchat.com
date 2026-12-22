@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e46f04f41b8243db62f6fa0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T06:01:36.876705Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -372,6 +368,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-14T19:09:03.483Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since NSFW avatars are not allowed in game (Even in private maps according to the community guidelines), and the NSFW checkbox in the SDK is just a carryover that may give the wrong impression, it would probably be a good idea to remove the option to mark an avatar as NSFW, as this may give the idea that it is acceptable",
   "error": null,
@@ -389,11 +386,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-02-14T19:09:03.483Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Remove NSFW checkbox in SDK",
   "trendingScore": 2951.6718176736113,
   "urlName": "remove-nsfw-checkbox-in-sdk",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "660ec67ed1300a68368f2e6b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:33.881358Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -225,6 +220,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-04T15:25:50.778Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "So I've noticed recently Quest versions have been taking much more space than before. A model that was under 10 mb before is suddenly 12.75 mbs. I am not sure which SDK update did it, but it was around 3.5.0 I think.\n\nOne of the reasons might be the forced ASTC compression.\n\nThe thing is:\n\n1.) I was not able to get the avatar under 10mbs even after forcing 8x8 block or 10x10 block. I am using one 2k texture and one 2k x 1k rectangle texture and one matcap.\n\n2.) The meshes take more space on an android build for some reason. You can see in the images assetbundle stats from a PC build and from an Android build. \n\nIn project settings, Optimize Mesh Data was turned on, so that is probably not the issue.\n\nThe only difference between the PC and Quest build is it being built for PC or Quest. It is the same avatar.",
@@ -244,14 +240,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/660ec67ed1300a68368f2e6b/161149903.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/660ec67ed1300a68368f2e6b/924909859.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-05-01T15:12:39.624Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Android builds take more space than PC builds of the same avatar",
   "trendingScore": 2951.309485957341,
   "updatedBy": null,

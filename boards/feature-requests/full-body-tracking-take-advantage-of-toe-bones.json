@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d77c9ba7393b3302243a544",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-15T03:09:53.823130Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-10T16:05:14.954Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "So I've seen this with finalIK scripts and other games that support lower body tracking, but I think that if your feet go out of range of where your feet can logically be IK'd, instead of just not being able to go any further, the tracker should instead represent the toes at this point and have the feet try and IK to the tracker's position using the toe instead, this behavior would of course only be noticable when stretching your leg out as far as humanly possible.",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d77c9ba7393b3302243a544/1510130310.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-09-10T16:05:14.954Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "(Full body tracking) Take advantage of toe bones",
   "trendingScore": 2951.69150349041,
   "urlName": "full-body-tracking-take-advantage-of-toe-bones",

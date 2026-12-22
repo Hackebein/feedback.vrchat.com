@@ -1,11 +1,5 @@
 {
   "_id": "6924ba7b118c8cd8058de3f7",
-  "aiCategories": [
-    "loc.hud",
-    "loc.in-world",
-    "avatars.upload-performance",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T21:35:30.165459Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -82,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-24T20:05:15.983Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "{Indicators}\n\n- Indicator for someone having a mirror open with Remote Players set to true\n\n- Indicator for third person\n\n- Indicator for camera being currently out\n\n- Indicator for the avatar overlay being enabled\n\n- Avatar ranking showing if a avatar has a Render Texture or Camera within it\n\nthese indicators should be added because right now it's difficult for a game world to be hosted by someone and being able to call out people who're actively being a nuisance using built in features that are client sided, newer features like the third person camera are coming out and actively making it harder for game worlds to have people play fair and have fun without someone coming in and closest cheat making the game generally unfun for everyone else.\n\nits actively hurting game world developers and i've watched some people entirely leave vrchat because there is little to nothing a world creator can do against something like this.\n\nIndicators should be a part of Advanced UI so people can choose to have it on or off so this way people who get overwhelmed or simply dont care about indicators can just have them off while others like Group hosts can enable them so they can see \"is this person actively ruining other peoples fun?\" more easily.\n\n{Ranking}\n\n- Expanded Avatar ranking showing names and variables of shaders eg. Avatar has shader named \"Wireframe\" with a setting named \"World Transparency\" this would allow people to assume that x user is using a avatar that allows them to turn the world off and use a wireframe to gain ESP.\n\n{World Settings}\n\nit would be nice if world creators can have avatar settings so when an avatar is initialized into a world some components can be removed suchas: Directional Light, Camera's & Render Texture's in favor of fair play, the setting to remove these components should be turned off by default but able to be turned on by a world creator in favor of enabling fair play in game worlds.\n\ni've attached a picture of a simple example of a few indicators being implemented but they can be implemented in various other ways.",
@@ -103,11 +98,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6924ba7b118c8cd8058de3f7/2062176332.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-24T20:05:15.983Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.hud",
+    "loc.in-world",
+    "avatars.upload-performance",
+    "avatars.dynamics"
+  ],
   "title": "More Indicators, Ranking & World Avatar Settings",
   "trendingScore": 2951.239579570106,
   "updatedBy": "618ece8f22b63e309408b761",
@@ -138,7 +140,7 @@
       "alias": "Binding Cricket",
       "aliasID": "65c28339ed6eefce4cc2dcf3",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d1f373667328112de94943a54e6186c6.png",
+      "avatarURL": "https://canny-assets.io/images/d98f83fb10eb70ad3168cdc7d9ddbce7.png",
       "companies": [],
       "name": "Avislime",
       "urlName": null,

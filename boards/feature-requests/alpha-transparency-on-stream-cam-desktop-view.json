@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63e60b6a3ad28045106716ad",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T20:37:16.164404Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -131,6 +127,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-10T09:16:26.299Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Using masks to get transparency only works for photos right now, videos rely on green screen which can be a bit imperfect at times (green emissives interfering, etc).\n\nLIV (the vtuber app) achieves transparency when you capture their desktop window with OBS, any chance this functionality could be added to VRChat?",
   "error": null,
@@ -149,11 +146,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63e60b6a3ad28045106716ad/1289717710.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-10T09:16:26.299Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Alpha transparency on stream cam desktop view",
   "trendingScore": 2966.4296835679143,
   "urlName": "alpha-transparency-on-stream-cam-desktop-view",

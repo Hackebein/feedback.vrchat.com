@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66abd393c59c49dab9147f22",
-  "aiCategories": [
-    "loc.pc-client",
-    "open-beta",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-08-01T16:36:20.883103Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -175,6 +170,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-01T18:27:31.425Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Marshmallow PB v1.2 and v1.3 (https://booth.pm/ja/items/4511536), a gimmick with constraints is broken in open beta.\n\nRight breast behavior is completely broken and unstable in OpenBeta 1484 but was working in Live 1472.\n\nThe test avatar is uploaded with live version of VRCSDK (3.6.1) but I found this bug with avatar uploded with much older (2019) SDK.\n\nHere's the avatar can reproduce this behavior: avtr_f0539ea8-6902-43e0-81e7-60bd39f178c7\n\nWearing the avatar or seeing user wears the avatar will see weird right breast behavior.\n\nWe can see relatively stable behavior in rare case but moving a little or touching breast would show this problem.\n\nThe preset for Marshmallow PB is Very soft. If you're trying to reproduce with your avatar, it might be required to change preset to Very soft.\n\nVideos\n\nOpenBeta: https://media.niri.la/misskey/766f070d-b103-45bf-a108-a109a0cf742e.mp4\n\nLive: https://media.niri.la/misskey/bbf1fb4b-1568-4d4b-9fb4-d617484dda33.mp4",
@@ -194,11 +190,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66abd393c59c49dab9147f22/672624872.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-31T19:50:40.111Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "open-beta",
+    "avatars.dynamics"
+  ],
   "title": "[1484] [constraints] Marshmallow PB v1.2 and v1.3 is broken in open beta but not on live",
   "trendingScore": 2954.810471289686,
   "updatedBy": null,

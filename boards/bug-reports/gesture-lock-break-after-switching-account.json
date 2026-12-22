@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6479fc45d0b42211580cc182",
-  "aiCategories": [
-    "loc.quick-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-11T09:41:11.824411Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-02T14:27:17.736Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "-Open VRC already logged into an account\n\n-wheel menu > options > gesture lock: \n\nfunction properly at this point, as it should be\n\n-main menu settings > Logout\n\n-log back into the same account or another\n\n-wheel menu > options > gesture lock: \n\ntoggle get stuck in a loop of toggling itself on and off indefinitely, until going into another menu or closing the wheel menu, at which point the the toggle will set itself on or off depending of whichever state it was on when closing/changing menu.\n\nThis is not a new bug, it has been happening reliably with the stated above conditions for at least 3 months.",
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-06-14T17:39:24.658Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "client.settings"
+  ],
   "title": "Gesture Lock break after switching account",
   "trendingScore": 2951.4622605737436,
   "updatedBy": null,
@@ -130,7 +132,7 @@
       "alias": "Horizon blue Marsupial",
       "aliasID": "65c28083ed6eefce4c570d23",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d03f9e010de09bfeeb4cecbd3cc32cda.png",
+      "avatarURL": "https://canny-assets.io/images/0fc62af475e4ab23d0049a5d63397951.png",
       "companies": [],
       "name": "SummerSong",
       "urlName": null,

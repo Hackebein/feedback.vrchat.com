@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e94e3af38773b3da124a9fb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-16T07:56:30.542355Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-13T22:11:59.731Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Using \"VRCStation set PlayerMobility\" node cause assembly error:\n    Type referenced by 'VRCSDKBaseVRCStationMobility' could not be resolved.\n\nIt also floods error spams on the Console while the Inspector shows Udon graph asset.\n\nTested with: VRCSDK3-UDON-2020.04.09.16.59_Public\n\n----\nDetails:\nGenerated assembly contains:\n>    Mobility_0: %VRCSDKBaseVRCStationMobility, null\nThis line cause the error.\n\nSame issue occurs for \"VRCPickup set AutoHold\" node. It generates\n>    AutoHoldMode_0: %VRCSDKBaseVRC_PickupAutoHoldMode, null\nAnd it cause:\n>    Type referenced by 'VRCSDKBaseVRC_PickupAutoHoldMode' could not be resolved.\n\nBoth are nested types in C#. Inspector shows their types in DataTypeString as\n>    VRC.SDKBase.VRCStation+Mobility, VRCSDKBase##0\n>    VRC.SDKBase.VRC_Pickup+AutoHoldMode, VRCSDKBase##0\n\nSo I guess actual issue is \"nested types could not be resolved\".",
   "error": null,
@@ -61,11 +57,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e94e3af38773b3da124a9fb/525789811.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-13T22:11:59.731Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "sdk.vrcsdk"
+  ],
   "title": "VRCStation set PlayerMobility can not be used",
   "trendingScore": 2951.675213325066,
   "urlName": "vrcstation-set-playermobility-can-not-be-used",

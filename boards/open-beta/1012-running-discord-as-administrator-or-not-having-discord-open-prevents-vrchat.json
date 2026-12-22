@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5fa498c5b8af0d6b3d012053",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.loading-screen",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T15:48:36.716855Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -160,6 +155,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-06T00:28:53.226Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Running Discord as administrator or not having discord open at all on the new open-beta build will prevent VRChat from loading into the game and will get you stuck on the main loading screen while spamming 92 lines per second of:\n\nException  -  NullReferenceException: Object reference not set to an instance of an object.\nVRCApplication.Update () (at <00000000000000000000000000000000>:0)\n\nThis happens only on Open-beta due to Rich Presence being a new feature in it\n\nLogs: https://gist.github.com/nayutune/cfb35795b2c16f42600cda3635a9db59\n\nVideo: https://streamable.com/yn50ko (Client exit is called on purpose with alt+f4, otherwise it will just keep spamming)\n\nReproduction steps:\n[1]\n· Close Discord (Completely using windows tray too)\n· Open VRChat\n*Get Stuck*\n\n[2]\n· Make sure Discord is closed\n· Run Discord as Administrator\n· Open VRChat\n*Get Stuck*",
   "error": null,
@@ -177,11 +173,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-11-25T03:31:12.165Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.loading-screen",
+    "open-beta"
+  ],
   "title": "[1012] Running Discord as administrator or not having Discord open prevents VRChat from loading and will cause heavy log spam",
   "trendingScore": 2951.6451517675264,
   "urlName": "1012-running-discord-as-administrator-or-not-having-discord-open-prevents-vrchat",

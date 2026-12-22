@@ -1,11 +1,5 @@
 {
   "_id": "69f56cc225b025f67529caf6",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.impostors",
-    "avatars.upload-performance",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T07:35:55.842207Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -300,6 +294,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-05-02T03:17:22.659Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "To be more precise: once you see an avatar in an instance and load in its assetbundle, the limits set with Maximum Download Size and Maximum Uncompressed Size won't apply to it for some reason as long as that assetbundle is in memory.\n\nSTR\n\n1. Open VRC\n\n2. Set your Maximum Download Size and/or Maximum Uncompressed Size to something tiny like 0-10MB\n\n3. join an instance with other people, observe their impostors\n\n4. select a person with an impostor, force-show them, and see their full avatar\n\n5. disable the force show (set avatar display back to the shield)\n\nwhat should've happened:\n\n6. the avatar should reload and show the impostor again\n\nwhat happens:\n\n6. the avatar 'reloads' (becomes a blue diamond thing for a sec), but loads back in fully visible\n\nThis isn't strictly related to force-showing people, it also happens if you lower your settings while in an instance with people that you can already see - no matter how you set these settings, they're gonna keep being visible.\n\nYou'd need to hide everyone, or they all would have to change to different avatars, for over a minute to get rid of their assetbundles to see the proper impostors after un-hiding/them switching back.\n\nhiding avatars by performance rank works fine.\n\nnoticed it first earlier today on build 1836, and now confirmed it still happens on 1837.",
@@ -316,14 +311,21 @@
   "mergeCount": 2,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f56cc225b025f67529caf6/840448614.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f56cc225b025f67529caf6/1618072634.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-05-14T18:12:25.824Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.impostors",
+    "avatars.upload-performance",
+    "client.settings"
+  ],
   "title": "Maximum Download Size and Maximum Uncompressed Size settings do not work on avatars after they've been seen",
   "trendingScore": 2951.1895888771037,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62e9ea30a293bb678459eac6",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:25:04.428820Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-03T03:23:28.096Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "See attached image.\nThis is happening with a non-standard armature. The bones are oriented weirdly and the hip bone seems to be overlapping the spine bone.\nThe issue is that the spine of the Avatar gets bent to one side when using a chest tracker.\nThe bend only happens when using \"Hip Lock\" and \"Head Lock\". \"All Lock\" does not show the spine bend.\nThe bend is ONLY visible while using a chest tracker. Turning off the tracker fixes the bend as well.",
   "error": null,
@@ -53,11 +50,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-03T03:23:28.097Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Spine bending with Chest trackers",
   "trendingScore": 2951.5516301173943,
   "urlName": "spine-bending-with-chest-trackers",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b0c93215853c02d9764fe74",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-11T02:52:52.682888Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-28T23:39:13.411Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently when you load into a world, if there are any audio sources that play on awake, they ALL play at once with no spatialization on load, which is diorienting and even deafening.  Please mute all sound until spatilization kicks in or give some other tool to prevent this.",
   "error": null,
@@ -49,11 +46,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-05-28T23:39:13.411Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "Offer a load-in mute option for worlds",
   "trendingScore": 2951.729611990741,
   "urlName": "offer-a-load-in-mute-option-for-worlds",

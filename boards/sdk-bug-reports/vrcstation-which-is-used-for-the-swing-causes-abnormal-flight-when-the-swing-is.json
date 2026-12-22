@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e8d028a51b2c33b3faea4ae",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:24.566509Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-07T22:45:30.744Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Versions: SDK(VRCSDK2-2020.04.01.10.20), Unity(2018.4.20f1), Client(w_2020.1.1p1)\nSampleWorld: TheSwingDebug(wrld_1c1508b7-a338-4f03-a0df-4686d94e5924)\nI had created and installed a swing in my world. The swing was a bit special, and the swing was ejected when the launch button was pressed.\nThere was a problem with this blanko, and I was [Destroying] it when it reached [Object Behaviour At Respawn Heihgt] in [VRCWorld], but when the object reached [Respawn Height], it didn't Destroy it, and it just dropped endlessly.\nSo we created an object dedicated to destroying the trapeze on contact.\nAs a result, the trapeze was destroyed, but it now behaves in an unexpected way (see the video at *1)\nAs for the linked video, it is working normally on the first check, but it is not working normally on the second check.\n*1 Confirmation video\nhttps://twitter.com/vrctaki/status/1247651653668356097\n-----\nin Japanese.\n私のワールドにブランコを作成し設置していました。そのブランコは少し特殊で発射ボタンを押すとブランコが射出されるものでした。\nこのブランコには問題があり、[VRCWorld] の [Object Behaviour At Respawn Heihgt] に到達した時の処理を [Destroy] していましたがオブジェクトが [Respawn Height] に到達しても Destroy されず、延々と落下していました。\nそのため接触するとブランコを Destroy する専用のオブジェクトを作りました。\n結果的にブランコは Destroy されましたが、思わぬ挙動をするようになりました(*1 リンク先の動画参照)\nリンク先の動画について、1回目の確認では正常に動作していますが、2回目の動作は正常とは言い難い動作をしています。\n*1 確認用動画\nhttps://twitter.com/vrctaki/status/1247651653668356097",
   "error": null,
@@ -97,11 +94,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e8d028a51b2c33b3faea4ae/1600958778.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-07T22:45:30.744Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "VRCSTation, which is used for the swing, causes abnormal flight when the swing is Destroyed.",
   "trendingScore": 2951.6744270238096,
   "urlName": "vrcstation-which-is-used-for-the-swing-causes-abnormal-flight-when-the-swing-is",

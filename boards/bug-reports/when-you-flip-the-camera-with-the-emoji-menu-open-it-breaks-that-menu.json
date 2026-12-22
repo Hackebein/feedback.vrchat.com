@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67af3b5f5dc67537454426bb",
-  "aiCategories": [
-    "loc.quick-menu",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-16T03:11:43.515674Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-14T12:47:27.245Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Repro Steps:\n\n1. Open menu.\n\n2. Click on Camera tab.\n\n3. Open Photo Camera.\n\n4. Click on Camera Mode.\n\n5. Click on Emoji.\n\n6. Flip Camera Vertically\n\n7.  Weird UI bug happens\n\nExpected: The UI to follow rotation of camera.\n\nActual: The UI for Emoji Type is horizontal not following rotation of camera.\n\nI have tested this. Here are the output logs and screen shots provided:",
@@ -65,11 +62,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67af3b5f5dc67537454426bb/257734172.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-14T12:47:27.245Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "client.camera"
+  ],
   "title": "When you flip the camera with the emoji menu open it breaks that menu",
   "trendingScore": 2951.3139884871034,
   "updatedBy": null,

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "635ec93891940344f6732203",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T15:49:51.021819Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-30T18:58:00.164Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When interacting with VRChat's menus, it is possible to perform the pinch gesture to 'click' on the menu even while the palm of your hand is facing away from the menu towards your face. I think this is undesirable and it's also inconsistent with the Quest's universal menu.\nWith the Quest's universal menu, the pointer disappears and you can no longer 'click' on the menu if you rotate your hand around so that your palm is towards your face.\nThe behavior seen in the Quest's universal menu is preferable because it avoids the possibility of accidentally clicking on something when you're trying to perform the pinch gesture to dismiss the menu.\nVideo demonstration: \nhttps://youtu.be/3YXltKsd_AM",
   "error": null,
@@ -96,11 +91,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-10-31T18:06:15.270Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.controls"
+  ],
   "title": "[1257] Hand Tracking Menu Interaction Inconsistent with Quest Menus",
   "trendingScore": 2960.7864966122647,
   "updatedBy": null,

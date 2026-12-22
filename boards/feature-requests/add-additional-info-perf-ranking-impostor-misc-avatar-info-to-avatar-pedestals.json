@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66f32cf3826b79958ea062c3",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-10T16:26:47.772741Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-24T21:19:47.874Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Now that server-side scanning for avatar performance is routinely performed, and information such as an avatar's performance ranking and whether it supports impostors is provided via the API, avatar pedestals should, by default, display more useful information. This would allow users to quickly view important details before trying on an avatar.\n\nPrismic's Avatar Search World offers a good example of how this could be implemented.",
@@ -102,11 +98,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66f32cf3826b79958ea062c3/1047301618.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-24T21:19:47.874Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "avatars.impostors"
+  ],
   "title": "Add additional info (perf ranking, impostor, misc. avatar info) to avatar pedestals.",
   "trendingScore": 2951.3503592096563,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e8bec6c10321933a5b0ae3d",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T02:57:31.233429Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-07T02:58:52.270Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If I have vive trackers plugged into my computer, VRChat recognizes them (or at least one of them) and spawns a tracking ball at the center of my playspace on the floor. This happens even if the trackers are disabled in SteamVR and the lighthouses are turned off.\nAdditional Information: I use vive trackers and lighthouses in conjunction with my Oculus Rift to have full body tracking. But I can't open up VRChat in Steam if my trackers are charging, because VRChat will recognize them and force me to calibrate (which just makes my avatar crumple to the floor).",
   "error": null,
@@ -134,11 +130,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-07T02:58:52.270Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.settings"
+  ],
   "title": "Vive tracker recognized even if disabled",
   "trendingScore": 2951.6701677976193,
   "urlName": "vive-tracker-recognized-even-if-disabled",

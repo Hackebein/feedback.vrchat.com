@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5f21f784b3c81a0ea8fcfa5b",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.action-menu",
-    "avatars.tracking",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:52:03.708548Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-29T22:26:12.576Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Given that I am in FBT, and all Tracking Controls are set to Tracking\nWhen I set the Tracking Controls of the LeftHand+RightHand+Head to Animation, and I play an animation on the Action layer\nObserved:\nI observe that then, the LeftHand is animated by the animation, and the RightHand is tracking the physical hand, and the Head is tracking the physical head,\nand the Debug menu shows that the Tracking Control of the LeftHand+RightHand+Head are set to Animation.\nExpected:\nI expected that then, the LeftHand+RightHand+Head would have been animated by the animation.",
   "error": null,
@@ -102,11 +97,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-07-29T22:26:12.576Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.action-menu",
+    "avatars.tracking",
+    "avatars.expressions"
+  ],
   "title": "[Bug] Setting LeftHand+RightHand+Head to Animation while in FBT only effectively sets LeftHand to animation",
   "trendingScore": 2951.6599350462966,
   "urlName": "bug-setting-lefthandrighthandhead-to-animation-while-in-fbt-only-effectively-set",

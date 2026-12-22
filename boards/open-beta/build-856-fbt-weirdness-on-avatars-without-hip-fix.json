@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d79b535a3b89a4723d872a9",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-14T01:54:00.911074Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -532,6 +527,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-12T03:02:13.168Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Was testing various models that do not have an \"Hip Fix\" shenanigans going on. In all cases, the upper body of the model would be tilted to one side, pulling the arm on the other side out of socket. \n\nThis is only seen locally. Other players see your back as slightly tilted but both arms in socket. \n\nThis issue occurred to varying degress on every model we tested that does not have the hip fix applied to it.\n\nInterestingly, the avatar will align itself properly when you open your steamvr overlay, then go back to the messed up state as soon as you close the overlay.\n\nIn the first picture, two unity chan models: On the left, a player uploaded Unity Chan with the Hip Fix applied to it. Notice there is no back tilting and both arms are firmly in socket. \n\nOn the right, me in the default Unity Chan avatar. Note the slight tilt of the back and the right arm pulled out of socket.\n\n\nIn the 2nd picture, you will see, two identical models: On the left is a remote player. Note the tilted back, but both arms firmly in place. \n\nOn the right, is me. Note the horribly out of socket arm. \n\nBoth players see their own right arms horribly out of socket while see the other player simply as having mild scoliosis",
   "error": null,
@@ -550,14 +546,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d79b535a3b89a4723d872a9/1905581171.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d79b535a3b89a4723d872a9/87160351.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-09-17T05:06:18.462Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "[Build 856] FBT Weirdness on Avatars without \"Hip Fix\"",
   "trendingScore": 2951.6909957109788,
   "urlName": "build-856-fbt-weirdness-on-avatars-without-hip-fix",

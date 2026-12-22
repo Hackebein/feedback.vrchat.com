@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "59bb18c3d48f8f184bef523d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T20:34:26.476565Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -268,6 +264,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-09-15T00:03:15.374Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The Unity animation override system is pretty shit and does not allow for much freedom when creating your own animations.\n\nI would like us to be able to upload our own animation controller for humanoid avatars.\n\nMe (Lather) and Smoothie are having issues with out custom animations due to this and to quote hackspanner: \n\n\"Its the Unity animation override system\nI think as a fix we could allow you to upload your own animation controller (like for non humans). but then it would have to be an exact copy of the Template with everything filled in. And we can't provide you with any of the animations because they are licensed. For something like a robot without hands its probably okay, but a human character would have to replicate everyone of the crouches and hand gestures. that's a lot of animations to add.\"\n\nI don't mind making a bunch of my own animations and this would allow us to make some pretty cool complex avatars.",
   "error": null,
@@ -285,11 +282,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/59bb18c3d48f8f184bef523d/1977738405.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-08-12T08:26:34.386Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "Allow uploading your own animation controller for humanoids",
   "trendingScore": 2950.904540451389,
   "urlName": "allow-uploading-your-own-animation-controller-for-humanoids",

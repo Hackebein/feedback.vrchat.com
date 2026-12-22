@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68334da5280c6867041d5cb0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-16T03:11:36.838342Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -346,6 +342,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-25T17:04:37.121Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When specifying UnlitDoubleSided in the VRCFallback tag, backfaces are not rendered as expected. According to the documentation, Unlit and Toon should be combinable with DoubleSided, but this doesn't seem to work in practice for Unlit:\n\n> Toon and Unlit can also be combined with Transparent, Cutout, Fade, and DoubleSided\n\nHowever, ToonDoubleSided works correctly and renders both sides.\n\nAdditionally, while the documentation states:\n\n> The toonstandard and toonstandardoutline tags are special, in that they cannot be combined\n\nit turns out that toonstandardDoubleSided does in fact render both sides properly. In this case, the shader's behavior is desirable, so it would be better to update the documentation to reflect that toonstandardDoubleSided is valid and does work as expected.",
@@ -365,14 +362,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68334da5280c6867041d5cb0/880134448.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68334da5280c6867041d5cb0/330852996.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-06-03T22:51:29.617Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "VRCFallback = UnlitDoubleSided does not render backfaces",
   "trendingScore": 2951.2845318799605,
   "updatedBy": null,

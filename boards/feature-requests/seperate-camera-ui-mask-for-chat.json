@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "642413befb4df209ac0869df",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-13T07:26:51.452751Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-29T10:32:30.689Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Adding a mask to the camera separate from the UI mask that only toggles the visibility of the chat. This would be great in bigger lobbies/event where mutes also attend. This would make it so photos/videos arent clogged up with nameplates, camera indicators and such but the full context of communication can still be captured.",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-03-29T10:32:30.689Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera",
+    "client.chatbox"
+  ],
   "title": "Seperate camera UI mask for chat",
   "trendingScore": 2951.474054800907,
   "urlName": "seperate-camera-ui-mask-for-chat",

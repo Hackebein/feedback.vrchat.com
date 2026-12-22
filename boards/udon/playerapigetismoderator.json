@@ -1,9 +1,5 @@
 {
   "_id": "692be39b42ef1ad262bf993b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-11-11T00:40:47.571117Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -442,6 +438,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-30T06:26:35.240Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "gets if local player is has moderation perms (ie: world creator, instance creator, group moderator).\n\nI want my moderator room to available to members of any group that visits my world, as opposed to a static whitelist which unfairly favors my group's moderators\n\n(for clarification: by \"moderator room\" I mean \"a small private meeting room used by moderators to have private conversations without having to leave the instance\")",
@@ -454,20 +451,25 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 64,
+  "maxScore": 67,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/692be39b42ef1ad262bf993b/506920615.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 64,
+  "portalFields": [],
+  "score": 67,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-30T06:26:35.240Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "PlayerApi.GetIsModerator",
-  "trendingScore": 2970.628491333285,
+  "trendingScore": 2973.61248811197,
   "updatedBy": "61665e3e7448d57ed9eb49da",
   "urlName": "playerapigetismoderator",
   "viewerIsAuthor": false,
@@ -480,6 +482,39 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "66c7f83ba2fca0a622090327",
+      "alias": "Right Hoverfly",
+      "aliasID": "66c7f83b3e088c8d6b0e1c00",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/49400ea8819f50bcbf5e974dc82e1c13.png",
+      "companies": [],
+      "name": "Usemame",
+      "urlName": null,
+      "voteID": "6b25817687d4f291718494c1"
+    },
+    {
+      "_id": "5e8487f1fd13be66cecc227b",
+      "alias": "Parental Pelican",
+      "aliasID": "65c27264ed6eefce4c1809f0",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/c26ad0281c2de92aa96753dd1ac5cf6d.png",
+      "companies": [],
+      "name": "みみー／Mimy",
+      "urlName": null,
+      "voteID": "6b249df23f75b742417a4b8a"
+    },
+    {
+      "_id": "66b706da86ca53e9d218395e",
+      "alias": "Bisque Guppy",
+      "aliasID": "66b706daf66f1f693a14e4e5",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/9752515fa8c0848381166e7c41dfcf8c.png",
+      "companies": [],
+      "name": "NovemberFrog",
+      "urlName": null,
+      "voteID": "6b245ac53f75b7424178f003"
+    },
     {
       "_id": "5c872970a4264c0cacf21aaa",
       "alias": "Attractive Newt",
@@ -573,7 +608,7 @@
       "alias": "Spontaneous Pelican",
       "aliasID": "65c2a20bed6eefce4c60b9d6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e30ce9db410ddd7480ee403c24bf9f16.png",
+      "avatarURL": "https://canny-assets.io/images/13067b636b24392ec53cfb94e52c65b4.png",
       "companies": [],
       "name": "kisaragi marine",
       "urlName": null,
@@ -683,7 +718,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,
@@ -892,7 +927,7 @@
       "alias": "Topaz Llama",
       "aliasID": "65c3d035ed6eefce4ca927d2",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/48422c298b6aee94a42070b002076bcc.png",
+      "avatarURL": "https://canny-assets.io/images/dab96f9cdf9f4ac46cf472db7a8a722e.png",
       "companies": [],
       "name": "C0D3 M4513R",
       "urlName": null,
@@ -996,39 +1031,6 @@
       "name": "Entorix",
       "urlName": null,
       "voteID": "69ab285395d05cb740aa8528"
-    },
-    {
-      "_id": "600bb08cb76d6f78b108fb38",
-      "alias": "Zircon Yak",
-      "aliasID": "65c26de3ed6eefce4c583db2",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/74d9eac6e032ed333d11a9e908bfcbe0.png",
-      "companies": [],
-      "name": "DAG-XR",
-      "urlName": null,
-      "voteID": "69ab084695d05cb7406b46e3"
-    },
-    {
-      "_id": "628a843a2ffd390b70fe0459",
-      "alias": "Nutmeg Dove",
-      "aliasID": "65c28348ed6eefce4cc53e69",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/099aa2f88030192daa15245da9ef7e1c.png",
-      "companies": [],
-      "name": "krajsyboys",
-      "urlName": null,
-      "voteID": "69aadc2995d05cb740779813"
-    },
-    {
-      "_id": "618da5aba09c4f6988810933",
-      "alias": "Surrounding Cougar",
-      "aliasID": "65c52c2bed6eefce4c2a8994",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d909906e1c33baa5e972ce24013aec7e.png",
-      "companies": [],
-      "name": "kSt_",
-      "urlName": null,
-      "voteID": "69aaaf4b95d05cb74000290c"
     }
   ]
 }

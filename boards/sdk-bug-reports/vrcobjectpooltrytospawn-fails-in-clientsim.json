@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "662a3e6c0150a5bf15263797",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim"
-  ],
   "aiTaggedAt": "2026-06-14T03:12:40.342465Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -344,6 +340,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-25T11:28:44.265Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I try to spawn something based on an Interact() event. It fails in the ClientSim, but it works in the VRChat client. I am sure it worked also in the ClientSim earlier.\n\n```\n\nTryToSpawn on Glider Pool called before initialized\n\nUnityEngine.Debug:LogError (object)\n\nVRC.SDK3.Components.VRCObjectPool:TryToSpawn ()\n\nVRC.Udon.Wrapper.Modules.ExternVRCSDK3ComponentsVRCObjectPool:__TryToSpawn__UnityEngineGameObject (VRC.Udon.Common.Interfaces.IUdonHeap,System.Span`1<uint>)\n\nVRC.Udon.VM.UdonVM:Interpret ()\n\nVRC.Udon.UdonBehaviour:RunProgram (uint) (at ./Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs:1030)\n\nVRC.Udon.UdonBehaviour:RunEvent (string) (at ./Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs:1234)\n\nVRC.Udon.UdonBehaviour:Interact () (at ./Packages/com.vrchat.worlds/Runtime/Udon/UdonBehaviour.cs:928)\n\nVRC.SDK3.ClientSim.ClientSimUdonHelper:Interact () (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/Helpers/ClientSimUdonHelper.cs:118)\n\nVRC.SDK3.ClientSim.ClientSimInteractManager:Interact (UnityEngine.GameObject,single) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/Interact/ClientSimInteractManager.cs:60)\n\nVRC.SDK3.ClientSim.ClientSimPlayerRaycaster:TryInteract (VRC.Udon.Common.HandType,VRC.SDK3.ClientSim.ClientSimRaycastResults) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/Player/ClientSimPlayerRaycaster.cs:213)\n\nVRC.SDK3.ClientSim.ClientSimPlayerRaycaster:UseInput (bool,VRC.Udon.Common.HandType) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/Player/ClientSimPlayerRaycaster.cs:254)\n\nVRC.SDK3.ClientSim.ClientSimInputBase:SendUseEvent (bool,VRC.Udon.Common.HandType) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/Input/ClientSimInputBase.cs:199)\n\nVRC.SDK3.ClientSim.ClientSimInputActionBased:HandleUseRight (UnityEngine.InputSystem.InputAction/CallbackContext) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/Input/ClientSimInputActionBased.cs:245)\n\nUnityEngine.InputSystem.LowLevel.NativeInputRuntime/<>c__DisplayClass7_0:<set_onUpdate>b__0 (UnityEngineInternal.Input.NativeInputUpdateType,UnityEngineInternal.Input.NativeInputEventBuffer*)\n\nUnityEngineInternal.Input.NativeInputSystem:NotifyUpdate (UnityEngineInternal.Input.NativeInputUpdateType,intptr)\n\n```",
@@ -363,11 +360,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/662a3e6c0150a5bf15263797/1677789886.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-06T17:18:37.758Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim"
+  ],
   "title": "VRCObjectPool.TryToSpawn fails in ClientSim",
   "trendingScore": 2951.390473531746,
   "updatedBy": "5f2eaed841e042066f65cb45",

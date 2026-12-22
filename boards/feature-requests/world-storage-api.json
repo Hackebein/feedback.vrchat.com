@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "663e66c26a49844179ee8aca",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "web.api",
-    "sdk.udon",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-13T14:49:06.279972Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -37,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-10T18:26:10.731Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This request is to have \"World Storage\" and for it to be accessible via an API.\n\nWorld persistence is already in-progress and, to my understanding, it is stored on the server. That feature will be incredibly useful. However, there is also the concept of \"World State\" that is not currently covered by that system.\n\n- Events or state could be synchronized across all instances of a world using this system, similar to String Loading.\n\n- It could be accessible by an official VRChat API through a single endpoint, and authenticated for servers/bots to write to or read from.\n\n- (Optional) When the world storage is updated, the world can be subscribed to a socket/endpoint that grabs the latest state automatically. This would prevent users from needing to manually poll the endpoint for updates.\n\nThis feature would probably work similar to the existing expressions menu and/or string loading. It would prevent users from needing to allow untrusted URLs for some worlds, and in general remove the dependence on GitHub or PasteBin.",
@@ -56,11 +50,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/663e66c26a49844179ee8aca/920241638.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-10T18:26:10.731Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "web.api",
+    "sdk.udon",
+    "worlds.persistence"
+  ],
   "title": "World Storage API",
   "trendingScore": 2968.1404504846173,
   "updatedBy": "62df013246e66844a84a8ef1",

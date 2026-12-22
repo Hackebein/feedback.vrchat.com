@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "665b56fa4227c483dacb088c",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T15:13:50.850718Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-01T17:14:34.275Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This is inconsistent with how it works in VR.\n\nI used to use the \"Select User\" function in the quick menu on desktop to look around for player nameplates while driving vehicles. This is now only possible in VR and no longer on desktop.\n\nThis applies to:\n\nUdon input events\n\nInput.GetKey\n\nInput.GetAxis\n\netc..\n\nPlease make this consistent with VR and allow Desktop inputs to go through while using the quick menu.",
@@ -139,11 +133,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/665b56fa4227c483dacb088c/841667846.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-06-21T19:07:31.159Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.controls"
+  ],
   "title": "All inputs broken while quick menu is open on desktop",
   "trendingScore": 2951.3806211276456,
   "updatedBy": null,

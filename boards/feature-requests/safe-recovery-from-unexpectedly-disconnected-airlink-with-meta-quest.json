@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "63e204d0ab83d148b30214e1",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "platforms.standalone-vr.quest"
-  ],
   "aiTaggedAt": "2026-06-13T07:26:41.988932Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-07T07:59:12.478Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Hi,\n\nWhen using OculusLink from meta Quest and playing with a VRChat client on a PC, AirLink communication may be cut off unexpectedly. When I reconnect and return to VRChat, my avatar is stuck in the ground and I can't move or operate it.\n\nIn this situation, it is necessary to exit VRChat and restart it, which takes time and effort.\n\nAt the time of this reconnection, I would like to have a mechanism for recovery operation, such as restoring the state of the avatar to the state immediately before the connection was lost, or resetting/respawning.",
   "error": null,
@@ -54,11 +49,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63e204d0ab83d148b30214e1/1953150563.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-07T07:59:12.478Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "platforms.standalone-vr.quest"
+  ],
   "title": "Safe Recovery from Unexpectedly Disconnected AirLink with meta Quest",
   "trendingScore": 2951.4840480026455,
   "urlName": "safe-recovery-from-unexpectedly-disconnected-airlink-with-meta-quest",

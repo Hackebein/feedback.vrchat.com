@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f3222e93621ce4fdf7afc81",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.hud",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T00:27:25.315427Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-11T04:47:37.110Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Version: 970\nDescription of the bug: Not showing people's avatars through safety settings causes the performance stats to bug out.\nSteps to reproduce: Set the safety settings to custom and turn off avatar loading for every rank and load into a world where you haven't loaded someone's avatar yet.\nClick on anyone and the performance stats should be \"None\" plus the icon is just a white square.\nPictures attached for reference",
   "error": null,
@@ -54,11 +50,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-11T04:47:37.110Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.hud",
+    "client.settings"
+  ],
   "title": "Performance stats bug out due to safety settings.",
   "trendingScore": 2951.657447213955,
   "urlName": "performance-stats-bug-out-due-to-safety-settings",

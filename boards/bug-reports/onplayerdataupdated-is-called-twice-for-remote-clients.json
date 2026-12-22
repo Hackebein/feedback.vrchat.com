@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "678a90c761081144606a87c6",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T16:14:55.116498Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-17T17:17:59.753Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "OnPlayerDataUpdated is called twice for remote clients. I assume it's expected to only be called once.\n\nWe wait until OnPlayerRestored() has been called for every player before we press 'L' or do anything inside of OnPlayerDataUpdated.\n\nWorld SDK 3.7.5\n\nLocal User \"A\":\n\n PlayerData.SetBool(\"MY_TEST_KEY\", false);\n\n-> OnPlayerDataUpdated(A, MY_TEST_KEY)\n\nRemote User \"B\":\n\n-> OnPlayerDataUpdated(A, MY_TEST_KEY)\n\n-> OnPlayerDataUpdated(A, MY_TEST_KEY)\n\nHere's my code:\n\n```\n\npublic override void OnPlayerDataUpdated(VRCPlayerApi player, PlayerData.Info[] infos)\n\n    {\n\n        Debug.Log(\"OnPlayerDataUpdated for playerID: \" + player.playerId);\n\n        foreach (PlayerData.Info info in infos)\n\n        {\n\n            switch (info.State)\n\n            {\n\n                case PlayerData.State.Unchanged:\n\n                    Debug.Log(\"key: \" + info.Key + \" Unchanged - \" + player.playerId);\n\n                    break;\n\n                case PlayerData.State.Added:\n\n                    Debug.Log(\"key: \" + info.Key + \" Added - \" + player.playerId);\n\n                    break;\n\n                case PlayerData.State.Removed:\n\n                    Debug.Log(\"key: \" + info.Key + \" Removed - \" + player.playerId);\n\n                    break;\n\n                case PlayerData.State.Changed:\n\n                    Debug.Log(\"key: \" + info.Key + \" Changed - \" + player.playerId);\n\n                    break;\n\n                case PlayerData.State.Restored:\n\n                    Debug.Log(\"key: \" + info.Key + \" RESTORED - Key will be skipped - \" + player.playerId);\n\n                    break;\n\n            }\n\n        }\n\n    }\n\n    private void Update()\n\n    {\n\n        if (Input.GetKeyDown(KeyCode.L) && Networking.LocalPlayer.isLocal)\n\n        {\n\n            PlayerData.SetBool(\"MY_TEST_KEY\", false);\n\n        }\n\n    }\n\n```",
@@ -56,11 +52,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/678a90c761081144606a87c6/740690488.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-01-17T17:17:59.753Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "OnPlayerDataUpdated is called twice for remote clients.",
   "trendingScore": 2951.319789136905,
   "updatedBy": null,

@@ -1,9 +1,5 @@
 {
   "_id": "698b0111b6d01d2d1057ee5b",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T13:55:53.580182Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-10T09:57:37.912Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Since VRChat has an existing Texture Streaming system that is not yet enabled, it would be wise to allow players to automatically cap total avatars by VRAM budget. Giving players more performance for little graphical loss\n\nIf I have 6gbs of VRAM, allow me to assign a cap to the size to avatars, prioritize streaming a smaller streaming texture automatically, if they're friends, or prioritize getting the most avatars visible\n\nIt can also change based on how much VRAM the current world is using and can be dynamically calculated based on the remaining amounts \n\n\"this world has a dedicated 2gbs of VRAM, the 4gb remaining will be divided up X amount of visible players, thats 4 / X = Y amount of VRAM per avatar\n\nOh these avatars are over the Y budget, let's stream a smaller until they're at Y amount\"\n\n\"Oh you're prioritizing friend avatars over everyone else, okay, your friends get the larger share while others are on a stricter budget\"",
@@ -97,11 +94,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/698b0111b6d01d2d1057ee5b/2013071768.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-02-10T09:57:37.912Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Enable Automatic Texture Streaming for avatars and Auto VRAM settings",
   "trendingScore": 2951.213355519139,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6763007de5068c339c74d1c7",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "social.friends"
-  ],
   "aiTaggedAt": "2026-06-10T20:21:22.124285Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -378,6 +373,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-18T17:03:57.101Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This **DOES NOT** break popups that appear above the small menu. This will, however, break all notifications from the notification tab, thus rendering vote kicks and invites from others completely unusable. Group invites and friend requests will only work using the website.\n\nThis also appears to break sending friend requests and invites. I did not test sending group invites. Starting vote kicks appears to work.\n\nI run Linux rather than Windows which may play a factor. In the case of Linux, having `ipv6.disable=1` in the kernel parameters causes the issues as described above.\n\nEdit to add:\n\nDisabling IPv6 will also spam the logs with the following or something similar, all within the same second:\n\n`Log - [Always] Websockets API lost connection: Socket closed`\n\n`Warning - [Always] API websocket connection attempt failed (timeout=False), retrying in a bit...`\n\n`Error - [WebsocketPipeline] Websocket exploded! An error has occurred in closing the connection. : WebSocketSharp.ErrorEventArgs`\n\n`Log - [Always] Websockets API lost connection: Websocket exploded! An error has occurred in closing the connection. : WebSocketSharp.ErrorEventArgs`",
@@ -397,11 +393,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6763007de5068c339c74d1c7/361508551.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 53,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-01-06T18:19:01.734Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "social.friends"
+  ],
   "title": "Disabling IPv6 breaks in-game notifications",
   "trendingScore": 2965.342178843535,
   "updatedBy": null,
@@ -520,7 +522,7 @@
       "alias": "Flame Swan",
       "aliasID": "65c2913aed6eefce4ce43005",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+      "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
       "companies": [],
       "name": "100の人",
       "urlName": null,

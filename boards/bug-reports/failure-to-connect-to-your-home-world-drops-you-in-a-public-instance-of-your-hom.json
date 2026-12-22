@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d954be2f6bde013a129d999",
-  "aiCategories": [
-    "loc.loading-screen",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:39:28.250919Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -116,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-10-03T01:16:18.945Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Output log: https://www.dropbox.com/s/ph9kyb3bw7yp7r6/output_log_7-59-24_AM.txt?dl=0\n\nWhen loading vrchat during a network disruption, it's possible that the initial connect to your home world fails; when this happens, vrchat will fall back to joining a public instance of that same world. The above log shows this happening (several other people had the same thing happen to them and joined the same public instance).",
   "error": null,
@@ -134,11 +131,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d954be2f6bde013a129d999/1474576937.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-10-03T01:16:18.945Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "client.settings"
+  ],
   "title": "Failure to connect to your home world drops you in a public instance of your home world",
   "trendingScore": 2951.6889000462966,
   "urlName": "failure-to-connect-to-your-home-world-drops-you-in-a-public-instance-of-your-hom",

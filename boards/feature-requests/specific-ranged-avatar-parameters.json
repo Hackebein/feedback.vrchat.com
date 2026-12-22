@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "629b53e9c0436a5e58fbe914",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-16T03:08:31.362257Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-04T12:45:29.366Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "An int takes up 8 bytes, and can range from 0-255.  But for most use cases, one would never use this to its fullest, wasting bits.\nHaving a ranged parameter could solve this problem, ease on complexity and allow for more user creativity.\nA simple/lazy was to do this would be allowing the user to select ranges from powers of two, and just bit shifting/masking subsequently.\nA better solution would be to reserve a chunk of bits for this \"dynamic range variables\" as one large number(T).  With X_n being each parameter and M_n being thier max value, T can be calculated by the following: T=X_0+(X_1*M_0)+(X_2*M_0*M_1) ...\nA specific value can then be extracted with X_1 = floor(T/M_2)%M_1\nAlittle more computationally expesive, but favoring space *may* be more important.  Just an idea!  Hope it helps",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-04T12:45:29.366Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "Specific ranged avatar parameters",
   "trendingScore": 2951.567471410384,
   "urlName": "specific-ranged-avatar-parameters",

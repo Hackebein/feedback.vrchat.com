@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d7182bcb0e2c66a98b6bd31",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T15:22:43.713500Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-05T21:48:44.007Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Version: 848\n\nThis is locally a very old bug, but it became a problem with Networked IK update: before Networked IK, the issue would only appear to the local player...\n\nAnything that locks my player capsule (chairs, ingame menu) will restrict arm movement and move my arms to the side if a given arm moves too far from the player capsule.\n\nI understand this arm locking behavior is useful to prevent issues when a controller loses tracking. I am requesting that arms move to the side when too far from the head, rather than too far from the player capsule.\n\nAs an example, this is infuriatingly frustrating as a fullbody user where I might be \"seated\" but offset from the center of the chair, lying down or otherwise trying to reach over to give a head pat, and my arms fold down to my side, preventing such non-verbal social interaction from taking place.\n\nAs a related bug, I do not like that menus/chairs lock my avatar chest orientation (especially in full body), and it causes the avatar to behave in creepy ways if I turn around while seated or with my ingame menu open (head goes backwards, arms swing around the wrong way). Expected behavior would be to allow twist of the avatar chest (at least in full body mode)\n\nI believe these two cannys may be related:\n\nhttps://feedback.vrchat.com/bug-reports/p/201844bug-arms-snaps-to-side-in-menu-while-crouching-in-vr\n\nhttps://feedback.vrchat.com/bug-reports/p/cant-outstretch-arms-while-extremely-tall-irl",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d7182bcb0e2c66a98b6bd31/12987999.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-09-05T21:48:44.007Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Avatar arms often can't move while in chair or ingame menu",
   "trendingScore": 2951.69184963459,
   "urlName": "avatar-arms-often-cant-move-while-in-chair-or-ingame-menu",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67c4af816080473863c70c31",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:57:10.654489Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-02T19:20:33.059Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, the Texture2D and Texture3D classes are fully exposed, but the Texture2DArray class is not. Exposing this class would allow us to create and manipulate Texture2DArray.\n\nFor example, being able to work with Texture2DArray would enable us to:\n\nChange the resolution of textures in a world that uses Texture2DArray, offering quality options.\n\nEfficiently store images downloaded via an image downloader, reducing draw calls.\n\nManipulate mipmaps within the Texture2DArray.\n\nExposing this class would greatly improve workflow and performance options for worlds that rely on advanced texture handling.",
@@ -61,11 +58,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67c4af816080473863c70c31/1562484941.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-02T19:20:33.059Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose Texture2dArray class",
   "trendingScore": 2951.3102963277634,
   "updatedBy": null,

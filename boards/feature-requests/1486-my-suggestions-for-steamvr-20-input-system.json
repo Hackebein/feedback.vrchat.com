@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66ad9cea63f8636bc854e15c",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.controls",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T15:55:23.406544Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-03T02:58:50.375Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "From my brief time looking into the matter, I believe\n\n# **Type: Vector2** Bindable to Thumbstick Position and TrackPad Positon\n\n`gesture_override_axis` - This uses the Position portion of the Controller/Trackpad for gesture inputs in relation to how you're able to do it with Vive Wands. In game you should be able to access your mappings by going to `Main Menu > Settings > Controls` and you should be able to remap your gestures there, edit the area of influence, and how many gestures you want to put there.\n\n**Gesture Axis Menu:**\n\nLet's you map where you want things to be mapped to on a given circle/pill shaped area. You could bind the gestures to make them similar to the zones approach on the old input system and you could bind all 7 gestures on the trackpad. You can have it mirror the other controller as well or have it be independent of each controller. Image below would be some examples of potential combinations\n\n# **Type: Boolean/Float**\n\n`use_gesture_axis` - Allows users to put gesture overrides on a button or get around the limitations of chords. This is disabled for Oculus and Index users by default, set to `TrackPad Touch` with \n\n`lock_gesture_axis` - In theory should mimic the behavior of Vive Advance Settings with combining gesture weights and binding the gesture to the trigger. Takes the input from `gesture_override_axis` and binds it to the button it's assigned to. If this is disabled it will be auto enabled\n\n`enable_rotate` - a boolean that takes position data of the trackpad/thumbstick if you press a button. Default binding should be set to `Right Thumbstick: Touch` on Oculus Touch and Index Controllers, and `Right Trackpad: DPad East` + and `Right Trackpad: DPad West`on Vive Wands. If disabled it will auto configure to the current touch behavior in the beta.\n\n`enable_move` - same idea/behavior as `enable_rotation` with movement/locomotion. \n\n# Skeletal input default bindings for Non-Index controllers\n\nSkeletal Input should be accessible in the `global` section for all controllers only because default in game behavior will have users use `gesture_direct_open`. This is fine for Oculus users, however not for Vive Controller users. Defaults for Oculus controllers should be `gesture_direct_open` while default Vive controller users should use `disable_gesture_track`",
@@ -97,14 +93,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66ad9cea63f8636bc854e15c/1579662879.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66ad9cea63f8636bc854e15c/117632627.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-03T02:58:50.375Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.controls",
+    "platforms.pc.steam"
+  ],
   "title": "[1486] My suggestions for SteamVR 2.0 Input system",
   "trendingScore": 2951.3714412962963,
   "updatedBy": null,

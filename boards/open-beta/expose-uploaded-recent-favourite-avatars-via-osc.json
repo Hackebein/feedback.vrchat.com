@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "67abc747c76fdcf955390173",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.osc",
-    "avatars",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-14T13:52:53.058264Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -42,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-11T21:55:19.455Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Seeing as in the latest beta (2025.1.2 - 1582) the ability to change into any avatar via OSC was introduced, where one can only change into another avatar via OSC if the avatar was recently used, has been uploaded by the user, or is favourited by the user. It would thus make sense to also allow OSC applications to discover what avatars one has uploaded, recently used, or favourited, especially in the context of platforms other than PC.",
@@ -61,11 +56,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67abc747c76fdcf955390173/1415261938.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-11T21:55:19.455Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.osc",
+    "avatars",
+    "platforms.cross-platform"
+  ],
   "title": "Expose Uploaded / Recent / Favourite avatars via OSC",
   "trendingScore": 2951.3149618039024,
   "updatedBy": null,

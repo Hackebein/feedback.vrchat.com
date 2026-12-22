@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "681b74278ba59222f304c312",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:24:51.264580Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -178,6 +174,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-07T14:54:31.325Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Version 3.8.1 of the VRChat SDK will include the following features and changes:\n\n```\n\nYou can now specify up to 8 parameters on custom network events sent via SendCustomNetworkEvent. All types supported by Udon Sync work. In UdonSharp, you need to use the new [NetworkCallable] attribute. Your existing Udon scripts will continue to work without any changes.\n\n```",
@@ -197,11 +194,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/681b74278ba59222f304c312/1029375892.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-06-04T22:48:23.038Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Udon network events with parameters",
   "trendingScore": 2951.284021833664,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6616c946170d89cb0dddf7e3",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:36:28.625902Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -131,6 +127,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-10T17:15:50.428Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The \"Details\" section when viewing a world's page was changed in this beta to house 4 info panels per-line rather than 5 to better account for longer localization strings, which is valid, though now I feel as though the categories don't feel organized properly anymore.\n\nThe top row used to be for stuff directly related to the world itself, while the bottom line  was for instance-related info. It was a lot easier to find the info you wanted at a glance because each piece of info sat next to everything in related \"groups\". Now that they're offset by 1, they kinda feel like they're placed arbitrarily.\n\nThis could be fixed by reordering them a number of ways, but my personal suggestion would be to simply move the \"Size\" panel to the end as it feels like it belongs the least in any other 'visual groupings' and would allow for the 1st and 2nd rows to remain 'grouped' in a way that makes sense at a glance. The \"Size\" panel was also historically the odd-one-out in the old layout, so it wouldn't be that weird for it to simply move to a third row instead of jutting out from the right.\n\nI've attached a quick edit of what I imagine this could look like.",
@@ -152,11 +149,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6616c946170d89cb0dddf7e3/723110838.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-10T17:15:50.428Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "[1441] Change the order of the \"Details\" panels when inspecting a world in the MM",
   "trendingScore": 2951.3931862500003,
   "updatedBy": null,

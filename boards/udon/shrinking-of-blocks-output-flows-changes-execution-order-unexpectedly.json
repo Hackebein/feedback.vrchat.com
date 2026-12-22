@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5eeb29cafd269e14f5ec7c88",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:52:29.908300Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -126,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-18T08:46:02.178Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "On loading graph asset the editor shrinks output flows of a Block node if it has more than one free ports. In some cases more than two ports are free, it changes execution order unexpectedly.\nVersion: VRCSDK-UDON-2020.06.11.11.48_Closed_Community_Test",
   "error": null,
@@ -145,11 +142,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-06-19T00:18:28.272Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Shrinking of Block's output flows changes execution order unexpectedly",
   "trendingScore": 2951.6667558713625,
   "urlName": "shrinking-of-blocks-output-flows-changes-execution-order-unexpectedly",

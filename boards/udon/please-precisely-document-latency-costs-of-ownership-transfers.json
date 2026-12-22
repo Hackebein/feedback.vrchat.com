@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60514c82beb158740bb32a8b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:58:59.911551Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-17T00:25:38.711Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The open beta notification post suggests that SetOwner is instantaneous, but documentation suggests a request is sent to the current owner to confirm whether the ownership transfer is to be allowed.\nIf an ownership transfer request is to be approved by the current owner, this implies an extra two network round-trips will be added to the time before the new owner can begin syncing values. This overhead is crucial to account for in our designs.\nPlease document:\n1. What is the ballpark expected latency between invoking SetOwner and having new values be serialized out? Does it depend on whether an OnOwnershipRequest event is defined?\n2. What happens if you set variables in the time between calling SetOwner and when the OnOwnershipRequest is responded to by the current owner? Is there a possibility that they'll be overwritten by received values in that time?\nThese behaviors aren't currently defined in https://docs.vrchat.com/docs/udon-networking#object-ownership and have significant implications in complex networking designs.",
   "error": null,
@@ -141,11 +138,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-04-12T21:42:05.183Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Please precisely document latency costs of ownership transfers",
   "trendingScore": 2951.6279336739417,
   "urlName": "please-precisely-document-latency-costs-of-ownership-transfers",

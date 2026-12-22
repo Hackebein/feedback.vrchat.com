@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64338c441c621d0a1279f13c",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T16:33:23.896155Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -289,6 +284,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-10T04:10:44.634Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It would help that for the case of VRChat to have software decoding be masked onto different CPU cores than on the main threads to have as minimal of a performance impact as possible. Having this separated from the main launch option for CPU affinity would ensure that those that have purchased the newest Ryzen 9 X3D chips will be able to get maximize their frame rate from the V-Cache chiplet while letting the second chiplet take care of the video decoding if there are video players in the world.",
   "error": null,
@@ -306,11 +302,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-10T04:10:44.634Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.controls"
+  ],
   "title": "Add CPU Affinity to --disable-hw-video-decoding",
   "trendingScore": 2951.4719383564816,
   "urlName": "add-cpu-affinity-to-disable-hw-video-decoding",

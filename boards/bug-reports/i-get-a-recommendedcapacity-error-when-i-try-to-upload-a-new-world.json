@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6500693c5cb1990a86106ed2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-12T00:36:56.953200Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-12T13:35:56.708Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When I try to upload a new world, I get the following error.\n\n```\n\nrecommendedCapacity is less than the minimum value˸ '0'\n\n```\n\nNote that this error does not occur when updating an existing world.\n\nUnity: `Unity 2019.4.31f1`\n\nSDK: `VRChat SDK - Worlds 3.2.3`\n\n# Temporary workaround\n\nUpdating to `VRChat SDK - Worlds 3.3.0` is successfully uploaded without errors.",
@@ -142,11 +139,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6500693c5cb1990a86106ed2/139721017.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 26,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-09-15T02:38:05.595Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "I get a recommendedCapacity error when I try to upload a new world.",
   "trendingScore": 2951.4380117063492,
   "updatedBy": null,

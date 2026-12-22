@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d54c0bb50db980d2e113664",
-  "aiCategories": [
-    "loc.in-world",
-    "social.instances",
-    "social.friends"
-  ],
   "aiTaggedAt": "2026-06-15T03:20:32.626793Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,7 +35,7 @@
         "alias": "Elaborate Swordtail",
         "aliasID": "65c26ed9ed6eefce4c854ff1",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/76d584a58bbb6a2eca29ddfc76815d46.png",
+        "avatarURL": "https://canny-assets.io/images/c8929b532f616bed826fd2187547dbbe.png",
         "created": "2019-04-12T19:25:24.024Z",
         "name": "Jasper Raine",
         "serviceAccount": false,
@@ -124,7 +119,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -160,6 +155,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-15T02:17:31.197Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Recently in the JP community, there's been a lot of discussion about the common complaint that \"everyone's in private instances\", and that in reality most of them are just in friends only instances; one possible part of the problem is that even if you send a request invite, and even if the recipient accepts, the invite just disappears with no indication to either of them of what happened.\n\nOne possible solution would be to, in friends only instances, rather than asking whether an invite should be sent, ask whether the sender should　be send a notification that you are in a friends-only instance instead. This would ensure that both parties (assuming they can read the notification text) understand what is going on.\n\n最近日本界隈では、「みんなプラベに籠ってる」という文句と、その多くが実はフレオンに入っているという事実が話題になっています。この問題の一端は、リクインを送って、それが承認されたとしても、リクイン者もインバイト者も知らされずにインバイトが消えてしまうことにあるという意見もあります。\n\nフレオンインスタンスでリクインが届いたら、インバイトを送るか送らないかではなく、「フレオンに入ってる」という知らせを送信するかしないかという選択肢を出すという対策が提案されています。通知文が読めればなんだけど、これで両者とも状況が把握しやすくなるでしょう。",
   "error": null,
@@ -178,11 +174,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d54c0bb50db980d2e113664/668424187.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 80,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-08-15T02:17:31.197Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.instances",
+    "social.friends"
+  ],
   "title": "Provide some indication when a request invite is sent to a player in a friends-only instance",
   "trendingScore": 2951.659927842262,
   "urlName": "provide-some-indication-when-a-request-invite-is-sent-to-a-player-in-a-friends-o",

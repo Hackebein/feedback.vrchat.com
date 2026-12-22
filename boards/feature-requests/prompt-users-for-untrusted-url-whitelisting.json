@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6736da4183e4af349458c04e",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-13T15:44:41.382188Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -280,6 +276,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-15T05:21:05.370Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Build 1546 changes the \"allow untrusted URLs\" setting to no longer allow all URLs on public and group public instances, and instead offers world creators the option to whitelist domains for those instance types.\n\nA preferred alternate solution would be to instead prompt users with a notification when an untrusted URL is being used, with the options to:\n\n1. Allow this time/this instance\n\n2. Whitelist URL (allow permanently until revoked)\n\n3. Blacklist URL\n\nThis would provide users with the granularity to avoid malicious URLs without explicitly limiting the content that may be played in public/group public instances.",
@@ -296,14 +293,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6736da4183e4af349458c04e/1425499980.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6736da4183e4af349458c04e/252289312.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 70,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-11-15T05:21:05.370Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.content-gating"
+  ],
   "title": "Prompt users for untrusted URL whitelisting",
   "trendingScore": 2968.140533728201,
   "updatedBy": null,
@@ -367,7 +369,7 @@
       "alias": "Flame Swan",
       "aliasID": "65c2913aed6eefce4ce43005",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+      "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
       "companies": [],
       "name": "100の人",
       "urlName": null,
@@ -400,7 +402,7 @@
       "alias": "Fern green Dove",
       "aliasID": "65c28339ed6eefce4cc2dd6c",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f39b26f9ea2f87014af6ecd1023e4883.png",
+      "avatarURL": "https://canny-assets.io/images/1fbb81000d38e609ee0da93de79a092b.png",
       "companies": [],
       "name": "Cһara Dreemurr",
       "urlName": null,

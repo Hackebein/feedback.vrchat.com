@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6307f4de13d61a62c99465cb",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice",
-    "social.friends"
-  ],
   "aiTaggedAt": "2026-06-13T02:22:05.169071Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-25T22:17:02.441Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If player 1 was muted by player 2 previously when they join a world, player 2 unmuting player 1 will leave player 1 audibly muted to player 2 until either one leaves and rejoins the world. We run into this a lot during meetings, where we will mute players in VRC to hear them in Zoom, and unmuting them the next time you see them requires one of the players to rejoin to actually hear them.",
   "error": null,
@@ -141,11 +137,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-09-05T07:39:25.431Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice",
+    "social.friends"
+  ],
   "title": "Un-muted players stay muted after joining world",
   "trendingScore": 2951.53121338459,
   "urlName": "un-muted-players-stay-muted-after-joining-world",

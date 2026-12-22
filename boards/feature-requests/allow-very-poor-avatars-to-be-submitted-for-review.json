@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d0a3366a501f130ef598cfb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:35:59.523142Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-19T13:06:46.876Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Build 801 has unfairly marked a lot of avatars as 'very poor', namely Pikapetey's Ugandan Shiba which was ranked 'medium' and performed very well. Since Unity cannot check into animators at runtime, allow avatar creators to submit their avatars for review should they be marked 'very poor'.\n\nThe avatars marked unfairly typically have hidden components that increase polygon/ mesh count because now the game assumes worst case. To reign in with the unfair judgement, please allow avatar creators to submit their very poor avatars for review. If they are found to perform adequately even with animations, allow the reviewers to rank the avatars 'poor' at least or give a new 'verified avatar' rank or icon that makes them 'poor' at minimum. With this we can keep malicious/ poor performance avatars in check without removing the minimum displayed performance rank feature or reverting the current way avatars are ranked.\n\nAs for the question of who, either someone from the VRChat team or someone from the community that can be called an \"avatar tester\" can take on the task of reviewing 'very poor' avatars.",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d0a3366a501f130ef598cfb/1457729674.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-06-19T13:06:46.876Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Allow 'very poor' avatars to be submitted for review",
   "trendingScore": 2951.698489765212,
   "urlName": "allow-very-poor-avatars-to-be-submitted-for-review",

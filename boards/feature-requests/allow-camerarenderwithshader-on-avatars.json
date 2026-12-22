@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67e90b3f8f232f6d8bc19c4b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T20:25:58.660280Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-30T09:13:35.603Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Cameras are allowed on avatars, but the ability to set a replacement shader is not exposed to avatars.\n\nAllowing this feature on avatars will allow for more complex camera-based effects, including post processing Render footage into all sorts of debug effects (Wireframe, Overdraw, Mip Maps, Lightmap checks)\n\nFurthermore, if this idea were to be extended to the Main Reference camera, then users could use these debug effects on their whole view, rather than on a handheld render\n\nUnity doc for RenderWithShader\n\nhttps://docs.unity3d.com/6000.0/Documentation/ScriptReference/Camera.RenderWithShader.html",
@@ -56,11 +53,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67e90b3f8f232f6d8bc19c4b/1774854235.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-30T09:13:35.603Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars"
+  ],
   "title": "Allow Camera.RenderWithShader on Avatars",
   "trendingScore": 2951.302970409239,
   "updatedBy": null,
@@ -91,7 +93,7 @@
       "alias": "Ivory Ostrich",
       "aliasID": "65cd4a3aed6eefce4ccf9ff7",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/8ac947342b91435c310757ce62d20024.png",
+      "avatarURL": "https://canny-assets.io/images/19d3d8d20a8b41f95c8900e723509236.png",
       "companies": [],
       "name": "okgold",
       "urlName": null,

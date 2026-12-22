@@ -1,10 +1,5 @@
 {
   "_id": "69f21fc320a38578ef62e336",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-11T02:12:26.805351Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -229,6 +224,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-29T15:12:03.140Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "All video players were failing to load videos (with \"Unknown\" error in the logs) for the past week for me. It doesn't matter which video or from which website, they all failed. Today, I tried switching to Proton 10.0-4 and it fixed the issue (but it logged me out, reset all of my settings and cleaned my recent avatars list). Then I switched back to Proton Experimental... and the video player issue happened again...",
@@ -248,11 +244,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f21fc320a38578ef62e336/511148553.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-04-30T15:17:51.113Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.camera"
+  ],
   "title": "Video players are broken on Proton Experimental (Proton 11)",
   "trendingScore": 2951.1839727765023,
   "updatedBy": "66b233a72f5b55a89c628a61",

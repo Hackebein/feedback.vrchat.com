@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "627e95431cd3091ebeb398b8",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T09:10:03.658193Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-13T17:28:35.621Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If we want to have a string in a byte[] form and work in it in the byte[] form for any number of reasons. The current ways we have to encode/decode it are extremely complicated. We especially need Encoding.UTF8.GetString \nAs UTF-8 is size optimized and supports all characters.\nAlso, the main issue is that the current ways have large performance impact. When decoding any Larger texts.",
   "error": null,
@@ -141,11 +138,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/627e95431cd3091ebeb398b8/585657764.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-09-05T16:03:22.137Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose System.Text.Encoding",
   "trendingScore": 2955.9418035587137,
   "urlName": "expose-systemtextencoding",

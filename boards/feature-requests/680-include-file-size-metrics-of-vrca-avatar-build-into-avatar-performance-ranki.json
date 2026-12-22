@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c1c4ecbeae5437079edbac3",
-  "aiCategories": [
-    "loc.main-menu",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T16:01:19.412560Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-21T02:24:11.592Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I suggest to include overall file size of avatar (.vrca file) into counts.\nThat's because some users adding rly heavy content into avatars: very long music, unnecesary huge uncompressed textures (especially when there is also too many unatlased materials). That causes noticeble longer in-game avatar downloading and preparing. This metric may be not very useful comparing to other metrics, becuase other users can see it when avatar is loaded and it no more makes sense, but it can be used to inform avatar creators that media content in avatar is too big and recommend to reduce it's size.\n\nThis also can motivate creators to use crunch compression: textures are one of heaviest parts of avatar build. At 100% texture compressor quality it's almost no noticeble differences in quality, hovever it reduses texture asset size ~5 times and in some specific cases (like flat-colored painting with smooth bounds) up to ~10 times. I believe, if everyone used crunch compression, overall avatar loading time would noticeably increase and traffic for content servers decrease.",
   "error": null,
@@ -133,11 +130,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 35,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-08-12T05:36:16.892Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "avatars.upload-performance"
+  ],
   "title": "[680] Include File size metrics of .vrca avatar build into Avatar Performance Ranking System",
   "trendingScore": 2951.5467935135584,
   "urlName": "680-include-file-size-metrics-of-vrca-avatar-build-into-avatar-performance-ranki",

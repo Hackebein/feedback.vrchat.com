@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64e56a8aa727ac092bcfaf85",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T00:29:42.457207Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Navy Impala",
     "aliasID": "65c2b99ded6eefce4c87b5e6",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/7599db397d33d8cabcb519f29f4c8c74.png",
+    "avatarURL": "https://canny-assets.io/images/1bf93fb1cfaf841b80ac3e579dee882c.png",
     "created": "2021-06-17T02:37:23.885Z",
     "name": "alareis",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-23T02:10:18.403Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This just in: channel packing exists.\n\nYou already have the source shader that renders the surface the right way. Use that render result. Don't derive transparency on a whim.\n\nIn various cases _MainTex can contain different implementations of colour storage. Thus alpha can contain something that isn't opacity. Wild, I know.\n\nEven the standard unity's PBR shader gives you an option to pack metalness mask into _MainTex.a. Clearly it isn't opacity, but it is treated as one.\n\nSample images provided with and without the word \"test\" scribbled on the stomach area.",
@@ -53,14 +50,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64e56a8aa727ac092bcfaf85/799626628.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64e56a8aa727ac092bcfaf85/263156056.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-23T02:10:18.403Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "Personal mirrors treat _MainTex's alpha as transparency",
   "trendingScore": 2951.44322171627,
   "updatedBy": null,
@@ -113,7 +115,7 @@
       "alias": "Navy Impala",
       "aliasID": "65c2b99ded6eefce4c87b5e6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/7599db397d33d8cabcb519f29f4c8c74.png",
+      "avatarURL": "https://canny-assets.io/images/1bf93fb1cfaf841b80ac3e579dee882c.png",
       "companies": [],
       "name": "alareis",
       "urlName": null,

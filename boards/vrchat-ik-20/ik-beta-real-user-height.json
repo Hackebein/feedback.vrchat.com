@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6219dc2ba774777e8b10653d",
-  "aiCategories": [
-    "loc.in-world",
-    "open-beta",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:21:00.097583Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -171,6 +166,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-02-26T07:52:11.391Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the current beta for the new IK, the real user height is way off what it is in live. Fulling extending my arm sends my real hands past the reach of the hands on any avatar I've tried. On live I get best behavior at 6', in beta I have to set the height to something absurd like 6'8\".\nSteps to reproduce:\nEnable IK-beta\nT-pose (3pt or 6pt doesn't matter)",
   "error": null,
@@ -188,11 +184,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-02-26T07:52:11.391Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "open-beta",
+    "avatars.fbt"
+  ],
   "title": "IK-beta real user height",
   "trendingScore": 2951.584499289021,
   "urlName": "ik-beta-real-user-height",

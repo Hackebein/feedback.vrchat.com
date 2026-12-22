@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "65f729bd3f450a4dc27e57ce",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "avatars.upload-performance",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T00:27:18.170762Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-17T17:34:53.686Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When checking an avatar's performance breakdown in-game it always shows 0 audio sources.\n\nWhen selecting another player and viewing their avatar details it shows the correct value.",
@@ -55,11 +50,18 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-03-17T17:34:53.686Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "avatars.upload-performance",
+    "audio.voice"
+  ],
   "title": "Performance Breakdown always shows 0 audio sources on own (uploaded of favorited) avatars",
   "trendingScore": 2951.4022394808203,
   "updatedBy": null,

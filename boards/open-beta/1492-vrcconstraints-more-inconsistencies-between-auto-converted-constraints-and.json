@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66c4f670d1d16facb6e41f44",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T20:16:19.075320Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -371,6 +367,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-20T20:02:56.259Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1 - Load this avatar : avtr_4e9fc63a-a81d-4a1c-920c-664c7344b092 and gather at least 1 other person.\n\n2 - Navigate to expressions and into \"Powers\" then toggle \"Armageddon\".\n\n3 - This will trigger an explosion 10 units forward that places itself in world space using the old world constraint and a FinalIK grounder pointing down to place itself on the ground.\n\nNote : This is the expected behavior, the avatar has NOT been converted to the new constraints\n\n4 - Load this avatar : avtr_03cda2e5-1727-4d41-8712-9c4b95c52506 \n\n5  - Navigate to expressions and into \"Powers\" then toggle \"Armageddon\".\n\n6 - Notice how now the explosion is nowhere to be seen on the floor but instead spawns around 500 units below the floor. \n\n7 - If using \"Wing toggle\" located in \"Powers\" -> \"Angel Wings\" to fly upwards (by jumping repeatedly), then toggling \"Armageddon\" now the remote user might see it SOMETIMES behave correctly while it is still broken for you\n\nNote 2 : This is the problematic behavior, both avatar have the EXACT same setup for this specific animation (other things on the avatars differ but do not interact with it in any way and never have before). This is the avatar that has been converted to the new constraints  in unity",
@@ -390,11 +387,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66c4f670d1d16facb6e41f44/1311409205.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-08-21T19:59:35.125Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "[1492 VRCConstraints] More inconsistencies between auto-converted constraints and the rest. This time with FinalIK",
   "trendingScore": 2951.3628171660052,
   "updatedBy": null,

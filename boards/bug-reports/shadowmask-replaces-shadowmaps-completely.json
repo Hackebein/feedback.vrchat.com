@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "656d5f266c6427d70d1b027d",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-13T01:26:16.675036Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-04T05:09:58.090Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When a world has a baked shadowmask, it completely replaces any dynamic shadows in the scene. In the past the two would mix (even though shadowmasks should only appear past the max distance of shadowmaps in the scene when Distance Shadowmask is active). Not even this incorrect behavior (which was actually quite useful because it obscured the low-resolution nature of shadowmasks) happens anymore, and the shadowmask replaces all shadows completely.\n\nI've observed this in my own test worlds and in The_Heavynator's worlds.",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-04T05:09:58.090Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers"
+  ],
   "title": "Shadowmask replaces shadowmaps completely",
   "trendingScore": 2951.4218593419314,
   "updatedBy": null,

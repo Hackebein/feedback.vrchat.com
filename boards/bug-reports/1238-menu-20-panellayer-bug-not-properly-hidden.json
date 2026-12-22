@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631f2389328f6244bb9a0ada",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T14:32:19.231928Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-12T12:18:17.491Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Just yesterday (more like 2 days ago at 11-9-2022) i got weird layer bug.\nI know the menu is build of many panels (as layers) to show many content. For some reason, the script missed the point and it showed another panel at right side. It was not hidden properly or closed.\nThe wrong panel is even interactable (inside canvas area).\nHopefully script can adjusted a bit to reduce this bug chance.\nAfter reopening menu, it's gone. But bug is bug, and it's also kinda dirty.\nLink to clip bug: https://clips.twitch.tv/BlightedDeafTireStinkyCheese-DaacmlZRVrju7Ly6",
   "error": null,
@@ -94,11 +91,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631f2389328f6244bb9a0ada/688503413.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-12T12:18:17.491Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings"
+  ],
   "title": "[1238] Menu 2.0 panel/layer bug (not properly hidden)",
   "trendingScore": 2951.5231103769843,
   "urlName": "1238-menu-20-panellayer-bug-not-properly-hidden",

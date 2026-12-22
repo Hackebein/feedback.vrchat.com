@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "629e82e0be10af2ee8f36184",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-16T00:44:43.087292Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-06T22:42:40.616Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, if we were to want a receiver to detect different tags and trigger different animator parameters depending on what is detected, we must duplicate the receiver for each individual tag, which after a certain amount gets ridiculous and presumably unoptimized, especially if you're using multiple receivers to emulate unsupported shapes or longer distances. A simple solution to this could be to add a new Receiver type like \"Collision\" which simply checks to see if the animator offers the tag(s) of the sender.\n\nIf you were to go in depth on this, theoretically you could create multiple options like \"Collision Proximity\", \"Collision Enter\", \"Collision Constant\"",
   "error": null,
@@ -141,11 +138,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/629e82e0be10af2ee8f36184/392745181.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-06T22:42:40.616Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "(Contact Receiver) Using received collision tag as parameter",
   "trendingScore": 2951.253856339286,
   "urlName": "contact-receiver-using-received-collision-tag-as-parameter",

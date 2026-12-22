@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "664226f75ac4e1bc3bab400b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T23:33:57.468474Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-13T14:43:03.029Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I opened an entirely different demo scene to look at how something was set up, and ran the offline testing with that scene.  When I was finished I opened up my original scene and tried to run an offline test, and it keeps opening the previous scene I was just looking at before.  The information in the SDK Control panel is showing everything correct, it just keeps opening the previous scene no matter what I try to do.  Unity 2022.3.22f1 and SDK 3.6.0.  I tried restarting unity, I tried manually selecting the world in the content manager tab (it was correctly selected) I tried reloading the SDK, I tried detaching the pipeline ID and pasting it back, and finally I completely deleted the scene it keeps opening with offline testing, the world component, and closed and restarted unity and nothing has changed it keeps loading the scene I was looking at before which is not even open anywhere and has been deleted.  I even rolled back to SDK 3.5.2 and it's still opening a completely different scene than I have open that doesn't even exist anymore in this project I am so lost.  I am afraid to even upload this world now in fear it will upload this other scene.",
@@ -236,11 +233,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/664226f75ac4e1bc3bab400b/1787709206.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-05-16T14:48:31.923Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Offline Testing in SDK Control Panel opening a PREVIOUSLY opened scene",
   "trendingScore": 2951.3874943039023,
   "updatedBy": "5f50be7586d3706d7a6daeee",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66051120eb155a275b4281ed",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T15:27:41.288132Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -206,6 +201,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-28T06:41:36.490Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When uploading with SDK 3.5.2, it says my avatar is going to be Good.\n\nWhen I have the avatar on and look at my nameplate, it says Good.\n\nWhen I open the avatar details panel, it says Medium. \n\nThe culprit seems to be collider count at 2. I have 2 box colliders: for a seat and for collider flying.\n\nAvatar ID: avtr_89fd6f71-16f4-4dbf-a9ea-1d9b44da8e54",
@@ -225,11 +221,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66051120eb155a275b4281ed/670855750.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-04-18T14:09:28.610Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Avatar is Good ranked in SDK when uploading and in the nameplate when wearing it, but medium in avatar details",
   "trendingScore": 2951.395901111111,
   "updatedBy": null,

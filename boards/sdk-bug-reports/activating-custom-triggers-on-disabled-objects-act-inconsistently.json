@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b8845545f7af67a9b1b8b28",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T13:06:48.988118Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -313,6 +309,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-30T19:28:20.869Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the open beta discussion, it was mentioned that \"a disabled trigger should not be able to be acted upon\". \nWith custom triggers, this is not true. If you create an onInteract to execute a custom trigger on a disabled object you can have different results. I have reproduced two cases but know there are more when the object is enabled but the trigger component is disabled. \n\nhttps://cdn.discordapp.com/attachments/466825988509138944/484806217064120325/Disabled_Custom_Triggers.unitypackage\n\nCase 1: \nI have 3 objects. One button and two objects to handle custom trigger actions.\nThe button has an OnInteract that has an Activate Custom Trigger for both the other objects.\nOne of the other objects starts on and the other starts off. These objects toggle each other. When you interact with the button, it behaves as expected with the quote. The enabled object executes, the disabled object does not. When you press the button again, both triggers activate, even though the first object is now disabled. \n\nCase 2:\nEverything is the same as above, but the entire system has a parent object in the hierarchy. Both custom triggers execute from the start. \n\nThis behavior is unreliable and unintended according to the quote. Please prevent custom triggers from executing when the object or VRC_Trigger component is disabled.",
   "error": null,
@@ -329,14 +326,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b8845545f7af67a9b1b8b28/1014298394.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b8845545f7af67a9b1b8b28/1187423762.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 40,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2018-08-30T23:15:06.590Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Activating Custom triggers on disabled objects act inconsistently",
   "trendingScore": 2952.4060376145862,
   "urlName": "activating-custom-triggers-on-disabled-objects-act-inconsistently",
