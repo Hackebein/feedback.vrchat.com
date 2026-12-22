@@ -310,7 +310,17 @@ function combineAdditional(
   return out;
 }
 
-let searchEpoch = 0;
+// Compare requests by identity so repeated searches for the same text can
+// finish out of order without an older response taking over the sidebar.
+const latestFacetRequest = new WeakMap<BridgeOptions, { query: string }>();
+
+export function needsFacetRestore(options: BridgeOptions, query: string): boolean {
+  return latestFacetRequest.get(options)?.query !== query;
+}
+
+export function invalidatePendingFacets(options: BridgeOptions): void {
+  latestFacetRequest.delete(options);
+}
 
 function emptyGateway(): GatewaySearchResponse {
   return { results: [{ hits: [], facets: {}, page: 0, nbPages: 0, nbHits: 0 }] };
@@ -321,12 +331,13 @@ export async function handleCannySearch(
   cannyBody: CannySearchBody,
   target?: Window & typeof globalThis,
 ): Promise<CannySearchResponse> {
-  const epoch = ++searchEpoch;
   const activeViewer = () => viewerLoggedIn(target) ? viewerId(target) : "";
   const viewer = activeViewer();
-  const { luceneMode } = await ensureSettings(options.storage);
   const textSearch =
     typeof cannyBody.textSearch === "string" ? cannyBody.textSearch : "";
+  const facetRequest = { query: textSearch.trim() };
+  latestFacetRequest.set(options, facetRequest);
+  const { luceneMode } = await ensureSettings(options.storage);
   const body: CannySearchBody = {
     ...cannyBody,
     textSearch,
@@ -405,7 +416,7 @@ export async function handleCannySearch(
 
   // A newer list/facet request owns the sidebar and Redux refresh. Canny's
   // intercepted request still receives the full result so its list can render.
-  if (epoch !== searchEpoch) {
+  if (latestFacetRequest.get(options) !== facetRequest) {
     return { ...cannyResponse, stale: true };
   }
 
