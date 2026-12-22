@@ -633,7 +633,7 @@
       "postID": "67b1329211ad860ea3b785e9",
       "private": false,
       "reactions": {
-        "like": 10
+        "like": 11
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -694,6 +694,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-16T00:34:26.374Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Can you please bake in LibVLC (https://www.videolan.org/developers/unity.html) or ffmpeg or something similar so we can have functional live streams and/or adaptive bitrate video streaming🙏\n\nIf the legal team doesn't agree with it, build a library without proprietary / legally problematic codec support and hand it back over to the system decoders if it can't be handled. Having all these issues fixed even only with VP9/AV1/Opus/Flac codecs would be so so nice! YouTube hardly serves H.264 anymore and we're on a workaround just to have any playback.\n\nHere are the issues I've found so far when working with video content in VRChat:\n\n- No seeking support in Live streams\n\n- Live streams or any video without fixed duration does not work in Unity player\n\n- AVPro has significantly worse audio quality than Unity, can be easily discerned by trying \"binaural audio\" videos back to back, no it's not a difference in streams from yt-dlp, tested with identical files from a server I control\n\n- HLS streams have an insane amount of latency (~45 seconds to a minute)\n\n- RTSP streams do not work on quest (they should as of another Canny post I found? but they don't)\n\n- RTMP streams do not work on PC, do work on Quest\n\n- Livestreams often flicker rapidly when game lags if the worlds do not blit textures, was an update around a year ago that caused this iirc\n\n- HLS streams are almost always missing audio unless it's MPEG-TS/H264/AAC, which is about as outdated and inefficient as it gets\n\n- HLS streams with fMP4 segments have stuttery audio\n\n- Adaptive bitrate HLS + DASH streams do not properly switch between codecs if computer is lacking support, it just doesn't play for some users\n\n- Livestreams are often upside-down at random in older worlds, is world-specific not sure why\n\n- VP9/MP4 playback does not work in AVPro, works in Unity\n\n- No seeking support in webm files for AVPro or Unity\n\n- Fragmented MP4 files do not play back at all (https://feedback.vrchat.com/bug-reports/p/video-players-video-chunking-not-working-for-mp4-and-webm)\n\n- HLS playlist files have been the source of 3x untrusted URL exploits in the past that I'm aware of due to passing them directly to Windows Media Foundation to deal with\n\n- No adaptive resolution streaming from YouTube, capped at 1080p and relying on pre-muxed file workaround that broke for days a while back\n\n- DASH streams with slightly offset clocks between server and client do not buffer properly, it just stutters indefinitely\n\n- Video players do not fall back to software decoding if color profile is not NV12 (https://feedback.vrchat.com/bug-reports/p/when-i-play-a-yuv444-video-in-avpro-player-and-exit-vrchat-it-freezes)\n\n- Video players do not support subtitles at all, relying on custom implementations per-world and server infrastructure\n\n- Video players are dependent on system codec support, often needing extension packs from MS Store\n\n- No WebRTC support, would allow for very low latency livestreams & real-time interaction\n\n- No option to globally adjust video player volume independently of world\n\nThere are for sure more, these are the only ones I can remember off the top of my head. VLC has none of these issues, neither do any web browsers.",
@@ -706,14 +707,15 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 138,
+  "maxScore": 139,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67b1329211ad860ea3b785e9/1000656781.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 138,
+  "portalFields": [],
+  "score": 139,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-16T00:34:26.374Z",
@@ -723,7 +725,7 @@
     "worlds.video"
   ],
   "title": "Implement LibVLC or Similar for VRChat Video Players, Current Solutions are Nothing but Pain for Live or Fragmented Video",
-  "trendingScore": 2973.361218042155,
+  "trendingScore": 2973.7873874004517,
   "updatedBy": "67b12a51b55c491eeec8dc70",
   "urlName": "implement-libvlc-or-similar-for-vrchat-video-players-current-solutions-are-nothi",
   "viewerIsAuthor": false,
@@ -736,6 +738,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "621c2bb3482f975ca3e3457b",
+      "alias": "Mild Swift",
+      "aliasID": "65c282bbed6eefce4caf92e8",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/3d10dd0b4417126bdfa00550c72d9b13.png",
+      "companies": [],
+      "name": "KintsugiTiger",
+      "urlName": null,
+      "voteID": "6b29e01f87d4f29171d5d4db"
+    },
     {
       "_id": "62e005c37695d744bd68cb61",
       "alias": "Funny Camel",
@@ -1274,17 +1287,6 @@
       "name": "kuriko_tw",
       "urlName": null,
       "voteID": "685dc01816069571f68c3c05"
-    },
-    {
-      "_id": "65ceac9bec24e3339fb2aada",
-      "alias": "Dew Canidae",
-      "aliasID": "65ceac9b0129d7ae446858ba",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/263a0ce6297b082449fab49c2bd7e0e9.png",
-      "companies": [],
-      "name": "anmeire",
-      "urlName": null,
-      "voteID": "685d023616069571f604c67a"
     }
   ]
 }
