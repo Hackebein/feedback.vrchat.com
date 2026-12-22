@@ -111,22 +111,38 @@ export async function ensurePrivateStore(
   await txDone(tx);
 }
 
+/** Check ownership and read the index in the same snapshot. A synchronous
+ * visitor can process one batch per IndexedDB task without cloning the
+ * entire store on the page thread when workers are unavailable. */
+export async function scanPrivateIndex(
+  viewerId: string,
+  visit: (rows: StoredPrivatePost[]) => void,
+  target?: Window & typeof globalThis,
+  batchSize?: number,
+): Promise<void> {
+  if (!viewerId) return;
+  const db = await openDb(target);
+  const tx = db.transaction(["meta", "posts"], "readonly");
+  const viewer = await idbRequest(tx.objectStore("meta").get("viewer"));
+  if (viewer?.viewerId !== viewerId) return;
+  const store = tx.objectStore("posts");
+  let range: IDBKeyRange | undefined;
+  for (;;) {
+    const rows: StoredPrivatePost[] = await idbRequest(store.getAll(range, batchSize));
+    visit(rows);
+    if (!batchSize || rows.length < batchSize) return;
+    range = IDBKeyRange.lowerBound(rows[rows.length - 1]!._id, true);
+  }
+}
+
 export async function getAllPrivatePosts(
   viewerId: string,
   target?: Window & typeof globalThis,
 ): Promise<StoredPrivatePost[]> {
-  if (!viewerId) {
-    return [];
-  }
   try {
-    const db = await openDb(target);
-    const storedViewer = await readViewerId(db);
-    if (storedViewer !== viewerId) {
-      return [];
-    }
-    const tx = db.transaction("posts", "readonly");
-    const rows = await idbRequest(tx.objectStore("posts").getAll());
-    return Array.isArray(rows) ? (rows as StoredPrivatePost[]) : [];
+    let posts: StoredPrivatePost[] = [];
+    await scanPrivateIndex(viewerId, (rows) => { posts = rows; }, target);
+    return posts;
   } catch {
     return [];
   }

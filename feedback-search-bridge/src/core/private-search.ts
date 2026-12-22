@@ -390,8 +390,12 @@ function partitionQuotes(query: string): { phrases: string[]; terms: string } {
 }
 
 function scorePlain(text: string, query: string): number {
-  const hay = text.toLowerCase();
   const { phrases, terms } = partitionQuotes(query);
+  return scoreParts(text, phrases, contentTokens(terms));
+}
+
+function scoreParts(text: string, phrases: string[], tokens: string[]): number {
+  const hay = text.toLowerCase();
   let score = 0;
   for (const phrase of phrases) {
     if (!phraseMatches(hay, phrase)) {
@@ -399,7 +403,7 @@ function scorePlain(text: string, query: string): number {
     }
     score += hay.includes(phrase.toLowerCase()) ? 120 : 40;
   }
-  for (const raw of contentTokens(terms)) {
+  for (const raw of tokens) {
     const part = scoreToken(text, raw);
     if (part <= 0) {
       return 0;
@@ -957,28 +961,60 @@ function matchesFilters(
   return true;
 }
 
+function textMatcher(
+  body: CannySearchBody,
+  luceneMode: boolean,
+  scores?: Map<string, number>,
+): (post: StoredPrivatePost) => boolean {
+  const query = readString(body.textSearch);
+  if (!query) return () => true;
+  if (luceneMode) {
+    const node = parsePrivateLucene(query);
+    return (post) => !!node && evalPrivate(post.payload, node, post.combinedText);
+  }
+  const { phrases, terms } = partitionQuotes(query);
+  const tokens = contentTokens(terms);
+  if (!phrases.length && !tokens.length) return () => true;
+  return (post) => {
+    const score = scoreParts(post.combinedText, phrases, tokens);
+    if (score <= 0) return false;
+    scores?.set(post._id, score);
+    return true;
+  };
+}
+
 export function filterPrivatePosts(
   posts: StoredPrivatePost[],
   body: CannySearchBody,
   options: LocalSearchOptions,
 ): StoredPrivatePost[] {
-  const query = readString(body.textSearch);
+  const skipAttr = options.ignoreRefinement ?? (options.ignoreBoard ? "board_name" : undefined);
+  const matches = textMatcher(body, options.luceneMode);
   const filters = options.luceneMode ? undefined : body.filters;
-  const skipAttr =
-    options.ignoreRefinement ?? (options.ignoreBoard ? "board_name" : undefined);
-  return posts.filter((post) => {
-    if (query.trim()) {
-      if (options.luceneMode) {
-        const node = parsePrivateLucene(query);
-        if (!node || !evalPrivate(post.payload, node, post.combinedText)) {
-          return false;
-        }
-      } else if (!matchesPlainQuery(post.combinedText, query)) {
-        return false;
-      }
-    }
-    return matchesFilters(post, filters, skipAttr);
-  });
+  return posts.filter((post) => matches(post) && matchesFilters(post, filters, skipAttr));
+}
+
+/** Match text once. An unchecked board can contribute to counts even when it has no visible hits. */
+export function createPrivateSearch(body: CannySearchBody, luceneMode: boolean) {
+  const matches: StoredPrivatePost[] = [];
+  const scores = new Map<string, number>();
+  const matchesText = textMatcher(body, luceneMode, scores);
+  const filters = luceneMode ? undefined : body.filters;
+  const additional: FacetCounts = {};
+  const facets: SearchFacets = { facets: {}, stats: {}, additional };
+  function add(posts: StoredPrivatePost[]): void {
+    const candidates = posts.filter(matchesText);
+    if (filters) countAlternatives(candidates, filters, additional);
+    const selected = candidates.filter((post) => {
+      if (matchesFilters(post, filters, undefined)) return true;
+      // Do not reuse the score if a public hit replaces this excluded local copy.
+      scores.delete(post._id);
+      return false;
+    });
+    facetsFromPosts(selected, facets);
+    for (const post of selected) matches.push(post);
+  }
+  return { add, matches, scores, facets };
 }
 
 /**
@@ -993,18 +1029,23 @@ export function additionalFacetCounts(
   if (luceneMode || !body.filters) {
     return {};
   }
-  const out: FacetCounts = {};
+  return countAlternatives(posts.filter(textMatcher(body, false)), body.filters);
+}
+
+function countAlternatives(
+  candidates: StoredPrivatePost[],
+  filters: FilterState,
+  out: FacetCounts = {},
+): FacetCounts {
   for (const attr of REFINEMENT_ATTRS) {
-    const selected = body.filters.refinements[attr];
+    const selected = filters.refinements[attr];
     if (!Array.isArray(selected) || selected.length === 0) {
       continue;
     }
     const selectedSet = new Set(selected);
-    const bucket: Record<string, number> = {};
-    for (const post of filterPrivatePosts(posts, body, {
-      luceneMode: false,
-      ignoreRefinement: attr,
-    })) {
+    const bucket = out[attr] ?? {};
+    for (const post of candidates) {
+      if (!matchesFilters(post, filters, attr)) continue;
       const values = refinementValues(post.payload, attr);
       if (values.some((value) => selectedSet.has(value))) {
         continue;
@@ -1018,9 +1059,7 @@ export function additionalFacetCounts(
         bucket[value] = (bucket[value] ?? 0) + 1;
       }
     }
-    if (Object.keys(bucket).length > 0) {
-      out[attr] = bucket;
-    }
+    if (Object.keys(bucket).length > 0) out[attr] = bucket;
   }
   return out;
 }
@@ -1076,14 +1115,16 @@ export function sortHits(
   query: string,
   combinedTextOf?: (hit: Record<string, unknown>) => string,
   luceneMode = false,
+  scores?: ReadonlyMap<string, number>,
 ): Record<string, unknown>[] {
   const hasQuery = query.trim().length > 0;
   const resolved = sort.trim() || (hasQuery ? "relevance" : "newest");
   const asc = sortAscending(resolved, hasQuery);
+  const relevance = resolved === "relevance" || resolved === "relevance_desc";
   const decorated = hits.map((hit, index) => ({
     hit,
     index,
-    key: sortKey(
+    key: (relevance ? scores?.get(readString(hit._id)) : undefined) ?? sortKey(
       hit,
       resolved,
       query,
@@ -1107,6 +1148,7 @@ export function mergeSearchHits(
   sort: string,
   query: string,
   luceneMode = false,
+  scores?: ReadonlyMap<string, number>,
 ): Record<string, unknown>[] {
   const byId = new Map<string, Record<string, unknown>>();
   const textById = new Map<string, string>();
@@ -1134,6 +1176,7 @@ export function mergeSearchHits(
       return (id && textById.get(id)) || buildCombinedText(hit);
     },
     luceneMode,
+    scores,
   );
 }
 
@@ -1150,9 +1193,10 @@ export function paginateMergedHits(
   };
 }
 
-export function facetsFromPosts(posts: StoredPrivatePost[]): SearchFacets {
-  const facets: FacetCounts = {};
-  const stats: FacetStats = {};
+export function facetsFromPosts(
+  posts: StoredPrivatePost[],
+  { facets, stats }: SearchFacets = { facets: {}, stats: {} },
+): SearchFacets {
   const bump = (attr: string, value: string): void => {
     if (!value) {
       return;
