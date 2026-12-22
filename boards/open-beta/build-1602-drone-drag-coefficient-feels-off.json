@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "67d3783fa2b4221ca73c5d1f",
-  "aiCategories": [
-    "loc.pc-client",
-    "open-beta",
-    "platforms.pc.steam",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-07-09T23:35:26.530604Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -224,6 +218,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-14T00:28:47.125Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "On the drone there seems to be a drag model based on the drones velocity vector as respects to the orientation of the drone. This a rad feature as you would feel more drag when the drone is flat compared to the drone being sideways.\n\nI believe the difference between the drag coefficient of the least exposed surface area to most exposed area is too high.\n\nFor instance, if you are falling sideways you gain significant speed which feels alright, but once you flip your drone flat out of that fall, it's like you pulled a parachute.\n\nVideo for reference: https://www.youtube.com/watch?v=P13cuSiHPGg\n\nThe over exaggerated drag is also affecting thrust performance as well as the ability to maintain momentum.\n\nI can see the use case of having such high and significant drag for filming and the use case of people that are using the drone more as a toy and less as a performance machine. Therefore the ability to adjust this coefficient could be very rad. I understand that there is already a drag slider, but the addition of this editable coefficient could open up more use cases for the drone.",
@@ -240,14 +235,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d3783fa2b4221ca73c5d1f/1464069329.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d3783fa2b4221ca73c5d1f/656877571.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:59:08.698Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "open-beta",
+    "platforms.pc.steam",
+    "client.camera"
+  ],
   "title": "Build: 1602, Drone Drag Coefficient Feels Off",
   "trendingScore": 2951.1637123991404,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63a168b7d97a3f4ef080371e",
-  "aiCategories": [
-    "loc.login",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-10T14:41:16.804866Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-20T07:48:07.299Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The in-game keyboard used for text entry for login (both username and password) are inconsistent with the functionality of the chatbox. In particular, the way capitalization works is inconsistent- on the login keyboard the capitalization key is treated like 'caps lock', while the chatbox treats the key as 'shift' for 1 click or 'caps lock' if you double click.\n\nThis means for people who just have 1 capitol letter in a row in their username need to hit 'caps', enter the 1 letter. and then hit 'caps' again, when the much quicker and simpler way of doing it would be brining its functionality in-line with the chatbox keyboard. This way, it'd be much less cumbersome for people to type in their username/password, while also bringing consistent functionality between all text-fields",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-20T07:48:07.300Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.login",
+    "client.chatbox"
+  ],
   "title": "[1275] Log-In Keyboard has inconsistent functionality to Chatbox Keyboard",
   "trendingScore": 2951.4931990674604,
   "urlName": "1275-log-in-keyboard-has-inconsistent-functionality-to-chatbox-keyboard",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

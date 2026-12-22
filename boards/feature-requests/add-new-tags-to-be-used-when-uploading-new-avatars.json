@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62e68d128a62f944b2200be0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:04:53.494902Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-31T14:09:22.403Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Theres a couple canny threads asking for avatar search without anything in depth to the post. This was what made sense to me to make avatar searching possible without stepping toes of people who don't want their avatars they made public to be searchable. Everyone should feel like they have something to come out of a new tagging system. People who want avatar worlds to be relevant. People who want to be able to share avatars with close friends but not the world. People who want to stare at a mirror and grab a meme avatar really quick when a joke would come up, and not have to world hop, grab the avatar, come back and hope the conversation hasn't moved when they return.\n-----\nWhen uploading avatars you can tag it for an outdated system that never got used, see: tagging an avatar as nsfw before uploading. It would be great if that system could be overhauled and be more useful. \nPrivate- standard: Nothing changes. The way private avatars currently work. They cannot be cloned. All previously uploaded private avatars get tagged as standard.\nPrivate- friends: Private avatar, but can be cloned by friends of the original uploader. Example: Sally420 uploads private avatar with optional friends tag. King69 is friends with sally420 and can clone the avatar if sally420 has cloning enabled.  Lizzy88 is friends with King69 but not Sally420, Lizzy88 cannot clone the avatar.\nPrivate- pedestal: Standard private avatar that cannot be cloned from the user. Avatar can be linked to a pedestal in a world that only has been created by the uploader. Avatar can be cloned from pedestal only, but cannot be cloned from users. Example: Sally420 uploads private avatar with optional pedestal tag. Sally420 also has a world and links the avatar to a pedestal in Sally420's world. King69 joins Sally420's world and clones the avatar by clicking on the pedestal. Lizzy88 see's King69 in a world and notices Lizzy88 cannot clone the avatar, even if King69 has clonign enabled.. King69 drops an portal to Sally420's world where Lizzy88 can then find the pedestal and clone the avatar.\nPublic- standard: Nothing changes. The way public avatars work. Can only be cloned if a user has cloning enabled. All previously uploaded public avatars get tagged as standard.\nPublic- pedestal: Public avatar that cannot be cloned. Avatar can be linked to a pedestal in a world from any user that has the avatars ID. Example: Sally420 uploads public avatar with optional pedestal tag. Sally420 gives King69 the avatar ID of the avatar. King69 points a pedestal in his world to Sally420's avatar. Lizzy88 finds King69 in a world and notices Lizzy88 cannot clone the avatar, even if King69 has cloning enabled. King69 drops a portal to King69's world where Lizzy88 can then find the pedestal and clone the avatar.\nPublic- friends: Public avatar that can only be cloned by friends and friends of friends. Example: Sally420 uploads public avatar with optional friends tag. King69 is friends with sally420 and can clone the avatar if sally420 has cloning enabled. Lizzy88 is friends with king69, but not sally420. Lizzy88 can clone the avatar if King69 has cloning enabled.\nPublic- searchable: Public avatar that can be searched from a new menu. Similar to world searching, you can search by avatar name or author name. When searching you'll see the name and thumbnail uploaded with the avatars and clicking on an avatar wil load its 3d preview. To prevent server overburden, only one search can be made every 15 seconds, and cloning an avatar in the search menu would incur a minute long cooldown from cloning again from the search menu.",
   "error": null,
@@ -94,11 +91,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62e68d128a62f944b2200be0/2008635511.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-07-31T14:09:22.403Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Add new tags to be used when uploading new avatars.",
   "trendingScore": 2951.5516323743386,
   "urlName": "add-new-tags-to-be-used-when-uploading-new-avatars",
@@ -117,7 +119,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -150,7 +152,7 @@
       "alias": "Arctic lime Zebra",
       "aliasID": "65c279aded6eefce4c46a77a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/938abe7718cafd35c7a4ba08125bae2b.png",
+      "avatarURL": "https://canny-assets.io/images/ae5b53330d53775856f8f55ba0f0f1d6.png",
       "companies": [],
       "name": "Fizzytaco",
       "urlName": null,
@@ -172,7 +174,7 @@
       "alias": "Iced lavender Crow",
       "aliasID": "65c28083ed6eefce4c570d77",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/90b0e9c55adaccaec8a48f8747c4f5f3.png",
+      "avatarURL": "https://canny-assets.io/images/0e8fa9779d3b4d27afedea5fc9049f09.png",
       "companies": [],
       "name": "Tran Fox",
       "urlName": null,

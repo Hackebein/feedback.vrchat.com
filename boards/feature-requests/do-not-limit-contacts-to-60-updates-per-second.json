@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66930275ed6552976337f0fa",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-10-21T20:37:19.483021Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-13T22:40:53.391Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "VRC's ContactManager limits contact updates to once every 0.0166 seconds, which seems arbitrary as it negatively impacts the behaviour of contacts only for users with better performing systems. This update limit causes tracking systems using contacts to look \"jittery\" at higher framerates, as the tracking cannot update as fast as the game is rendering.\n\nPlease remove this contact update timer and just run them on every frame.",
@@ -99,11 +96,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66930275ed6552976337f0fa/303443827.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-10-21T20:33:29.071Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Do not limit contacts to 60 updates per second",
   "trendingScore": 2964.1308567396904,
   "updatedBy": null,

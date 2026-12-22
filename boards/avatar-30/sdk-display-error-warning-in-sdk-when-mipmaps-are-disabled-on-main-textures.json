@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65bb425c03d51886dc03fdf2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T14:08:16.245338Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -47,7 +43,7 @@
         "alias": "Given Tyrannosaurus",
         "aliasID": "65c26ed9ed6eefce4c853d21",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cc5b02d1c21e102a6094861ba0f19a39.png",
+        "avatarURL": "https://canny-assets.io/images/d97cc75c4c3e0d37b9880cb54996c4b6.png",
         "created": "2022-12-01T22:06:37.705Z",
         "name": "Vesturo",
         "serviceAccount": false,
@@ -162,6 +158,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-02-01T07:03:56.088Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Mipmaps are an important technique used in computer graphics to lower the cost of rendering high resolution textures at oblique/glancing angles or great distances. They store progressively smaller, filtered versions of the main, higher resolution texture. As the size of a surface in real screen pixels becomes smaller, a higher mipmap level is used, resulting in both a reduction in visible aliasing (due to containing an average of the higher resolution texture contents) and an increase in performance (as the lower-resolution mipmaps fit better into the GPU cache, increasing rendering throughput).\n\nMipmaps are great! Unity enables mipmaps by default. On PC, they're essential if you use large textures. And on Quest, having mipmaps can have a big positive impact on performance!\n\nHowever, mipmaps cost a small amount of memory, and it has become commonplace for people who do not understand or care about the performance implications to recommend disabling mipmaps to save on memory, thus causing the GPU cache to be thrashed and various other negative effects.\n\nAs the SDK currently recommends people reduce their avatars' memory usage by any means necessary, it's created this incentive to disable an important performance optimization. The solution I propose is for the SDK to also provide feedback and some light restraints on mipmap settings. \n\nHowever, it should not force the usage of mipmaps for all textures, as there are many important cases where mipmaps are not useful or harmful due to their extra data not being necessary, or causing calculations to become inaccurate. \n\nFor instance, a common technique in both stylised cel shaders and realistic shaders is to use look-up textures for things like toon lighting ramps, specular/fresnel distributions, and other types of data which does not benefit from mipmapping. For advanced users, textures are really just a data source, and mipmaps are wasted if data you're reading doesn't benefit from them.\n\nAlso, this proposal is geared entirely towards avatars. While worlds are technically not any different from avatars in how mipmaps affect things, individual avatars will always use unique textures, while only one world exists at a time. \n\nHere is what I recommend:\n\n### On PC:\n\nShow a Warning if a texture meets all of the following conditions\n\n1. is above a size threshold (suggested: 256x256) \n\n2. does not have mipmapping enabled\n\n3. is not a render texture, custom render texture, or similar\n\nShow an Error if a texture meets all of the following conditions\n\n1. is assigned to a texture slot with the following name: _MainTex, _MetallicGlossMap, _BumpMap, _ParallaxMap, _OcclusionMap, _EmissionMap, _DetailMask, _DetailAlbedoMap, _DetailNormalMap\n\n2. is above a size threshold (suggested: 1024x1024) \n\n3. does not have mipmapping enabled\n\n### On Quest/Mobile/Android:\n\nShow a Warning if a texture meets all of the following conditions\n\n1. is above a size threshold (suggested: 256x256) \n\n2. does not have mipmapping enabled\n\nShow an Error if a texture meets all of the following conditions\n\n1. is above a size threshold (suggested: 512x512) \n\n2. does not have mipmapping enabled\n\nThe PC recommendations are designed to be permissive, and only stop users from using textures without mipmapping in places that would cause issues under normal circumstances. It can't cover all cases, but it shouldn't try. Render textures are excluded from the warnings as they require mipmaps to be generated at runtime, which has its own performance impact.\n\nThe Android recommendations are a bit more heavy handed, as custom shaders don't exist for Android avatars and the performance impact is more notable. \n\nThanks for reading!",
@@ -181,11 +178,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65bb425c03d51886dc03fdf2/463042332.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 79,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-02-05T17:08:48.146Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "[SDK] Display Error/Warning in SDK when mipmaps are disabled on main textures",
   "trendingScore": 2951.1936736329226,
   "updatedBy": "5d21c1a8154b187933d51a3e",

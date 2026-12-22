@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "638cfc5a1fd61c32dcc468ed",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T20:19:55.280886Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Unlikely Emu",
     "aliasID": "65c282bbed6eefce4caf92a4",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/89711696e2b573a62aea01cebfa51e8a.png",
+    "avatarURL": "https://canny-assets.io/images/8527eb8bb480eec96e83dfb680229380.png",
     "created": "2020-12-06T23:21:09.190Z",
     "name": "Smash-ter",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-04T20:00:26.820Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Even though there is a green screen filter in VRChat (idk why the blue screen filter is gone), VRChat also has a transparency filter. Chroma keying the greenscreen at times can produce artifacts when editing footage, and currently it is difficult to record with a transparent background. Like there are options to change the camera's resolution, I feel in game recording could be done. Unity's own Unity Recorder has support for transparent recording using the .mov format, and I thing it would be a good idea to try and add options to record in game since recording with an alpha background seems to be difficult if not impossible with OBS.\n\nAnother thing that would be nice to have is also the ability to use a system like CineMachine in VRChat to create dolly tracks to improve story telling and make shots less static. On top of this, users would be able to either have it do an automatic track or a manual track control. To control this users can put dolly markers around the world, up to 8 per pin. Although the drone feature is great the problem would be for self recording, in which you can't account for how things will turn out.\n\nFinally, since the camera was updated a couple of filters are missing, especially the blue screen filter. It may or may not matter to some, but if you have a green character and you are using a green screen this could effect how the character is seen when using Chroma key sampling.\n\nAnyways that's kinda it for what I'm requesting at this time. As someone that makes content for this game I feel having these features will help out in the creation process. I hope others agree.",
   "error": null,
@@ -49,14 +46,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/638cfc5a1fd61c32dcc468ed/624681847.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/638cfc5a1fd61c32dcc468ed/355121501.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-04T20:00:26.820Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Adding more options for the VRChat camera; in-game recording, creating dolly tracks, and more",
   "trendingScore": 2951.496806031746,
   "urlName": "adding-more-options-for-the-vrchat-camera-in-game-recording-creating-dolly-track",

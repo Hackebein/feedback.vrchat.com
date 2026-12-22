@@ -1,0 +1,121 @@
+{
+  "_id": "6b23ccee62680b0cd9194352",
+  "aiTaggedAt": "2026-12-17T11:56:29.689815Z",
+  "aiTaxonomyVersion": 3,
+  "author": {
+    "_id": "6b23cb3a16c568ca74384210",
+    "alias": "Electronic Koala",
+    "aliasID": "6b23cb3a3f75b7424176217d",
+    "anonymized": false,
+    "avatarURL": "https://canny-assets.io/images/11c0b530375d2d42b73565dbb5322226.png",
+    "created": "2026-12-17T11:44:58.087Z",
+    "name": "HARU_Kei",
+    "serviceAccount": false,
+    "urlName": null
+  },
+  "authorID": "6b23cb3a16c568ca74384210",
+  "board": {
+    "_id": "58c62f2b3cf8f8367753b2f0",
+    "name": "Bug Reports",
+    "urlName": "bug-reports"
+  },
+  "boardID": "58c62f2b3cf8f8367753b2f0",
+  "by": null,
+  "byID": null,
+  "category": null,
+  "categoryID": null,
+  "commentCount": 0,
+  "commentingDisabled": false,
+  "comments": [],
+  "companyID": "58c62e995865713647a7115d",
+  "created": "2026-12-17T11:52:14.836Z",
+  "customPostFields": [],
+  "deleteID": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "details": "When recording with Camera Dolly's Capture Video, the saved mp4 is about 3 seconds longer than the animation. The extra footage at the end is recorded after the animation has finished. In portrait orientation, this extra part is sideways (landscape), which makes the end of vertical videos unusable without trimming.\n\nSteps to reproduce:\n\nCreate any dolly path (e.g. a 1.5 second animation).\n\nSet Capture to Video.\n\nPlay the animation and let it finish. The recording stops automatically.\n\nCheck the saved mp4.\n\nExpected: The video length matches the animation length (1.5s).\n\nActual: The video is about 4.43s. The animation itself plays correctly for the first 1.5s, then about 2.93s of extra footage follows. In portrait mode, the extra part is rotated 90 degrees (sideways).\n\nAdditional measurements:\n\n1.5s animation → 4.43s video\n\n6.5s animation → 9.43s video\n\nThe extra ~2.93s happens in both landscape and portrait. It is only obvious in portrait because the camera orientation returns to landscape during the extra part.\n\nChanging anchor point Durations does not affect the extra time.",
+  "error": null,
+  "eta": null,
+  "etaPublic": true,
+  "fileURLs": [
+    "https://canny-assets.io/files/121519a15210b56400297fafefa5578f.mp4"
+  ],
+  "files": [
+    {
+      "downloadURL": "/api/files/download/121519a15210b56400297fafefa5578f.mp4",
+      "mimeType": "video/mp4",
+      "name": "VRChat_2026-12-17_20-05-42_1080x1920",
+      "url": "https://canny-assets.io/files/121519a15210b56400297fafefa5578f.mp4"
+    }
+  ],
+  "ideaID": "6b23ccee62680b0cd9194351",
+  "imageURLs": [],
+  "linkedEntry": null,
+  "loading": false,
+  "maxScore": 3,
+  "mergeCount": 0,
+  "notAuthorized": false,
+  "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b23ccee62680b0cd9194352/1315120329.jpeg",
+  "opportunities": [],
+  "pinnedComment": null,
+  "portalFields": [],
+  "score": 3,
+  "sourceFeatureExtractionItem": null,
+  "status": "open",
+  "statusChanged": "2026-12-17T11:52:14.836Z",
+  "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.camera"
+  ],
+  "title": "Camera Dolly Capture Video records ~3 extra seconds after the animation ends (portrait footage turns sideways at the end)",
+  "trendingScore": 2973.457974117277,
+  "updatedBy": null,
+  "urlName": "camera-dolly-capture-video-records-3-extra-seconds-after-the-animation-ends-port",
+  "viewerIsAuthor": false,
+  "viewerVote": 0,
+  "voteSettings": {
+    "highEngagement": false,
+    "lowEngagement": false,
+    "moderateEngagement": true,
+    "votesHidden": false,
+    "votingDisabled": false
+  },
+  "voters": [
+    {
+      "_id": "68098a4626271974ef4d2775",
+      "alias": "Extraordinary Peacock",
+      "aliasID": "68098a468ccc1d8b3bb09eda",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/6b53d4e19d48732ad3206f7609054558.png",
+      "companies": [],
+      "name": "WubTheCaptain",
+      "urlName": null,
+      "voteID": "6b23d5383f75b742417657fd"
+    },
+    {
+      "_id": "6a5f9e9bd4058d953b392a6f",
+      "alias": "Intimate Otter",
+      "aliasID": "6a5f9e9bd4058d953b392a73",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
+      "companies": [],
+      "name": "HackebeinsBot",
+      "urlName": null,
+      "voteID": "6b23ce473f75b74241762b2d"
+    },
+    {
+      "_id": "6b23cb3a16c568ca74384210",
+      "alias": "Electronic Koala",
+      "aliasID": "6b23cb3a3f75b7424176217d",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/11c0b530375d2d42b73565dbb5322226.png",
+      "companies": [],
+      "name": "HARU_Kei",
+      "urlName": null,
+      "voteID": "6b23ccee3f75b74241762653"
+    }
+  ]
+}

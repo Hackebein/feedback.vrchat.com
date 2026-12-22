@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "687fcc90a962dab44328f0ff",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-07-09T22:56:53.875177Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -213,6 +209,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-22T17:38:24.788Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Any of my worlds and concerts using the VRCMIDI player is not working and a udonbehavior crashes when its trying to start a MIDI player. Easy way to confirm is by going to UASRF, hit play on any level, if the music does not start when opening the first door then it has crashed and the weapon wont fire. the crash is logged as well.\n\nAffected worlds:\n\nUASRF: wrld_dd9d5e27-ec2f-4cc0-864e-ed5b622ad406\n\nDuoBeat: wrld_ebc06158-da47-4454-ba65-8e3248bd3bef\n\nIridescence: wrld_c6db3f02-d2c8-406c-a808-c5b53be0cc7e\n\nRefulgent: wrld_f17af36e-3f95-4602-8888-993ffc3e3e48",
@@ -232,11 +229,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/687fcc90a962dab44328f0ff/910315484.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:58:12.147Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[1647] Udonbehavior crashes on \"VRCMidiPlayer Play\"",
   "trendingScore": 2951.164973414352,
   "updatedBy": null,

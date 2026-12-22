@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "609973db2086f82dc9e680e3",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "loc.in-world",
-    "platforms.standalone-vr.quest",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T14:16:11.937120Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -162,6 +156,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-10T17:56:43.504Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you re-enter a world that you have cached on Quest, the background audio will not play.\nRepro steps:  Load into a world with background audio (for example, Summer Solitude).  Observe background audio.  Load another world with background audio (Le Froge Ponde).  Now go back to a new instance of Summer Solitude.  No audio.  Go back to Le Froge Ponde.  No audio.  Audio sources that are stopped and started again play normally, but play on start audio enabled at world start does not. \nThis also happens with audio sources disabled, but are enabled with a Start udon behavior.\n\nThis was with a Quest 2.",
   "error": null,
@@ -179,11 +174,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-05-10T18:19:00.344Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "loc.in-world",
+    "platforms.standalone-vr.quest",
+    "audio.voice"
+  ],
   "title": "[1093] Quest: audio sources that play at start will not play if world is cached",
   "trendingScore": 2951.6233393121693,
   "urlName": "1093-quest-audio-sources-that-play-at-start-will-not-play-if-world-is-cached",

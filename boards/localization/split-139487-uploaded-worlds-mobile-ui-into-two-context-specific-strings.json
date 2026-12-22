@@ -1,9 +1,5 @@
 {
   "_id": "69ac11823288240fbf2559eb",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-25T13:29:28.933245Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -114,6 +110,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-07T11:52:34.120Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# The issue\n\nCurrently, string ID 139487 \"Uploaded Worlds\" is used in two distinct contexts:\n\n- Context A: Worlds uploaded by another user (e.g., viewing someone else's profile)\n\n- Context B: Worlds uploaded by myself (e.g., viewing my own profile)\n\nIn Japanese, these two contexts require grammatically different constructions due to the distinction between passive and active voice:\n\n- Context A requires the passive form: 「アップロードされたワールド」 (\"Worlds that were uploaded\") — describing what someone else has done.\n\n- Context B requires the active form: 「アップロードしたワールド」 (\"Worlds I uploaded\") — describing an action I performed myself.\n\nSince only a single translation can be set for this string, translators are forced to pick one form. Currently, the active form is used for both contexts, which causes a grammatical and contextual mismatch when viewing another user's profile.\n\n# Request\n\nPlease split string 139487 into two separate strings, each guaranteed to appear only in its respective context, so that both can be accurately translated.",
@@ -130,14 +127,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69ac11823288240fbf2559eb/675863209.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69ac11823288240fbf2559eb/695216981.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-06-25T12:17:20.970Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "Split 139487 \"Uploaded Worlds\" (Mobile UI) into two context-specific strings",
   "trendingScore": 2951.1761894890633,
   "updatedBy": null,
@@ -157,7 +159,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

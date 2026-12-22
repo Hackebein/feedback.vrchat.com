@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "658c9e35d7607ff084c32509",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:34:11.843996Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -250,6 +246,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-27T21:59:17.760Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Invite requests sent to a user in an invite only instance who is not the instance creator cannot be accepted, however the GUI doesn't show this.\n\nThe check-mark to accept the invite does not animate like the rest of the QM's UI, and can't be interacted with.\n\nThis can lead users to believe they accepted an invite request when in reality, they haven't.\n\nUnable to test on Quest or Pico",
@@ -266,14 +263,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/658c9e35d7607ff084c32509/1452617714.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/658c9e35d7607ff084c32509/852650782.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 59,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-04-25T20:37:57.530Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "[1390] Invite requests sent to users in invite-only dont show as unacceptable",
   "trendingScore": 2951.519544648251,
   "updatedBy": null,

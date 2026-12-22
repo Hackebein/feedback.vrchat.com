@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "670bb43389df784b49342181",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "worlds.persistence",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-10T16:03:57.619436Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Iced lavender Crow",
     "aliasID": "65c28083ed6eefce4c570d77",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/90b0e9c55adaccaec8a48f8747c4f5f3.png",
+    "avatarURL": "https://canny-assets.io/images/0e8fa9779d3b4d27afedea5fc9049f09.png",
     "created": "2021-03-16T11:31:58.052Z",
     "name": "Tran Fox",
     "serviceAccount": false,
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-13T11:51:15.310Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Would be nice if a component was introduced to the SDK that would set the Network ID of a GameObject automatically when uploading / regenerating IDs for the sake of convenience and consistency.\n\nRequesting this because PlayerObject Persistence requires the same Network ID for the data to be loaded, currently regenerating network IDs doesn't guarantee the same ID for the PlayerObject which can result in losing the saved data in the PlayerObject.  \n\nHoping for something like this to address this comment regarding the Network ID Utility in the #open-beta-persistence channel https://discord.com/channels/189511567539306508/1294086083524432022/1294170696703934484",
@@ -51,14 +47,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/670bb43389df784b49342181/1818205693.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/670bb43389df784b49342181/1411290671.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-13T11:51:15.310Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "worlds.persistence",
+    "sdk.vrcsdk"
+  ],
   "title": "Add a Component to set the Network ID of a GameObject when Uploading / Regenerating IDs",
   "trendingScore": 2961.533672308594,
   "updatedBy": null,

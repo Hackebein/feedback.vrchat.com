@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60138ee24d945a708da56473",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T00:03:14.721338Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Competent Lion",
     "aliasID": "65c26da3ed6eefce4c4d070a",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/017210dc15b7e6f846daedb085c1a00a.png",
+    "avatarURL": "https://canny-assets.io/images/869dd5fba827588c8c0ea12d2f9825dd.png",
     "created": "2020-08-07T11:17:26.977Z",
     "name": "gallium",
     "serviceAccount": false,
@@ -346,7 +341,7 @@
         "alias": "Competent Lion",
         "aliasID": "65c26da3ed6eefce4c4d070a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/017210dc15b7e6f846daedb085c1a00a.png",
+        "avatarURL": "https://canny-assets.io/images/869dd5fba827588c8c0ea12d2f9825dd.png",
         "created": "2020-08-07T11:17:26.977Z",
         "name": "gallium",
         "serviceAccount": false,
@@ -440,6 +435,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-29T04:28:18.656Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "What is expected: A shader with all the same properyu names as Unity Standard would have the associated values get mapped correctly when shaders are blocked.\nWhat happens: Not all are properly passed on, such as _MetallicGlossMap and _SpecGlossMap, when shaders are blocked, resulting in an incorrect material configuration.\nHere is a list of the main inputs for the unity standard shader included with unity 2018.4.20\nhalf4       _Color;\nhalf        _Cutoff;\nsampler2D   _MainTex;\nfloat4      _MainTex_ST;\nsampler2D   _DetailAlbedoMap;\nfloat4      _DetailAlbedoMap_ST;\nsampler2D   _BumpMap;\nhalf        _BumpScale;\nsampler2D   _DetailMask;\nsampler2D   _DetailNormalMap;\nhalf        _DetailNormalMapScale;\nsampler2D   _SpecGlossMap;\nsampler2D   _MetallicGlossMap;\nhalf        _Metallic;\nfloat       _Glossiness;\nfloat       _GlossMapScale;\nsampler2D   _OcclusionMap;\nhalf        _OcclusionStrength;\nsampler2D   _ParallaxMap;\nhalf        _Parallax;\nhalf        _UVSec;\nhalf4       _EmissionColor;\nsampler2D   _EmissionMap;\nIf present in a blocked shader these should be mapped to Unity Standard.",
   "error": null,
@@ -458,11 +454,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60138ee24d945a708da56473/1541962253.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 188,
   "sourceFeatureExtractionItem": null,
   "status": "interested",
   "statusChanged": "2023-06-02T17:58:33.562Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers",
+    "avatars.upload-performance"
+  ],
   "title": "Not all Unity Standard Shader paramaters properly fall back when shaders are blocked",
   "trendingScore": 2952.2808541107497,
   "urlName": "not-all-unity-standard-shader-paramaters-properly-fall-back-when-shaders-are-blo",

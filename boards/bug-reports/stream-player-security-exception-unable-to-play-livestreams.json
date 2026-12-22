@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d70c722c20ae261dd868b4b",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-13T01:49:05.187968Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,7 +76,7 @@
         "alias": "Frozen Emu",
         "aliasID": "65c29c85ed6eefce4c8ccad4",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/02280587074a5f85ba0e7046d47d8008.png",
+        "avatarURL": "https://canny-assets.io/images/7160e8de58d81278f64ea5f230cba6d4.png",
         "created": "2018-08-21T16:09:13.064Z",
         "name": "Lyuma",
         "serviceAccount": false,
@@ -243,6 +239,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-05T08:28:18.364Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When entering a Stream (Twitch) link to the VRC_SyncVideoPlayer player ( https://docs.vrchat.com/docs/vrc_syncvideoplayer ), this error is occurring in my world:\n\n2019.09.05 02:28:55 Exception  -  SecurityException: Unknown type: VRCSDK2.VRC_SyncVideoStream+VideoSyncType\n\nI suspect this is caused by the latest security patch as this was working fine yesterday and nothing has changed on this setup for months.\n\nI tested on the iwaSync player and it seems to work still; it also works if I enable the stream screen and audio before uploading and entering the URL.\nI suspect it's something to do with the internal SetSyncType that it does when trying to guess the type based on the parsed URL, but somehow only breaks when the screen is disabled.  The video player component itself is always active; only screen and audio are disabled at first.\n\nBuild: 848\nSample World: https://vrchat.com/home/launch?worldId=wrld_51b5ed85-c311-4d9a-a987-5512168c2d13\n\n------------------------------\nFull Error: \n2019.09.05 03:08:22 Log        -  [VRC_TriggerInternal] 38.17269 CustomTriggers via PowerOn:Custom executing ActivateCustomTrigger\n2019.09.05 03:08:22 Exception  -  SecurityException: Unknown type: VRCSDK2.VRC_SyncVideoStream+VideoSyncType\nVRCSDK2.VRC_Serialization+NetworkSurrogateSelector.GetSurrogate (System.Type type, StreamingContext context, ISurrogateSelector& selector)\nSystem.Runtime.Serialization.Formatters.Binary.ObjectReader.ReadTypeMetadata (System.IO.BinaryReader reader, Boolean isRuntimeObject, Boolean hasTypeInfo)\nSystem.Runtime.Serialization.Formatters.Binary.ObjectReader.ReadObjectInstance (System.IO.BinaryReader reader, Boolean isRuntimeObject, Boolean hasTypeInfo, System.Int64& objectId, System.Object& value, System.Runtime.Serialization.SerializationInfo& info)\nSystem.Runtime.Serialization.Formatters.Binary.ObjectReader.ReadObject (BinaryElement element, System.IO.BinaryReader reader, System.Int64& objectId, System.Object& value, System.Runtime.Serialization.SerializationInfo& info)\nSystem.Runtime.Serialization.Formatters.Binary.ObjectReader.ReadObject (BinaryElement element, System.IO.BinaryReader reader, System.Int64& objectId, System.Object& value, System.Runtime.Serialization.SerializationInfo& info)\nSystem.Runtime.Serialization.Formatters.Binary.ObjectReader.ReadNextObject (System.IO.BinaryReader reader)\nSystem.Runtime.Serialization.Formatters.Binary.ObjectReader.ReadObjectGraph (BinaryElement elem, System.IO.BinaryReader reader, Boolean readHeaders, System.Object& result, System.Runtime.Remoting.Messaging.Header[]& headers)\nSystem.Runtime.Serialization.Formatters.Binary.BinaryFormatter.NoCheckDeserialize (System.IO.Stream serializationStream, System.Runtime.Remoting.Messaging.HeaderHandler handler)\nSystem.Runtime.Serialization.Formatters.Binary.BinaryFormatter.Deserialize (System.IO.Stream serializationStream)\nVRCSDK2.VRC_Serialization.ParameterDecoder (System.Byte[] dataParameters, Boolean rethrow)\nUnityEngine.MonoBehaviour:StartCoroutine(IEnumerator)\nVRC_TriggerInternal:EMCBAEFNLBL(TriggerEvent)\nVRCSDK2.VRC_Trigger:ExecuteCustomTrigger(String)\nVRCSDK2.VRC_Trigger:TriggerCustom(GameObject, String)\nVRC_EventDispatcherRFC:IAHNGPJGOAM(VrcBroadcastType, Int32, GameObject, String)\nVRC_EventDispatcherRFC:KLGLJIDEDON(VrcEvent, VrcBroadcastType, Int32, Single)\nVRC_EventDispatcherRFC:TriggerEvent(VRC_EventHandler, VrcEvent, VrcBroadcastType, Int32, Single)\nVRC_EventLog:CMMPEDDGDJK(KPDIFJLAEMG, Player)\nVRC.EventReplicator`2:GOHGLBINGNJ(EventType, Boolean, JGNBHMGIPEM)\nVRC.EventReplicator`2:ProcessEvent(EventType, JGNBHMGIPEM)\nVRC_EventLog:LogEvent(VRC_EventHandler, VrcEvent, VrcBroadcastType, Int32, Single)\nVrcSdk2Interface:CBIGFGKEHAF(VRC_EventHandler, VrcEvent, VrcBroadcastType, Int32, Single)\nVRCSDK2.VRC_EventHandler:InternalTriggerEvent(VrcEvent, VrcBroadcastType, Int32, Single)\nVRCSDK2.VRC_EventHandler:TriggerEvent(VrcEvent, VrcBroadcastType, GameObject, Single)\nFIFGGDLAKKG:MoveNext()\nUnityEngine.MonoBehaviour:StartCoroutine(IEnumerator)\nVRC_TriggerInternal:EMCBAEFNLBL(TriggerEvent)\nVRCSDK2.VRC_Trigger:ExecuteCustomTrigger(String)\n2019.09.05 03:08:25 Log        -  [VRC_TriggerInternal] 41.67351 LoadingSlider_Stream via Loaded:Custom executing ActivateCustomTrigger\n\n------------------------------",
   "error": null,
@@ -261,11 +258,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d70c722c20ae261dd868b4b/1212307339.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-09-05T22:28:10.123Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video"
+  ],
   "title": "Stream Player Security Exception - Unable to play LiveStreams",
   "trendingScore": 2951.6918473925266,
   "urlName": "stream-player-security-exception-unable-to-play-livestreams",

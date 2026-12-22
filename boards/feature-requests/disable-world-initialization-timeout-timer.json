@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6571e090bf7fbcac45756600",
-  "aiCategories": [
-    "loc.loading-screen",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T10:18:06.539514Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-07T15:11:12.455Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In fringe cases, ever since an update in roughly October, users (such as myself) on lower end PCs have been unable to join some large worlds.\n\nWe end up being kicked to Home after spending too long in World Initialization. The issue is, before this update we were able to join and play in this world with 40-60 players without issue. It just took a bit to load in.\n\nSince that update, another bug cropped up, the Boot to Error World bug. To solve that bug, VRC increased the timeout timer. This also fixed the issue of not being able to join the world in question, for one of our players. But not myself or the other.\n\nCombined with the fact that we'd been able to join and play with no issues prior, we're fairly sure that the World Initialization Timeout is the actual cause and not our PCs running out of memory etc.\n\nMy request, on behalf of others in these fringe edge case situations where we KNOW we can run the map and VRChat is just telling us no anyway, we have the ability in the Debug settings to disable the timeout so we can just load in anyway.",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-07T15:11:12.455Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "client.settings"
+  ],
   "title": "Disable World Initialization Timeout Timer",
   "trendingScore": 2951.4211566352515,
   "updatedBy": "5f990215853cba095a1bd56e",

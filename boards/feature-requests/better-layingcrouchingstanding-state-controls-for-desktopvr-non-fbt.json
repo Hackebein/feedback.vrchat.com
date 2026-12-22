@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5bb8f9ee0e9dd349e35ce3af",
-  "aiCategories": [
-    "loc.in-world",
-    "client.controls",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-14T13:50:24.924875Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-10-06T18:07:42.486Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I was wondering if you could add Desktop crouching (more of a \"prone\" state, TBH) to non-FBT VR, and maybe clarify \"Standing/Sitting Play\". I often play the game in my chair, but turn on \"Standing\" anyways, because I don't want to look crouched, except when I do. Maybe even make laying down on back possible for non-FBT? A longshot that would require a serious overhaul of the game's IK/animation systems, but it seems possible.\n\nThe new states would be something like:\n-Standing\n-Crouching\n-Prone (down on stomach/crawling, similar to desktop crouch)\n-Laying (down on back, like you can do with FBT)\n",
   "error": null,
@@ -92,11 +88,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-10-06T18:07:42.486Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.controls",
+    "avatars.fbt"
+  ],
   "title": "Better Laying/Crouching/Standing state controls for Desktop/VR (non-FBT)",
   "trendingScore": 2953.5880465985942,
   "urlName": "better-layingcrouchingstanding-state-controls-for-desktopvr-non-fbt",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62e33a5f36354d45045a3a24",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T21:36:14.240282Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,7 +36,7 @@
         "alias": "Average Loon",
         "aliasID": "65c28318ed6eefce4cbdb922",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/5e9e56b40ba74fb6413337fc4a41c034.png",
+        "avatarURL": "https://canny-assets.io/images/0d220b251bf4d112c09495188ae07ae0.png",
         "created": "2020-10-16T23:02:15.960Z",
         "name": "Faxmashine",
         "serviceAccount": false,
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-29T01:39:43.017Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This forum post (https://ask.vrchat.com/t/developer-update-28-july-2022/10346) announced that there are plans to introduce avatar hiding to improve performance. I like this feature, however, I propose a slight change to the idea:\nI would like it to hide a specific number of avatars, instead of just by distance.\n- It would scale with how spread out people are in the world. \n- Performance would be more consistent across worlds.\n- I think it would be relatively easy to implement (I think).\n- Making the user able to increase this number would have a similar effect as being able to increase the radius.\n(e.g. In a small club it would only show the closest 15 avatars. In a big open area it would also show the 15 closest avatars, except you would be able to see them far away and still keep performance).",
   "error": null,
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-07-29T01:39:43.018Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Avatar Distance Hiding Change Proposal",
   "trendingScore": 2951.5554346064814,
   "urlName": "avatar-distance-hiding-change-proposal",

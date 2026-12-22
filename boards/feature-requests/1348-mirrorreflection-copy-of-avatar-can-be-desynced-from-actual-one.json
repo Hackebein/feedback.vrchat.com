@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "650bb5b06de9c08d8ceaef95",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T15:54:41.898414Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -445,6 +441,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-21T03:17:04.503Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "\"for performance reasons the mirrorreflection copy of your avatar is now disabled when you are not looking at any mirrors\"\n\nIn situations where an avatar has an animation that always plays when the avatar is loaded, that animation will play in the mirror when the mirror is placed for the first time in a world, even if the avatar has already been loaded minutes ago. Essentially the mirror is desynced from what the player's avatar actually looks like.\n\nMy avatar avtr_89fd6f71-16f4-4dbf-a9ea-1d9b44da8e54 has an animation that plays by default when the avatar is loaded (see attached image), this is a dumb workaround to fix an issue with some of the materials.\n\nIn beta when you load in to a world and place a mirror, that animation will play in the mirror: \n\nhttps://www.youtube.com/watch?v=48GlM4pXkmE",
@@ -463,14 +460,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/650bb5b06de9c08d8ceaef95/994523558.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/650bb5b06de9c08d8ceaef95/1193609222.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-21T15:00:56.062Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "[1348] Mirrorreflection copy of avatar can be desynced from actual one",
   "trendingScore": 2951.430610014881,
   "updatedBy": null,

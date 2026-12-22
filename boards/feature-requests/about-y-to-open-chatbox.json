@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6475dfef4f38670927d4f39f",
-  "aiCategories": [
-    "loc.in-world",
-    "client.controls",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-10T16:15:35.866286Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-05-30T11:37:19.508Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Add a conf to set Y can or can't open the chatbox. \n\nI am a world author. Currently, some functions in the world use the Y key (such as the chat function in the world). After turning on the function, pressing the Y key will still open chatbox. I hope to add a parameter to determine whether chatbox is available.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6475dfef4f38670927d4f39f/1909862395.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 0,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-05-30T11:37:19.508Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.controls",
+    "client.chatbox"
+  ],
   "title": "about Y to open chatbox",
   "trendingScore": 2951.4647140360453,
   "updatedBy": null,

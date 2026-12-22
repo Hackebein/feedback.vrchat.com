@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6021f91977d3ec0edb89aa6c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:25.555096Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-02-09T02:53:13.681Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Decided to check out UdonGraph and started on my first project, of course in an Alpha it did not go without some issue. :) See the following:\nIssue:\n    Chaining the exit flow of one for loop into the entrance flow of another for loop appears to cause bizarre variable read/write errors. The flow of the graph appears correct, but variables/constants are really not being read correctly and based on project-level troubleshooting, may not write correctly either. Even a const string is being read null under some circumstances. The issue persists until I remove the 2nd flow going into the 2nd for loop. Even if I detach the custom event and leave the inexecutable section of graph, the issue persists.\nExpected Behavior:\n    To be able to chain for-loops together without complications.\nThings I tried:\n    Public / Private variables, enable sync on variables, toggled every option I basically could find (yes, great diagnostic tool I know)\nDetails:\n    With the provided example graph, I provided the following stimulus: interact, interact, custom, custom, interact, custom and received the following output:\nFull Event\nLoop 1 - Iteration 0\nLoop 1 - Iteration 1\nLoop 1 - Iteration 2\nNull\nNull\nNull\nNull\nNull\nNull\nFull Event\nLoop 1 - Iteration 0\nLoop 1 - Iteration 1\nLoop 1 - Iteration 2\nNull\nNull\nNull\nNull\nNull\nNull\nPartial Event\nLoop 2 - Iteration 0\nLoop 2 - Iteration 1\nLoop 2 - Iteration 2\nLoop 2 - Iteration 3\nLoop 2 - Iteration 4\nDone\nPartial Event\nLoop 2 - Iteration 0\nLoop 2 - Iteration 1\nLoop 2 - Iteration 2\nLoop 2 - Iteration 3\nLoop 2 - Iteration 4\nDone\nFull Event\nLoop 1 - Iteration 0\nLoop 1 - Iteration 1\nLoop 1 - Iteration 2\nLoop 2 - Iteration 4\nLoop 2 - Iteration 4\nLoop 2 - Iteration 4\nLoop 2 - Iteration 4\nLoop 2 - Iteration 4\nDone\nPartial Event\nLoop 2 - Iteration 0\nLoop 2 - Iteration 1\nLoop 2 - Iteration 2\nLoop 2 - Iteration 3\nLoop 2 - Iteration 4\nDone\nInformation:\n    Project: Fresh Install, No Packages except VRC SDK V3\n     Unity Version:      2018.4.20f1\n     SDK Version Date:   2021.01.28.19.07\n     Serialized Graph: https://pastebin.com/dkXjGgcz",
   "error": null,
@@ -98,14 +95,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6021f91977d3ec0edb89aa6c/94622478.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6021f91977d3ec0edb89aa6c/1808214970.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-02-09T02:53:13.681Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Erroneous Variable Behavior with Chained For-Loops",
   "trendingScore": 2951.4712818138228,
   "urlName": "erroneous-variable-behavior-with-chained-for-loops",
@@ -124,7 +126,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

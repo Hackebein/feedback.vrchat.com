@@ -1,9 +1,5 @@
 {
   "_id": "692d4f4a350171ab54dbaf98",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T22:27:36.190798Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-01T08:18:18.806Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When we use the print camera to take a photo and print it, the print automatically includes useful info: the photographer’s name, the world name, the world creator’s name, and the date the photo was taken. However, sometimes we need to clear our print inventory to make space for new prints, and once a print is deleted, it’s gone for good.\n\nWe can upload photos, but when we print an uploaded photo, it only shows the date it was printed—not the original date the image was taken, even though that information exists in the metadata. I wish we could print uploaded photos with the same metadata (photographer, world, author, original date taken) just like when printing directly from the print camera.",
@@ -52,11 +49,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-01T08:18:18.806Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Uploading photos with metadata should print out the metadata",
   "trendingScore": 2951.238409426263,
   "updatedBy": null,
@@ -76,7 +78,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -87,7 +89,7 @@
       "alias": "Right Hoverfly",
       "aliasID": "66c7f83b3e088c8d6b0e1c00",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/c91fe1e75927c5041601a78f62f7e56d.png",
+      "avatarURL": "https://canny-assets.io/images/49400ea8819f50bcbf5e974dc82e1c13.png",
       "companies": [],
       "name": "Usemame",
       "urlName": null,

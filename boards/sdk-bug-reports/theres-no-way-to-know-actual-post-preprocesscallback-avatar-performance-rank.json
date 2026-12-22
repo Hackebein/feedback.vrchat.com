@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63c537258170842a517f9d7b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T20:00:48.105568Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Wild strawberry Canidae",
     "aliasID": "65c26ed9ed6eefce4c854f57",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/032f03ba3dc3b6cd930c4d97ab158ee5.png",
+    "avatarURL": "https://canny-assets.io/images/438b91631076fbf2110e3c0d3ddf3089.png",
     "created": "2020-02-19T02:48:52.222Z",
     "name": "anatawa12",
     "serviceAccount": false,
@@ -40,7 +36,7 @@
         "alias": "Orchid bloom Marlin",
         "aliasID": "65c26defed6eefce4c5a3685",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/3a9e1e07c735d456375ee5705be5bc37.png",
+        "avatarURL": "https://canny-assets.io/images/484f6fd4a75c317484919d9c369b62d9.png",
         "created": "2022-07-26T05:34:16.920Z",
         "name": "Docteh",
         "serviceAccount": false,
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-01-16T11:38:13.586Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently there's way to know Avatar Performance Rank before build. However, with some tools optimize avatar on the IVRCSDKPreprocessAvatarCallback, the prebuild performance rank is not actual performance rank. So please let me know actual performance rank on upload window.\n\nRelated canny: Request to add hook on calculating pre-building Avatar Performance Rank: https://feedback.vrchat.com/feature-requests/p/sdk-please-provide-hook-on-calculating-pre-building-avatar-performance-rank\n\nP.S. I've made small utility to know actual performance rank. As a workaround, you may use this: https://gist.github.com/anatawa12/a4bb4e2e5d75b4fa5ba42e236aae564d",
   "error": null,
@@ -94,11 +91,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63c537258170842a517f9d7b/689632807.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-01-16T11:38:13.586Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "There's no way to know actual (post-PreprocessCallback) Avatar Performance Rank",
   "trendingScore": 2951.483127820767,
   "urlName": "theres-no-way-to-know-actual-post-preprocesscallback-avatar-performance-rank",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5a8d0ed05a2005300210a958",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.main-menu",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T15:13:47.973483Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -202,6 +197,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-02-21T06:16:48.189Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is a common problem with Unity that really should be fixed by default.\n\nUnity takes input from every joystick like USB device and interprets it as a gamepad. This means users in VR who have other controllers have to unplug everything before playing in order to prevent false inputs.\n\nFor me, my menus constantly scroll up, so I can't select anything in the UI that isn't at the top. You can hear a UI sound effect spamming constantly for as long as the menu is open.\n\nIn my case, I have:\nThrustmaster HOTAS\nUSB MFCDs\nSaitek Combat Flight Pedals\n\nNone of these are gamepads. Please disable gamepad input when motion controls are detected. There is no reasonable use case for using a gamepad and motion controllers at the same time.",
   "error": null,
@@ -218,11 +214,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-08-12T09:42:11.283Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.main-menu",
+    "client.controls"
+  ],
   "title": "All controllers interpreted as gamepads",
   "trendingScore": 2951.116392781085,
   "urlName": "all-controllers-interpreted-as-gamepads",
@@ -241,7 +243,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

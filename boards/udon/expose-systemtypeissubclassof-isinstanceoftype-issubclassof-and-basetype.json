@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e39dd2f100bee63f46f8ce3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:57:10.609241Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -254,6 +250,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-04T21:07:59.512Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It would be nice to have .IsSubclassOf(), .IsInstanceOfType(), .IsSubclassOf(), and .baseType exposed so that we can do type checking at runtime for methods that return generic objects or some base class of a type. At the moment we can only compare types directly, so if we wanted to be completely correct about type checking, we'd need to manually check every potential inherited type which could easily get prohibitively expensive.",
   "error": null,
@@ -269,14 +266,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e39dd2f100bee63f46f8ce3/1242161049.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e39dd2f100bee63f46f8ce3/870418963.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 69,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-09-20T20:38:34.779Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose System.Type.IsSubclassOf(), .IsInstanceOfType(), .IsSubclassOf(), and .baseType",
   "trendingScore": 2951.3511521577384,
   "urlName": "expose-systemtypeissubclassof-isinstanceoftype-issubclassof-and-basetype",

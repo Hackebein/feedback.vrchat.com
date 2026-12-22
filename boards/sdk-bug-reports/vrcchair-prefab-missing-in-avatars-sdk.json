@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65b681b587788ce7c3c9c16b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-14T23:35:25.110518Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Wild strawberry Canidae",
     "aliasID": "65c26ed9ed6eefce4c854f57",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/032f03ba3dc3b6cd930c4d97ab158ee5.png",
+    "avatarURL": "https://canny-assets.io/images/438b91631076fbf2110e3c0d3ddf3089.png",
     "created": "2020-02-19T02:48:52.222Z",
     "name": "anatawa12",
     "serviceAccount": false,
@@ -70,6 +65,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-28T16:32:53.511Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "[Stations used on Avatars section in VRC Station documentation][doc] refers \"The default `VRCChair` prefab included in the SDK\".\n\nHowever, the `VRCChair` prefab is not included in Avatars SDK so \"The default `VRCChair` prefab included in the SDK\" is missing.\n\n~~If we need to copy VRCChar from Worlds SDK, the document should say \"The default VRCChair prefab included in the Worlds SDK\" I think. ~~\n\nEDIT:  I found VRCChar3 from from Worlds SDK is only for worlds sdk, impossible to use with avatars SDK.\n\nHowever, I think it's better to include VRCChar prefab as a sample asset of Avatars SDK.\n\n[doc]: (https://creators.vrchat.com/worlds/components/vrc_station/#stations-used-on-avatars)",
@@ -89,11 +85,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65b681b587788ce7c3c9c16b/288656276.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-04-03T22:03:21.540Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.descriptor"
+  ],
   "title": "VRCChair prefab missing in Avatars SDK",
   "trendingScore": 2951.398705861442,
   "updatedBy": "5e4ca2145f9b3726b3b389e7",

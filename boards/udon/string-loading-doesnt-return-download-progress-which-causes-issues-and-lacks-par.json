@@ -1,9 +1,5 @@
 {
   "_id": "69278fd9012b3209d7f44848",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:36:51.249156Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Electric violet Thrush",
     "aliasID": "65c34de5ed6eefce4cf74218",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/6b309b8f409f8369bece26fb9e50140a.png",
+    "avatarURL": "https://canny-assets.io/images/85b167faa3000e703f200b82d18e7c3d.png",
     "created": "2022-12-28T10:24:59.911Z",
     "name": "Prismic247",
     "serviceAccount": false,
@@ -45,7 +41,7 @@
         "alias": "Given Tyrannosaurus",
         "aliasID": "65c26ed9ed6eefce4c853d21",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cc5b02d1c21e102a6094861ba0f19a39.png",
+        "avatarURL": "https://canny-assets.io/images/d97cc75c4c3e0d37b9880cb54996c4b6.png",
         "created": "2022-12-01T22:06:37.705Z",
         "name": "Vesturo",
         "serviceAccount": false,
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-26T23:40:09.483Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When attempting to use String Loading to download a file through Udon, if for whatever reason the download never completes, neither the success or error functions will be called without any indicator or way to know what's going on. This is different with Image Loading where there's a progress float that tells us the progress of the download.\n\n- https://creators.vrchat.com/worlds/udon/string-loading\n\n- https://creators.vrchat.com/worlds/udon/image-loading\n\nThis causes problems in practice because Udon will be waiting for a callback that will never be called, and we don't know if it's because of slow internet or a failure of the request that hasn't and will never thrown any error. Requesting parity for String Loading to be able to get the download progress, both so we can display the state to users as well as handle the scenario by providing fallback logic.",
@@ -100,14 +97,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69278fd9012b3209d7f44848/603886607.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69278fd9012b3209d7f44848/767257275.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-26T23:40:09.483Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "String Loading doesn't return download progress, which causes issues and lacks parity with Image Loading",
   "trendingScore": 2954.765314015132,
   "updatedBy": "63ac197b13d3c4455e9b6768",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "61e32fb7e0c2d02c465a9026",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-15T19:23:45.154182Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-01-15T20:33:59.154Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Description:\nCamera component fails to render texture when more than one copy of the avatar are in the same instance. The user needs to restart VRchat to fix the issue but it will break again once the conditions are met.\n\nSteps to reproduce:\n• Make a 3.0 public avatar with a camera component on a Game object.\n• Go into a public instance with other users that are not on your friend list.\n• Have them copy the model.\n• At this point, ask them if they can see the camera texture on their model.\n• You can also break yours if you reload into the world.\n\nExpected result:\n •Since Camera are not rendered on non-friend users, they should not break and prevent rendering on the model locally regardless if there are others in the same room.",
   "error": null,
@@ -94,11 +90,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-01-15T20:33:59.154Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "client.camera"
+  ],
   "title": "Camera component fails to render texture when more than one copy of the avatar are in the same instance.",
   "trendingScore": 2951.5859754646167,
   "urlName": "camera-component-fails-to-render-texture-when-more-than-one-copy-of-the-avatar-a",
@@ -117,7 +119,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

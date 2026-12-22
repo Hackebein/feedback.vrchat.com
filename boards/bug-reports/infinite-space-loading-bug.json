@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b2cb592b3f8db6d81618719",
-  "aiCategories": [
-    "loc.loading-screen",
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-12T22:47:40.414209Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-06-22T08:38:42.842Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As mentioned in the title im getting the infinite space screen with nothing appearing or happening. I have tried both VR and non-VR verisons of the game and the following fixes\n\nI have tried:\n\nClearing cache\n\nRemoving the Temp VRChat folder\n\nReinstalling\n\nVerifying game files on steam\n\nThe |cmd /k \"del %TEMP%\\VRChat /q /f /s\"| command fix from the Tupper on the Steam forum\n\nRenaming the .../AppData/LocalLow/VRChat' folder to 'VRChat_bak' and reinstalling VRChat.\n\nAnd also combinations of all of the above.\n\n\nAt this point im all out of options and honestly getting a bit desperate. So if anyone has anything that could be a potential fix for the issue I would love you could help me.",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2018-06-22T19:13:11.959Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "Infinite space loading bug",
   "trendingScore": 2951.7288381101193,
   "urlName": "infinite-space-loading-bug",
@@ -116,7 +118,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

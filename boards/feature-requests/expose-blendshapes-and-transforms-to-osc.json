@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "621807ee18bf9d264bc93cec",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc",
-    "avatars.tracking",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-15T19:27:20.459988Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -42,9 +36,9 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
-        "name": "DrBlackRat",
+        "name": "Rozenix",
         "serviceAccount": false,
         "urlName": null
       },
@@ -108,9 +102,9 @@
           "alias": "Toffee Tortoise",
           "aliasID": "65c26da3ed6eefce4c4d0863",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+          "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
           "created": "2020-12-04T16:04:04.984Z",
-          "name": "DrBlackRat",
+          "name": "Rozenix",
           "serviceAccount": false,
           "urlName": null
         }
@@ -136,9 +130,9 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
-        "name": "DrBlackRat",
+        "name": "Rozenix",
         "serviceAccount": false,
         "urlName": null
       },
@@ -216,9 +210,9 @@
           "alias": "Toffee Tortoise",
           "aliasID": "65c26da3ed6eefce4c4d0863",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+          "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
           "created": "2020-12-04T16:04:04.984Z",
-          "name": "DrBlackRat",
+          "name": "Rozenix",
           "serviceAccount": false,
           "urlName": null
         }
@@ -244,7 +238,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -280,6 +274,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-02-24T22:34:22.679Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Absolutely disappointed by the swing-and-miss implementation of OSC when initially advertised to provide native face/eye-tracking integration. As-is, the current implementation functions no better than prohibited third-party tools, aside from not having to load those libraries. No avatar currently has enough parameter memory to allow for all of the face tracking blend shapes, and it gets too close for comfort if you're trying to get creative with combined animation trees.\nAny plans for giving the API access to the paths for avatar blendshapes/transforms? Without this, you guys are going to continue to fall behind the curve compared to other platforms for compatibility. Documentation states API only has access to the avatar parameters list and control inputs.\n\nEdit: If the concern is that no two tracker APIs are the same (IE: Vive vs Pimax eye trackers), just leave that up to the 3rd-party app we have to sideload to figure out. Seems you've already decided to (somewhat ironically) go the route of relying on 3rd-party software despite using this as a method to get rid of some. Embrace it at this point - but we still need access to these data points to do it right.",
   "error": null,
@@ -295,14 +290,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/621807ee18bf9d264bc93cec/1940967088.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/621807ee18bf9d264bc93cec/494470492.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-02-24T22:34:22.679Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc",
+    "avatars.tracking",
+    "avatars.expressions"
+  ],
   "title": "Expose blendshapes and transforms to OSC",
   "trendingScore": 2951.4903449057542,
   "urlName": "expose-blendshapes-and-transforms-to-osc",

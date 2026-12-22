@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6708708162d2da91b7cda90c",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-10T16:05:05.913635Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Khaki Reptile",
     "aliasID": "65c26df1ed6eefce4c5aabef",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/d4f3b12802ce3e1561c252a02cdc9089.png",
+    "avatarURL": "https://canny-assets.io/images/b27f378743ef4ee4283db50a851e5ef2.png",
     "created": "2022-06-04T07:24:52.922Z",
     "name": "Happyrobot33",
     "serviceAccount": false,
@@ -82,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-11T00:25:37.416Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This ones a little odd and edge-casey, but I observed that even though we have OnPostSerialization(), this method doesnt actually seem to be called when the client has finished uploading the new persistence data to the vrc servers, and is instead called roughly when actual uploading happens. So if you have large enough data, you have no direct way of indicating to the user that its still being transmitted/saved remotely, and that they may lose data.",
@@ -101,11 +97,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6708708162d2da91b7cda90c/1220648142.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-10-22T19:37:08.745Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "worlds.persistence"
+  ],
   "title": "Have a way to know when all data has finished reaching the servers",
   "trendingScore": 2966.0320445580232,
   "updatedBy": null,

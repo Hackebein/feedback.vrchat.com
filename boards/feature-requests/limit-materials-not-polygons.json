@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b0193bc0343a037142c1bf1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T15:01:28.244412Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -828,6 +824,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-20T15:26:52.393Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since it has been observed by both the polygon and the particle restrictions that are/were placed, it is clear that it is possible for unity component data to be read in by the SDK.\nAnd as bad performance and optimization lies on the side of the materials a lot more than anything else, materials per mesh should be limited.\nAs we can see in unity, when a mesh is selected, and you drop down the materials tab, you are given a number.\n\nIt would make much more sense and be much more beneficial to have the SDK read this number in and limit it to maybe ~15-20 maximum.\nI would say that I see 15 as a realistic maximum given how much you *can* reduce materials. And <10 could be have a \"good range\" message like the <10k polygon message, Just to give the user feedback.\n\nAgain, this is materials *per* mesh, as many people use other parts (weapons, props, etc.) on their avatar and something like 15 overall max could be too restrictive for users to be creative.\n\nIn final, to reduce the amount of un-optimized avatars that can be uploaded, unknowing of their bad performance by the user, the limiting tactic should be changed. Instead of limiting polygons, limiting materials *per* mesh would be a much more wise decision.",
   "error": null,
@@ -845,11 +842,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b0193bc0343a037142c1bf1/811924811.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 138,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-10-04T16:41:10.964Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Limit Materials not Polygons!",
   "trendingScore": 2951.689502362765,
   "urlName": "limit-materials-not-polygons",

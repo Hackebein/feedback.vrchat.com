@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65ee9a73a4ce3764a5654b3f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T23:50:56.965758Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -122,6 +118,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-11T05:45:23.757Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Recently I started development of a game within VRC that utilizes Unity’s built in nav mesh generation (Specifically 2022.3.6f1) However, I have since discovered that these nav meshes don’t work at all in game, but work okay in the emulator. Udon# code related to a nav mesh agent works, but having a script of any kind trying to access the nav mesh surface will cause it to completely break.\n\nThis is the script I made:\n\nusing UdonSharp;\n\nusing UnityEngine.AI;\n\nusing Unity.AI.Navigation;\n\nusing UnityEngine;\n\nusing VRC.SDKBase;\n\nusing VRC.Udon;\n\npublic class test : UdonSharpBehaviour\n\n{\n\n    public NavMeshSurface NavMeshSurfaceTest;\n\n}\n\nEven with a script as simple as this causes Unity to spew a series of errors. Udon# simply does not support nav mesh surfaces but supports nav mesh agents(???). As if this issue isn’t stupid enough as it is, Hilariously, It seems to work perfectly fine in older versions of unity (2019.4.31f1). I can’t even fathom how ridiculous it is that this is even a problem in the first place. Maybe stop hosting stupid events that no one cares about and fix your broken game. The community has put up with enough garbage as it is.\n\nSincerely,\n\nA frustrated game developer using your garbage system",
@@ -138,14 +135,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65ee9a73a4ce3764a5654b3f/802990956.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65ee9a73a4ce3764a5654b3f/1290254184.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-03-15T14:18:02.699Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Nav Meshes do not work within VRC, but work in the emulator? WTF?",
   "trendingScore": 2951.403083068783,
   "updatedBy": null,

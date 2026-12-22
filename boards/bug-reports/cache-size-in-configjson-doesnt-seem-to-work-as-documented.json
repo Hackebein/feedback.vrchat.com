@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67bf5a7e9ead2e295baf92ff",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T16:02:58.516926Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-26T18:16:30.446Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "To save on internet data, I tried to increase cache size as mentioned in https://docs.vrchat.com/docs/configuration-file. It is in the correct location, it is the correct format. It only has the \"cache_size\" specified, but my cache doesn't go over the default 20 GB. I have included my config.json file.\n\nI also noticed that the text mentions the default is 20 GB, but the table claims the minimum is 30. Might be a documentation issue.\n\nEdit: I deleted the config file, and my cache grew in size. The config file I thought was expanding my cache was actually limiting it.",
@@ -60,14 +56,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67bf5a7e9ead2e295baf92ff/2123422298.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67bf5a7e9ead2e295baf92ff/786891526.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-26T18:16:30.446Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "cache_size in config.json doesn't seem to work as documented",
   "trendingScore": 2951.31098625,
   "updatedBy": null,
@@ -87,7 +89,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

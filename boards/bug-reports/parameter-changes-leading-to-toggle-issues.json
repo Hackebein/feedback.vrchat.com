@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66d55fc3c5bd83ce099bf61f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-13T00:22:26.645823Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-02T06:48:35.744Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Create menu item set as int (for a toggle)\n\n2. Set to non 0-1 value (eg 4)\n\n3. Convert parameter type to Bool in the parameters menu\n\n4. Upload (as gesturemanager and avatar3.0 both do not seem to replicate)\n\nUpon upload it will not properly sync the menu to show that the toggle is active, however the bool will be set to true(or 1 with a mismatched float in its place)\n\nThis has only been replicated on PC\n\nGit diff between working and non working menu items\n\nIn this, longsleeve and hoodie were broken, tee worked:\n\n  - name: Longsleeve shirt\n\n    icon: {fileID: 2800000, guid: a6562927b131a5a49bdf90b734cf25db, type: 3}\n\n    type: 102\n\n    parameter:\n\n      name: c_Longsleeve\n\n    value: 3\n\n    style: 0\n\n    subMenu: {fileID: 0}\n\n    subParameters: []\n\n    labels: []\n\n  - name: Tee\n\n    icon: {fileID: 2800000, guid: a6562927b131a5a49bdf90b734cf25db, type: 3}\n\n    type: 102\n\n    parameter:\n\n      name: c_Tee\n\n    value: 1\n\n    style: 0\n\n    subMenu: {fileID: 0}\n\n    subParameters: []\n\n    labels: []\n\n  - name: Hoodie\n\n    icon: {fileID: 0}\n\n    type: 102\n\n    parameter:\n\nFixed menu (just deleted and remade the menu):\n\n  - name: Teeshirt\n\n    icon: {fileID: 2800000, guid: a6562927b131a5a49bdf90b734cf25db, type: 3}\n\n    type: 102\n\n    parameter:\n\n      name: c_Tee\n\n    value: 1\n\n    style: 0\n\n    subMenu: {fileID: 0}\n\n    subParameters: []\n\n    labels: []\n\n  - name: Longsleeve\n\n    icon: {fileID: 2800000, guid: 13334dd15fcae444ab503a19b5e7fff9, type: 3}\n\n    type: 102\n\n    parameter:\n\n      name: c_Longsleeve\n\n    value: 1\n\n    style: 0\n\n    subMenu: {fileID: 0}\n\n    subParameters: []\n\n    labels: []\n\n  - name: c_Hoodie\n\n    icon: {fileID: 2800000, guid: b6acc9ed559b135478cf252329cf51ed, type: 3}\n\n    type: 102\n\n    parameter:\n\n      name: c_Hoodie\n\n    value: 1\n\n    style: 0\n\n    subMenu: {fileID: 0}\n\n    subParameters: []\n\n    labels: []",
@@ -53,11 +50,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-02T06:48:35.744Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "Parameter changes leading to toggle issues.",
   "trendingScore": 2951.357545550595,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

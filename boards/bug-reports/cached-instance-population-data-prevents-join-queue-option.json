@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67a586f3524020e541ee518d",
-  "aiCategories": [
-    "loc.quick-menu",
-    "groups.instances"
-  ],
   "aiTaggedAt": "2026-06-10T16:02:59.687295Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -88,7 +84,7 @@
         "alias": "Huge Cat",
         "aliasID": "65ba012ced6eefce4cea0f7d",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d507f53db80e7351083467a447bf5959.png",
+        "avatarURL": "https://canny-assets.io/images/da72c3b122f8b39ad9508eb5bda8c162.png",
         "created": "2017-03-13T16:41:51.683Z",
         "name": "owlboy",
         "serviceAccount": false,
@@ -183,7 +179,7 @@
         "alias": "Proposed Crayfish",
         "aliasID": "65c291beed6eefce4cf7f963",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/f9cb8f6d6a3e3c1edc162cd2c5056ca4.png",
+        "avatarURL": "https://canny-assets.io/images/3073c94e73a0fcb7fb42551b4361c4e7.png",
         "created": "2021-11-13T11:51:40.718Z",
         "name": "Chirping_Cat",
         "serviceAccount": false,
@@ -222,6 +218,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-07T04:07:15.864Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When attempting to queue for a group instance, the \"Join Queue\" option is not displayed, preventing me from joining. The client shows a population of 7/8, while the API reports 8/8. Because the client caches the instance population data for too long, I must leave or rejoin the current instance to refresh and update the information. It would be preferable if the instance population across the entire social presence weren’t cached almost indefinitely, as this causes issues elsewhere as well. I’ve attached a video demonstrating my attempts to join an instance—which failed due to this issue—along with a reference image showing the correct population count.\n\nhttps://www.youtube.com/watch?v=c06qzymRjy0",
@@ -240,14 +237,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67a586f3524020e541ee518d/1044002118.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67a586f3524020e541ee518d/1914434406.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-02-10T15:40:59.875Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "groups.instances"
+  ],
   "title": "Cached Instance Population Data Prevents 'Join Queue' Option",
   "trendingScore": 2951.2935704944007,
   "updatedBy": null,

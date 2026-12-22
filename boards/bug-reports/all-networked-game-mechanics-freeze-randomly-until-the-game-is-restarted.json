@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6700ca53c5aede42d4e1cc82",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "platforms.standalone-vr.pico",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T15:14:02.283561Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -409,6 +403,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-05T05:10:43.420Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After some time after joining an instance I see all avatars suddenly stop moving and their voices disappear too. But the game doesn't freeze entirely or crash, I can open the menu, move and interact with the world but only locally, other players see me as frozen as well. If I try to go to another world (e.g. go home) then there is only a black screen. So I have to restart the game and rejoin the instance to get back.\n\nToday (05 Oct 2024) it happened to me more than 10 times within 3 hours. I didn't have any problems like this before.\n\nAt least 1 more person I talked to in the instance had the same problem, it occurred 4 times during the same period of time.\n\nSince it looks like a network issue it's worth mentioning that the instance where it happened was located in Japan. I didn't have much time to test other locations.\n\nI'll attach one of the log files here but it doesn't seem to be very useful in this situation.\n\nMy setup:\n\nI use PICO 4 connected wirelessly to my PC through Pico Streaming Assistant. PC specs can be found in the logs. That 1 person I asked about the problem also uses PICO 4. Though I don't know if this is relevant.",
@@ -428,11 +423,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6700ca53c5aede42d4e1cc82/655366272.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-10-09T18:19:15.058Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "platforms.standalone-vr.pico",
+    "audio.voice"
+  ],
   "title": "All networked game mechanics freeze randomly until the game is restarted.",
   "trendingScore": 2951.3457775992065,
   "updatedBy": null,
@@ -452,7 +454,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "619381081d2d4b0a38a84a4b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T19:15:55.363046Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-16T09:59:36.538Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "https://vrchat.com/home/world/wrld_7a1de966-17b0-4ab5-a529-c3782af536d6\nIn this world, the plank pickups start kinematic, with trigger box colliders.  All have object sync but the last row.\n(The first row, using different logic, demonstrates the \"expected\" behavior.  Pickup a plank, let it go, it drops and shatters once it collides with the floor.)\nOnDrop it waits one frame and then sets both kinematic and Colllider isTrigger false.\nUsing Collider.Set isTrigger does not work on objects with Object Sync on them.  This does work in Editor with CyanEmu, however.  The plank without object sync behaves as expected in game.  The middle two rows fall through the floor.\nThis method is not exposed in Object Sync, in the same way that SetKinematic is.",
   "error": null,
@@ -57,11 +54,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-11-16T09:59:36.538Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Object Sync objects cannot change Trigger to false",
   "trendingScore": 2951.596015358796,
   "urlName": "object-sync-objects-cannot-change-trigger-to-false",
@@ -80,7 +82,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -91,7 +93,7 @@
       "alias": "Probable Elk",
       "aliasID": "65c2756eed6eefce4c9639c6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+      "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
       "companies": [],
       "name": "Tony_Lewis",
       "urlName": null,

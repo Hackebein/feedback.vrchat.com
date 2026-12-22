@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "644c0e42e6f9f4ebaa62bca5",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "platforms.pc.viveport",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T00:02:02.699043Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-28T18:19:46.072Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The gesture wheel (accessible via R1) does not actually work unless if SteamInput is forced on.\n\nForcing SteamInput on is an undesirable solution, as it causes the incorrect controller prompts to appear since SteamInput emulates an XInput device.\n\nAdditionally, the SteamInput profile simulates keypresses for its gesture wheel implementation, which can accidentally trigger some background applications that listen for global hotkeys.\n\nThis also means that non-Steam versions of VRChat (such as the VIVEPORT distribution) are completely unable to use the non-VR controller gesture wheel.\n\nTo resolve this, a native non-VR controller gesture wheel should be added (or fixed, if one already exists in the code) instead of relying on SteamInput.",
   "error": null,
@@ -53,11 +48,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-28T18:19:46.072Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "platforms.pc.viveport",
+    "client.controls"
+  ],
   "title": "Non-VR controller gesture wheel (R1) does not work unless if SteamInput is forced on (which is undesirable for multiple reasons).",
   "trendingScore": 2951.468288053902,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

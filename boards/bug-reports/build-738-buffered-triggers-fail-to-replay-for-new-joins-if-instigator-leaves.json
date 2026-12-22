@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c9eef30ec26b93edffe79f1",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-10T16:00:12.585058Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,7 +120,7 @@
         "alias": "Enthusiastic Mole",
         "aliasID": "65c27aabed6eefce4c6e02cb",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/8aee18f5605398cf18651c74365ef7d3.png",
+        "avatarURL": "https://canny-assets.io/images/cb56bc90e027d7b93da6a108fd036516.png",
         "created": "2018-03-07T13:31:04.903Z",
         "name": "kawashirov",
         "serviceAccount": false,
@@ -519,6 +515,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-30T04:23:12.253Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As a build 738 there is a new bug that seems to be affecting buffered triggers.\n\nIf a player responsible for activating a buffered trigger leaves the instance, new joins will not replay the trigger. \n\nWorld Name: Bedroom Theatre\nID: wrld_fff5d510-fc53-4e88-9d4e-1e0e45a17aff\n\nReproduction Steps:\n---\nPlayer A and B Join the map.\nPlayer A selects one of the video players. Doing so does a number of things, one easily visible change is the volume controls turning on by the table. \nPlayer A leaves the map.\nAny player who joins the map will now see the room in the state as if no video player has been selected, such as there being no visible volume controls. \n---\n\nThis also affects every other buffered trigger in the above map, such as unlocking controls of the video player to everyone, buffered states of the video player such as aspect ratio, 2d/3d mode etc.\n\nThe triggers in question are of AlwaysBufferOne type.\n\nError is also present in the error log as provided in the screenshot. \n\nThis seems to also affect the buffered setplaylist as part of the seturl function of video players, throwing similar errors indicating instigator not found.",
   "error": null,
@@ -540,11 +537,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c9eef30ec26b93edffe79f1/1093690985.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 41,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-04-12T19:03:19.055Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video"
+  ],
   "title": "Build 738 - Buffered triggers fail to replay for new joins if instigator leaves",
   "trendingScore": 2951.70452244213,
   "urlName": "build-738-buffered-triggers-fail-to-replay-for-new-joins-if-instigator-leaves",

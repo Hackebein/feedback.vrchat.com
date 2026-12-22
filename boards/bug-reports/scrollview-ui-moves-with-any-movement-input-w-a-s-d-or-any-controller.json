@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "660512a6dd5916fb0f98ef46",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-13T01:18:35.301770Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-28T06:48:06.373Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Add Scrollview to world.\n\n2. Add VRC Ui Shape to Canvas.\n\n3. Set layer to default.\n\n4. Add UI elements to Content.\n\n5. All UI Elements Navigation is set to None. \n\nNo issues in Play mode, but build and test in VRC this issue happens. Tested with brand new default build and just 1 scrollview. Saw workaround from back in 2020 of setting scroll sensitivity to 0, but causes other problems like no response to scrolling wheel and still an issue even with latest SDK 3.5.2 with Unity 2022.3.6f1.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/660512a6dd5916fb0f98ef46/387679247.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-03-28T06:48:06.373Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Scrollview UI moves with any movement input (w,a,s,d) or any controller",
   "trendingScore": 2951.40040478836,
   "updatedBy": null,
@@ -78,7 +80,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66074bdf725936a0e5bf6136",
-  "aiCategories": [
-    "loc.loading-screen",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T14:49:42.542306Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -299,6 +293,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-29T23:16:47.489Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# For the people who just want the fix: Scroll down to \"Temporary fix\" section\n\n`Ref Ticket ID: 344546`\n\n# Action taken:\n\nEnter any non-error world\n\n# Expected behavior:\n\nPass the CAPTCHA and enter a world\n\n# Actual behavior:\n\nThe world loads fine, the connection is established.\n\nThe screen flashes black, and returns to \"Initializing world...\" message, where it gets stuck indefinitely.\n\n# First discovery date/time:\n\n2024-03-27 22:12:52 EDT (UTC-4)\n\n# How to reproduce:\n\n1. Clean install the latest game version from Steam's stable branch.\n\n2. Log-in using an account **that would be expected to receive a CAPTCHA**\n\n3. Wait for any non-error world to load (home/default/by link)\n\n# Possible direct/indirect causes:\n\n- D: VRC fails to request a CAPTCHA upon receiving `{{\"error\":{{\"message\":\"\\\"You need to pass a CAPTCHA to perform this action\\\"\",\"status_code\":418}}}}`\n\n- D: Invalid type-cast for the response/captcha string (see logs)\n\n- I: `Te: identity` and `TE: identity` headers present for api.lab.amplitude.com requests that prevents the server from responding correctly\n\n- I: Confusing user tag `system_no_captcha` while still being presented with one. (Removing the tag on the client side doesn't fix the issue)\n\n- I: `HTTP/2` is not supported by api.epicgames.dev\n\n# Notes:\n\n- Api works as expected. Everything except traveling to worlds.\n\n- If the error world is to be triggered, changing avatars, home worlds, friends, bio etc. works as expected.\n\n- Cache-clears, reg-purges and reinstalls don't fix the issue.\n\n- Any non-error world would trigger the issue (even the default one)\n\n- **Error prevents the affected users from playing the game at all.**\n\n# Similar issues caused by the same bug:\n\n- [VRChat gets stuck on \"initializing world\" splash screen](https://feedback.vrchat.com/bug-reports/p/vrchat-gets-stuck-on-initializing-world-splash-screen)\n\n- [Getting Error Code 429 after login in game](https://feedback.vrchat.com/bug-reports/p/getting-error-code-429-after-login-in-game) (Was also observed while trying to trigger an error world to load)\n\n- [STUCK IN LIMBO FOREVER ALONE](https://feedback.vrchat.com/bug-reports/p/stuck-in-limbo-forever-alone) (Was also observed while trying to trigger an error world to load)\n\n# Temporary fix:\n\nTL;DR: Just downgrade to the previous stable. [YouTube Video Guide](https://www.youtube.com/watch?v=Qw-s1ZBRL5o) [Catbox video guide](https://files.catbox.moe/3gz01s.mp4)\n\n1. Launch steam with the developer console enabled (Create a shortcut that points to your steam.exe like so: `\"C:\\Program Files (x86)\\Steam\\steam.exe\" -dev`)\n\n2. Disable automatic updates for VRChat in steam client. (Right-click->Properties->Updates->Automatic Updates) Set it to only update on launch.\n\n3. In the Steam developer console type this: `download_depot 438100 438101 507458536183192843` That would download the previous stable release (not open-beta). It would take some time. There would be no download progress, so just wait patiently.\n\n4.  When AND ONLY WHEN you see a message \"Depot download complete: ...\", Navigate to your download depot folder that was displayed in the message (By default it is \"`C:\\Program Files (x86)\\Steam\\steamapps\\content\\app_438100\\depot_438101`\")\n\n5. (optional) Copy the contents of the folder to your VRChat install directory to launch it via Steam. (Then skip the step 6)\n\n6. In the folder you would see a \"launch.exe\" - Double click it to launch in a default mode. (It would try connecting to SteamVR and revert back to Desktop on fail)\n\n7. Enjoy\n\n# Tracking info for the issue:\n\n- Manifest: 5273960136701801622 -- stable -- 27 March 2024 – 23:46:59 UTC - Bug Confirmed [1435]\n\n- Manifest: 2583688349175747990 -- open-beta  -- 26 March 2024 – 22:54:02 UTC - Bug Confirmed \n\n- Manifest: 510747503228557963 -- open-beta -- 21 March 2024 – 23:41:01 UTC - Bug Confirmed \n\n- Manifest: 7899761246862613643 -- open-beta -- 15 March 2024 – 19:58:06 UTC - Bug Confirmed \n\n- Manifest: 6237423843004029638 -- open-beta -- 14 March 2024 – 22:19:02 UTC - Bug Confirmed [1431]\n\n- Manifest: 507458536183192843 -- stable -- 14 March 2024 – 21:00:04 UTC - Works fine [1407]",
@@ -320,14 +315,21 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66074bdf725936a0e5bf6136/1591856903.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66074bdf725936a0e5bf6136/936254899.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-04-02T18:00:08.759Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "worlds.travel"
+  ],
   "title": "[1431-1435] [v2024.1.2] [TEMP FIX AVAILABLE] Game fails to display captcha upon entering a world resulting in a softlock (Stuck on \"Initializing world\")",
   "trendingScore": 2951.398236392196,
   "updatedBy": null,
@@ -347,7 +349,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

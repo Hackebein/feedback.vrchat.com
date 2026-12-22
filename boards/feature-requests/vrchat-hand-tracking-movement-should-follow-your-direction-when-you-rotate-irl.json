@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6701afe0c911941a5b0341f1",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.tracking",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T16:32:34.500957Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-05T21:30:08.739Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "the origin of the \"joystick\" when you move with your left middle finger doesn't follow you if you rotate in real space, so that causes unexpected behavior for me. when i use quest wirelessly, i prefer to never touch my rotation stick and only rotate with my body. the origin could follow your facing direction by smoothly following the average of your head and your hands. most vr games with things on your chest and waist do this because they don't actually know where your waist is. i can see the origin stays behind me (local space, not world space) when i turn around based on looking at the UI vector.",
@@ -55,11 +50,18 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-05T21:30:08.739Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.tracking",
+    "client.controls"
+  ],
   "title": "VRChat Hand Tracking movement should follow your direction when you rotate IRL",
   "trendingScore": 2951.3524305929554,
   "updatedBy": null,
@@ -79,7 +81,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -90,7 +92,7 @@
       "alias": "Incredible Limpet",
       "aliasID": "65c28349ed6eefce4cc54fa4",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/4b626e2d55ec59d33bca5e8bea8d9e87.png",
+      "avatarURL": "https://canny-assets.io/images/7eebb47558b9f62b9d7ff9c293ab41a4.png",
       "companies": [],
       "name": "MissingNO123",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60fe03b810b53e41c73af3fb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-15T22:07:35.231631Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -172,6 +168,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-26T00:37:12.662Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A custom Gesture Controller does not seem to properly animate if the FX controllers is set to its \"Default\" layer (i.e., didn't click the button). \nI specifically:\n- have an Gesture controller with an additional layer to the base hand layers (named Tail), weighted 1, with an Avatar Mask masking the root \"ButtTail1\" bone.\n- Have a single looping animation, which rotates the ButtTail1 bone back and forth like a sway on the \"Tail\" Layer.\nApplying this layer to my Avatar without changing the FX layer from default does not properly animate the tail. Applying an empty controller to the FX layer causes the tail to properly animate.",
   "error": null,
@@ -189,11 +186,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-07-26T00:37:12.662Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Gesture Playable Layer does not function unless the FX layer has a custom controller",
   "trendingScore": 2951.6133733945107,
   "urlName": "gesture-playable-layer-does-not-function-unless-the-fx-layer-has-a-custom-contro",
@@ -212,7 +214,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -223,7 +225,7 @@
       "alias": "Positive Marten",
       "aliasID": "65c5eb74ed6eefce4c6af554",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/9cb898e792a08a3fc43715e240ca544f.png",
+      "avatarURL": "https://canny-assets.io/images/de70f28927d0ac49f5533d973d86c54b.png",
       "companies": [],
       "name": "志結⁄shiyu",
       "urlName": null,

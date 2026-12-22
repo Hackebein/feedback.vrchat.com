@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67f911c0454e7de89849d5dc",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T01:40:11.221066Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -82,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-11T12:57:36.714Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In desktop mode, when using the SPOUT camera with the camera window closed, if someone is flying a camera within the view of your camera (the SPOUT view) and you press esc to open the quick menu, the red vertical and directional camera indicator lines appear on the SPOUT camera image as well as locally. These red vertical and directional indicator lines should not output to the SPOUT camera view.\n\n1. Start a streaming camera and enable a SPOUT stream\n\n2. Close the camera window (leaving the SPOUT camera active)\n\n3. Press the esc key in desktop mode when someone is flying a camera in front of the SPOUT view\n\n4. The red vertical and direction lines appear for the camera, but no camera puck is visible\n\nOnly tested on PC in desktop mode, the same issue might also apply to VR mode though.",
@@ -101,11 +97,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67f911c0454e7de89849d5dc/1665258084.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-04-14T15:31:32.058Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.camera"
+  ],
   "title": "SPOUT camera showing red camera markers when esc menu opened",
   "trendingScore": 2953.1182503924065,
   "updatedBy": null,
@@ -136,7 +138,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

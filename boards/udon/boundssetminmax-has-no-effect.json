@@ -1,9 +1,5 @@
 {
   "_id": "69f030a656455f51630ca059",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-11T07:36:32.327561Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-28T03:59:34.344Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've found an issue with the `Bounds.SetMinMax` method in Udon.  When using this method, it's expected that the Bounds object it's called on sets its min and max bounds to the supplied `Vector3` values respectively.  In testing, its values instead seem to stay completely unchanged.\n\nThis issue does not appear when using the `Bounds.min` and `Bounds.max` setters directly.\n\nBelow is a code snippet demonstrating the issue, along with the expected and actual log outputs.  An UdonGraph screenshot is also included for completeness.\n\nVersion info:\n\n- Unity 2022.3.22f1\n\n- VRChat SDK - Base 3.10.3\n\n- VRChat SDK - Worlds 3.10.3\n\nBoundsSetMinMax.cs:\n\n```\n\nvoid Start()\n\n{\n\n    var boundsTest = new Bounds(new Vector3(1, 2, 3), new Vector3(4, 5, 6));\n\n    Debug.Log($\"New       - {boundsTest}\");\n\n    boundsTest.SetMinMax(new Vector3(1, 2, 3), new Vector3(4, 5, 6));\n\n    Debug.Log($\"SetMinMax - {boundsTest}\");\n\n    boundsTest.min = new Vector3(1, 2, 3);\n\n    boundsTest.max = new Vector3(4, 5, 6);\n\n    Debug.Log($\"min, max  - {boundsTest}\");\n\n}\n\n```\n\nOutput when executed as C#:\n\n```\n\nNew       - Center: (1.00, 2.00, 3.00), Extents: (2.00, 2.50, 3.00)\n\nSetMinMax - Center: (2.50, 3.50, 4.50), Extents: (1.50, 1.50, 1.50)\n\nmin, max  - Center: (2.50, 3.50, 4.50), Extents: (1.50, 1.50, 1.50)\n\n```\n\nOutput when executed as U#:\n\n```\n\nNew       - Center: (1.00, 2.00, 3.00), Extents: (2.00, 2.50, 3.00)\n\nSetMinMax - Center: (1.00, 2.00, 3.00), Extents: (2.00, 2.50, 3.00)\n\nmin, max  - Center: (2.50, 3.50, 4.50), Extents: (1.50, 1.50, 1.50)\n\n```\n\nUdonGraph example:\n\n![](https://canny-assets.io/images/7cba00eea8de4f4fd18fef324b5129b0.png)",
@@ -96,11 +93,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f030a656455f51630ca059/1081791666.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-05-04T16:16:35.195Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "\"Bounds.SetMinMax\" Has No Effect",
   "trendingScore": 2951.192501117502,
   "updatedBy": null,
@@ -120,7 +122,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

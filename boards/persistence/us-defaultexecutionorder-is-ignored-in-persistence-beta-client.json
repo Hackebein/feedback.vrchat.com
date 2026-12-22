@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "672b71241b7e348a6acbcfa9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-12T22:32:11.381483Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -116,6 +111,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-06T13:37:40.734Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I am using Udonsharp's [DefaultExecutionOrder] to create a gimmick that controls the initialization order between Udonsharp.\n\nIt has been working as expected so far with the live client.\n\nIf I switch only the VRchat client from live to persistence-beta without changing anything in the world, the Udonsharp will not be executed in the expected order, the initialization will fail and the gimmick will not work.\n\nConfirmed world: https://vrchat.com/home/world/wrld_afed00d2-7078-4e28-a327-c813aade3fc5\n\nSorry, this is not the minimum configuration, but I can confirm that switching clients will not allow you to “get into” the gimmick you have in place.",
@@ -132,14 +128,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672b71241b7e348a6acbcfa9/1034267856.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672b71241b7e348a6acbcfa9/1500357756.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-12-12T18:42:24.010Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.persistence"
+  ],
   "title": "U#'s [DefaultExecutionOrder] is ignored in persistence-beta client",
   "trendingScore": 2951.327471286376,
   "updatedBy": null,
@@ -159,7 +161,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

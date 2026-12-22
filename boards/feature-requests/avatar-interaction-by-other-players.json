@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a722bf3a97502372ad9e3ef",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T11:51:53.779638Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -197,6 +193,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-01-31T20:49:55.278Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It would be cool if something was added to the SDK that allows a user to make their avatar interactable by other players. As an example, a user could add a trigger that can be activated by other players. Another example would be the ability to push or even pick up an avatar.\n\nWhile this would make it easier to break collision in certain maps, a simple flag that disables such interactions within worlds would do fine.\n\nI feel that this would greatly expand the ways players can interact with other players in VRChat, adding another dimension of socializing.\n\nNote that this is specifically how other players interact with an avatar, not how one avatar can interact with other players. We don't want a player pushing other players around!",
   "error": null,
@@ -213,11 +210,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 26,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-08-12T07:10:56.554Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Avatar Interaction by Other Players",
   "trendingScore": 2951.099256825397,
   "urlName": "avatar-interaction-by-other-players",

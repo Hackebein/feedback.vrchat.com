@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c41def3a1704b57cff67a4b",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-13T23:03:27.832671Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -367,7 +363,7 @@
         "alias": "Probable Elk",
         "aliasID": "65c2756eed6eefce4c9639c6",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+        "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
         "created": "2019-05-18T23:59:11.468Z",
         "name": "Tony_Lewis",
         "serviceAccount": false,
@@ -445,6 +441,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-01-18T14:13:07.171Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A couple of days ago videos were playing fine in my world Karaoke Central but then all of sudden 90% of videos were unplayable. Many different players created their own instances and still every player saw the same thing happening where only the same 10% of videos were playing. We tried different karaoke maps too and the same thing happened. \n\nYesterday when I logged on it seemed to work again but then a couple of hours later I received messages from players saying it was broken again, I logged in to check this and they were right - the exact same thing happened as the night before where 90% of videos were unplayable and only the same few songs were working.\n\nIn Task Manager -> Details we can see that youtube-dl does download all of the videos in the playlist.\n\nAnother issue is the way youtube-dl is used in VRChat, it used to work where when you loaded a world it would stay on a black screen until every video was downloaded and then later it was changed where the world would load first and then youtube-dl would start running. Well, in the last couple of months if you switch world while youtube-dl is trying to download videos then it will not start up/work again for any other world you switch to in your play session - you have to start VRChat again.\n\nIn summary, the major issues are:\n\n#1 – 16 Jan 2019 video players broke (tested by many people (50+) across different worlds and instances) and broke again on 17 Jan 2019 around the same time as the night before.\n\n#2 – youtube-dl will stop working if you switch world while the processes are running, they won’t start again for any other world.\n\nEDIT: Also worth mentioning - myself and other players have updated to the latest version of youtube-dl but the same issue occurs, if it works fine for hours and then suddenly breaks for everyone it doesn’t make sense.",
   "error": null,
@@ -462,11 +459,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c41def3a1704b57cff67a4b/1787758231.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 50,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2020-11-02T21:42:13.576Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video"
+  ],
   "title": "youtube-dl and VideoSync broken",
   "trendingScore": 2951.6485417179233,
   "urlName": "youtube-dl-and-videosync-broken",

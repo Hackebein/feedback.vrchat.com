@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61d14b10fe39880ecff3d4cd",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-15T21:08:46.813350Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-01-02T06:49:52.649Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Current Mobile Toon material shader does not properly shade models, and resembles neither a \"toon\" shader nor provides shading, instead functioning as an \"unlit\" material which merely adjusts its texture's exposure in response to lighting intensity of directional lights. \n \nNot only is this non-functional, but this completely breaks visibility of avatars, using toon materials, viewed atop like colored environments, also using toon materials. This pushes the mobile toon shader into the category of \"a bug\" or otherwise undesired behavior of the VRChat application. \n \nToon shaders should have \"solid\" shading, with a \"hard cut-off\" between lit and unlit areas, as can be seen in the image provided (from Breath of the Wild). \n \nHowever, Mobile Toon provides NO shading at all. As can be seen in the provided \"selfie\", models, which do not provide \"pre-shaded\" textures (e.g center model), experience an \"unshaded\" appearance, with all visual dimensional detail being lost within similarly colored areas (complete left model; right model's body material). \n \nFor example, the *first 2 steps* of https://roystan.net/articles/toon-shader.html provide considerably desirable avatar lighting, and would be an exceptional starting point for a functional toon shader. Optimizations could be made which provide equal performance to Standard Lite, presumably. \n \nAs it stands, Mobile Toon is broken, and non-functioning, as a Quest compatible shader, and feels more like an untested material which was merely \"assumed\" to work.",
   "error": null,
@@ -96,11 +93,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-01-02T06:49:52.649Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Provide Updated Functioning Toon Shader",
   "trendingScore": 2951.590213467262,
   "urlName": "provide-updated-functioning-toon-shader",
@@ -119,7 +121,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -152,7 +154,7 @@
       "alias": "Intensive Orangutan",
       "aliasID": "65c26defed6eefce4c5a335e",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f2b3142a99210fd234695b84a5272c94.png",
+      "avatarURL": "https://canny-assets.io/images/e500b4b50306b9e561337ed8ce42dbda.png",
       "companies": [],
       "name": "Deltarust",
       "urlName": null,
@@ -163,7 +165,7 @@
       "alias": "Outstanding Kingfisher",
       "aliasID": "65c27129ed6eefce4ce48dac",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/36768424ff5a2d67505c5afd3ec98093.png",
+      "avatarURL": "https://canny-assets.io/images/ddeee472ccbd98533085290f99cee643.png",
       "companies": [],
       "name": "Groxxy",
       "urlName": null,

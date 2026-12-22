@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63d0e4592d841077433b7a4a",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T01:14:50.508356Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-01-25T08:12:09.150Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "vrchat crashes abruptly on a radeon hd 5770 video card, it can crash when entering a certain card or when loading an avatar, but even if I can enter the world, then after an arbitrary time, it can crash, while all avatars on the card are turned off.\n\nthe crash occurs abruptly, just a black screen and vrchat does not respond, but there are very rare crashes with a crash log in which the last two entries are always\n\nD3D11: Failed to create RenderTexture (1280 x 720 fmt 27 aa1), error 0x887a0005\n\nD3D11: Failed to create RenderTexture (1280 x 720 fmt 19aa 1), error 0x887a0005\n\nThe start of the crashes started about 4-6 months ago, everything worked fine before.\n\nAt the same time, everything works fine on the built-in video core in the intel core i5-8400 UHG 630 processor, but with friezes for obvious reasons.\n\nUDP: I just started grumbling in windowed mode and there is a new error in the crash log\n\nThe shader program is not supported, but since rendering with job support is enabled, the shader program cannot be deleted\n\nin Google, I was able to find a possible solution, but in the Vrchat_Data folder, find the boot.config file and change the value of the gfx-enable-gfx-jobs parameter to 0, but for natural reasons, EAC does not let into the game.\n\nUDP2: good news, probably\n\nmaybe the problem was solved after adding two startup arguments\n\n-disable-gpu-skinning -force-d3d11-singlethreaded\n\nat least in situations where I have definitely crashed, does not crash, I will watch.",
   "error": null,
@@ -53,11 +49,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63d0e4592d841077433b7a4a/957195004.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-01-25T08:12:09.150Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "RX 5770 dx11 crash error 0x887a0005",
   "trendingScore": 2951.4866825760582,
   "urlName": "rx-5770-dx11-crash-error-0x887a0005",
@@ -76,7 +78,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

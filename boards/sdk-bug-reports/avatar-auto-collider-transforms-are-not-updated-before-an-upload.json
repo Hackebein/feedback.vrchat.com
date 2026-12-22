@@ -1,10 +1,5 @@
 {
   "_id": "68e065f0d78a297a3101d086",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:35.805774Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-04T00:10:24.973Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "AvatarDescriptorEditor3.UpdateAutoColliders and MirrorCollider should be called in a really early preprocessor hook. Without this, the collider transforms can be randomly set improperly, or randomly set to null if an fbx rig update has changed the finger bones, and the user has not opened the avatar descriptor Colliders foldout since the change.\n\nThis is because UpdateAutoColliders is only called in the AvatarDescriptorEditor3 collider foldout render code. Otherwise, the collider transforms are NEVER updated.\n\nDoing this by default in the vrcsdk in a very, very early preprocessor hook would resolve these issues, and still allow vrcf/ndmf \"collider tricks\" to function, since they change the transforms later in the build.\n\nFor now, we've started calling this method using reflection in vrcfury at preprocessor hook order int.MinValue. This is pretty bad, since currently calling UpdateAutoColliders requires making an instance of AvatarDescriptorEditor3, which is an Object.\n\nPS: MirrorCollider is also broken if the avatar's origin isn't at x=0. That should also be fixed. We're currently also fixing this in vrcf using reflection.",
@@ -95,11 +91,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68e065f0d78a297a3101d086/1569507943.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-10-14T15:34:06.958Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor",
+    "avatars.dynamics"
+  ],
   "title": "Avatar auto collider transforms are not updated before an upload",
   "trendingScore": 2951.2523255076057,
   "updatedBy": "5fa08ddb2644fb4c5a3dfe75",
@@ -119,7 +121,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

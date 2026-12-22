@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5af33355f9b1a228c6cf34c5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T13:06:56.163788Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -116,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-09T17:43:49.216Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A new bug has come up after the last patch, possibly the one before where a timed trigger will get caught in a loop when a trigger is activated and a triggering object is within the trigger bounds when the trigger activates.  \n\nThis is reproducible and is created in the following example by touching the Blue Cube to the Red OnEnterTrigger volume.  This turns on a green sphere and starts a 4 second timer.  At the end of the 4 seconds, the OnTimer turns off the Green Sphere and turns on the red trigger volume again.  If you leave the blue cube on the platform, when the red trigger volume comes back it will cause and endless loop of the timer sequence. (Note the timer is not set to repeat and is set to reset when deactivated)\n\nHere is the test world:  \nvrchat://launch?id=wrld_a7129c1c-7214-4b23-a176-131cd74d8cec:6259~public(eeJ5A9XmRZ04SozUJeNfGa0r1c3KZE)~nonce(GxRfYahigwltmELYdHrAPO8jDOFdDG)\n\nHere is the Unity Scene:\nhttps://drive.google.com/open?id=1-nF9mPV_v4LhG2xSC6sQ98veh9Kuhr-T",
   "error": null,
@@ -133,11 +130,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5af33355f9b1a228c6cf34c5/1483883730.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-07-25T20:32:13.097Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Endless looping of timed triggers",
   "trendingScore": 2951.695490525794,
   "urlName": "endless-looping-of-timed-triggers",

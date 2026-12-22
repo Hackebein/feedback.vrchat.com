@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66fbbe817d1aaf44bbb3bfdf",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:36:32.929900Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Chief Finch",
     "aliasID": "65ba04aeed6eefce4c43afb3",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/575350801cbed45c96fcc61a8ff3f45f.png",
+    "avatarURL": "https://canny-assets.io/images/5fa5de7c0bca31248d0dc1f8af3dff72.png",
     "created": "2018-03-01T17:01:56.340Z",
     "name": "naqtn",
     "serviceAccount": false,
@@ -92,7 +88,7 @@
         "alias": "Chief Finch",
         "aliasID": "65ba04aeed6eefce4c43afb3",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/575350801cbed45c96fcc61a8ff3f45f.png",
+        "avatarURL": "https://canny-assets.io/images/5fa5de7c0bca31248d0dc1f8af3dff72.png",
         "created": "2018-03-01T17:01:56.340Z",
         "name": "naqtn",
         "serviceAccount": false,
@@ -226,6 +222,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-01T09:18:57.126Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Checking the equality/inequality of a system-defined enum with equality/inequality operators (`==`/`!=`) will fail.\n\nAs a result, this example codes in the document don't work as expected: https://creators.vrchat.com/platforms/android/android-best-practices/#2-detect-mobile-players-in-your-world-automatically\n\n```\n\npublic override void OnInputMethodChanged(VRCInputMethod inputMethod)  \n\n{  \n\n    if (inputMethod == VRCInputMethod.Touch)  \n\n    {  \n\n        // Run code for touch input  \n\n    }  \n\n    else  \n\n    {  \n\n        // Run code for non-touch input  \n\n    }  \n\n}\n\n```\n\n(The UdonGraph version (attached image) also has an identical issue.)\n\n# Workaround\n\n Cast to underlying values and compare them.\n\n```\n\n    if ((int)inputMethod == (int)VRCInputMethod.Touch)\n\n```\n\n# Analysis\n\nUdonSharp compiles the expression `inputMethod == VRCInputMethod.Touch` into `EXTERN, \"SystemObject.__Equals__SystemObject__SystemBoolean\"`\n\nAlthough `Object.Equals(Object)` is overridden by `Enum.Equals(Object)`, which the `inputMethod` may have, with comparing underlying value, this `EXTERN` seems to call the `Object.Equals` directly (maybe via reflection API), and it returns the unexpected result (by only comparing the referencing instances).\n\nThe `EXTERN, \"SystemObject.__Equals__` comes from here https://github.com/vrchat-community/UdonSharp/blob/22307065bd408dfd163fe46b0b8b701a4efcbc00/Packages/com.vrchat.UdonSharp/Editor/Compiler/Binder/BoundNodes/BoundInvocationExpression.cs#L420 And replacing the `System_Object` of this line with `System_Enum` doesn't work because the `Enum.Equals` is not exposed.\n\n# Suggestions\n\n- Temporary, rewrite the example codes using cast operator\n\n- Expose`System.Enum.Equals`\n\n- And replace the `EXTERN` with `System.Enum.Equals`",
@@ -244,14 +241,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66fbbe817d1aaf44bbb3bfdf/508953896.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66fbbe817d1aaf44bbb3bfdf/827576876.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 37,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-12-18T16:00:27.836Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Checking a system-defined enum with equality operators fails",
   "trendingScore": 2951.3300523981998,
   "updatedBy": "5a983204a1528d415c5ced46",

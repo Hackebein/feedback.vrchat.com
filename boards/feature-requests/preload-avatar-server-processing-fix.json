@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68287fd55b754852b9513c68",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T17:47:12.579718Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Lucky Koi",
     "aliasID": "65ba01f5ed6eefce4cff55e2",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/303e0f537e73fd95bb94c144a83fc381.png",
+    "avatarURL": "https://canny-assets.io/images/8d4531cff9285a5796a7a215975aec39.png",
     "created": "2018-01-10T18:26:19.556Z",
     "name": "Chdata",
     "serviceAccount": false,
@@ -88,7 +84,7 @@
         "alias": "Lucky Koi",
         "aliasID": "65ba01f5ed6eefce4cff55e2",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/303e0f537e73fd95bb94c144a83fc381.png",
+        "avatarURL": "https://canny-assets.io/images/8d4531cff9285a5796a7a215975aec39.png",
         "created": "2018-01-10T18:26:19.556Z",
         "name": "Chdata",
         "serviceAccount": false,
@@ -233,6 +229,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-17T12:23:49.715Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It's no secret that players are annoyed by the server processing and downloading times.\n\nI think the \"avatar loading\" should take place in the menu, not sticking you in a blue diamond avatar to wait for it to load.\n\n# Goal:\n\nQuickest and fastest transition between two avatars\n\n# Fix: \n\nWhen you hover over an avatar, if it is not preloaded, it will reveal a button that says \"Preload Avatar\".\n\nWhen you click on \"Preload Avatar\" it will do all the downloading and processing without switching your avatar, and show a \"loading animation\".\n\nWhen it is ready, you can now click on the avatar again to switch to it, or it will automatically switch after it has finished preloading.\n\nThis is basically moving the \"loading bar\" from being \"above the blue diamond avatar\" to being in your UI menu instead.\n\nIf an avatar is already preloaded, then switching an avatar works instantly like it always did.",
@@ -249,14 +246,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68287fd55b754852b9513c68/1649472675.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68287fd55b754852b9513c68/1942939215.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-05-17T12:23:49.715Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Preload Avatar / Server Processing Fix",
   "trendingScore": 2951.2859140476194,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "640328d711a6d5360d629873",
-  "aiCategories": [
-    "loc.pc-client",
-    "avatars.fbt",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T16:18:05.492167Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Peacock blue Parakeet",
     "aliasID": "65c2a213ed6eefce4c61ed86",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/f4707523fdb1f73c1fd0a636ea61db11.png",
+    "avatarURL": "https://canny-assets.io/images/168ed5dce8568c86fa8ce4ef30c0c919.png",
     "created": "2020-08-07T23:58:05.046Z",
     "name": "GotoFinal",
     "serviceAccount": false,
@@ -132,7 +127,7 @@
         "alias": "Peacock blue Parakeet",
         "aliasID": "65c2a213ed6eefce4c61ed86",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/f4707523fdb1f73c1fd0a636ea61db11.png",
+        "avatarURL": "https://canny-assets.io/images/168ed5dce8568c86fa8ce4ef30c0c919.png",
         "created": "2020-08-07T23:58:05.046Z",
         "name": "GotoFinal",
         "serviceAccount": false,
@@ -356,6 +351,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-04T11:17:43.070Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Recent beta seems to change how avatar init works, I have animation on my TPose layer that was just scaling my avatar based on single float, but now when my avatar reload or i click calibrate that animation is ignored resulting in incorrect behaviour.\n\nSo when i try to calibrate my trackers no longer match my avatar for example.\n\nSeems to also work differently without fullbody and then it applies animation correctly, making it very inconsistent. \n\nI use this on every avatar and now bascially can't play the game in FBT.\n\nSecond picture is my TPose layer, where each animation just scales avatar to different sizes based on single float param.",
   "error": null,
@@ -376,11 +372,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-04-22T15:34:54.834Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "avatars.fbt",
+    "avatars.expressions"
+  ],
   "title": "[1284] Change in avatar loading breaks features, TPose layer no longer playing animations on load? Breaks avatar scaling",
   "trendingScore": 2951.3942020882937,
   "updatedBy": null,

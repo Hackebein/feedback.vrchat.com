@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "680ce151f1fcc4ca315af979",
-  "aiCategories": [
-    "loc.login",
-    "platforms.cross-platform",
-    "account.auth"
-  ],
   "aiTaggedAt": "2026-07-20T20:22:47.868315Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -88,7 +83,7 @@
         "alias": "Probable Elk",
         "aliasID": "65c2756eed6eefce4c9639c6",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+        "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
         "created": "2019-05-18T23:59:11.468Z",
         "name": "Tony_Lewis",
         "serviceAccount": false,
@@ -127,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-26T13:36:17.819Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "EN\n\nHi VRChat team,\n\nI'm experiencing connection issues when trying to log into VRChat recently (for about a month now).\n\nWithout Cloudflare WARP, VRChat gives a \"Connection Timeout\" error while trying to connect to the master server.\n\nOther online games and services work normally.\n\nWhen using Cloudflare WARP or a VPN, VRChat connects successfully.\n\nHere are some troubleshooting steps I have already tried:\n\n1. Power cycle Router and Modem.\n\n2. Disable firewalls.\n\n3. Change DNS server (1.1.1.1)\n\n4. Disable Automatic proxy setup option.\n\nI ran tracert GCTOK1018.exitgames.com (Photon server) and found that the connection reaches NTT's backbone (gin.ntt.net) and then Arelion's network, but after that it fails to reach the destination server (87.120.204.208) and times out.\n\nIt seems like there might be a routing problem or packet loss between Japanese ISPs (like OCN/NTT) and the Photon server.\n\nCould you please investigate if there are any current routing issues to the Photon servers for users in Japan?\n\nThanks for looking into this!\n\n[Log]\n\n2025.04.26 22:02:04 Error      -  Connection lost. OnStatusChanged to TimeoutDisconnect. Client state was: ConnectingToMasterserver. SCS v0 UDP SocketErrorCode: 0 AppOutOfFocus WinSock\n\n2025.04.26 22:02:04 Debug      -  [Behaviour] OnDisconnected: ClientTimeout\n\n2025.04.26 22:02:04 Error      -  [Behaviour] {{ NameServerAddress: 'ns.photonengine.io:5058', MasterServerAddress: 'GCTOK1018.exitgames.com:5055', GameServerAddress: '', Code: 'ClientTimeout', State: 'Disconnected', Time: '0' }}\n\n2025.04.26 22:02:04 Debug      -  [Behaviour] Disconnected: ClientTimeout with Reason: \n\n2025.04.26 22:02:04 Error      -  [Behaviour] Timeout: VRChat への接続がタイムアウトしました。\n\n接続を確認して再試行してください。\n\nJP\n\nここ1ヶ月ほど、VRChatへの接続に問題が発生しています。\n\nCloudflare WARPなしでは、VRChatが「接続タイムアウト」エラーを表示し、マスターサーバーへの接続ができません。\n\n他のオンラインゲームやサービスは正常に動作しています。\n\nCloudflare WARPやVPNを使うと、VRChatには正常に接続できます。\n\n以下の解決策を試しました：\n\n1. ルーターとモデムの電源を切って再起動\n\n2. ファイアウォールを無効化\n\n3. DNSサーバーを変更（1.1.1.1に設定）\n\n4. 自動プロキシ設定を無効化\n\n\"tracert GCTOK1018.exitgames.com\"（Photonサーバー）を実行したところ、NTTのバックボーン（gin.ntt.net）とArelionのネットワークには到達するものの、その後、サーバー（87.120.204.208）に到達できずタイムアウトしています。\n\n日本のISP（OCN/NTTなど）とPhotonサーバー間でルーティングに問題があるか、パケットロスが発生している可能性があるようです。\n\n現在、日本からPhotonサーバーへのルーティングに問題がないか、調査していただけませんでしょうか？\n\nよろしくお願いします。",
@@ -143,14 +139,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680ce151f1fcc4ca315af979/142725619.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680ce151f1fcc4ca315af979/1030086175.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-26T13:36:17.819Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.login",
+    "platforms.cross-platform",
+    "account.auth"
+  ],
   "title": "Connection Issues to VRChat (Possible Routing Problem to Photon Server)",
   "trendingScore": 2951.633267254392,
   "updatedBy": null,

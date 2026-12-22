@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631af84663074644ac39e02c",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T14:31:14.134448Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -163,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-09T08:24:38.039Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you select a placement location and then look at an area you cannot place a portal on, the preview of the portal location gets stuck at the last position where it was possible to place it.\nYou can still confirm the placement of the portal if a red line / unplaceable is displayed in the preview, which allows you to place a portal miles away.\nPotential fix: Do not allow the portal to be placed if the preview shows that it cannot be placed, or enforce a maximum distance",
   "error": null,
@@ -183,11 +180,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631af84663074644ac39e02c/659750200.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-08T18:26:52.342Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "[1237] The maximum distance for placing portals can be bypassed by looking at an area where they cannot be placed while moving away.",
   "trendingScore": 2951.370295281085,
   "updatedBy": null,

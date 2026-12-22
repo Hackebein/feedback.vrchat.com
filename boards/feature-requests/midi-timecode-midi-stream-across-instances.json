@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60771181b4d0a10cea23e764",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-15T07:58:47.398520Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-14T16:00:01.580Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since midi is supported in worlds: please add support for midi timecode and synchronization of world timelines to midi timecode. \nIn the event industry we use timecode as a clock for synchronization of all pre determined assets of a show.\nHaving a timecode stream be linked to a unity timeline in a world means nobody would miss out on pre-determined moments in a worlds show and gives the flexibility of an performer to jump between pre-created world events to create some unique experience not possible let in vrc (let alone scale this up).\nThis is also great for late joiners or people that crashed to join in on an event without missing out on what is happening.\nPerformance and data overhead addressing: in the show industry we can use frame smoothing filters that interpolates the gaps in timecode either when there is a drop of timecode or the update rate is lower due to dropping of packets. I have attached a screenshot of such a frame smoothener\nI'd be happy to adress any concerns with a proven system like this but please consider it.",
   "error": null,
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-04-14T16:00:01.580Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "Midi Timecode + midi stream across instances",
   "trendingScore": 2951.6275998131614,
   "urlName": "midi-timecode-midi-stream-across-instances",
@@ -75,7 +77,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -108,7 +110,7 @@
       "alias": "Steady Catshark",
       "aliasID": "65c4e532ed6eefce4c8ac935",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b7ecbcbfaf08cb35ef66d0a3f2482b03.png",
+      "avatarURL": "https://canny-assets.io/images/6b1f449a941138cf361ddc5acef2dd5c.png",
       "companies": [],
       "name": "Jay․Jay․",
       "urlName": null,

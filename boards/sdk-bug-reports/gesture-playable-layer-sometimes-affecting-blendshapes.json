@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60d7080bab7ef11b06024f41",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-15T22:06:34.274740Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-26T10:57:15.557Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When using a custom \"gesture\" playable layer:\nBlendshapes which are potentially animated by an animation will have their resting value (the value in skinned mesh renderer component) doubled.\nThis happens since build 1107. \nThis doesn't happen when the blendshape isn't animated at all.\nIt seems to be related to the \"write defaults\" setting being ticked in the animator's state of the gesture controller.\nThis only happens when the blendshape is potentially animated, and their animation isn't playing yet.",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-06-26T10:57:15.557Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.dynamics"
+  ],
   "title": "\"Gesture\" playable layer sometimes affecting blendshapes",
   "trendingScore": 2951.616676132606,
   "urlName": "gesture-playable-layer-sometimes-affecting-blendshapes",
@@ -116,7 +118,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

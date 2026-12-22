@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5cdd380c37a644136e9ec43d",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.cross-platform",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T16:00:22.651122Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Enthusiastic Mole",
     "aliasID": "65c27aabed6eefce4c6e02cb",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/8aee18f5605398cf18651c74365ef7d3.png",
+    "avatarURL": "https://canny-assets.io/images/cb56bc90e027d7b93da6a108fd036516.png",
     "created": "2018-03-07T13:31:04.903Z",
     "name": "kawashirov",
     "serviceAccount": false,
@@ -119,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-16T10:14:36.765Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "get_realtimeSinceStartup can only be called from the main thread.\nConstructors and field initializers will be executed from the loading thread when loading a scene.\nDon't use this function in the constructor or field initializers, instead move initialization code to the Awake or Start function.\n0x00007FF811DF7CFC (UnityPlayer) StackWalker::GetCurrentCallstack\n0x00007FF811DFC169 (UnityPlayer) StackWalker::ShowCallstack\n0x00007FF8118C165C (UnityPlayer) GetStacktrace\n0x00007FF81154443A (UnityPlayer) DebugStringToFile\n0x00007FF8115447A1 (UnityPlayer) DebugStringToFile\n0x00007FF8118634D9 (UnityPlayer) ReportError\n0x00007FF811863842 (UnityPlayer) ThreadAndSerializationSafeCheckReportError\n0x00007FF8118F5F11 (UnityPlayer) Time_Get_Custom_PropRealtimeSinceStartup\n0x000001396ABF2226 (Mono JIT Code) (wrapper managed-to-native) UnityEngine.Time:get_realtimeSinceStartup ()\n0x00000139321DE128 (Mono JIT Code) USpeaker:ReceiveAudio (byte[])\n0x00000139321DDF0F (Mono JIT Code) USpeakPhotonSender3D/JCPJAGMNGFO:OAJHADMJHPN ()\n0x00000139321DDEAC (Mono JIT Code) VRC.VRCWorker/CCLAIPMGDCC<object>:OAJHADMJHPN ()\n0x000001396ACA9615 (Mono JIT Code) VRC.VRCWorker:NFCLCKONEPE (System.Nullable`1<int>,UnityEngine.Profiling.CustomSampler)\n0x000001396ACA8EF4 (Mono JIT Code) VRC.VRCWorker:FLLKPBGEECL (object)\n0x000001395BF60136 (Mono JIT Code) (wrapper runtime-invoke) object:runtime_invoke_void__this___object (object,intptr,intptr,intptr)\n0x00007FF84DEF64D3 (mono) mono_set_defaults\n0x00007FF84DE48A2D (mono) mono_runtime_invoke\n0x00007FF84DE74097 (mono) mono_thread_interruption_request_flag\n0x00007FF84DF29F17 (mono) mono_unity_class_get\n0x00007FF879AF7BD4 (KERNEL32) BaseThreadInitThunk\n0x00007FF87B94CE71 (ntdll) RtlUserThreadStart",
   "error": null,
@@ -137,11 +133,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cdd380c37a644136e9ec43d/1454220267.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-08-06T20:38:46.138Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.cross-platform",
+    "audio.voice"
+  ],
   "title": "Build 772: error spam in logs: get_realtimeSinceStartup can only be called from the main thread. (Probably related to speech issues)",
   "trendingScore": 2951.611233381283,
   "urlName": "build-772-error-spam-in-logs-getrealtimesincestartup-can-only-be-called-from-the",

@@ -1,10 +1,5 @@
 {
   "_id": "69f2f1aab5b76d346ce5e9a2",
-  "aiCategories": [
-    "loc.in-world",
-    "client.third-person",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-10T16:08:33.156491Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-30T06:07:38.486Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Another user can free-move (Tab) the 3rd person camera very close to you as long as there are no colliders between you - range seems to be about 5x avatar height. If you're within that range, they can get up close without you knowing, and while the scroll wheel may have discrete steps, moving their avatar allows precise camera positioning arbitrarily close.\n\nPhoto/stream cameras already get a visible indicator for similar reasons.\n\nIdea: maybe if their camera is much closer to another player's avatar than it is to them, apply one or more of:\n\n* show an icon (camera-style) to that player\n\n* don't render the too-close avatar in the 3rd person view (personal space style) (edit: maybe prioritising hips given the possible sensitivity)\n\n* force the avatar render layer's clipping plane to the same effect — though this without point (2) could allow for strategic clipping and would be more disruptive to screenshots",
@@ -50,14 +46,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f2f1aab5b76d346ce5e9a2/672073865.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f2f1aab5b76d346ce5e9a2/691427637.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-04-30T06:07:38.486Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.third-person",
+    "moderation.safety-system"
+  ],
   "title": "3rd person cameras make undetectable close-up views of other players trivial",
   "trendingScore": 2951.2213346813005,
   "updatedBy": "60bb9a7b5a25bc5ad0b42105",
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -110,7 +112,7 @@
       "alias": "Constant Whippet",
       "aliasID": "65c2edc3ed6eefce4cc26bdf",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/ba9f6032b3022bf3b0afd175bbdcf5ae.png",
+      "avatarURL": "https://canny-assets.io/images/be47e43d1213bc55faf420001885bb9f.png",
       "companies": [],
       "name": "hare_ware",
       "urlName": null,

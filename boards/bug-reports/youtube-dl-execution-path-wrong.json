@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6095d238b105b008efec3166",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-14T11:51:51.276362Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-07T23:50:16.932Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Build: VRChat 2021.2.1-1088-ed07faf4a9-Release\nThe video player doesn't work or vrc crashes to desktop when joining a world with a active live stream without anymore log data when the world starts.\nLogs show that there is a \"\\\" where there should be a \"/\" in the youtube-dl execution path\n2021.05.07 18:48:04 Log        -  [Video Playback] Attempting to resolve URL 'https://www.youtube.com/watch?v=-SBTNURorL4'\n2021.05.07 18:48:04 Log        -  NativeProcess.Start: started process id [5868]: C:/Users/HaxtorMoogle/AppData/LocalLow/VRChat/VRChat\\Tools/youtube-dl.exe (...)\n2021.05.07 18:48:04 Log        -  [AVProVideo] Initialising AVPro Video v2.0.7 (native plugin v2.0.7f1-ultra) on NVIDIA GeForce RTX 2070/Direct3D 11.0 [level 11.1] (MT False) on WindowsPlayer\n2021.05.07 18:48:04 Error      -  [AVProVideo] No MediaReference specified\n2021.05.07 18:48:04 Error      -  [AVProVideo] No file path specified",
   "error": null,
@@ -95,11 +90,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6095d238b105b008efec3166/764188763.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-07T23:50:16.932Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "youtube-dl execution path wrong",
   "trendingScore": 2951.6108907242065,
   "urlName": "youtube-dl-execution-path-wrong",
@@ -118,7 +120,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -162,7 +164,7 @@
       "alias": "Arctic lime Zebra",
       "aliasID": "65c279aded6eefce4c46a77a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/938abe7718cafd35c7a4ba08125bae2b.png",
+      "avatarURL": "https://canny-assets.io/images/ae5b53330d53775856f8f55ba0f0f1d6.png",
       "companies": [],
       "name": "Fizzytaco",
       "urlName": null,

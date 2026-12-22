@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e382a782d126c3068ac86dc",
-  "aiCategories": [
-    "loc.in-world",
-    "open-beta",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-14T01:52:26.061970Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -638,6 +633,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-03T14:13:12.235Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Masters IK not updating, World Object Sync not Updating, One full cycle of rejoining is needed to fix IK update issues, If Master rejoins instance while object is held upon rejoining the object is synced for world only for that user but will not track if others hold the object. Upon Further messing with and one full rotation of rejoining we found that one additional item can be picked up and had object sync but trying another will rebreak IK updating",
   "error": null,
@@ -656,11 +652,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e382a782d126c3068ac86dc/948821151.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-31T22:53:14.152Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "open-beta",
+    "avatars.fbt"
+  ],
   "title": "894 Masters IK not updating, World Object Sync not Updating",
   "trendingScore": 2951.6359979315475,
   "urlName": "894-masters-ik-not-updating-world-object-sync-not-updating",

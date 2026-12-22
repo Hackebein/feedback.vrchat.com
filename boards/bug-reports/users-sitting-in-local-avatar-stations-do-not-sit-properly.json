@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d9413cbb53a9c53997966eb",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-13T02:39:55.799542Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1609,6 +1605,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-10-02T03:04:43.342Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In your rushed attempt of removing fun from us, you actually managed to break the chairs.\n\nLet me go more into details: Now locally every person who sits in your avatar stations is not considered in a chair, this has 2 major game breaking outcomes:\n1) not being considered in the vrc station causes the position of the person sit on it to be locally delayed quite a bit cause it waits for network ik (about 1 second delay)\n2) not being considered in the vrc station causes standing override animations being played instead of the sitting ones locally (also custom animator overrides put into the vrc station are locally ignored too)\n\nThese issues can be seen by the wearer of the chair avatar, not by the one who sits on it.\n\nI consider this issues being severing enough to make the vrc stations not worth to put in  an avatar anymore, making the only new feature of avatars in the last 2 years void. \n\nAlso kinda demonstrates how the dev teams wants to remove fun features without really caring about the bug itself, since this update made in fact chairs more broken than before.",
   "error": null,
@@ -1624,14 +1621,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d9413cbb53a9c53997966eb/394881474.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d9413cbb53a9c53997966eb/26620562.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 131,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-10-03T00:49:23.602Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "Users sitting in local avatar stations do not sit properly",
   "trendingScore": 2951.689829604828,
   "urlName": "users-sitting-in-local-avatar-stations-do-not-sit-properly",

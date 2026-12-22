@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68972a07114d566ec5d1f99f",
-  "aiCategories": [
-    "loc.website",
-    "web.worlds"
-  ],
   "aiTaggedAt": "2026-06-16T15:45:37.565063Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-09T10:59:19.462Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open any world URL.\n\n2. Press any of the “tags” in the world description to navigate to that world.\n\nExpected result:\n\n3a. Search for that tag and the corresponding world will be displayed.\n\nActual behavior:\n\n3b. A blank page is displayed.\n\nExample: \n\n1. https://vrchat.com/home/world/wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b/info\n\n2. “bar” tag\n\n3a. https://vrchat.com/home/search/worlds/bar\n\n3b. https://vrchat.com/home/search/bar\n\nTranslated with DeepL.com (free version)\n\n以下原文\n\n1. 何らかのワールドURLを開きます\n\n2. ワールド説明にある「tag」のどれかを押し、遷移します\n\n期待される結果 :\n\n3a. そのタグで検索して該当するワールドが表示される\n\n実際の挙動 :\n\n3b. ブランクページが表示されます\n\n例 : \n\n1. https://vrchat.com/home/world/wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b/info\n\n2. \"bar\" tag\n\n3a. https://vrchat.com/home/search/worlds/bar\n\n3b. https://vrchat.com/home/search/bar",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68972a07114d566ec5d1f99f/164462944.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-08-09T10:59:19.462Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.worlds"
+  ],
   "title": "vrchat.com's tag link is not working",
   "trendingScore": 2951.2677584623016,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

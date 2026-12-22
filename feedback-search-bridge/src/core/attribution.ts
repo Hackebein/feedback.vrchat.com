@@ -1,7 +1,7 @@
 import { GATEWAY_ORIGIN } from "./config";
-import { isLocationCovered } from "./coverage";
+import { isLocationCovered, onRouteChange } from "./coverage";
 
-const ATTRIBUTION_ID = "vrcfb-attribution";
+const ATTRIBUTION_CLASS = "vrcfb-attribution";
 const CANNY_ATTRIBUTION_SELECTOR = ".cannyAttribution";
 
 /**
@@ -12,38 +12,31 @@ export function installAttribution(target: Window & typeof globalThis): void {
   const mount = (): void => {
     const doc = target.document;
     if (!isLocationCovered(target)) {
-      doc.getElementById(ATTRIBUTION_ID)?.remove();
+      doc.querySelectorAll(`.${ATTRIBUTION_CLASS}`).forEach((line) => line.remove());
       return;
     }
-    if (doc.getElementById(ATTRIBUTION_ID)) {
-      return;
+
+    for (const container of doc.querySelectorAll(CANNY_ATTRIBUTION_SELECTOR)) {
+      if (container.querySelector(`.${ATTRIBUTION_CLASS}`)) continue;
+      const line = doc.createElement("div");
+      line.className = `firstLine ${ATTRIBUTION_CLASS}`;
+      const link = doc.createElement("a");
+      link.className = "attribution";
+      link.href = GATEWAY_ORIGIN;
+      link.target = "_blank";
+      link.rel = "noreferrer";
+      link.textContent = "Search by Hackebein";
+      line.appendChild(link);
+      container.appendChild(line);
     }
-    const container = doc.querySelector<HTMLElement>(CANNY_ATTRIBUTION_SELECTOR);
-    if (!container) {
-      return;
-    }
-    const line = doc.createElement("div");
-    line.className = "firstLine";
-    line.id = ATTRIBUTION_ID;
-    const link = doc.createElement("a");
-    link.className = "attribution";
-    link.href = GATEWAY_ORIGIN;
-    link.target = "_blank";
-    link.rel = "noreferrer";
-    link.textContent = "Search by Hackebein";
-    line.appendChild(link);
-    container.appendChild(line);
   };
 
   mount();
 
-  const observer = new MutationObserver(() => {
-    if (!target.document.getElementById(ATTRIBUTION_ID)) {
-      mount();
-    }
-  });
+  const observer = new MutationObserver(mount);
   observer.observe(target.document.documentElement, {
     childList: true,
     subtree: true,
   });
+  onRouteChange(target, mount);
 }

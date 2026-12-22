@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64f1a3157eab030982a57fb4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T16:26:49.031721Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -167,6 +163,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-01T08:38:45.863Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Using the popular marshmallow_PB squish setup, there are a couple of observations in unity 2022:\n\n \n\n1) the avatar finger colliders do not interact with squish bone collider, only the palm and preconfigured colliders.\n\n2) when collision occurs the bone does not collapse as far as on 2019 regardless of the squish amount set\n\nadditional information: I have a second physbone component targeting the root of the breast bones themselves for movement so the squishbone components are only for squish animation, the main issue seems to be the insufficient squish and collision\n\n--\n\nUpdate 20th September 2023\n\nBased on comment by Bunkerotter, I can confirm removing the animated property for enabling and disabling collision seems to have fixed it. For whatever reason unity 2022 has broken this functionality",
@@ -185,11 +182,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-11T14:24:52.769Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[1342] Odd behaviour on marshmallow PB squishbones/physbone collision",
   "trendingScore": 2951.431741607143,
   "updatedBy": null,
@@ -209,7 +211,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -275,7 +277,7 @@
       "alias": "Favourite Possum",
       "aliasID": "65c36f1bed6eefce4c8570dd",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/49c26ceae3de428e2feb4290b1b9a902.png",
+      "avatarURL": "https://canny-assets.io/images/a0b7cc4aab735ec32433145cf273450a.png",
       "companies": [],
       "name": "Lolcrab",
       "urlName": null,
@@ -286,7 +288,7 @@
       "alias": "Iced lavender Kangaroo",
       "aliasID": "65c2a213ed6eefce4c61edaa",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/6ec79f35fbe046b69de0d7f148d8febe.png",
+      "avatarURL": "https://canny-assets.io/images/3903cc4101707c2d6492efb999a0da5d.png",
       "companies": [],
       "name": "Natsumi-sama",
       "urlName": null,

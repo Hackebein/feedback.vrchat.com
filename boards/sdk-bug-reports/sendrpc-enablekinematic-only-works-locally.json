@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c398c1b1da75c0be68c7573",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T13:08:01.618706Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-01-12T06:41:31.746Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Using SendRPC EnableKinematic and DisableKinematic only sets the object locally. The broadcast settings have no affect. When setting an object kinematic, this also breaks syncing as the owner will see it stationary, but other players can move the object around with other objects. \nThe logs show that all players are receiving the event, but nothing happens.",
   "error": null,
@@ -91,14 +88,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c398c1b1da75c0be68c7573/949223578.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c398c1b1da75c0be68c7573/536951570.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 32,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-12-04T23:58:37.181Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "SendRPC EnableKinematic only works locally",
   "trendingScore": 2951.421503579696,
   "urlName": "sendrpc-enablekinematic-only-works-locally",

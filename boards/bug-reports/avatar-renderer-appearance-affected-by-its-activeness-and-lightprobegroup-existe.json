@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "651242c6fb369a59b770ac19",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-10T15:32:26.361177Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Mint Yak",
     "aliasID": "65c2a326ed6eefce4c8a4502",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/a3a2c951b08a55520656b67c728c4ca2.png",
+    "avatarURL": "https://canny-assets.io/images/698cb80b7a89b5cd28fd65d553dddc01.png",
     "created": "2020-08-19T06:58:56.321Z",
     "name": "nekobako",
     "serviceAccount": false,
@@ -124,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-26T02:32:38.203Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In worlds where LightProbes are baked and LightProbeGroups exist (first picture),\n\n- Avatar's Renderers on GameObjects which are active by default appear to be influenced by LightProbes even if their LightProbes setting is \"OFF\". (possibly altered to \"BlendProbes\")\n\n- Only avatar's Renderers on GameObjects which are activated by animation and LightProbes setting is \"OFF\" are not influenced by LightProbes.\n\nIn worlds where LightProbes are baked and LightProbeGroups are deleted after baking (second picture),\n\n- Avatar's Renderers on GameObjects which are active by default appear not to be influenced by LightProbes even if their LightProbes setting is \"BlendProbes\". (possibly altered to \"OFF\")\n\n- Only avatar's Renderers on GameObjects which are activated by animation and LightProbes setting is \"BlendProbes\" are influenced by LightProbes.\n\nIt would be nice if GetComponentsInChildren<Renderer>(includeInactive: false) or something like that for avatars could be adjusted to use includeInactive: true.\n\nThis is because altering LightProbes settings only on active GameObjects can result in visual brightness mismatches. (third picture)\n\nIdeally, LightProbes settings should be altered based on whether LightProbes are actually baked in the environment, rather than the existence of LightProbeGroups.\n\nIn addition, altering LightProbes setting from \"OFF\" to \"BlendProbes\" in worlds without LightProbes is not necessary for optimization.\n\nreferences:\n\nhttps://misskey.niri.la/notes/9jzm2o0cw0\n\nhttps://misskey.niri.la/notes/9jzrv989bx\n\nhttps://misskey.niri.la/notes/9jztseohjh",
@@ -147,11 +143,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651242c6fb369a59b770ac19/1362347392.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 269,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2023-10-03T14:32:07.832Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "platforms.cross-platform"
+  ],
   "title": "Avatar Renderer appearance affected by it's activeness and LightProbeGroup existence",
   "trendingScore": 2951.4341710929234,
   "updatedBy": null,

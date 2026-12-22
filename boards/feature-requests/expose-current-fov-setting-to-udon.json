@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64375ea45fdfd63b99fb0ed2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T07:20:54.395533Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Raffia Catshark",
     "aliasID": "65c27bd8ed6eefce4c9b5259",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/dd1ed9c2c3c21f8d9a3f6dfe94dbe6a8.png",
+    "avatarURL": "https://canny-assets.io/images/742bf6c285ed7bf0df0fbc795b877c17.png",
     "created": "2021-04-15T15:19:22.923Z",
     "name": "Nidonocu",
     "serviceAccount": false,
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-13T01:45:08.978Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The new FoV setting coming in the new build could break certain camera effects in worlds that expect a fixed FoV for effects that use stacked cameras.\n\nTo enable other cameras in the world to match the base camera, the current FoV setting should be readable by Udon. For bonus points, an event notification when the setting is changed would prevent unneeded extra polling of this value!",
   "error": null,
@@ -136,11 +133,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64375ea45fdfd63b99fb0ed2/1851415760.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 39,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-04-13T22:11:40.659Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose current FoV setting to Udon",
   "trendingScore": 2951.472092142873,
   "updatedBy": null,

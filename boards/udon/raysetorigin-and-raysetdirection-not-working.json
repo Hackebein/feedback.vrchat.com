@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e030f0fd449552eed025954",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:58:37.549065Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -253,6 +249,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-25T07:26:07.789Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRCSDK3-2019.12.31.16.01\nUDONSDK-2019.12.22.13.32_Public\nCreated a simple udon graph that creates a Ray and sets it to a variable, prints the initial values, then sets the origin and direction to be something else, and then prints them again.\nNo change in values\nAOVY207jVhT9FXSes9G5X5B46TCtRr2qdPJSUHRuRm6NXTnOdFLgy/rQT+ovdIdAYLCbMRQY1FGi6Pg4tvdee6198d9//nVG3vlqkcnez2ekWFTVd/4UD8jbuuyWr+uTss4HOSxOdmezb5qT2exwOe/y6ffhlxy766NpUyYyIQv83SMFzzy5ZID7nEAKzsEyJcEEST0zUmhl8c+/NfOyK5ua7J2R92RPablLJ2SJK4qriwmpm5TfvjmYo2GEOcpSLjgEagu8p+LggtSQpMi5sJklLs4pOZ6Qomp+v7rqeH2P6cq7+aV7i5VPa9Ona5/PSFnPO1/H/OaA7K0eO+/asj65Ok3IxfHF5ANcvsrdbOrb0ocqb3wWQgTuBAcTOQPJGAWvWAFZGBaYj9EWpu8zMGqvnOYDTj+BO+tw7R5ebk52TuexaasyTHamuZ2jYftoxeoz2Xm1qLpFm/frvOhaX012fliEqoxf5+VPza+53g/GeBWVZk7ITK07D8EyaVUBBeMapEoJrKQOD6lyLkaVTe6jeYtlP/olcuwE4U1liy6hObPZrfNT3GtascF8DCf6mDPHr3nGbQ/yMXF8Jp4NItO0JW5shcXQ6KQVDAyPGAfjBASVKUhdICqWBsvDNlgkpy8ZlkH5pWCt0YyjVRmpoJGAfsWHwJQX0lDJ0wAVQGt65TTwz1N+h0NoRo731N6BS34lLCPBebyzwoRuHOO+8HwATadvwOxTCC8ovFQmJwaFzxJkEnL1hAgs47a1TKN8eywiiQnlaZQgpI0go7TghJZQ8EAZzxbTQCT/i+BMHkch1/GcfZhBNuEdZcyAWKTdxFfxofjefJ8iETwInSeMaeuXiPR/s+uLpqmyrx/XsC99NX8om16qXVvL4/3aU8NEStQrwPzjQQYWwMWwqpTWRewnTKHjtvZU2H6pGFNz+5ltVKP8TM3FfGtzMQik1tFLgchxTw1IqRFIIxwELKuOJaU9HSgTl7njEkgm+llkZKPRSzEk6oJ5LSJ4rCsgi2whRCxc3FEVYyxsUP6RsHwQgW9hunsF6mTn9uarps3fNmlR5Rut0bFaqzGy52dH5P0RwooXHJHlZvXHenUxkgRbe+9BHoyCfgsPuNGPx4NR6v4seEAHeEA/xoP7pVIrsOfmNkARLSYwFiLYlApIHKMrorLJqYHIy+uuu98luhSxhbcePMNuXibHwEefIWC3p6zHTCN4P5GOykQva0pz0uW44ina7dBRJLjlyPfMpWXJiCTYgGiA8c3E4vqqGTMGfcrpddxcP4YDW6EZmOVeJjL3U9uoQWiL2tZvm+4KbgQP+4IbJfxnItaKPIO1aqh8/ctINGYyHaCclHIzEg29v3tJk9CnKDz0Iw3I63e57maHnW+7TShkEY3wKQKPFFmOwINdDauKxcR0EYPJQ69y5E1iFLpXV+42i2NecNyN1TGa/w8=",
   "error": null,
@@ -271,11 +268,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e030f0fd449552eed025954/1005290263.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 49,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-03-12T21:06:32.292Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Ray.SetOrigin and Ray.SetDirection not working",
   "trendingScore": 2951.631212559524,
   "urlName": "raysetorigin-and-raysetdirection-not-working",

@@ -1,9 +1,5 @@
 {
   "_id": "69336b9d51653610deafe677",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T09:14:41.695048Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Immediate Marlin",
     "aliasID": "65fa77b9a63714bcb3e1eab1",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/08e5ba8fcba65cfae933685f5b9f12bf.png",
+    "avatarURL": "https://canny-assets.io/images/b4b3a2b2e844a30eb99920dabcc36b11.png",
     "created": "2024-03-20T05:44:25.092Z",
     "name": "Invertex",
     "serviceAccount": false,
@@ -45,7 +41,7 @@
         "alias": "Immediate Marlin",
         "aliasID": "65fa77b9a63714bcb3e1eab1",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/08e5ba8fcba65cfae933685f5b9f12bf.png",
+        "avatarURL": "https://canny-assets.io/images/b4b3a2b2e844a30eb99920dabcc36b11.png",
         "created": "2024-03-20T05:44:25.092Z",
         "name": "Invertex",
         "serviceAccount": false,
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-05T23:32:45.282Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently when a world loads, for example all `VRCImageDownloader` have to redownload their content, with a 5 second period between each. This both puts strain on hosts and also limits what we can do with worlds in a nice way since all non-bundled content has to be redownloaded every time. Not to mention it puts pressure on bandwidth for users.\n\nIdeally there should be a parameter on these functions to make a cached download request, at the very least for images/video, so it can be decided on a case-by-case basis (as this would of course not be desired for all cases where a URL is input by a user or is frequently changing on the source server.).\n\nIf caching is enabled on the request and a local copy exists, you skip sending a request to the server and skip the 5-second cooldown on this downloader type, simply loading it from disk. **This avoids the security concerns since no contact is made to the server.**\n\n-----------------------------------------------------------\n\nThe cache could be stored as a sub-folder of a specific world, being shared across instances, which would make sense, and would make cleanup simple.\n\nBut even more gains could be had from it being a global cache, so if I pasted the same URL in another world, it could instantly load it from my cache and any others who already have it cached, avoiding duplication of data.\n\nA simple dictionary file can be maintained and loaded on VRChat load to avoiding having to scan the cached files each time, as the amount of files could definitely grow pretty big.\n\nBut a global cache like that isn't essential and would gladly give it up if it means implementing this request is more likely.\n\nAlso, having an option to set the \"TTL\" (time to live) of the cached file would be a nice benefit too, though not an essential feature to have from the start. But would be pretty simple to add it as a saved property in the cache record data and compare it to the creation date and just do a redownload.\n\n(The local data should be encrypted using existing world encryption systems to prevent modifying the files and so there's no concern about illegal/awkward media ending up in a person's cache).",
@@ -100,14 +97,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69336b9d51653610deafe677/449541699.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69336b9d51653610deafe677/1797229423.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-05T23:32:45.282Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add caching options for VRCImage/String/VideoDownloader components to skip request limits and lower network usage",
   "trendingScore": 2952.1145467657598,
   "updatedBy": "65fa77b9ab14b46952dc1993",

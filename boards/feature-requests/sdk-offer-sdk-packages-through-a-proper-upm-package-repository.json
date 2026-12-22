@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6467a7d9b6ed0209744b25be",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vpm"
-  ],
   "aiTaggedAt": "2026-06-13T07:26:49.307399Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-05-19T16:46:17.753Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Using the VCC may be a good way to manage packages for some people, but I think it would be good to also allow users to have VRChat SDK packages in a UPM registry.\n\nUPM registries are essentially just NPM registries. Some users have even created unofficial registries with VRChat packages like this: https://twitter.com/Benaclejames/status/1625570122738896926\n\nThe advantage of using a proper UPM registry is, that packages can be updated right within unity via the built in package manager interface as seen below.\n\nIn combination with [OpenUPM](https://openupm.com/) vrchat could even use other 3rd party dependencies as UPM dependencies instead of including them directly, that may be a bit too complicated though and wouldn't work for anyone, who doesn't use OpenUPM.\n\nEither way,  official.upm.vrchat.com and curated.upm.vrchat.com npm registries with all official and curated packages respectively would be nice. Or all in one, I personally don't care too much about the differentiation.\n\nOther community packages like [VRCFury](https://openupm.com/packages/com.vrcfury.vrcfury/), [Pumkins Avatar Tools](https://openupm.com/packages/io.github.rurre.pumkinsavatartools/), [Gesture Manager](https://openupm.com/packages/vrchat.blackstartx.gesture-manager/), [AudioLink](https://openupm.com/packages/com.llealloo.audiolink/) are already on OpenUPM and can be installed through their Package Registry.",
@@ -98,11 +95,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6467a7d9b6ed0209744b25be/322651392.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-05-19T16:46:17.753Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vpm"
+  ],
   "title": "[SDK] Offer SDK packages through a proper UPM package repository",
   "trendingScore": 2951.46553447586,
   "updatedBy": "5ac4fd763f8d523278a414f7",
@@ -122,7 +124,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

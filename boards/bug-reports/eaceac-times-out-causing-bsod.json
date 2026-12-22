@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "651a51bcc4677209993d56a4",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:28:31.565567Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -484,7 +479,7 @@
         "alias": "Recent Crawdad",
         "aliasID": "65c2ae1fed6eefce4c0b8d4b",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/a7230f3d27906c2da54d63a1ba03b1f6.png",
+        "avatarURL": "https://canny-assets.io/images/b1d9a9fc0fca8d780e38e19237df59a7.png",
         "created": "2021-10-17T23:11:00.369Z",
         "name": "-nyae",
         "serviceAccount": false,
@@ -521,6 +516,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-02T05:14:36.572Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It seems that pressing the exit button, etc., after EAC has timed out and issued error code 30004, causes the entire PC to crash.\n\nThis is a problem that occurs in all EAC games, but VRC seems to be particularly prone to it, perhaps because it takes a long time to start up.\n\nWe believe that this is largely a problem with the implementation of EAC.\n\nhttps://cdn.discordapp.com/attachments/1154432088225890416/1154432170128068750/a4a57ff548934dbeba0cc7c62cdf9f34.7z?ex=651b83fd&is=651a327d&hm=a0c25fde4b4d63bd0caf8825d27732fe3e72a80cd4f706a446f38c9bcb743ea1&\n\n--\n\nEACがタイムアウトを起こして、エラーコード30004を出した後に終了ボタンなどを押すと、PCごとクラッシュを引き起こすようです。\n\nこれはあらゆるEACゲームで発生する問題ですが、VRCは特に起動にかかる時間が長いのか、発生しやすいように思います。\n\nこれはEACの実装による問題が大きいとみています。",
@@ -537,14 +533,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651a51bcc4677209993d56a4/791949053.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651a51bcc4677209993d56a4/339488343.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 58,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-25T21:47:14.744Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "[EAC]EAC times out, causing BSOD",
   "trendingScore": 2951.415900709976,
   "updatedBy": null,

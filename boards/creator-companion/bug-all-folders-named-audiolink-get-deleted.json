@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63d5ee652c0a8b092b2d80b3",
-  "aiCategories": [
-    "loc.creator-companion",
-    "sdk.vpm"
-  ],
   "aiTaggedAt": "2026-06-10T15:28:55.835003Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Confident Albatross",
     "aliasID": "65c26da3ed6eefce4c4d0730",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/a90a0c1c9a8181940117158786eed270.png",
+    "avatarURL": "https://canny-assets.io/images/9a9ed493ac58734e0d9988819f3aab4b.png",
     "created": "2020-08-10T06:45:02.264Z",
     "name": "lackofbindings",
     "serviceAccount": false,
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-01-29T03:56:21.462Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is a pretty big bug. I hadn't noticed at first until a while later while I was wondering why audiolink wasn't working on my avatar.\n\nIf you migrate a project to VCC, and you have a folder anywhere (even nested) called \"audiolink\" then the VCC deletes it with no warning.\n\nI had a folder in /Assets/Chimera/Materials/Base/audiolink and it got completely deleted by the VCC migration.\n\nI assume this has something to do with migrating versions of the audiolink package to the VCC version, but there is no reason why it should delete nested folders like that.",
   "error": null,
@@ -137,11 +134,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63d5ee652c0a8b092b2d80b3/1553442087.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-03-10T00:23:39.006Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.creator-companion",
+    "sdk.vpm"
+  ],
   "title": "[BUG] all folders named \"audiolink\" get deleted",
   "trendingScore": 2951.4777158052248,
   "urlName": "bug-all-folders-named-audiolink-get-deleted",
@@ -160,7 +162,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -182,7 +184,7 @@
       "alias": "Confident Albatross",
       "aliasID": "65c26da3ed6eefce4c4d0730",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/a90a0c1c9a8181940117158786eed270.png",
+      "avatarURL": "https://canny-assets.io/images/9a9ed493ac58734e0d9988819f3aab4b.png",
       "companies": [],
       "name": "lackofbindings",
       "urlName": null,

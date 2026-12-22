@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c869abf372d367a3bc92800",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-14T21:35:02.990652Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Enthusiastic Mole",
     "aliasID": "65c27aabed6eefce4c6e02cb",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/8aee18f5605398cf18651c74365ef7d3.png",
+    "avatarURL": "https://canny-assets.io/images/cb56bc90e027d7b93da6a108fd036516.png",
     "created": "2018-03-07T13:31:04.903Z",
     "name": "kawashirov",
     "serviceAccount": false,
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-11T17:28:31.040Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Few month ago Unity UI became popular in worlds for contolling and interacting things in world, because in some situations it's way more convenient than trigger-buttons.\n\nHowever, it's still have problems and one of them is proximity. UI is acessible from any distance which is not always convenient. Sometimes UI can be triggered through pickups colliders, sometimes players missclicks... So unwanted intersctions with UI happens. It's would be nice to have proximity feature on UI too, to limit interaction distance with canvas. That feature can help to  prevent unwanted behaivor.",
   "error": null,
@@ -52,11 +48,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c869abf372d367a3bc92800/7367073.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 45,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-03-11T17:28:31.041Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.persistence"
+  ],
   "title": "Proximity/distant-disable for Unity UI canvases (VRC_UIShapes) elements in worlds.",
   "trendingScore": 2951.7076272982804,
   "urlName": "proximitydistant-disable-for-unity-ui-canvases-vrcuishapes-elements-in-worlds",

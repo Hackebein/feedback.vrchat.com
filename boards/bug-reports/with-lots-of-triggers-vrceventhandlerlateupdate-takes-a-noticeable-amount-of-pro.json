@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c88883f2a78155fa22c01d1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T23:02:21.808241Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -256,6 +252,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-13T04:34:07.278Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In maps with a large number of triggers, VRC_EventHandler begins to take up a noticeable amount of processing. In my current project, I have enough event handlers that disabling all of them drops CPU time from 6.2 ms to 5.2 ms. Using the Unity Profiler, it is all happening in VRC_EventHandler.LateUpdate()",
   "error": null,
@@ -273,14 +270,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c88883f2a78155fa22c01d1/943005295.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c88883f2a78155fa22c01d1/1715744229.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-04-01T20:00:45.642Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "With lots of triggers, VRC_EventHandler.LateUpdate takes a noticeable amount of processing",
   "trendingScore": 2951.705677716601,
   "urlName": "with-lots-of-triggers-vrceventhandlerlateupdate-takes-a-noticeable-amount-of-pro",

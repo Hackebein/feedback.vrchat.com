@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "631a3ec191bb6744a1414d7a",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "loc.main-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T14:30:09.102260Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -555,6 +549,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-08T19:13:05.674Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "While sitting in a station moving at high speeds, the quickmenu becomes unusable. If you manage to open the big menu, it drops in the world and does not follow you.\nYou can see the problem in this short clip, when moving fast the buttons cannot be clicked until the vehicle slows down enough:\nhttps://streamable.com/cmjghj\nSince the menus are rendered in their own separate camera, a good solution might be to keep the menu and menu camera at the world origin, then apply the correct local/relative offsets to the camera, hand positions, etc. This would have the added benefit of being immune to floating point precision issues when far away from the world origin.",
   "error": null,
@@ -573,11 +568,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631a3ec191bb6744a1414d7a/1965656513.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 76,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-22T19:17:08.390Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "loc.main-menu",
+    "client.settings"
+  ],
   "title": "[1236] Usable menu in fast-moving stations",
   "trendingScore": 2951.361851347553,
   "updatedBy": null,

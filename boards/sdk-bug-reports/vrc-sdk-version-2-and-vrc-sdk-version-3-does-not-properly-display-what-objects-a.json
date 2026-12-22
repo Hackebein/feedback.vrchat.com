@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ed0bf6f18cf8d653fa6fd95",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:13.912964Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-29T07:53:19.440Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When there are components from VRCSDK2 and VRCSDK3 in the same scene, the builder tells you there are conflicting objects.\n\"The scene contains components from the VRChat SDK version 2 and version 3. Version two components will have to be replaced with their version 3 counterparts to build with SDK3 and UDON.\"\nHowever, the \"Select\" button does not display all the objects that are problematic.\nIt shows it in Unity's multi-object selection UI, but there is no way to work out which objects are conflicting.\n\nNote for devs: Rather than select the component, maybe select the GameObject(s) that the components are in.",
   "error": null,
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ed0bf6f18cf8d653fa6fd95/38330438.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-29T07:53:19.440Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "VRC SDK Version 2 and VRC SDK Version 3 does not properly display what objects are conflicting",
   "trendingScore": 2951.6698484160056,
   "urlName": "vrc-sdk-version-2-and-vrc-sdk-version-3-does-not-properly-display-what-objects-a",
@@ -76,7 +78,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

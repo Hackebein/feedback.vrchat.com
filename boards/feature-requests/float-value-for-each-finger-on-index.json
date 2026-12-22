@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6292758e0fa0af0b6d19cd4b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-16T01:58:14.062683Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-28T19:18:38.253Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As of currently, the only real way to gather the position of each finger from an index controller is to use contact receivers on the fingers. This uses 4-5 contacts per hand and can be difficult to work with. (You could technically use OSC but that eats up a lot of your parameter space and has a low update rate)\nIt would be much easier to work with floats for each finger and would allow for more custom hand gestures when using index controllers.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-28T19:18:38.254Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.tracking"
+  ],
   "title": "Float Value For Each Finger On Index",
   "trendingScore": 2951.5689330059527,
   "urlName": "float-value-for-each-finger-on-index",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -162,7 +164,7 @@
       "alias": "Probable Porcupine",
       "aliasID": "65c2c10ced6eefce4c7ea9ef",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f50622766dd0c2c01c3879cd654af0e1.png",
+      "avatarURL": "https://canny-assets.io/images/ce04083e44afdd09ae8df89ec3b17755.png",
       "companies": [],
       "name": "Xan",
       "urlName": null,

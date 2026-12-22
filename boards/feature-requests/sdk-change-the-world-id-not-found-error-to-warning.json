@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d8622794b49d73f482223c2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T03:21:53.535648Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-21T13:15:37.304Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A lot of new people that work with the SDK the first time will run into this error and it is a constant question that comes up in Discord.\nThis also makes people think something is wrong with their world and majority of the people have \"Pause on error\" enabled, preventing them from uploading.\n\nI'd like to suggest to have this changed to a warning instead, so that people uploading the world for the first time won't be confused and think something is wrong.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-09-21T13:15:37.304Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK] Change the world id not found error to warning",
   "trendingScore": 2951.69065849041,
   "urlName": "sdk-change-the-world-id-not-found-error-to-warning",

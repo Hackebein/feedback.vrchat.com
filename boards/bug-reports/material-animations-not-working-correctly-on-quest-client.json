@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6321a79c37f9ab44c3c54043",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "loc.in-world",
-    "platforms.standalone-vr.quest",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-12T23:25:09.052087Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-14T10:06:20.296Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Material swaps/animations are not working correctly on quest client. The exact same animation setup works perfectly fine on PC but doesn't work for quest users.\nI literally duplicated the project and the animations are not working on quest.\nExample:\nMake a material swap animation where the material is the standard material on keyframe 1 and the swapping material on keyframe 2. Using write defaults OFF. When toggling the material swap the swap is successful. When toggling the material swap OFF the swap is unsuccessful. The animation setup in the FX Layer has the animation in reverse(-1 speed) when the parameter is toggled to state \"false\".\nTrue -> Play material Animation Swap.\nFalse -> Play material Animation Swap in reverse.",
   "error": null,
@@ -53,11 +48,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-14T10:06:20.297Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "loc.in-world",
+    "platforms.standalone-vr.quest",
+    "avatars"
+  ],
   "title": "Material animations not working correctly on quest client",
   "trendingScore": 2951.522318756614,
   "urlName": "material-animations-not-working-correctly-on-quest-client",
@@ -76,7 +78,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "61cdd5ed49f6865712272380",
-  "aiCategories": [
-    "loc.quick-menu",
-    "client.controls",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-15T21:06:21.725125Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -241,6 +236,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-12-30T15:53:17.137Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Toggle mute by pressing the trigger on the controller that has the quick menu open.\n\nThe action menu is inconvenient if deep in avatar 3.0 submenus, and the standard way requires 2 hands, needing to interrupt whatever is being done with hands (such as headpatting or driving or showing off avatars).\n\nAlso would eliminate requirement for dedicated input binding (especially troublesome on oculus, with very little button real estate).\n\nEdit: because of comments, i'm going to say again to be clear:  __these bindings via steamVR require you to use up an entire key in order do toggle mute__.  For people that use playspace mover and other such, there is no free buttons or keys without sacrificing something.  The entire point of this is to get rid of the need for using a whole extra input for it by being able to pull the trigger when the quick menu is out to toggle. Trigger on the hand that has the quick menu open is already a dud input that does nothing but make a sound.  (ps: for some people the hold input for steamvr is extremely laggy, like it destroys fps)",
   "error": null,
@@ -258,11 +254,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-12-30T15:53:17.137Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "client.controls",
+    "audio.voice"
+  ],
   "title": "One click single handed mute toggle (without additional keybind)",
   "trendingScore": 2951.586293467262,
   "urlName": "one-click-single-handed-mute-toggle-without-additional-keybind",
@@ -281,7 +283,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

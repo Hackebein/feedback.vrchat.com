@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60f740103453e4585e264630",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:58:51.899567Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -91,7 +87,7 @@
         "alias": "Given Tyrannosaurus",
         "aliasID": "65c26ed9ed6eefce4c853d21",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cc5b02d1c21e102a6094861ba0f19a39.png",
+        "avatarURL": "https://canny-assets.io/images/d97cc75c4c3e0d37b9880cb54996c4b6.png",
         "created": "2022-12-01T22:06:37.705Z",
         "name": "Vesturo",
         "serviceAccount": false,
@@ -140,7 +136,7 @@
         "alias": "Cooing Gecko",
         "aliasID": "667e39abd5dd336a2030deee",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/4834f4f10d4de489e90bc3f19c7af226.png",
+        "avatarURL": "https://canny-assets.io/images/f6b017da7a216c1601372150bcfa5dbf.png",
         "created": "2024-06-28T04:18:51.575Z",
         "name": "Gahone",
         "serviceAccount": false,
@@ -179,6 +175,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-20T21:28:48.222Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This can be an issue when using stations for vehicles with trigger zones. For example, i have a setup where i want audio to enable and disable based on the player location. This works fine with players, but to make it work with those vehicles i would need a second check for the vehicle.",
   "error": null,
@@ -197,11 +194,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60f740103453e4585e264630/1466600090.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-05T22:47:01.658Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "OnPlayerTriggerEnter/Exit don't fire when a player is in a moving station",
   "trendingScore": 2955.7933224832145,
   "urlName": "onplayertriggerenterexit-dont-fire-when-a-player-is-in-a-moving-station",

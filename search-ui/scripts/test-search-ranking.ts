@@ -6,8 +6,10 @@ import API from "@searchkit/api";
 import {
   buildAgentSearchBody,
   parseAgentSearchQuery,
+  searchAgent,
 } from "../server/agent-api";
 import { buildLuceneQueryBody } from "../server/lucene-query";
+import { createSearchService } from "../server/search-service";
 import {
   phraseAnalyzer,
   phraseSearchFields,
@@ -189,7 +191,7 @@ for (const group of groupIdsProximity) {
   );
 }
 assert.equal(
-  proximityGroups(instantSearchStrictQuery("group ids", textSearchAttributes)).length,
+  proximityGroups(instantSearchStrictQuery("group ids", textSearchAttributes).bool?.must).length,
   0,
 );
 assert.deepEqual(
@@ -210,7 +212,8 @@ for (const word of fiveWords) {
   assert.ok(fiveFuzzy.some((item) => item.text === word), `${word} keeps typo tolerance`);
 }
 assert.ok(fiveFuzzy.every((item) => item.expansions === fiveExpansions));
-assert.ok(plainQueryLimit(fiveWords.join(" ")).clauses <= FUZZY_CLAUSE_BUDGET);
+// Partial matching adds two report fields per word and one score preference.
+assert.ok(plainQueryLimit(fiveWords.join(" ")).clauses <= FUZZY_CLAUSE_BUDGET + fiveWords.length * 2 + 1);
 assert.equal(plainQueryLimit(fiveWords.join(" ")).omittedTerms.length, 0);
 const extraFields = [...textSearchAttributes, "notes"];
 assert.ok(
@@ -292,7 +295,7 @@ const luceneStamped = withOmittedTerms({ results: [{ hits: [] }] }, ["score:[10 
 };
 assert.deepEqual(luceneStamped.results[0]?.omittedTerms, []);
 assert.equal(
-  proximityGroups(instantSearchStrictQuery("ids group", textSearchAttributes)).length,
+  proximityGroups(instantSearchStrictQuery("ids group", textSearchAttributes).bool?.must).length,
   0,
 );
 const sdkProximity = proximityGroups(instantSearchStrictQuery("SDK3", textSearchAttributes));
@@ -377,6 +380,14 @@ assert.ok(
   `adjacent band should sit between fuzzy and exact, got ${bands.join(",")}`,
 );
 
+assert.ok(
+  constantBoostsForMatch(
+    instantSearchStrictQuery("full body tracking", textSearchAttributes),
+    "tracking",
+  ).includes(1000),
+  "a recognized multiword synonym favors the literal phrase terms",
+);
+
 const quoted = instantSearchStrictQuery('"full body"', textSearchAttributes);
 const quotedBool = quoted as { bool?: { must?: unknown } };
 assert.ok(Array.isArray(quotedBool.bool?.must), "quoted text is a required phrase");
@@ -396,6 +407,153 @@ type Fixture = {
 };
 
 const docs: Fixture[] = [
+  {
+    post_id: "keyword-no-audio-comment",
+    title: "Playback controls",
+    details: "Feedback on the listener settings.",
+    created: "2020-01-01T00:00:00.000Z",
+    comments: [{ value: "There is no audio when I join this world." }],
+  },
+  { post_id: "keyword-audio-working", title: "Audio plays normally", details: "Music plays in the world.",
+    created: "2020-01-01T00:00:00.000Z" },
+  { post_id: "keyword-calibration-exact", title: "Calibration wizard stalls on a profile", details: "The window stops responding.",
+    created: "2020-01-01T00:00:00.000Z" },
+  { post_id: "keyword-calibration-related", title: "Calibration wizard loading loop", details: "It happens with any saved profile.",
+    created: "2020-01-02T00:00:00.000Z", comments: [{ value: "A saved motion preset was imported." }] },
+  { post_id: "keyword-calibration-comment", title: "Input setup", details: "Tracking setup issue.",
+    created: "2020-01-03T00:00:00.000Z", comments: [{ value: "The calibration wizard profile stalls for me, too." }] },
+  { post_id: "keyword-calibration-generic", title: "Calibration profile options", details: "Save input settings.",
+    created: "2020-01-04T00:00:00.000Z" },
+  { post_id: "keyword-japanese-exact", title: "遊泳中の姿勢補正でカクつきが発生する", details: "",
+    created: "2020-01-01T00:00:00.000Z", board: { name: "Bug Reports", urlName: "bug-reports" } },
+  { post_id: "keyword-japanese-related", title: "遊泳中に姿勢補正がずれる", details: "",
+    created: "2020-01-02T00:00:00.000Z", board: { name: "Android", urlName: "android" } },
+  { post_id: "keyword-japanese-other-platform", title: "遊泳時に姿勢補正がずれる", details: "",
+    created: "2020-01-03T00:00:00.000Z", board: { name: "iOS", urlName: "ios-mobile-beta" } },
+  { post_id: "keyword-japanese-split", title: "遊泳", details: "姿勢補正の設定",
+    created: "2020-01-04T00:00:00.000Z" },
+  { post_id: "keyword-japanese-distant", title: "別々の設定", details: `遊泳。${"追加説明。".repeat(12)}姿勢補正。`,
+    created: "2020-01-05T00:00:00.000Z" },
+  { post_id: "keyword-japanese-fragments", title: "遊泳の姿勢を設定すると補正イベントが表示されました", details: "",
+    created: "2020-01-06T00:00:00.000Z" },
+  {
+    post_id: "collider-name-title",
+    title: "VRCPhysBoneCollider gizmo stays visible",
+    details: "The disabled component still renders its gizmo.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-details",
+    title: "New collider visualization",
+    details: "Disabled Phys Bone Colliders should hide their gizmos.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-focused",
+    title: "PhysBone Colliders on animated avatar branches stop moving when the root teleports",
+    details: "The collider remains stuck when its animated PhysBone chain moves to a new position.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-sdk-mention",
+    title: "New overlay for VRCPhysBoneCollider",
+    details: "Add an option to hide the icon in the inspector.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-comment",
+    title: "Reproduction in the inspector",
+    details: "The scene behaves differently after editing the attachment.",
+    comments: [{ value: "Confirmed with a PhysBone Collider on the attachment." }],
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-split",
+    title: "Exporting a PhysBone",
+    details: "Collider assignment is unrelated to the armature weights.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "collider-name-legacy",
+    title: "Dynamic Bone to PhysBone conversion",
+    details: "Dynamic Bone Colliders must be removed after conversion.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "generic-armature-bones",
+    title: "Reassign bone weights",
+    details: "A skinned mesh with weighted armature bones and a capsule collider.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-title",
+    title: "ContactReceiver lost events",
+    details: "The local parameter fails when the root scales.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-details",
+    title: "Missing parameter output",
+    details: "VRC Contact-Receivers stop firing when the root scales.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-comment",
+    title: "Missing interaction signal",
+    details: "Test event registration on a separate attachment.",
+    comments: [{ value: "Confirmed with VRCContactReceiver in a second scene." }],
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-sender",
+    title: "Contact Sender height",
+    details: "A generic receiver was mentioned for an unrelated device.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-split",
+    title: "Two unrelated notes",
+    details: "Check each of these separately.",
+    comments: [{ value: "Contact" }, { value: "Receiver" }],
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "receiver-name-author",
+    title: "An unrelated rigging note",
+    details: "The clip needs another anchor.",
+    author: { name: "VRCContactReceiver" },
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "inventory-crash",
+    title: "Inventory crash",
+    details: "Opening the item list exits the game.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "inventory-crashes",
+    title: "The inventory crashes on open",
+    details: "Opening the item list exits the game.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "inventory-crashing",
+    title: "Inventory keeps crashing",
+    details: "Opening the item list exits the game.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "inventory-crashed",
+    title: "Opening the inventory crashed the game",
+    details: "Opening the item list exits the game.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "separate-inventory-and-crash",
+    title: "Community update",
+    details: "The inventory gained a new sorting option. A crash at startup was also addressed in a separate fix for an unrelated loading issue.",
+    created: "2019-01-01T00:00:00.000Z",
+  },
   {
     post_id: "exact-groupids",
     title: "Add groupIds to the API",
@@ -699,6 +857,192 @@ const docs: Fixture[] = [
     board: { name: "Feature Requests", urlName: "feature-requests" },
   },
   {
+    post_id: "nearby-report-words",
+    title: "Mirror calibration changes after switching the camera",
+    details: "I can reproduce this in a clean project.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "question-incoming-voice",
+    title: "Can't hear anyone even though the volume is up",
+    details: "Other players can hear me. My microphone shows as working.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "question-outgoing-voice",
+    title: "No one can hear me even though my microphone is working",
+    details: "I can still hear all the other players and the volume is up.",
+    created: "2024-01-02T00:00:00.000Z",
+  },
+  {
+    post_id: "question-before-login",
+    title: "App crashes before logging in",
+    details: "The app closes on the initial screen.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "statement-login-freezes",
+    title: "Game freezes when logging in",
+    details: "Opening the login screen freezes the app.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "statement-login-froze",
+    title: "Game froze at login",
+    details: "The app would not respond on the login screen.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "head-chop-component",
+    title: "HeadChop does nothing on a non-humanoid avatar",
+    details: "The head chop component is ignored by the avatar.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "contact-sender-component",
+    title: "Contact Sender parameter is ignored",
+    details: "A VRCContactSender sends the wrong tag.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "sender-secondary",
+    title: "Contact Receiver fails to trigger",
+    details: "A Contact Sender already overlaps the receiver.",
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "question-after-login",
+    title: "App crashes after logging in",
+    details: "The crash starts once the home world loads.",
+    created: "2024-01-02T00:00:00.000Z",
+  },
+  {
+    post_id: "question-when-login",
+    title: "App crashes when logging in",
+    details: "The crash closes the client every time.",
+    created: "2024-01-03T00:00:00.000Z",
+  },
+  {
+    post_id: "question-when-but-before-login",
+    title: "App crashes when logging in",
+    details: "The crash occurs after loading before login.",
+    created: "2024-01-04T00:00:00.000Z",
+  },
+  {
+    post_id: "question-logged-in-once",
+    title: "App crashes signing in",
+    details: "Once I sign in, the client crashes.",
+    created: "2024-01-05T00:00:00.000Z",
+  },
+  {
+    post_id: "question-logged-in-as-soon-as",
+    title: "Client crashes",
+    details: "As soon as I log in, the client crashes.",
+    created: "2024-01-06T00:00:00.000Z",
+  },
+  {
+    post_id: "question-before-login-recovery",
+    title: "App crashes before logging in",
+    details: "Once I log in, everything works, so the crash occurs before login.",
+    created: "2024-01-07T00:00:00.000Z",
+  },
+  {
+    post_id: "question-login-frequency",
+    title: "App crashes once a day while logging in",
+    details: "The crash may happen once a day during login.",
+    created: "2024-01-08T00:00:00.000Z",
+  },
+  {
+    post_id: "question-android-microphone",
+    title: "Switching audio device breaks microphone",
+    details: "When switching your audio device mid-game, the app microphone stops working.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "question-android-world",
+    title: "Game freezes",
+    details: "When joining a world, the game freezes.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-01T00:00:00.000Z",
+  },
+  {
+    post_id: "question-other-platform-microphone",
+    title: "Switching audio device breaks microphone",
+    details: "When switching your audio device mid-game, the app microphone stops working.",
+    board: { name: "iOS", urlName: "ios-mobile-beta" },
+    created: "2024-01-02T00:00:00.000Z",
+  },
+  {
+    post_id: "question-android-mentioned",
+    title: "Android microphone breaks after switching audio devices",
+    details: "After switching audio devices, the microphone stops working.",
+    board: { name: "Bug Reports", urlName: "bug-reports" },
+    created: "2024-01-03T00:00:00.000Z",
+  },
+  {
+    post_id: "question-before-audio-change",
+    title: "Microphone breaks when switching audio devices",
+    details: "The microphone stops working before changing the audio input.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-04T00:00:00.000Z",
+  },
+  {
+    post_id: "question-controller-input-change",
+    title: "Microphone stops working when switching controller inputs",
+    details: "The audio device stays connected.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-05T00:00:00.000Z",
+  },
+  {
+    post_id: "question-disconnected-audio-words",
+    title: "Android microphone stops working",
+    details: "I use an audio device. Changing the graphics settings will not help.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-06T00:00:00.000Z",
+  },
+  {
+    post_id: "question-audio-output-device-change",
+    title: "Microphone breaks when switching audio output",
+    details: "When switching the audio output device, the microphone stops working.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-07T00:00:00.000Z",
+  },
+  {
+    post_id: "question-different-audio-device",
+    title: "Android microphone breaks",
+    details: "When I switch to a different audio device, the microphone stops working.",
+    board: { name: "Android", urlName: "android" },
+    created: "2024-01-08T00:00:00.000Z",
+  },
+  ...([
+    ["pair-exact-after", "after switching from headphones to speakers", "closed"],
+    ["pair-exact-before", "before switching from headphones to speakers", "closed"],
+    ["pair-reverse", "after switching audio devices from speakers to headphones", "open"],
+    ["pair-general-after", "when switching audio devices", "open"],
+    ["pair-general-before", "before changing the audio output device", "open"],
+    ["pair-input-only", "when switching audio devices", "open"],
+  ] as const).map(([post_id, event, status]) => ({
+    post_id,
+    title: `Audio output crackles ${event}`,
+    details: post_id === "pair-input-only" ? "Changing the audio input causes the crackling." : "",
+    board: { name: "Android", urlName: "android" },
+    status,
+    created: "2024-01-01T00:00:00.000Z",
+  })),
+  {
+    post_id: "distant-report-words",
+    title: "Mirror changes after switching the camera calibration",
+    details: "I can reproduce this in a clean project.",
+    created: "2024-01-02T00:00:00.000Z",
+  },
+  {
+    post_id: "cross-field-report-words",
+    title: "Mirror jitters on launch",
+    details: "Calibration makes the displayed image stable again.",
+    created: "2024-01-03T00:00:00.000Z",
+  },
+  {
     post_id: "status-open",
     title: "Open avatar idea",
     details: "An avatar idea still open",
@@ -871,6 +1215,183 @@ async function main(): Promise<void> {
   const plain = (q: string) => search(instantSearchStrictQuery(q, textSearchAttributes));
   const lucene = (q: string) => search(buildLuceneQueryBody(q));
 
+  const inventoryReport = "VRChat crashes when I open my inventory";
+  assertHas(await plain(inventoryReport), "inventory-crashes", "inventory report keeps the opening condition");
+  assertLacks(await plain("Why does VRChat crash when I open my inventory?"), "inventory-crashes", "full question uses its literal search terms");
+  assertFirst(await plain("I can't hear anyone even though the volume is up"), "question-incoming-voice", "incoming voice report");
+  assertFirst(await plain("I couldn't hear anyone even though the volume is up"), "question-incoming-voice", "past-tense incoming voice report");
+  assertFirst(await plain("Nobody can hear me even though my microphone is working"), "question-outgoing-voice", "outgoing voice statement");
+  const noAudio = await plain("no audio");
+  assertHas(noAudio, "keyword-no-audio-comment", "explicit absence can match a comment");
+  assertLacks(noAudio, "keyword-audio-working", "explicit absence excludes a normal audio report");
+  assertHas(await plain("audio"), "keyword-audio-working", "the unqualified topic includes normal audio");
+  const calibration = await plain("calibration wizard profile stalled");
+  assertBefore(calibration, "keyword-calibration-exact", "keyword-calibration-related", "all keyword matches rank first");
+  assertBefore(calibration, "keyword-calibration-comment", "keyword-calibration-related", "all terms in comments keep their priority");
+  assertLacks(calibration, "keyword-calibration-generic", "partial results need three matching keyword groups");
+  assert.deepEqual(await plain('calibration wizard profile stalled "saved motion preset"'), ["keyword-calibration-related"]);
+  assert.deepEqual(await plain('calibration wizard profile stalled "motion saved preset"'), []);
+  assertLacks(await plain("calibration wizard profile not stalled"), "keyword-calibration-related", "explicit negation keeps all terms required");
+  const japaneseKeywords = "遊泳 姿勢補正 カクつき";
+  const japaneseMatches = await plain(japaneseKeywords);
+  assertBefore(japaneseMatches, "keyword-japanese-exact", "keyword-japanese-related", "all Japanese keywords rank first");
+  assertLacks(japaneseMatches, "keyword-japanese-split", "two Japanese phrases must occur in the same report field");
+  assertLacks(japaneseMatches, "keyword-japanese-distant", "Japanese description phrases must be nearby");
+  assertLacks(japaneseMatches, "keyword-japanese-fragments", "each Japanese phrase must appear in order");
+  assert.deepEqual(await plain("Android " + japaneseKeywords), ["keyword-japanese-related"]);
+  assertLacks(await plain(japaneseKeywords + "？"), "keyword-japanese-related", "full questions skip the partial phrase query");
+  assertLacks(await plain('遊泳 姿勢補正 "カクつき"'), "keyword-japanese-related", "quoted Japanese text remains required");
+  assertLacks(await plain("遊泳 姿勢補正 できない"), "keyword-japanese-related", "negation keeps the strict keyword path");
+  assertHas(await plain("Every time I open my inventory, VRChat crashes"), "inventory-crashes", "event-first report statement");
+  const beforeLoginStatement = await plain("Before I can log in, VRChat crashes");
+  assertHas(beforeLoginStatement, "question-before-login", "event-first statement preserves before");
+  assertLacks(beforeLoginStatement, "question-after-login", "before statement excludes after");
+  const afterLoginStatement = await plain("After I log in, VRChat crashes");
+  assertHas(afterLoginStatement, "question-after-login", "event-first statement preserves after");
+  assertLacks(afterLoginStatement, "question-before-login", "after statement excludes before");
+  for (const word of ["freeze", "freezes", "froze", "frozen"]) {
+    const matches = await plain(`login ${word}`);
+    assertHas(matches, "statement-login-freezes", `${word} finds freezes`);
+    if (word === "froze" || word === "frozen") {
+      assertHas(matches, "statement-login-froze", `${word} finds froze`);
+    }
+  }
+  assertLacks(await plain('"login frozen"'), "statement-login-freezes", "quoted queries skip irregular expansion");
+  const headChop = await plain("head chop");
+  assertHas(headChop, "head-chop-component", "head chop name");
+  assertLacks(headChop, "generic-armature-bones", "head chop excludes general rigging");
+  for (const variant of ["HeadChop", "VRCHeadChop", "VRC Head Chops", "head-chop"]) {
+    assert.deepEqual(await plain(variant), headChop, `${variant} shares the whole name result set`);
+  }
+  const sender = await plain("contact sender");
+  assertBefore(sender, "contact-sender-component", "sender-secondary", "primary sender ranks before nearby secondary mentions");
+  assertLacks(sender, "generic-armature-bones", "sender excludes general rigging");
+  for (const variant of ["ContactSender", "VRCContactSender", "VRC Contact Senders", "contact-sender"]) {
+    assert.deepEqual(await plain(variant), sender, `${variant} shares the whole name result set`);
+  }
+  const beforeLogin = await plain("crash before login");
+  assertHas(beforeLogin, "question-before-login", "compact before-login phrase");
+  assertHas(beforeLogin, "question-when-but-before-login", "explicit before resolves when");
+  assertHas(beforeLogin, "question-before-login-recovery", "the failure happens before login");
+  assertLacks(beforeLogin, "question-after-login", "before excludes after");
+  assertLacks(beforeLogin, "question-when-login", "before requires explicit evidence");
+  assertLacks(beforeLogin, "question-logged-in-once", "before excludes once");
+  assertLacks(beforeLogin, "question-logged-in-as-soon-as", "before excludes as soon as");
+  const afterLogin = await plain("crash after login");
+  assertFirst(afterLogin, "question-after-login", "explicit after ranks ahead of when");
+  assertHas(afterLogin, "question-when-login", "after allows when");
+  assertHas(afterLogin, "question-logged-in-once", "once in the report is after evidence");
+  assertHas(afterLogin, "question-logged-in-as-soon-as", "as soon as in the report is after evidence");
+  assertLacks(afterLogin, "question-before-login", "after excludes before");
+  assertLacks(afterLogin, "question-when-but-before-login", "after cannot cross a conflicting before");
+  assertLacks(afterLogin, "question-before-login-recovery", "a report about recovery after a before-login crash");
+  assertLacks(afterLogin, "question-login-frequency", "once a day describes frequency");
+  const asSoonAsLogin = await plain("VRChat crashes as soon as I log in");
+  assertHas(asSoonAsLogin, "question-logged-in-as-soon-as", "as soon as in the search is after");
+  assertLacks(asSoonAsLogin, "question-before-login-recovery", "as soon as cannot match a crash before login");
+
+  const androidMicrophone = "My Android microphone stops working after switching audio devices";
+  const androidResults = await plain(androidMicrophone);
+  assertHas(androidResults, "question-android-microphone", "the board supplies Android and the report supplies when");
+  const platformAtEnd = "My microphone stops working after changing audio devices on Android";
+  const platformAtEndResults = await plain(platformAtEnd);
+  assertHas(platformAtEndResults, "question-android-microphone", "Android can scope the report phrase from the end");
+  assertLacks(platformAtEndResults, "question-other-platform-microphone", "Android at the end stays mandatory");
+  const iosAtEndResults = await plain(platformAtEnd.replace("Android", "iOS"));
+  assertHas(iosAtEndResults, "question-other-platform-microphone", "iOS at the end can match the iOS board");
+  assertLacks(iosAtEndResults, "question-android-microphone", "iOS at the end excludes the Android board-only report");
+  const beforeOnAndroid = await plain(platformAtEnd.replace("after", "before"));
+  assertHas(beforeOnAndroid, "question-before-audio-change", "before followed by a platform scope");
+  assertLacks(beforeOnAndroid, "question-android-microphone", "platform scope preserves before timing");
+  assertLacks(await plain(platformAtEnd.replace("Android", "Android 13")), "question-android-microphone", "version remains a condition");
+  const joiningOnAndroid = await plain("The game freezes after joining a world on Android");
+  assertHas(joiningOnAndroid, "question-android-world", "platform scope also applies to an ordinary event");
+  assertHas(androidResults, "question-android-mentioned", "Android can still match text on another board");
+  assertLacks(androidResults, "question-other-platform-microphone", "an otherwise identical iOS report does not match");
+  assertLacks(androidResults, "question-before-audio-change", "before changing the same device conflicts with after switching");
+  for (const phrasing of [
+    "after changing audio devices", "when changing audio devices", "once I switch audio devices",
+    "immediately after switching audio devices", "after switching inputs",
+    "after switching to another audio device", "after changing to a different audio device",
+  ]) {
+    const matches = await plain(androidMicrophone.replace("after switching audio devices", phrasing));
+    assertHas(matches, "question-android-microphone", phrasing);
+    assertLacks(matches, "question-other-platform-microphone", phrasing);
+    assertLacks(matches, "question-controller-input-change", phrasing);
+  }
+  const whenChangingAudio = await plain(androidMicrophone.replace("after switching", "when changing"));
+  assertLacks(whenChangingAudio, "question-disconnected-audio-words", "when changing needs a complete audio event");
+  assertHas(androidResults, "question-audio-output-device-change", "generic audio devices include output devices");
+  assertHas(androidResults, "question-different-audio-device", "a report can describe switching to a different device");
+  const afterChangingInputs = await plain(androidMicrophone.replace("switching audio devices", "changing audio inputs"));
+  assertLacks(afterChangingInputs, "question-audio-output-device-change", "an output switch does not satisfy audio input timing");
+  const beforeAudioChange = await plain(androidMicrophone.replace("after switching", "before changing"));
+  assertHas(beforeAudioChange, "question-before-audio-change", "before changing audio inputs");
+  assertLacks(beforeAudioChange, "question-android-microphone", "when is still insufficient for before");
+  assertLacks(beforeAudioChange, "question-android-mentioned", "after switching conflicts with before changing");
+  const onceLoggedIn = await plain("VRChat crashes once I log in");
+  assertHas(onceLoggedIn, "question-after-login", "once supplies after timing for another event");
+  assertLacks(onceLoggedIn, "question-before-login", "once does not admit a before report");
+  const rightBeforeLogin = await plain("VRChat crashes right before I can log in");
+  assertHas(rightBeforeLogin, "question-before-login", "right before keeps the timing on login");
+  assertLacks(rightBeforeLogin, "question-after-login", "right before excludes after");
+  const androidWithExtraWord = await plain(androidMicrophone.replace("microphone", "app microphone"));
+  assertHas(androidWithExtraWord, "question-android-microphone", "another subject word can match alongside platform");
+  assertLacks(androidWithExtraWord, "question-other-platform-microphone", "a report phrase requires the platform");
+  const iosResults = await plain("iOS microphone");
+  assertHas(iosResults, "question-other-platform-microphone", "iOS matches the board");
+  assertLacks(iosResults, "question-android-microphone", "iOS does not match the Android board");
+  assertLacks(await plain('"Android" microphone'), "question-android-microphone", "quoted Android still requires report text");
+  assert.deepEqual(plainQueryLimit(androidMicrophone).omittedTerms, []);
+  assert.ok(plainQueryLimit(androidMicrophone).clauses <= PLAIN_CLAUSE_BUDGET);
+  const pairQuestion = "My Android audio output crackles after switching from headphones to speakers";
+  const beforePairQuestion = pairQuestion.replace("after", "before");
+  const reversePairQuestion = pairQuestion.replace("from headphones to speakers", "from speakers to headphones");
+  const trailingPairQuestion = "My audio output crackles once I switch from headphones to speakers on Android";
+  const searchTarget = { index, opensearchUrl, opensearchUser: "test", opensearchPassword: "test" };
+  const pairSearch = createSearchService(searchTarget);
+  const pairCases = [
+    { query: pairQuestion, expected: ["pair-exact-after"], total: 1 },
+    { query: pairQuestion, facetFilters: ["status:open", "board_slug:android"], expected: ["pair-general-after"], total: 1 },
+    { query: pairQuestion.replace("switching from", "switching"), expected: ["pair-exact-after"], total: 1 },
+    { query: beforePairQuestion, expected: ["pair-exact-before"], total: 1 },
+    { query: beforePairQuestion, facetFilters: ["status:open"], expected: ["pair-general-before"], total: 1 },
+    { query: reversePairQuestion, expected: ["pair-reverse"], total: 1 },
+    { query: pairQuestion, page: 1, expected: [], total: 1 },
+    { query: pairQuestion, facetFilters: ["board_slug:ios-mobile-beta"], expected: [], total: 0 },
+    { query: trailingPairQuestion, facetFilters: ["status:open"], expected: ["pair-general-after"], total: 1 },
+  ];
+  const pairResponse = await pairSearch.search(false, pairCases.map(({ query, facetFilters, page }) => ({
+    indexName: index,
+    params: { query, ...(facetFilters && { facetFilters }), page: page ?? 0, hitsPerPage: 1, facets: [] },
+  })));
+  const pairResults = pairResponse.body.results as Array<{ hits: Array<{ post_id: string }>; nbHits: number }>;
+  assert.deepEqual(pairResults.map((row) => ({ total: row.nbHits, expected: row.hits.map((hit) => hit.post_id) })),
+    pairCases.map(({ expected, total }) => ({ total, expected })),
+    "website fallback respects exact totals, filters, direction, timing, and batch order");
+  const agentPair = { q: pairQuestion, board: "android", limit: 1, page: 0 };
+  const agentExact = await searchAgent(searchTarget, agentPair);
+  const agentGeneral = await searchAgent(searchTarget, { ...agentPair, status: "open" });
+  assert.ok(agentExact.ok && agentGeneral.ok);
+  assert.deepEqual(agentExact.body.hits.map((hit) => hit.post_id), ["pair-exact-after"]);
+  assert.deepEqual(agentGeneral.body.hits.map((hit) => hit.post_id), ["pair-general-after"]);
+  assert.equal(agentGeneral.body.q, pairQuestion, "the agent echoes the original wording");
+  assert.deepEqual(await search(await pairSearch.compile({ query: pairQuestion, facetFilters: ["status:open"] }, false, index)),
+    ["pair-general-after"], "analytics uses the selected fallback with the same filters");
+
+  assert.ok(plainQueryLimit(inventoryReport).clauses <= PLAIN_CLAUSE_BUDGET);
+  const colliderQuestion = "My PhysBone Colliders stop moving when the PhysBone chain animates";
+  const animatedCollider = await plain(colliderQuestion);
+  assertHas(animatedCollider, "collider-name-focused", "the component and symptom fit in a report phrase");
+  assertLacks(animatedCollider, "generic-armature-bones", "the report phrase requires the whole component name");
+  assert.deepEqual(plainQueryLimit(colliderQuestion).omittedTerms, []);
+  assert.ok(plainQueryLimit(colliderQuestion).clauses <= PLAIN_CLAUSE_BUDGET);
+
+  const mirrorCalibration = await plain("mirror calibration");
+  assertBefore(mirrorCalibration, "nearby-report-words", "distant-report-words", "nearby report terms");
+  assertHas(mirrorCalibration, "cross-field-report-words", "terms in different report fields remain eligible");
+  assert.deepEqual(await plain("calibration mirror"), mirrorCalibration, "ordinary proximity is unordered");
+
   const groupIds = await plain("groupIds");
   assertFirst(groupIds, "exact-groupids", "groupIds");
   assertHas(groupIds, "camel-role", "groupIds groupId stem");
@@ -950,6 +1471,66 @@ async function main(): Promise<void> {
   assertBefore(avatarPerformance, "performance", "performence", "avatar performance");
   assertLacks(avatarPerformance, "avatar-only", "avatar performance");
   assertLacks(avatarPerformance, "merch", "avatar performance");
+
+  const collider = await plain("physbone collider");
+  assertLacks(collider, "collider-name-legacy", "whole collider name");
+  assertLacks(collider, "collider-name-split", "collider name split across fields");
+  assertLacks(collider, "generic-armature-bones", "generic bone weights");
+  for (const id of ["collider-name-title", "collider-name-details", "collider-name-comment"]) {
+    assertHas(collider, id, "whole collider name");
+  }
+  assertBefore(collider, "collider-name-title", "collider-name-comment", "collider title and comment");
+  assertBefore(collider, "collider-name-focused", "collider-name-sdk-mention", "focused common collider spelling outranks a rare SDK mention");
+  for (const spelling of [
+    "Phys Bone Collider",
+    "PhysBoneCollider",
+    "VRCPhysBoneCollider",
+    "VRC Phys Bone Colliders",
+    "(phys-bone collider)?",
+    "PhysBones Colliders",
+  ]) {
+    assert.deepEqual(await plain(spelling), collider, spelling);
+  }
+  const disabledCollider = await plain("physbone collider disabled");
+  assertHas(disabledCollider, "collider-name-title", "collider plus symptom");
+  assertLacks(disabledCollider, "collider-name-comment", "required collider symptom");
+
+  const receiver = await plain("contact receiver");
+  assertLacks(receiver, "receiver-name-sender", "separate sender and receiver mentions");
+  assertLacks(receiver, "receiver-name-split", "receiver name split across comments");
+  assertLacks(receiver, "receiver-name-author", "component name in author field");
+  for (const id of ["receiver-name-title", "receiver-name-details", "receiver-name-comment"]) {
+    assertHas(receiver, id, "whole receiver name");
+  }
+  assertBefore(receiver, "receiver-name-title", "receiver-name-comment", "receiver title and comment");
+  for (const spelling of ["ContactReceiver", "VRCContactReceiver", "VRC Contact Receivers", "contact-receiver"]) {
+    assert.deepEqual(await plain(spelling), receiver, spelling);
+  }
+  assertHas(await plain("contact receiver's parameter"), "receiver-name-title", "possessive component");
+  assertLacks(await plain("contact receiver scales"), "receiver-name-comment", "required receiver symptom");
+  assertHas(await plain("bone weights"), "generic-armature-bones", "ordinary bone weight query");
+  assert.deepEqual(
+    await plain("Contact Receiver contactreceiver"),
+    receiver,
+    "repeated spellings keep one component clause",
+  );
+
+  const componentStress = ["PhysBone Collider", "Contact Receiver", ...hundredTerms].join(" ");
+  const componentBudget = plainQueryLimit(componentStress);
+  assert.ok(componentBudget.clauses <= PLAIN_CLAUSE_BUDGET);
+  assert.ok(componentBudget.omittedTerms.length > 0);
+  assert.equal(componentBudget.omittedTerms.includes("physbone collider"), false);
+  assert.equal(componentBudget.omittedTerms.includes("contact receiver"), false);
+  await plain(componentStress);
+
+  const crashForms = ["crash", "crashes", "crashing", "crashed"];
+  for (const form of crashForms) {
+    const query = "inventory " + form;
+    const hits = await plain(query);
+    for (const expected of crashForms) {
+      assertBefore(hits, "inventory-" + expected, "separate-inventory-and-crash", query);
+    }
+  }
 
   const phrase = await plain('"full body"');
   assertHas(phrase, "full-body", "quoted full body");

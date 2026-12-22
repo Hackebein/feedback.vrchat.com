@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f52e037119d38323287ac60",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T01:12:22.190133Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-05T00:47:51.719Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Because since yesterday, i noticed my right hand controller is kinda strange.\nI thought first it's due old bindings, but when i use Default binding mode, the issue is still same. \nI noticed also if i want manually edit right controller, it stay stuck in Position mode.\n\nNormally, left and right is Touch mode when only touched touchpads. This will use hand signs. When press down, you will jump or rotate L/R.\n\nBut here Touch suddenly changed in .... Position. And then it's back to Touch mode.... but again later Postion. So it seems switch randomly. That is pretty annoying! (Click is already Position)\n\nAlso if i change bindings in Custom, so right have 2x Touch, it goes fast in Postion mode, and will not reset it easy. So there is strange with Right controller.\n\nLeft controller has no problems. It worked just perfect. I can also remove Position function on left touchpad, no problems. Why is Right touchpad having many issues compared to Left touchpad. I just don't understand it.\n\nI am using WMR controllers, but i don't know it affect Vive users too. Also i have checked in Default binding mode and in Custom binding, with new binding setup (so i don't use old bindings), both modes have same strange problem in Right touchpad. It's very randomly go in Position instead in supposed Touch function.\n\nI was trying to get out Position mode, but i cannot find a way to fix it. It's just very random. It goes suddenly in Position and then in Touch. I cannot fix it because it's random jumping between Touch and Position.\n\nDue strange effect in Right Controller and compared with Left Controller, which is working fine, i want make report it as bug. \nI want also add to report i have not seen this strange effect in older builds. I noticed it also since you fixed double-thumb problem, i got now Right touchpad problem on WMR.\n\nI hope i get more reports about gesture problem in touchpad, because it's still new problem and never experienced this in old builds (also old binding before you change the system where old bindings are useless because Jump function is changed in VRChat)",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-09-05T00:47:51.720Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.controls"
+  ],
   "title": "Right controller touchpad bug (in build 984)",
   "trendingScore": 2951.6538156861775,
   "urlName": "right-controller-touchpad-bug-in-build-984",
@@ -73,7 +75,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

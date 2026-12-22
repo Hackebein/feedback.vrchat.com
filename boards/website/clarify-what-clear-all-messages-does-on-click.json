@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6303992dc651b277e380df3c",
-  "aiCategories": [
-    "loc.website",
-    "web.social"
-  ],
   "aiTaggedAt": "2026-06-15T00:35:02.816194Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-22T14:56:45.856Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The functionality of the \"Clear all messages\" button is confusing.\n- It's a red button. Red buttons are associated with dangerous actions on the website (Unpublish, Delete world, Delete account), but clicking this button subverts expectation as there is no confirmation dialog\n- Clicking the button doesn't just remove all \"messages\" from the website, it removes all received friend requests themselves causing \"Friend Requests\" list from the \"Social\" tab in-game to effectively disappear as it is emptied. It is unclear that \"Friend Request\" in the social tab is actually considered being equivalent to a message. For example, if you receive a notification on Android for a new mail, clearing the notification does not mean archiving the mail in the app nor marking it as read; there is a distinction between a notification of a mail and the mail itself, which is not the case here.\n- The message counter on the website maxes out at 100, but clicking the button will remove all friend requests, which can go in the thousands.\n- Clicking doesn't put the friend requests into the \"Ignored friend requests\" list, which is yet another unclear behavior that makes it seem like it differs from declining the friend request",
   "error": null,
@@ -101,11 +98,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6303992dc651b277e380df3c/959716193.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-25T18:43:44.722Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.social"
+  ],
   "title": "Clarify what \"Clear all messages\" does on click",
   "trendingScore": 2951.5345187169314,
   "urlName": "clarify-what-clear-all-messages-does-on-click",
@@ -124,7 +126,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -135,7 +137,7 @@
       "alias": "Amaranth Llama",
       "aliasID": "65c26da3ed6eefce4c4d09df",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/da79c9ef4e711ba67accc007a2c81ca6.png",
+      "avatarURL": "https://canny-assets.io/images/408e52575a63939d07fbfe97ceabdd8b.png",
       "companies": [],
       "name": "Patroll",
       "urlName": null,
@@ -157,7 +159,7 @@
       "alias": "Huge Cat",
       "aliasID": "65ba012ced6eefce4cea0f7d",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d507f53db80e7351083467a447bf5959.png",
+      "avatarURL": "https://canny-assets.io/images/da72c3b122f8b39ad9508eb5bda8c162.png",
       "companies": [],
       "name": "owlboy",
       "urlName": null,

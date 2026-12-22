@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5ee28e8c0008207d5df56e9f",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T16:00:01.906410Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -182,6 +177,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-11T20:05:32.784Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A 3D-mode switch for VR is required: «Geometry-3D» (G3D) and «Z-Buffer 3D» (Z3D), as implemented in the «vorpX» program. The VRChat-game currently uses G3D-mode. It provides a full-fledged stereoscopic image, but creates a large computational load, since the image is calculated twice: for the right and left eyes. The situation is made worse by the fact that the VRChat has poor optimization. On my PC, for example, in VR-mode, the CPU load is always close to 100%. In Z3D-mode, the scene is calculated only once. After that, using information about the distance to objects stored in the Z-buffer, an image is formed for the right and left eyes. This results in a pseudo-stereoscopic image, but the computational load is twice smaller. With the «G3D / Z3D» switch in the game settings, the users can choose which 3D-mode suits them best for VR, based on the performance of their PC.",
   "error": null,
@@ -199,11 +195,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-06-11T20:05:32.785Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc",
+    "client.settings"
+  ],
   "title": "3D-Mode Switch for VR",
   "trendingScore": 2951.6676963971563,
   "urlName": "3d-mode-switch-for-vr",
@@ -222,7 +224,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -233,7 +235,7 @@
       "alias": "Spontaneous Manatee",
       "aliasID": "66b233a7f66f1f693aed4c8e",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/181be6f0cc5cc2e98f1c2e818fb8ebe3.png",
+      "avatarURL": "https://canny-assets.io/images/5047dbf3148ad24a9557e9d37fbf8b8c.png",
       "companies": [],
       "name": "KutayX7",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d717d8cb0e2c66a98b6b521",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T01:03:38.164221Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Frozen Emu",
     "aliasID": "65c29c85ed6eefce4c8ccad4",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/02280587074a5f85ba0e7046d47d8008.png",
+    "avatarURL": "https://canny-assets.io/images/7160e8de58d81278f64ea5f230cba6d4.png",
     "created": "2018-08-21T16:09:13.064Z",
     "name": "Lyuma",
     "serviceAccount": false,
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-05T21:26:36.956Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "We found this issue at Rizumu Nightclub ( https://vrchat.com/home/world/wrld_912760ee-aa19-4442-8b6a-b81721aeb8f0 )\n\nThere will be 30+ people in an instance, and I found two people whose audio were 10x louder than everyone else (ignoring the override zones).\n\nHaving them rejoin the world instance fixed their audio levels.\n\nI do not know steps to reproduce. It may be random, or not...it's a nightclub world: many users were in the world instance for a few hours. 95% of people applied overrides correctly.\n\nI'll leave this here as another strange experience I had but unconfirmed (please chime in if you've seen this): In the Great Pug, I met a user whose nameplate showed he was talking but couldn't hear him (like the zone in the back of the kitchen). He was fixed after rejoining.",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d717d8cb0e2c66a98b6b521/643817782.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-09-05T21:26:36.956Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "Random users way too loud with VRC_PlayerAudioOverride",
   "trendingScore": 2951.6919964682543,
   "urlName": "random-users-way-too-loud-with-vrcplayeraudiooverride",

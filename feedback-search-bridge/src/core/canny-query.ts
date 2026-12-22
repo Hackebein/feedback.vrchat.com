@@ -40,6 +40,32 @@ type ReduxStore = {
 
 /** Sort string Canny uses as the postQueries key while a text search is active. */
 export const CANNY_SEARCH_SORT = "relevance";
+export const BOARD_TOOLBAR_CLASS = "vrcfb-board-toolbar";
+
+export function findBoardSearchInput(doc: Document): HTMLInputElement | null {
+  return doc.querySelector<HTMLInputElement>(
+    '.mainContainer input[aria-label="Search this board"]',
+  ) ?? doc.querySelector<HTMLInputElement>(
+    '.searchContainer input[placeholder="Search…"]',
+  );
+}
+
+export function findBoardToolbar(doc: Document): HTMLElement | null {
+  const input = findBoardSearchInput(doc);
+  if (!input) return null;
+  const mountedToolbar = input.closest<HTMLElement>(`.${BOARD_TOOLBAR_CLASS}, .searchBar`);
+  if (mountedToolbar) return mountedToolbar;
+
+  const main = input.closest(".mainContainer");
+  const nativeSort = main?.querySelector('button[aria-label="Sort and filter posts"]');
+  for (let parent = input.parentElement; parent && parent !== main; parent = parent.parentElement) {
+    if ((nativeSort && parent.contains(nativeSort)) || parent.nextElementSibling?.matches(".postList")) {
+      parent.classList.add(BOARD_TOOLBAR_CLASS);
+      return parent;
+    }
+  }
+  return null;
+}
 
 /**
  * Redux postQueries key sort: Canny's search list is always keyed by
@@ -64,14 +90,32 @@ export function cannyListSortKey(
 export function readActiveSearchQuery(
   target: Window & typeof globalThis,
 ): string {
-  const input = target.document.querySelector<HTMLInputElement>(
-    '.searchContainer input[placeholder="Search…"]',
-  );
+  const input = findBoardSearchInput(target.document);
   if (input) {
     return input.value.trim();
   }
   const url = new URL(target.location.href);
   return readSearchParam(url.searchParams.get("search"));
+}
+
+const POST_TITLE = '.createPostFormV2 [aria-label="Post Title"]';
+const POST_DETAILS = '.createPostFormV2 [aria-label="Details"]';
+export const INLINE_DRAFT_FIELDS = `${POST_TITLE}, ${POST_DETAILS}`;
+
+/** Canny keeps the board search in the URL while Similar feedback is open.
+ * A slow search can commit after a field was cleared. Drop cleared fields
+ * without sending new keystrokes before Canny commits them. */
+export function readFacetQuery(target: Window & typeof globalThis): string {
+  const form = target.history.state?.usr?.createForm;
+  const field = (value: unknown, selector: string): string => {
+    if (typeof value !== "string" || !value) return "";
+    const input = target.document.querySelector<HTMLInputElement | HTMLTextAreaElement>(selector);
+    return input?.value === "" ? "" : value;
+  };
+  const title = field(form?.title, POST_TITLE);
+  const details = field(form?.details, POST_DETAILS);
+  if (title || details) return `${title} ${details}`.trim();
+  return readSearchParam(new URL(target.location.href).searchParams.get("search"));
 }
 
 export function readBoardSlugFromPage(
@@ -192,9 +236,7 @@ export function syncSearchInputValue(
   target: Window & typeof globalThis,
   query: string,
 ): void {
-  const input = target.document.querySelector<HTMLInputElement>(
-    '.searchContainer input[placeholder="Search…"]',
-  );
+  const input = findBoardSearchInput(target.document);
   if (!input || input.value.trim() === query || input.value.trim() !== "") {
     return;
   }

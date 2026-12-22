@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68685dc3b1717f8ad5cac41b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-16T15:44:18.997685Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -387,6 +382,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-04T23:03:31.202Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "For the last few versions of the game and the SDK (confirmed to still exist as of SDK version 3.8.2, and game build 1664), the VRC Position and Parent Constraints behave strangely when toggling the \"Freeze To World\" setting with animations.\n\nWhen toggling the setting on, there is no abnormal behaviour, but when toggling the setting off again, the constraint's position is set to double the distance moved since the setting was last enabled, before correcting itself almost immediately, and moving to the source element it is constrained to. This is not too much of an issue for the local user, but if the incorrect movement of the constraint is moved outside of the field of view of a remote player, its position will not be corrected until they look at the position it was incorrectly moved to first.\n\nTo give a specific example, since the issue is somewhat hard to describe, the core of my issue is that the entire mesh of my avatar is dependent on the position of a VRC Position Constraint. Say that I begin at the world origin, with \"Freeze To World\" enabled, and I walk 10m away from the world origin. When I disable the \"Freeze To World\" setting, my avatar will briefly appear as though it teleports 10m away from me in the same direction I had just moved (and therefore 20m from the world origin), before almost instantly teleporting back to my actual position (where the source element it is constrained to is located). However, if a remote player is looking at me, facing the world origin (and therefore facing away from where it is incorrectly displaced to), they will report that my avatar has disappeared. The avatar will stay invisible to them until they look at where the constraint was incorrectly displaced to, at which point they will report that my avatar is back where it should be.\n\nI assume this issue is caused by the position of constraints not being updated when they are not in view, but I have found no workaround to this issue which prevents the incorrect displacement.\n\nThank you for your time, and let me know if you need any more information!",
@@ -403,14 +399,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68685dc3b1717f8ad5cac41b/971283418.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68685dc3b1717f8ad5cac41b/201760006.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-07-17T08:46:54.241Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "VRC Position and Parent Constraints Are Briefly Displaced Incorrectly When Toggling Off \"Freeze To World\"",
   "trendingScore": 2951.273468240741,
   "updatedBy": null,
@@ -430,7 +432,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

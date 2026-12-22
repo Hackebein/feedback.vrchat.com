@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62f46e68d87d001400564b99",
-  "aiCategories": [
-    "loc.quick-menu",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-16T11:55:46.461019Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,9 +36,9 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
-        "name": "DrBlackRat",
+        "name": "Rozenix",
         "serviceAccount": false,
         "urlName": null
       },
@@ -396,9 +392,9 @@
           "alias": "Toffee Tortoise",
           "aliasID": "65c26da3ed6eefce4c4d0863",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+          "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
           "created": "2020-12-04T16:04:04.984Z",
-          "name": "DrBlackRat",
+          "name": "Rozenix",
           "serviceAccount": false,
           "urlName": null
         }
@@ -420,6 +416,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-11T02:50:16.630Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As it stands, VRChat is expanding the number of features and options available to users. However, many features are beginning to enter the Action Menu unnecessarily, which causes confusion, bloat, and makes accessibility of regular features more frustrating.\nAt the same time, **the Camera menu is mostly barren**, and would provide a fitting space for toggling such an option as the Personal Mirror.\n \n# Design & Implementation\n- The camera menu will be renamed to \"Cameras & More\"\n- The Personal Mirror, Face Mirror, & Calibration Mirror toggles will be moved to the \"Cameras & More\" menu, under the collapsable subheading \"Mirrors\"\n- When the mirror is held, a radial menu similar to the Action Menu will be displayed, containing the mirror's various options.\n- Alternatively, a collapsable menu bar, similar to the Selfie Camera, may also be displayed to the side of the mirror, for operation when unheld.\n- Instead of a radial menu, [Joystick operation of the collapsable menu bar](https://feedback.vrchat.com/feature-requests/p/accessibility-offer-optional-joystick-navigation-of-menus) could be utilized.",
   "error": null,
@@ -438,11 +435,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62f46e68d87d001400564b99/1743604772.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 35,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-17T22:52:14.794Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "client.camera"
+  ],
   "title": "[Mirror] Place Personal Mirror in Camera Quick Menu",
   "trendingScore": 2951.506806536045,
   "urlName": "mirror-place-personal-mirror-in-camera-quick-menu",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60fe5be51f06e6320a9cff53",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T15:54:40.204996Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-26T06:53:25.465Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When changing back to Release from Open Beta, I found the Release build could not load and instead hangs at the loading screen shortly after opening. \nThis appears to be because the open beta moves some files to a folder which doesn't exist in release. This folder can remain after leaving the open beta. The presence of this empty folder causes the release client to fail to load.\nSpecifically, it seems that the folder structure was changed from\n\"VRChat_Data\\Plugins\" \nto\n\"VRChat_Data\\Plugins\\x86_64\"\nand if Steam leaves this empty x86_64 folder without deleting it, release VRC fails to load. \nTo reproduce this, create an empty folder called x86_64 in the Plugins directory of the release build. \nLog:\nhttps://pastebin.com/WBBXvR1f",
   "error": null,
@@ -137,11 +133,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-08-04T22:19:39.923Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "open-beta"
+  ],
   "title": "[1116] Release build fails to load when changing versions due to leftover files",
   "trendingScore": 2951.6127026984127,
   "urlName": "1116-release-build-fails-to-load-when-changing-versions-due-to-leftover-files",
@@ -160,7 +162,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

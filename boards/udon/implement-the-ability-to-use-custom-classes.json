@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67b217925a5587585ac8be38",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:15:10.812306Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Teal blue Gopher",
     "aliasID": "65c2b491ed6eefce4cde889f",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/79944789be322372ab1034edb580e452.png",
+    "avatarURL": "https://canny-assets.io/images/beb5c3b2ac87b07a73b440bbf1c64009.png",
     "created": "2021-11-28T08:22:12.186Z",
     "name": "alatnet",
     "serviceAccount": false,
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-16T16:51:30.662Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When trying to create a bog standard c# class the udon compiler complains that using the class via the new keyword is not implemented.\n\nExample:\n\npublic class A {\n\n  private int _data\n\n  public A(int data){\n\n    this._data = data;\n\n  }\n\n  public int getData(){\n\n    return this._data;\n\n  }\n\n}\n\npublic class B : UdonSharpBehaviour {\n\n  void Start() {\n\n    A a = new A(10);\n\n  }\n\n}\n\nIn this example, the compiler would error out saying that \"A a = new A(10);\" is not implemented.\n\nThis is a basic foundation of object oriented programming and not able to create and use custom classes is limiting.",
@@ -59,11 +56,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67b217925a5587585ac8be38/1735726202.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-16T16:51:30.662Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Implement the ability to use Custom Classes.",
   "trendingScore": 2951.3134679894183,
   "updatedBy": null,
@@ -83,7 +85,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -127,7 +129,7 @@
       "alias": "Teal blue Gopher",
       "aliasID": "65c2b491ed6eefce4cde889f",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/79944789be322372ab1034edb580e452.png",
+      "avatarURL": "https://canny-assets.io/images/beb5c3b2ac87b07a73b440bbf1c64009.png",
       "companies": [],
       "name": "alatnet",
       "urlName": null,

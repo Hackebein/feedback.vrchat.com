@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62229948ce45d02a621dbada",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-10T16:09:10.162596Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,7 +36,7 @@
         "alias": "Aegean blue Kangaroo",
         "aliasID": "65c26da3ed6eefce4c4d0953",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d38f0bdb7eb40aa9203789d4fe4183e2.png",
+        "avatarURL": "https://canny-assets.io/images/68d7e99638eb2a262954d59018e530e8.png",
         "created": "2020-08-08T02:13:34.907Z",
         "name": "ZenithVal",
         "serviceAccount": false,
@@ -364,6 +360,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-04T22:57:12.340Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Please make the process of converting Dynamic Bones to Physic Bones appear in VRChat/Utilities menu in the SDK. Having it as an Auto Fix option is great, but a tool that properly supports Unity's undo system would be nice for those who might click Auto Fix just because it says fix.\n\nThis wording from the docs also made me miss the Auto Fix button after making me think it happened automatically during the Build stage, which is what made me look to VRChat/Utilities:\n\"This process happens before uploading your avatar. This process deletes the previous Dynamic Bone components from your avatar and can not be easily reversed.\"",
   "error": null,
@@ -381,11 +378,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-03-14T21:19:50.685Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[1181] SDK Dynamic Bone conversion should be its own tool.",
   "trendingScore": 2951.582865563823,
   "urlName": "1181-sdk-dynamic-bone-conversion-should-be-its-own-tool",

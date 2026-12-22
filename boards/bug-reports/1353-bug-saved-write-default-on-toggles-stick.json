@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "651ddf6576a876429204c40d",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T14:47:27.385816Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -702,6 +698,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-04T21:55:49.334Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "EDIT: Seems to only be an issue in the mirror, actually looking down lets you see the toggle working correctly.\n\nIf a WD On Toggle is false when the avatar is loaded, it can be toggled normally.\n\nIf an WD On Toggle is true when the avatar is loaded, it cannot be toggled manually, it sticks to whatever is in the true state of the toggle.\n\n1. Have any toggle written in a WD On workflow. (Single Layer or Blendtree, doesn't matter)\n\n2. Have its parameter saved.\n\n3. In-game: Activate the toggle.\n\n4. In-game: Reload the avatar by switching to a different one and back.\n\n5. The affected properties of that toggle stick to the on state, even though it should not. Example: Mesh stays active even when toggle is disabled.\n\nThis issue existed since the last open beta for 2023.3.3 and just now got merged into live. It didn't happen before that. I assume some “optimization” you did in that patch causes that issue.",
@@ -718,14 +715,19 @@
   "mergeCount": 3,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651ddf6576a876429204c40d/2049799668.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651ddf6576a876429204c40d/258342712.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 99,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-05T14:24:45.700Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "[1353] [BUG] Saved Write Default On toggles stick",
   "trendingScore": 2951.4289830059524,
   "updatedBy": null,

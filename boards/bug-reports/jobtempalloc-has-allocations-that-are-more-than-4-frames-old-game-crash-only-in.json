@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60e885f1a859d7529c056a92",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T22:59:51.094022Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-09T17:22:57.178Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRC version: 2021.2.2 to current 2021.2.4.p3\n\nDescription: When I try to enter Furhub, there's >95% chance VRChat throws me into black unresponsive window on desktop or gets stuck on loading when in VR mode. The issue doesn't happen on any other map and it persists after I tried every single advice from website and support (ticket #22596) and after I reinstalled Windows. Last messages in logs are:\n2021.07.09 18:59:40 Warning    -  Internal: JobTempAlloc has allocations that are more than 4 frames old - this is not allowed and likely a leak\n2021.07.09 18:59:40 Warning    -  To Debug, enable the define: TLA_DEBUG_STACK_LEAK in ThreadsafeLinearAllocator.cpp. This will output the callstacks of the leaked allocations\n\nSteps to reproduce: on my machine just launching Furhub, on other machines unknown, looks like rare bug that only happens specifically on my machine\n\nExtra files: I'd attach a lot of logs but i can't, they all end with the sequence I showed above. I've already sent them (and I think some crash dumps too but I'm not sure) in the support ticket.",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-07-09T17:22:57.178Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "client.settings"
+  ],
   "title": "JobTempAlloc has allocations that are more than 4 frames old -  game crash only in furhub",
   "trendingScore": 2951.6161677463624,
   "urlName": "jobtempalloc-has-allocations-that-are-more-than-4-frames-old-game-crash-only-in",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5a9488df2eb9a01eebb8ec4f",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-12T23:21:04.244359Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -198,6 +193,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-02-26T22:23:27.794Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When FBT user have lying down for about >10 minutes.  All of trackers' tracking will be lost.\nAfter this, there are no more respond even wielding a foot.\nThey will resume tracking Immediately after clicking LPad (move)\nThis is reproducible while lying. but I don't know standing and sitting situation.\n(Build > 523 or little before)\n---\n（Japanese original text）\n眠る時のような、横に倒れた状態でぼうっとしてると、およそ10分くらい経過した後、トラッカーがトラッキングされなくなっていることがしばしばありました。\nこの状態で足を振っても一切トラッキングしませんが、移動ボタンを１回押すと直り、再度トラッキングが開始されます。\n寝ている時には何度も再現しましたが、座っている時、立っている時に関しては不明です。",
   "error": null,
@@ -215,11 +211,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a9488df2eb9a01eebb8ec4f/1918155416.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 39,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-08-12T09:44:11.853Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "Losing vive tracker's tracking When FBT user didn't move for a while (10min in my experience)",
   "trendingScore": 2951.123199973545,
   "urlName": "losing-vive-trackers-tracking-when-fbt-user-didnt-move-for-a-while-10min-in-my-e",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5fa68686e4efed02e5b063b6",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:15:53.614713Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Lemon Silverfish",
     "aliasID": "65c289dced6eefce4cc219ab",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/aa7cb5b4077fd4358edf6fe393c6691e.png",
+    "avatarURL": "https://canny-assets.io/images/a2edbbb898ad0efaa2e3775218ad204c.png",
     "created": "2020-08-11T11:54:45.784Z",
     "name": "Reimajo",
     "serviceAccount": false,
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-07T11:35:34.732Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When you set the proximity value for a pickup, you expect that no player can pick up the pickup if their hand is further away from any collider face than this value. For desktop players, this should be approximitely their arm lenght from viewpoint + proximity value.\nReality right now:\n- VR player can always pick up the pickup from 20cm or so, even when the value is set way below that\n- Desktop player can pick up the pickup from kilometers away, which completely breaks most map concepts, no matter what value is set\n- There is no way to set this value to zero to avoid that a player can pick it up without touching the object\nThis is why I assume the proximity value is broken.",
   "error": null,
@@ -57,11 +54,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5fa68686e4efed02e5b063b6/420451546.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-11-07T11:35:34.732Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Pickup 'Proximity' value is broken",
   "trendingScore": 2951.6474675429895,
   "urlName": "pickup-proximity-value-is-broken",

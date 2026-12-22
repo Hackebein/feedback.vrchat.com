@@ -1,9 +1,5 @@
 {
   "_id": "6964fa19830f8a3361800468",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:42:11.061615Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-01-12T13:41:45.441Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Communities that host large-scale events often have to make several moderators \"spawncamp\" the world spawn, and patrol the instance, looking for people in \"Very Poor\" or generally unoptimized avatars.\n\nThere exists no way to create an allowed API application to show performance rank of private avatars, due to the file ID being hidden. (E.G. VRCX)\n\nIf you expose the performance rank via a log line, this would improve the QoL for many of VRChats biggest event spaces.\n\nThere already exists a log on avatar change, example being:\n\n\"[Behaviour] Switching HarperSmile to avatar Harper the Durgarra V2․1\"\n\nIf you simply append the returned avatar performance rank, or add a new log line that attributes an Avatar Name to Avatar Rank, it would assist greatly!",
@@ -52,11 +49,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-01-12T13:41:45.441Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Append avatar performance rank to \"Switching Avatar\" log line.",
   "trendingScore": 2951.2265192212326,
   "updatedBy": null,
@@ -76,7 +78,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

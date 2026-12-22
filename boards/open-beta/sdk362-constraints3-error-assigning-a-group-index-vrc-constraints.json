@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66a43c6638fd0d0936a9e2a5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-08-01T21:40:51.001178Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -208,6 +203,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-27T00:16:38.885Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I previously made an avatar using the new VRC Constraints in the first beta. After upgrading to the latest version, I recieved these error messages regarding assigning group indices for many of the constraints in my scene (attached below.)\n\nThe constraints still worked as intended in the editor; however, after pressing Play or building to VRChat, the constraints stopped working, and the console began spamming NullReferenceExceptions (also attached below). The constraints failed to work ingame either.\n\nThe NullReferenceException errors persist even after closing the scene with the avatar and opening a new, entirely empty scene; it reverts back to the beginning error (with still-functional constraints) after restarting the editor.\n\nI uploaded a private avatar having this issue with the following ID:\n\navtr_deb548cd-de08-4578-8c57-7493a9fd19c1",
@@ -230,11 +226,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66a43c6638fd0d0936a9e2a5/899394149.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-31T19:50:45.563Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.dynamics"
+  ],
   "title": "[SDK3.6.2-constraints.3] Error assigning a group index - VRC Constraints",
   "trendingScore": 2951.372396607143,
   "updatedBy": null,
@@ -254,7 +256,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -287,7 +289,7 @@
       "alias": "Probable Elk",
       "aliasID": "65c2756eed6eefce4c9639c6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+      "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
       "companies": [],
       "name": "Tony_Lewis",
       "urlName": null,
@@ -298,9 +300,9 @@
       "alias": "Structural Sparrow",
       "aliasID": "65c26ed9ed6eefce4c854f1b",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/ec048a602517a3b4ae47ac420d505cc2.png",
+      "avatarURL": "https://canny-assets.io/images/5564d7af570fd7c96a9be98b766c6e50.png",
       "companies": [],
-      "name": "＠Kusticeエンペラーカル",
+      "name": "＠VoicesShiature",
       "urlName": null,
       "voteID": "66a43d69318f0a325228d3e9"
     },

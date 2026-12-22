@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "636da98bd47e3239c5ce2b68",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-11T19:01:49.542775Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-11T01:46:51.207Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the strafing movement mode, the Look At Me camera will look directly at the player at all times.\nIn the Holoport movement mode, the player model and the player view desync. The camera will only face toward the player view, meaning the player model may move freely and not be tracked by the camera. When the player model stops moving again, the camera will jump its facing angle to the player's new position.\nThe Look At Me camera should track the player model, not the player view; or this should be an option.",
   "error": null,
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-11-14T18:26:12.687Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "In Holoport movement, Look At Me camera looks at POV, not player model",
   "trendingScore": 2951.5020002496694,
   "urlName": "in-holoport-movement-look-at-me-camera-looks-at-pov-not-player-model",
@@ -117,7 +119,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -128,7 +130,7 @@
       "alias": "Arctic lime Zebra",
       "aliasID": "65c279aded6eefce4c46a77a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/938abe7718cafd35c7a4ba08125bae2b.png",
+      "avatarURL": "https://canny-assets.io/images/ae5b53330d53775856f8f55ba0f0f1d6.png",
       "companies": [],
       "name": "Fizzytaco",
       "urlName": null,

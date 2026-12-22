@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "5f092fa566f3521192ca113a",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "avatars.descriptor",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:47:15.939810Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -416,6 +409,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-11T03:19:01.577Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Problem:\nClicking the reset button after setting the view with Animator Set View doesn't unset the view in Desktop.\nSteps to Reproduce:\n1. Use Animator Set View to set the view.\n2. Select the reset button in the first Expressions Menu.",
   "error": null,
@@ -431,14 +425,22 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f092fa566f3521192ca113a/1759844317.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f092fa566f3521192ca113a/1969470967.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-10-29T01:34:26.432Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "avatars.descriptor",
+    "avatars.expressions"
+  ],
   "title": "[Bug] Animator Set View isn't reset after using the default reset button in Desktop",
   "trendingScore": 2951.5059469675925,
   "urlName": "bug-animator-set-view-isnt-reset-after-using-the-default-reset-button-in-desktop",

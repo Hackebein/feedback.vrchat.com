@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65b81bec804db81a33b9b665",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "worlds.travel",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-13T00:38:34.578432Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-29T21:43:08.451Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I’ve created 3 objects with transforms in 3 positions in my world. I add them to my VRC Scene Descriptor. I have the Spawn Order set to sequential.\n\nEvery player spawns in on top of each other and always has. I just now tried setting it to Random and while this selects different spawn points it doesn’t help insure that players come in on each of them. Random is going to come up with the same value fairly frequently when there are only 3 of them.",
@@ -97,11 +93,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-01-29T21:43:08.451Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "worlds.travel",
+    "worlds.persistence"
+  ],
   "title": "Player spawn points not working",
   "trendingScore": 2951.355753827712,
   "updatedBy": null,
@@ -121,7 +123,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

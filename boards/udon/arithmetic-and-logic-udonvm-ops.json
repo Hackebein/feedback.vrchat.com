@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5dfd63da44150e4cbb2d1fb6",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:55:52.680552Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-21T00:14:18.949Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Basic arithmetic and logic ops that would be much closer to hardware than the levels of redirection currently required.\nInstead of \n`PUSH, arg1`\n`PUSH, arg2`\n`PUSH, output`\n`EXTERN, \"SystemSingle.__op_Multiplication__SystemSingle_SystemSingle__SystemSingle\"`\nThere could be this\n`FMUL output, arg1, arg2`\nRelated: https://feedback.vrchat.com/vrchat-udon-closed-alpha-feedback/p/assembler-request-allow-arbitrary-variables\nImmediate mode would also be nice to have\n`ADD output, arg1, #24`\n",
   "error": null,
@@ -98,11 +95,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-12-21T00:14:18.949Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Arithmetic and logic UdonVM OPs",
   "trendingScore": 2951.6846188227514,
   "urlName": "arithmetic-and-logic-udonvm-ops",

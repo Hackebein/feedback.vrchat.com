@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65c4a1ee52e574c5ae8182f1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-12T01:51:59.998875Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Spicy Clownfish",
     "aliasID": "65c49fafed6eefce4ca045ce",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/9d3ea1b55790a42ecac1d4901c2e077e.png",
+    "avatarURL": "https://canny-assets.io/images/1baf76678135e9c59f75054656b88c10.png",
     "created": "2021-10-05T22:40:34.339Z",
     "name": "Big Soulja",
     "serviceAccount": false,
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-02-08T09:42:06.872Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There seems to be an internal parameter cap on unsynced bits, yet this isnt documented anywhere. So in my eyes it's a bug.\n\nOne of the avatars I am working on has a lot of local floats for use with a multiplexer system. They have to be part of the expressions parameters, but marked as unsynced to be usable by the menu.\n\nAfter adding a certain amount of non-synced parameters, all parameters in the menu just seem to break. In the VRChat log I get this error:\n\n2024.02.08 06:46:24 Error      -  [Behaviour] Unable to initialize stage parameters, defined parameters use more memory then allowed.\n\nMy avatar is using 220 bits of synced data, and then around 30 local floats for the multiplexer system and some other things.\n\nIt specifically seems to break OSC sync when this happens.",
@@ -97,11 +94,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-02-08T09:42:06.872Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "Internal parameter cap on unsynced bits in expressions menu",
   "trendingScore": 2951.4104111342594,
   "updatedBy": null,
@@ -121,7 +123,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -143,7 +145,7 @@
       "alias": "Spicy Clownfish",
       "aliasID": "65c49fafed6eefce4ca045ce",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/9d3ea1b55790a42ecac1d4901c2e077e.png",
+      "avatarURL": "https://canny-assets.io/images/1baf76678135e9c59f75054656b88c10.png",
       "companies": [],
       "name": "Big Soulja",
       "urlName": null,

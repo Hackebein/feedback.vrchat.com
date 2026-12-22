@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5eac693fd6235920a7d379ea",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:13:06.443961Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-01T18:23:59.534Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "While trying to make a procedural generated map i encountered one fairly big problem when it came into syncing the generation.\nWhen you use a seed to have the UnityEngine.Random object to generate the same values for everyone you can get the desired effect only in the current frame, from the successive frame onwards it will generate values differently from each other. My guess is that UnityEngine.Random is also used internally by vrc for other stuff, and that causes the internal state of the random generator to desync.\nOne solution would be to store the state of the number generator at the end of the frame and reset it at the start of the next frame, but that needs the UnityEngine.Random.State class to be exposed.\nAnother solution would be to Expose the System.Random class instead, since that class is not static and you can instance indepenent objects that would also avoid potential interference of UnityEngine.Random being set and reset by the user and then vrc using it internally for other reasons consequentently alterning the random generation.",
   "error": null,
@@ -98,11 +95,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-01T18:23:59.534Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Easier way to sync Random generators",
   "trendingScore": 2951.6722971858467,
   "urlName": "easier-way-to-sync-random-generators",
@@ -121,7 +123,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

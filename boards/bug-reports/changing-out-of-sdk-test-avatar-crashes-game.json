@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60fb313a2994707687948048",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T16:28:56.470748Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Confident Albatross",
     "aliasID": "65c26da3ed6eefce4c4d0730",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/a90a0c1c9a8181940117158786eed270.png",
+    "avatarURL": "https://canny-assets.io/images/9a9ed493ac58734e0d9988819f3aab4b.png",
     "created": "2020-08-10T06:45:02.264Z",
     "name": "lackofbindings",
     "serviceAccount": false,
@@ -122,9 +118,9 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
-        "name": "DrBlackRat",
+        "name": "Rozenix",
         "serviceAccount": false,
         "urlName": null
       },
@@ -165,7 +161,7 @@
         "alias": "Unlikely Trout",
         "aliasID": "65c29c85ed6eefce4c8cc762",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/69b3294e801dda81ff1c8643828bd5f6.png",
+        "avatarURL": "https://canny-assets.io/images/f22694212f450d3a882831b071b25e72.png",
         "created": "2022-03-05T02:19:41.933Z",
         "name": "aurycat",
         "serviceAccount": false,
@@ -466,6 +462,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-23T21:14:34.529Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "About 75% of the time changing out of an SDK test avatar crashes the game. If it doesn't happen the first time, just change back in and out and it will crash the next time. I only noticed this because that old bug has resurfaced where changing from a test avatar to itself doesn't reload any changes to the avatar, and the workaround is to change to another avatar in between. However lately changing into another avatar between has been crashing pretty consistently.\nI have tried clearing the cache, no effect.\nSteps to reproduce:\n1. Change into a test avatar\n2. Change back into a regular avatar\n3. Game crashes\nNot sure but it seems more likely to crash when changing from the test version to the non-test version of the same avatar.\nAlso noticed that the logs mention finding an SDK2 avatar descriptor right before the crash but these are all SDK3, might be of note?\nVRChat Version: \n2021.3.1p1-1114-76a4707828-Release\nOutput Log:\nhttps://gist.github.com/Saberpeep/ad27acdd3dbc25e57e825b1189fc8e04",
   "error": null,
@@ -484,11 +481,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60fb313a2994707687948048/1474371583.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 58,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-04-17T19:04:52.584Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Changing out of SDK test avatar crashes game",
   "trendingScore": 2951.4702787996034,
   "urlName": "changing-out-of-sdk-test-avatar-crashes-game",

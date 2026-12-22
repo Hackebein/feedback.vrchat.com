@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "635158606cf0c9450f6d8d5e",
-  "aiCategories": [
-    "loc.in-world",
-    "social.instances",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-13T05:33:40.328728Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-20T14:17:04.462Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As shown in the attached screenshot, the Radio buttons for selecting a region are located on the bottom of the menu.\nThis is bad UX as the Instance type selector directly above immediately advances to the next page when selected.\nAs most people will read the menu from top to bottom, this will lead them to select the Instance Type first before they decide which region they want (assuming they want to change it). As the Instance Type selectors immediately create the instance and display the Join button, the user would have to go back to change the region before creating another instance with their desired region.\nBy moving the region selector above the instance type selector, the New Instance menu will be more intuitive, especially to newer players.",
   "error": null,
@@ -54,11 +50,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-20T14:17:04.463Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.instances",
+    "client.chatbox"
+  ],
   "title": "[UI/UX] Region selector should be on top in the [Create New Instance] menu",
   "trendingScore": 2951.5076220998676,
   "urlName": "uiux-region-selector-should-be-on-top-in-the-create-new-instance-menu",
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -99,7 +101,7 @@
       "alias": "Arctic lime Zebra",
       "aliasID": "65c279aded6eefce4c46a77a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/938abe7718cafd35c7a4ba08125bae2b.png",
+      "avatarURL": "https://canny-assets.io/images/ae5b53330d53775856f8f55ba0f0f1d6.png",
       "companies": [],
       "name": "Fizzytaco",
       "urlName": null,

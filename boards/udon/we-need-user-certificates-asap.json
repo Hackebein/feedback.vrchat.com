@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60f434ecf8ab480aef9850c7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:56:32.213310Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Lemon Silverfish",
     "aliasID": "65c289dced6eefce4cc219ab",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/aa7cb5b4077fd4358edf6fe393c6691e.png",
+    "avatarURL": "https://canny-assets.io/images/a2edbbb898ad0efaa2e3775218ad204c.png",
     "created": "2020-08-11T11:54:45.784Z",
     "name": "Reimajo",
     "serviceAccount": false,
@@ -46,7 +42,7 @@
         "alias": "Lemon Silverfish",
         "aliasID": "65c289dced6eefce4cc219ab",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/aa7cb5b4077fd4358edf6fe393c6691e.png",
+        "avatarURL": "https://canny-assets.io/images/a2edbbb898ad0efaa2e3775218ad204c.png",
         "created": "2020-08-11T11:54:45.784Z",
         "name": "Reimajo",
         "serviceAccount": false,
@@ -166,6 +162,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-18T14:04:28.676Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It was only a matter of time until an exploit would break every Udon-based user authentication system over night, but here we are.\nAffected is:\n- every Udon moderation tool\n- every Udon whitelisting tool\n- every Patreon enhancement system\n- every access control system for private worlds that should stay private until they are released, but need to have public test user sessions\nThe situation right now: People go in worlds, gain access that they should not have, and ruin other people's fun by pretending to be the world author.\nHere is my proposed solution which would allow us to \"fix\" this:\n1. Private user certificates\n- every user needs a private certificate in their client, which can be used to encrypt or sign a synced string in a function like EncryptString(string input) which returns the string encrypted with that local private certificate.\n2. Public user certificates\n- every user needs access to the public certificates of other users to be able to decript a string in a function like DecryptString(string encryptedStr, string userID)\n- the userID needs to be the one from the VRChat website, or alternatively the display name (please don't), only having the public certificate from others in your current instance would not be enough\nThe goal of this is to allow a safe user-to-user communication in which you can trust that whatever arrives on your side from the network to really be from that specific user, and that a user who pretends to be user X is able to decrypt a secret string which was encrypted by that user's certificate once. On top of that, authenticating a network-event (knowing where it came from) would also allow additional security.",
   "error": null,
@@ -184,11 +181,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60f434ecf8ab480aef9850c7/1563733831.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 82,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-07-18T14:04:28.676Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "We need User Certificates ASAP",
   "trendingScore": 2951.6004355009964,
   "urlName": "we-need-user-certificates-asap",

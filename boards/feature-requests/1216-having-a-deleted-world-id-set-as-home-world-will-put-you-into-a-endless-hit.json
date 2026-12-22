@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "62e4f5ae42a8b544b72c6c51",
-  "aiCategories": [
-    "loc.login",
-    "loc.loading-screen",
-    "platforms.cross-platform",
-    "open-beta",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T15:33:16.484272Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -303,6 +296,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-30T09:11:10.273Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I had a home world set to a world id that was deleted, on live it loads me back to the default VRChat Home world just fine, but in the open beta I end up in a endless loop. \nAnd the only way to actually load it properly is to join a world via a link.\n# Expected Behavior\nLoad into default VRChat Home world instead.\n# Current Behavior\nEnds up in a endless hitchy loading loop\n# Steps to Reproduce\n1. Set your home world to a world id that doesn't exists or that you can delete.\n2. Delete the world (if needed)\n3. Load into VRChat\n4. Once logged in, all UI will disappear.\n5. View will start hitching badly, and logs will show 404 repeatedly \n\n\nhttps://gist.github.com/PhaxeNor/11d71f8bc90c9a367277e79d1ad2b3b7",
   "error": null,
@@ -320,11 +314,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-02T23:41:06.559Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.login",
+    "loc.loading-screen",
+    "platforms.cross-platform",
+    "open-beta",
+    "worlds.travel"
+  ],
   "title": "[1216] Having a deleted world id set as home world will put you into a endless (hitching) loop",
   "trendingScore": 2951.5484606084656,
   "urlName": "1216-having-a-deleted-world-id-set-as-home-world-will-put-you-into-a-endless-hit",

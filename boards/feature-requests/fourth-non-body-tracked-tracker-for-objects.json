@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b805f3b1352fb406c677e51",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-14T14:56:14.250509Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -128,7 +123,7 @@
         "alias": "Cerulean Walrus",
         "aliasID": "65c2c188ed6eefce4c8dca22",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/41ca2a005a3748c1b23845bb678bce80.png",
+        "avatarURL": "https://canny-assets.io/images/8c0ad2fb8da4f6107d9120911096bf2b.png",
         "created": "2017-10-01T10:07:41.630Z",
         "name": "MotoFckr9k",
         "serviceAccount": false,
@@ -169,7 +164,7 @@
         "alias": "Jade Macaw",
         "aliasID": "65c942cbed6eefce4c199ccb",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/1b6a6c349d758e8e7b1e24d1d8abff0b.png",
+        "avatarURL": "https://canny-assets.io/images/e6ad34f15746775cad8bf81682124fbe.png",
         "created": "2022-07-23T08:34:04.313Z",
         "name": "＊fluffy＊",
         "serviceAccount": false,
@@ -208,6 +203,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-24T19:40:43.358Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Allow a fourth tracker to track an arbitrary object that is either part of the user's avatar heirachy, or a vrchat world object.\n\nHere's a possible way to implement it:\n\nAvatar object.\nWithin the user's avatar heirachy, a single mesh object, named object_track*. This object is bound to the fourth non-body tracker at its origin and aligns its local coordinates to the trackers.\noptional: A menu toggle to disable sync of this, so it's local only if so desired.\nIf no fourth tracker is found, this object is disabled.\n\nWorld object.\nVery similar to avatar object, but a regular pickup with a different coloured highlight (indicating it can be bound to your fourth tracker). To bind: Pick up, the fourth tracker now shows like in full-body calibration. Align the world object, and the tracker, 'use' the object. It is now bound to the tracker.\n\nOptions for world object:\nSingle or Multi-use.\nSingle is a unique object that can only be used one user at a time.\nMulti-use allows any number of users to bind this object to their object tracker, with the original interactable staying in place.\n\n* - just an example name, but you get the idea.\n\nBonus round: Have a small community competition to model a variety of cups and bottles and such to be included in the SDK as tracked object prefabs.",
   "error": null,
@@ -225,11 +221,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b805f3b1352fb406c677e51/1574720538.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 46,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-08-24T19:40:43.358Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt",
+    "avatars.tracking"
+  ],
   "title": "Fourth non-body tracked tracker for objects",
   "trendingScore": 2960.6879944178118,
   "urlName": "fourth-non-body-tracked-tracker-for-objects",

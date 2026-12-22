@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5cb0a5152686f44d69bdd04b",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T01:04:49.561222Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-04-12T14:47:49.767Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Version:\nEarliest known occurrence: 2018.4.3p1\nMost recent occurrence: 2019.2.1\n\nDescription of the bug:\nSometimes when in desktop, I will find that looking in a specific direction in a world will cause a portion of the screen to flicker between what I expect to see and what I can only describe as another viewpoint of the world.\n\nSteps to reproduce (how did you encounter the bug?):\nSo far I've only had or seen the issue occur in desktop. I have tried going back to the same worlds where the issue has happened but have never been able to successfully reproduce the issue. I play many hours a week in VR and have not had this issue once while in VR. The issue only rarely occurs when I play in desktop mode which I don't do very often.\n\nThe only hardware in common between myself and a streamer I have seen also have this issue is that we both have EVGA GTX 1070 Ti 8GB graphics cards\n\nAny extra files? (output logs, screenshots):\nI have saved a few of clips of a twitch streamer that also sometimes experiences this issue:\nhttps://clips.twitch.tv/BlightedTubularPigNotLikeThis (February 6th 2019)\nhttps://clips.twitch.tv/CulturedHilariousMinkBleedPurple (March 12th 2019)\nhttps://clips.twitch.tv/JollyKawaiiTubersAliens (March 12th 2019)\nAttached are screenshots taken by myself standing completely still on December 16th 2018, my screen was constantly flickering between the two screenshots.",
   "error": null,
@@ -139,11 +134,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T17:35:39.173Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.camera"
+  ],
   "title": "Rare graphical flickering in desktop",
   "trendingScore": 2951.451979570106,
   "urlName": "rare-graphical-flickering-in-desktop",
@@ -162,7 +164,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

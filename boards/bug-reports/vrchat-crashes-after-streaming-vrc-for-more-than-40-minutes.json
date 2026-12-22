@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60040f6b1619bd5ffe2d9ebc",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.cross-platform",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-14T11:48:39.366079Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-17T10:20:27.492Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "While on vrc with obs streamlabs streaming with openvr after 10 minutes performance gose way down and will crash unless you set rendering in steamVR to 10% after 10-20 minutes vrchat will start to lag at 10% rendering after that in about 3-6 minutes vrchat will crash your pc and you will need to hard rest.\nNotes.\n1.gpu Usage is at 10% when vrc is off. On start of vrc it jumps to 60% then when it crashes it hits 100% (this is on a RTX2080 super).\n2.this only happens when stremlabs is open. You can open stremlabs after vrc to get more time before it crashes.\n3.sometimes if you have stremlabs open before vrc it will crashes you whole computer in 3 minutes.\n4.drivers were updated to try to fix the problem but it didn't work also tried clearing cache and validating file and reinstalling vrc but none worked.",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-01-17T10:20:27.492Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.cross-platform",
+    "client.settings"
+  ],
   "title": "Vrchat crashes after streaming vrc for more than 40 minutes",
   "trendingScore": 2951.6392852612435,
   "urlName": "vrchat-crashes-after-streaming-vrc-for-more-than-40-minutes",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

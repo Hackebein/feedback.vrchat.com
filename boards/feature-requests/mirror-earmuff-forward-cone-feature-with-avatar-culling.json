@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67db3ec0edf774235ce35d93",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T17:39:26.495056Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-19T22:01:36.139Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Abstract\n\nAn issue with the avatar culling (Hide Beyond, Show Nearest) is that when a large group of avatars are behind you, they may take priority over the avatars in front of you which you may be speaking to. This is especially prevalent in events with large groups in small congregational spaces. Providing an optional forward cone which mirrors functionality of Earmuffs would allow prioritization of avatars in your field of vision.\n\n# Detail\n\nDue to the nature of the avatar culling features:\n\n- When you use \"Hide Beyond\", it does not take into account where you are looking, which can result in a large amount of avatars being \"shown\" outside of your view in select cases, resulting in fringe performance issues despite being optically culled.\n\n- When using \"Show Nearest\", likewise, when a large number of avatars have congregated behind you, in technical closer proximity than those in front of you whom you may be interacting with, those in front of you will have their avatar culled in these examples. In essence, a bunch of avatars you cannot even see are prioritized over the one you want to see and are actively speaking with. This is something I have personally experienced.\n\nHowever, this could easily be fixed with an adjustable \"forward cone\", which shapes the field in which avatars are visible, similar to functionality found within Earmuff Mode. By implementing this, avatars behind the player can be effectively \"hidden\", and not counted towards the \"nearby\" and \"in-range\" avatars when using their respective culling features, reducing the amount of tuning avatar culling may need in high traffic scenarios.\n\n# Related Feedback\n\n- https://feedback.vrchat.com/feature-requests/p/1222-hide-avatar-by-distance-but-directionally (Tracked)",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67db3ec0edf774235ce35d93/311505933.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-19T22:01:36.139Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings",
+    "avatars.upload-performance"
+  ],
   "title": "Mirror Earmuff Forward Cone Feature with Avatar Culling",
   "trendingScore": 2951.30584239914,
   "updatedBy": "5a9b3ad0f5e0532e3ea468be",
@@ -78,7 +80,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,9 +1,5 @@
 {
   "_id": "68faf12d17e0c8d907ae473b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T11:01:35.641387Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Patient Marlin",
     "aliasID": "65c279afed6eefce4c4712f2",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/fefad1833a043eeac3305271de7fc318.png",
+    "avatarURL": "https://canny-assets.io/images/338fc7cf3562eac240160245de34ce06.png",
     "created": "2022-07-26T00:50:29.183Z",
     "name": "｜KitKat｜",
     "serviceAccount": false,
@@ -112,6 +108,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-24T03:23:25.764Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After Aries sent me this blog post\n\nhttps://seriot.ch/projects/parsing_json.html#2\n\nI decided to check VRCJson against a popular test suite.\n\nI found too many issues to include in one post, so I'll be focusing on what I think is most important.\n\nThe fact that exceptions can bubble up from \"Try\" methods and crash UdonBehaviours pretty much completely defeats the entire purpose of \"Try\".\n\nHere are three cases where this happens:\n\n`[\"a` = `IndexOutOfRangeException: Index was outside the bounds of the array.`\n\n` [] ` = `IndexOutOfRangeException: Index was outside the bounds of the array.`\n\n`{\"a\":\"b\",\"a\":\"c\"}` = `ArgumentException: An item with the same key has already been added. Key: a`\n\n*Please just return false instead of crashing the behaviour.*\n\nIf you want to do more than that then you could solve pretty much all the issues with VRCJson by internally using a real RFC 8259 compliant JSON parser and then handle boxing to and from DataToken when it leaves or enters Udon.",
@@ -128,14 +125,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68faf12d17e0c8d907ae473b/1266096914.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68faf12d17e0c8d907ae473b/1042045466.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-11-03T21:51:08.459Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRCJson's Try methods can crash the UdonBehaviour",
   "trendingScore": 2951.245383149802,
   "updatedBy": null,

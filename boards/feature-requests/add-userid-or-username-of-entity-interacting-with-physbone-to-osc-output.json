@@ -1,10 +1,5 @@
 {
   "_id": "698d4c99d9a4e9c02eebc591",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics",
-    "client.osc"
-  ],
   "aiTaggedAt": "2026-09-20T22:41:25.581551Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-12T03:44:25.968Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Given that physbone interactions are trackable via OSC, many integrations have been created over the past few years that allow for advanced interactions between players.\n\nHowever, the ability to limit this access I feel is sorely needed! At the moment, the only way you can filter these interactions is by having the physbone itself activate based on if someone is on your friendslist or just allow anyone with access in safety settings to access.\n\nHowever, if the UID or Uname was passed along in the message containing the info with the physbone, then these third party integratons can setup permission levels without requiring additional permission roles to be added into VRC game UI!\n\nbeing able to have a permission system for systems like OSCLeash, allowing only certain individuals to interact with such things without having to prevent everyone except those select few from interacting with your physbones at all, as a prime example, would be incredible, and is honestly the inspiration for this, as I'd love to use that system but I dont want EVERYONE to be able to use it, just certain individuals!\n\nBut at the moment, I either have to be subject to EVERYONE or FRIENDS ONLY or NOONE. and as someone who has a lot of people on my contacts list for being able to access music events, I do not feel safe allowing that level of control to be granted to my entire contacts list!\n\nThanks for your consideration.",
@@ -98,11 +94,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/698d4c99d9a4e9c02eebc591/778143290.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-02-12T03:44:25.968Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics",
+    "client.osc"
+  ],
   "title": "add userid or username of entity interacting with physbone to OSC output",
   "trendingScore": 2951.21739137438,
   "updatedBy": null,
@@ -122,7 +124,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -144,9 +146,9 @@
       "alias": "Raspberry rose Shrew",
       "aliasID": "688bf52a076be5baa6dbc208",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f6ca2acec5f5d0e21a3d4a3a4d695e08.png",
+      "avatarURL": "https://canny-assets.io/images/b6e23fe18f1938f79c0209e1a7e02afb.png",
       "companies": [],
-      "name": "Emikojapan2027",
+      "name": "Yandere Emiko",
       "urlName": null,
       "voteID": "698e610c4e32484d292044a0"
     },

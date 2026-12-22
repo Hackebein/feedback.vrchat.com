@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68a7a38898d1a988bbfb28a2",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T19:34:55.649116Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-21T22:54:00.990Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I see there's a few requests for a fisheye camera, but I understand that's fairly computationally expensive since it requires either a super high res input texture or stitching together multiple textures/cameras, but since we have access to Spout, it would be nice if we could simply have a wider FOV option and then add the fisheye distortion in post.\n\nAt the same time it would also be really nice if there could be a bit more range on the telephoto side allowing us to zoom in a bit more.\n\nTLDR: Make the wide wider, and the zoom zoomier \n\n(and/or let us edit these limits in the config file)",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68a7a38898d1a988bbfb28a2/1194613174.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-08-21T22:54:00.990Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Wider range of zoom for the camera drone",
   "trendingScore": 2951.2640609887567,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -88,7 +90,7 @@
       "alias": "Keppel green Pelican",
       "aliasID": "65c29c85ed6eefce4c8cc5da",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/038064a57c2adb03c6fd174db71c24ee.png",
+      "avatarURL": "https://canny-assets.io/images/df519cf1a99606cfceca8edcfde8e294.png",
       "companies": [],
       "name": "LuminaryPie",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5df734347a67624413de1dbb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T23:38:03.411083Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -209,6 +205,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-16T07:37:24.453Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'm not sure how to reproduce at the moment but documenting here what happened. \n   I recreated a script into udon to move a object with the mouse position using a ray to hit a mesh collider. \nUpdate () {\nvar ray = Camera.main.ScreenPointToRay (Input.mousePosition);\nvar hit : RaycastHit;\nif (Physics.Raycast (ray, hit, 300)) {\nprint(hit.point);}\n}\n   my first test did not work so i went into the graph to add debug logs to find where its breaking. upon selecting the name to add node nothing happened. i proceeded trying to see if i could add any nodes but nothing was added. \n   i restarted unity to see if it would be fixed. upon loading the graph it showed all the nodes i tried adding before all piled together and none of the previously connected nodes were connected. I deleted all the added nodes and added a debug.log to start testing. but then it started functioning as the udon program should of done from the start. \n   upon loading the udon program it reverted to having all the nodes i previously deleted back and all nodes unconnected. ( https://cdn.discordapp.com/attachments/436983428643291156/656036543839862795/2019-12-16_01-18-54.mp4 )",
   "error": null,
@@ -227,11 +224,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5df734347a67624413de1dbb/2074433042.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-12-17T00:46:31.928Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Udon Program graph visuals bugged.",
   "trendingScore": 2951.685608801257,
   "urlName": "udon-program-graph-visuals-bugged",
@@ -250,7 +252,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f2bbcf6843e3e4c1e9bb809",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T00:33:22.171919Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-06T08:19:02.105Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If your homeworld (First world to load into) is a SDK3 world and you join a SDK2 world you cannot pick up any pickups that are dynamically spawned as the game client will remove the pickup component from those.\nIf your homeworld is a SDK2 world then this issue does not occur.\nhttps://vrchat.com/home/world/wrld_83a1f306-f8e5-4057-896e-14ad8923d985\nThis is a SDK2 world that will spawn a cube with a pickup component for testing purposes.\n\nUPDATE: This also breaks the flying machine in worlds like treehouse in the shade.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-06T08:19:02.105Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Pickup components gets removed on SDK2 spawned prefabs",
   "trendingScore": 2951.6591093088628,
   "urlName": "pickup-components-gets-removed-on-sdk2-spawned-prefabs",
@@ -73,7 +75,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

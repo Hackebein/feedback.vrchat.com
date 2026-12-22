@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6306f9df8c193744b6dcaa54",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-16T11:54:21.438430Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,7 +79,7 @@
         "alias": "Aegean blue Kangaroo",
         "aliasID": "65c26da3ed6eefce4c4d0953",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d38f0bdb7eb40aa9203789d4fe4183e2.png",
+        "avatarURL": "https://canny-assets.io/images/68d7e99638eb2a262954d59018e530e8.png",
         "created": "2020-08-08T02:13:34.907Z",
         "name": "ZenithVal",
         "serviceAccount": false,
@@ -167,7 +163,7 @@
         "alias": "Competent Lion",
         "aliasID": "65c26da3ed6eefce4c4d070a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/017210dc15b7e6f846daedb085c1a00a.png",
+        "avatarURL": "https://canny-assets.io/images/869dd5fba827588c8c0ea12d2f9825dd.png",
         "created": "2020-08-07T11:17:26.977Z",
         "name": "gallium",
         "serviceAccount": false,
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-25T04:26:07.248Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the most recent blog you shown that you we can see the amount of texture memory an avatar can take. Can we limit the amount it takes as a \"safety\" setting similar to download size limit? \nThis could be great to prevent otherwise according to the perf rank its medium on perf but it actually takes a few gigs in vram.",
   "error": null,
@@ -235,11 +232,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 44,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-25T04:26:07.249Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "[Feedback] Texture Memory Limiter",
   "trendingScore": 2951.5269068816137,
   "urlName": "feedback-texture-memory-limiter",

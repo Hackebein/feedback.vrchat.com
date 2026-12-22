@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ecd250569a521372e017e44",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T19:41:31.111273Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-26T14:17:41.468Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Apon joining a world with Udon behaviours using synced variables, there is a random chance that a behaviour will fail to synchronise\nThe affected user can rejoin the instance until those behaviours sync correctly (usually takes just 1 attempt)\nThis issue does not affect everyone, as most can join and have the instance sync correctly.\nThis is logged on the receiving side\n2020.05.26 14:06:52 Error      -  [UdonSync] Caught NullReferenceException: Object reference not set to an instance of an object.\n  at ǅǅǅǄǄǄǄǅǄǄǄǅǅǅǄǄǄǅǅǄǅǅǅǄǅǄǅǅǄǄǅǄǄǄǅǄǄǄǅǄǅǅǄǄǄǄǄ.ǅǄǄǄǅǄǅǅǄǅǄǅǄǅǅǅǅǄǅǅǅǄǄǅǄǄǄǄǅǅǄǅǄǅǄǅǄǅǅǅǄǅǅǅǄǄǄ (System.Single ǅǄǅǅǅǄǅǅǅǄǅǅǄǄǅǅǅǄǅǄǅǄǄǅǅǅǅǅǄǅǅǅǅǄǅǅǅǄǅǄǄǅǅǅǅǅǄ) [0x00000] in <00000000000000000000000000000000>:0 \n  at ǄǅǅǅǄǄǅǅǄǄǄǄǅǄǄǄǄǄǅǅǅǄǅǄǅǄǅǄǄǅǅǅǅǅǅǄǄǅǄǄǅǄǅǅǄǄǄ[T].ǄǄǄǅǅǅǄǄǄǅǄǅǅǅǄǅǅǄǅǅǅǄǄǅǅǄǄǄǄǅǅǄǄǅǅǅǅǅǄǄǅǄǅǅǅǄǅ (ǄǅǄǅǄǅǅǅǄǄǄǄǅǅǄǅǄǅǅǅǅǅǄǄǄǄǅǅǅǄǄǅǄǄǄǄǄǄǅǅǅǄǅǄǄǅǅ[T] ǄǅǅǄǄǄǄǄǅǄǅǄǅǄǅǄǄǄǅǅǄǅǄǄǅǄǄǄǅǅǄǅǄǄǅǅǅǄǅǄǄǅǄǄǅǅǄ, System.Single ǄǄǅǅǄǅǅǅǄǄǄǅǄǅǅǅǄǅǅǅǅǄǅǄǄǅǄǅǄǅǅǅǅǄǄǄǄǄǅǄǄǅǅǅǅǄǄ, System.Boolean ǄǄǄǄǄǅǅǅǅǄǄǄǅǅǅǅǄǅǅǅǅǄǅǄǄǄǄǄǅǅǅǅǅǅǄǅǄǄǅǅǅǅǄǅǄǄǅ) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Networking.UdonSync.ǄǄǅǄǅǅǅǄǅǄǅǅǅǅǄǅǅǄǅǅǄǅǅǅǅǄǄǄǅǄǄǄǅǄǄǅǄǅǄǄǄǄǄǅǅǄǅ (System.Single ǅǄǅǅǅǄǅǅǅǄǅǅǄǄǅǅǅǄǅǄǅǄǄǅǅǅǅǅǄǅǅ����ǅǄǅǅǅǄǅǄǄǅǅǅǅǅǄ) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Core.UpdateDispatcher.ǄǄǅǅǅǄǅǅǄǅǅǅǅǅǄǄǄǅǄǅǄǅǅǅǄǄǄǅǄǄǄǄǄǄǅǅǄǄǅǄǄǄǅǅǄǅǅ (VRC.Core.UpdateDispatcher+ǅǄǄǅǄǅǄǅǅǅǅǄǅǅǄǄǄǄǄǅǅǄǅǄǅǅǄǄǅǄǄǄǅǅǄǅǄǅǅǅǄǄǅǄǅǄǄ ǅǅǄǄǄǅǄǅǄǄǄǄǅǄǅǅǄǅǅǄǅǅǅǄǄǄǄǄǄǄǅǄǄǄǅǄǅǅǄǅǅǅǅǄǅǅǄ) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Core.UpdateDispatcher.ǅǅǄǅǅǅǅǅǅǄǅǄǄǅǅǅǅǅǄǄǄǄǄǅǄǅǅǄǄǄǅǄǅǄǅǄǄǄǄǅǅǄǄǅǄǅǄ (System.Boolean ǅǅǄǅǅǄǅǅǄǅǄǅǅǅǄǄǄǄǅǅǅǄǄǄǄǅǅǅǅǄǄǅǄǅǄǄǅǅǄǄǄǅǅǅǄǄǄ, System.Boolean ǅǅǄǄǄǅǄǄǄǅǄǅǄǅǅǅǄǅǄǄǄǅǄǅǅǄǅǄǅǅǅǅǄǅǄǄǅǅǅǄǅǄǅǄǄǅǅ) [0x00000] in <00000000000000000000000000000000>:0 \nThis message is spammed in the console. the log file I pulled this from was 122MB, after less than 15mins total",
   "error": null,
@@ -141,11 +138,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-26T14:17:41.468Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Upon joining the world, some Udon behavious may randomly fail to sync",
   "trendingScore": 2951.6676896378967,
   "urlName": "upon-joining-the-world-some-udon-behavious-may-randomly-fail-to-sync",
@@ -164,7 +166,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

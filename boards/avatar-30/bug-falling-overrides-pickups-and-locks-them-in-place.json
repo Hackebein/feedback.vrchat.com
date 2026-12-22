@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f38558914e61e29cfe7affd",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T13:49:09.118731Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -89,7 +85,7 @@
         "alias": "Huge Cat",
         "aliasID": "65ba012ced6eefce4cea0f7d",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d507f53db80e7351083467a447bf5959.png",
+        "avatarURL": "https://canny-assets.io/images/da72c3b122f8b39ad9508eb5bda8c162.png",
         "created": "2017-03-13T16:41:51.683Z",
         "name": "owlboy",
         "serviceAccount": false,
@@ -184,6 +180,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-15T21:37:13.530Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When a player in a 3.0 avatar plays their fall animation, any pickups they are holding lock in place and are completely frozen until the player stops falling. In worlds that rely on movement in 3D space, it makes it almost impossible to move downwards.\nReproduce:\nAttempt to move or use pickups while fall animation plays in a 3.0 avatar.",
   "error": null,
@@ -202,11 +199,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f38558914e61e29cfe7affd/1227517749.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2020-09-12T21:57:32.817Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "[BUG] Falling overrides pickups and locks them in place.",
   "trendingScore": 2951.6267905820105,
   "urlName": "bug-falling-overrides-pickups-and-locks-them-in-place",

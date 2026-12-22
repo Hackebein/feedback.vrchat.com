@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bf1d25714e6332c1a0e0016",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-11T03:33:15.594216Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,7 +35,7 @@
         "alias": "Gradual Raccoon",
         "aliasID": "65c28a98ed6eefce4cdde063",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/f7c560e2a615323740da24049bcafc4f.png",
+        "avatarURL": "https://canny-assets.io/images/8cf26b2612c220fdae111a4546104529.png",
         "created": "2018-06-23T16:14:02.508Z",
         "name": "Dj Lukis․LT",
         "serviceAccount": false,
@@ -169,6 +165,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-11-18T20:57:59.678Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I don't know if this is feasible/possible, but it would be great if there was a way to see a list of all the players in your world in a single list in the menu and each avatar's impact on rendering time (how many draw calls maybe?) with an avatar on/off beside each person in the list.  \n\nOften times I am in a room and everything is smooth and fine and at some point someone with an awful unoptimized avatar will join and then I have to play detective to figure out who it is by disabling people one by one until I find them, then going back and re-enabling people.  I have quite good hardware but I find that playing in VR I have to do this quite often.\n\nI also think that giving people visible metrics (draw calls? material count?) about their models might help the push the community toward more optimized models in general.  If you join rooms and in every one your avatar is towards the top of the list for performance impact it may encourage you to pick a less impactful avatar.",
   "error": null,
@@ -185,11 +182,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-11-18T20:57:59.678Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Show render time impact for player avatars",
   "trendingScore": 2951.716283998016,
   "urlName": "show-render-time-impact-for-player-avatars",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f5419918feffe64912e04b5",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-14T11:02:52.669936Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-05T23:04:49.748Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The last build is even more worser. I cannot sign properly. It's VERY frustrating and i am already start begging: Please fix many problems in VRChat lately. I will sum up the problems now, also old ones which are not solved:\n\n- Right controller switched randomly between RC Touch and RC Position functions. Touch is for gestures, Position is for Jump / movement. This happens when Vive Advanced Control is enabled. This started since build 984, where you fixed double-thumb problem. But unfortunately, it broke another functions on Right Controller touchpad of WMR.\nLet's collect reported problems:\nhttps://vrchat.canny.io/bug-reports/p/right-controller-touchpad-bug-in-build-984\nhttps://vrchat.canny.io/bug-reports/p/wmr-jolt-forward-and-rh-gesture-stuck (yep - same problem)\nWeird enough, when i turn off Vive Advanced Control, right hand gestures worked much better, and much less chance stuck in Position mode. Still i dislike the \"memory\" gesture, without reset to idle hand. The movement is one-speed, makes akward to run around in some worlds!\n- Vive Advanced Control broke triggers when turned off/on. When i do it, i noticed the fist gesture is not more working. I cannot restore it by turn on/off. When turned off, fist gesture worked. Only full restart VRChat will restore the fist gesture and i can use triggers for fist.\n\nTwo problems here makes signing even more harder. OMG! How can i sign normal with my deaf friends if we have two major problems here? The Vive Advanced Controller bug is still not solved for months. The random swap mode in right touchpad is new problems. \nAnd looking by turn on/off VAC, i noticed the problems without VAC are less worser: much less random switching Touch/Position. Don't tell me VAC is much more broken now since last update?\nBut without VAC signing is not great due too many memory gesturing and fixed walking speed. \n\nFix VAC system ASAP!",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-09-05T23:04:49.748Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.controls"
+  ],
   "title": "VRChat (build 984) is bugged for WMR users.",
   "trendingScore": 2951.6536648346564,
   "urlName": "vrchat-build-984-is-bugged-for-wmr-users",
@@ -73,7 +75,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

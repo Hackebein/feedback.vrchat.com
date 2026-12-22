@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "633fa8225efb5244b1026e8b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-10T15:49:02.895165Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-07T04:16:34.822Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In build 1245, the shader property _VRChatCameraMode is set by VRC to have unique values for non-camera (0), vr/desktop hand camera (1/2), and screenshot (3). However, there is no unique value for taking a photo - instead, it has the same value as in the hand camera preview (1 or 2, depending on desktop or VR).\n\nPlease add an additional unique value (4?) for taking a photo with the camera, for full granularity. Or, at least set the same value used for screenshots (3).",
   "error": null,
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-07-13T20:08:39.962Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[1245] `_VRChatCameraMode`: Set Unique Value when Taking Photo w/ Cam",
   "trendingScore": 2955.822006706476,
   "updatedBy": null,

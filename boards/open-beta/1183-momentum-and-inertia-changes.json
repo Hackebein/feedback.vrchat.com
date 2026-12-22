@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "623011cf7f16835283f59658",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:09:35.642194Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -452,6 +447,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-15T04:10:55.750Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As of the current build, momentum and inertia isn't distributed in a convincing manner. This means that swinging stuff around is impossible to do. Hitting an object with a collider will not create an appropriate response either.\n_Exemples_\nUnable to spin : https://drive.google.com/file/d/1DTbdn2_Qmpi8RXS-t6lkH_eVmXSF8pfP/view\nCollision does not generate movement : https://drive.google.com/file/d/1PDpzrDkKFJOTdYERbfKB3O5DUVtgITvS/view",
   "error": null,
@@ -470,11 +466,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/623011cf7f16835283f59658/471350456.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 513,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-04-15T02:57:05.230Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics",
+    "open-beta"
+  ],
   "title": "[1183] Momentum and Inertia changes",
   "trendingScore": 2951.5791477414023,
   "urlName": "1183-momentum-and-inertia-changes",

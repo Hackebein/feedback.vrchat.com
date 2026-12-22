@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6532295d1abd0f525a1c4286",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.in-world",
-    "platforms.pc.steam",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:33:08.374142Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -128,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-20T07:16:45.083Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This report is a bit ephemeral since it's concerning joining a specific instance that may not exist in the future.\n\nWhen trying to join this specific instance \n\nhttps://vrchat.com/home/launch?worldId=wrld_b36fc6a5-7b8f-4390-a6d1-b49485f4eef0&instanceId=ComfySleepyHeads~group(grp_a0d29379-f15c-4f79-9b43-41e2b631a2b0)~groupAccessType(public)~region(eu)\n\nyou get put in to a connection loop and eventually sent to the local error world. Creating a new instance of the same world works. Joining it using live version works. Trying to join it on open beta with a different account doesn't work.\n\nEdit: this was probably because the instance was made in an earlier version and open beta wasn't compatible with it anymore.",
@@ -146,11 +141,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-01-12T16:40:43.802Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.in-world",
+    "platforms.pc.steam",
+    "open-beta"
+  ],
   "title": "[1370] Joining a specific group public instance fails.",
   "trendingScore": 2951.4157784854497,
   "updatedBy": null,
@@ -170,7 +172,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

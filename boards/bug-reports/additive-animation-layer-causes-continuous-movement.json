@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63281435360db044b0537ce5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-10T15:11:21.109210Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-19T07:03:17.446Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "in the condition below, Additive Animation Layer causes continuous movement.\n- an avatar has non-humanoid bone that is a child of a humanoid bone, and this bone has non-zero local position\n- Base or Additive Playable Layer animator controller captures that bone\n- Gesture Playable Layer animator controller has a layer with Additive Blending, and its state is not Write Defaults\n- the avatar has FX PlayableLayer\nminimum sample is here : https://drive.google.com/file/d/1TOvcEOFAP9z6GYWDuwkgVr_5OHpZgoYi/view?usp=sharing\nin this package, avatar named \"Block Man AutoRigged Humanoid\" is placed and its bone \"Armature/Sphere\" will fly over",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-19T07:03:17.446Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Additive Animation Layer causes continuous movement",
   "trendingScore": 2951.520888040675,
   "urlName": "additive-animation-layer-causes-continuous-movement",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

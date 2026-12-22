@@ -1,10 +1,5 @@
 {
   "_id": "691c1a532b0a697405ce1023",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T23:34:16.354755Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -130,6 +125,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-18T07:03:47.613Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "VRChat用のギミック等の作成者です\n\nSDK3.9.0でエクスプレッションメニューから操作した時、オブジェクトのTransformを変化させるAnimationが機能しません（Scaleを0→1にするなど）。\n\nSDK3.8.2であれば問題なく動作しますが、3.9.0にアップデートをすると動かなくなります。\n\nUnity上でもVRChatにアップロードをした後もこれらの事象は発生します。\n\nマテリアル変更やシェイプキー操作などの変化は動きます。\n\nまたエディタ内のAnimationウィンドウで各アニメーションを再生する場合は問題なく表示されます。\n\nデータはVRChat Creator Companionを使って管理しています。\n\nなお、別の人にテストしてもらったところSKD3.9.0環境でも問題なくアニメーションが機能しました。\n\n互いに新規のプロジェクトを作成し、インストールしたパッケージを全く同一の構成にしても、私だけはバグが発生し、もう一人の人は問題ありませんでした。\n\nネットを検索しても発生確率は稀なようですが、どのような違いで発生するのかわからずで困っています。",
@@ -148,14 +144,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691c1a532b0a697405ce1023/1271925775.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691c1a532b0a697405ce1023/1143546821.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-11-21T00:50:33.997Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions",
+    "sdk.vrcsdk"
+  ],
   "title": "SDK3.9.0でオブジェクトのTransformを変化させるAnimationが機能しません",
   "trendingScore": 2951.23855984623,
   "updatedBy": null,
@@ -175,7 +177,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

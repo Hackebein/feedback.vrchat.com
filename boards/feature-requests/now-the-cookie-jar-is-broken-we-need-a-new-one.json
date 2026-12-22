@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64e49e6f9a1cfa09ef6d7fba",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-13T11:49:41.812550Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -85,7 +81,7 @@
         "alias": "Electric violet Thrush",
         "aliasID": "65c34de5ed6eefce4cf74218",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/6b309b8f409f8369bece26fb9e50140a.png",
+        "avatarURL": "https://canny-assets.io/images/85b167faa3000e703f200b82d18e7c3d.png",
         "created": "2022-12-28T10:24:59.911Z",
         "name": "Prismic247",
         "serviceAccount": false,
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-22T11:39:27.118Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "## In Short ##\n\nI suggest restructuring a cookie mechanism with some assurance of user privacy.\n\n## Body ##\n\nFrom the latest update of VRChat, `set-cookie` header cannot set cookies, the client just ignores it. I assume this change is to prevent tracking like 3rd party cookies. To inhibit such things should be wanted from everyone.\n\nHowever, we must recall such things are a trade-off for creativity in VRChat. This means sometimes cookies are helpful to the users and creators and we must not ruin them. I suggest the following methods somewhat make sense while keeping suppress tracking that violates the user’s intent.\n\n### 1. Isolated cookie jar par worlds or world authors ###\n\nTo isolate cookie jar per some unit (like worlds or world authors) allows for some degree of anti-tracking. Cases in which we’d like to share the cookies between worlds of the same author happen when the developer wants to share some progress between worlds, for example. This is probably outside of the world persistency feature, and there are other applications besides this one.\n\n### 2. User-approval cookies (or, user-approval fetching) ###\n\nThe client should allow cookies that the user has permitted (Of course we should also prohibit “force-allowed worlds” in the guidelines, which require to allow cookies and if you don’t, they’ll disable whole features in the worlds). \n\nPerhaps, this approval mechanism should be more flexible than “allow untrusted URLs”, like on-the-time or origin-based approval from the setting pane like access permission on smartphones. Or, we may merge these features, currently, we only have two ways; allow trusted URLs or allow all. These user-approval systems can provide another way to control privacy or security (this is another story…).\n\nOf course, it is possible to construct a login system on VRChat that leverages these mechanisms, but in such cases, the user needs to explicitly login on each world (if we implemented 1.), so that should be the tracking that the user already recognized (I’m just guessing how the set-cookie was deleted, I may be missing the point though…).",
@@ -139,14 +136,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64e49e6f9a1cfa09ef6d7fba/958320747.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64e49e6f9a1cfa09ef6d7fba/906885697.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 301,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-29T17:24:01.602Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.content-gating"
+  ],
   "title": "Now the cookie jar is broken, we need a new one.",
   "trendingScore": 2960.0443142702343,
   "updatedBy": null,

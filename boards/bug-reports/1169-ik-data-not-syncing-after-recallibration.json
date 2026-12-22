@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6219b99b22ec2d797c79ea68",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T14:23:04.734499Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-02-26T05:24:43.785Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "IK and room-scale movement in general does break after respawning in given instance or recalibrating while in full-body.\nSeems to be similar to tracked issue in open beta branch (https://feedback.vrchat.com/open-beta/p/1167-networked-ik-has-massive-degradation-issues-for-some-people) except this happens to me even on stable branch (and also on open beta).\nSame as with above mentioned issue, everything looks ok locally - room-scale movement, hand, feet etc... IK - but for other people I don't move at all.\nTested with multiple SDK2 and SDK3 based avatars (both with and without stations), with and without full-body, \neverything is working fine until first (re)calibration - rejoining instance seems to help though. Did clean reinstall, switched to open-beta and back etc... still not working properly.\nAll other events sync properly (udon, items etc...) even some positional syncs happen for example when recalibrating I get teleported to proper place, but then IK never works.\nLogs do not contain anything that could be of use even with verbose logging enabled.\nEnvironment Info from logs for context: \n    VRChat Build: 2022.1.1-1169-5543b61fe0-Release\n    Store: Steam\n    Platform: standalonewindows\n    Device Model: System Product Name (System manufacturer)\n    Processor Type: AMD Ryzen Threadripper 3990X 64-Core Processor \n    System Memory Size: 130941MB\n    Operating System: Windows 10  (10.0.19043) 64bit\n    Graphics Device Name: NVIDIA GeForce RTX 2080 Ti\n    Graphics Device Version: Direct3D 11.0 [level 11.1]\n    Graphics Memory Size: 11049MB\n    Supports Audio: True\n    XR Device: Index\n    API Status: Available: (\"pong\")\n    CloudFront Status: Available: (pong)\n    Connected controller: (OpenVR Controller(Knuckles Right) - Right)\n    Connected controller: (OpenVR Controller(Knuckles Left) - Left)",
   "error": null,
@@ -53,11 +48,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-02-26T05:24:43.785Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "[1169] IK data not syncing after recallibration",
   "trendingScore": 2951.5853174371696,
   "urlName": "1169-ik-data-not-syncing-after-recallibration",
@@ -76,7 +78,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "681de9d52c401ce3fc51792b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T23:34:13.270345Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-09T11:41:09.977Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "You can recreate this issue by having an avatar, and adding physbones over the quest limit of 8 physbone components or 64 physbone transforms. Switch your build to Android, and the SDK will still allow you to upload the avatar. In-game, the avatar will have 0 physics. \n\nThe avatar SDK used to prevent upload of quest avatars that went over the physbone limit, this was useful to prevent mistakes during quest conversions. Please make the avatar SDK prevent uploads of quest avatars over the physbone limit again. The SDK I am using is 3.8.0",
@@ -94,14 +90,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/681de9d52c401ce3fc51792b/1495892753.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/681de9d52c401ce3fc51792b/812249627.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-12T17:55:20.063Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics",
+    "avatars.upload-performance"
+  ],
   "title": "SDK allows Quest uploads over the physbone limit.",
   "trendingScore": 2951.29214577328,
   "updatedBy": null,
@@ -121,7 +123,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

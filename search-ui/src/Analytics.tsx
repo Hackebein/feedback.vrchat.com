@@ -17,12 +17,30 @@ function Card({ title, note, children }: { title: string; note?: string; childre
   return <section className="analytics-card"><header className="analytics-card-heading"><h3>{title}</h3>{note && <p className="analytics-note">{note}</p>}</header>{children}</section>;
 }
 
-function Bars({ rows, unit = "posts" }: { rows: Array<{ label: string; value: number; status?: string }>; unit?: string }) {
-  const max = Math.max(1, ...rows.map((row) => row.value));
+function Bars({ rows, unit = "post" }: { rows: Array<{ label: string; value: number; status?: string }>; unit?: string }) {
   return <div className="analytics-bars">{rows.map((row) => <div className="analytics-bar-row" key={row.label}>
-    <span>{row.label}</span><div className="analytics-bar-track" aria-hidden="true"><span style={{ width: `${100 * row.value / max}%`, background: color(row.status ?? "tracked") }} /></div>
-    <span className="analytics-bar-value">{number(row.value)} <small>{unit}</small></span>
+    <span className="analytics-bar-label">{row.label}</span>
+    <span className="analytics-bar" aria-hidden="true" style={{ backgroundColor: color(row.status ?? "tracked") }} />
+    <span className="analytics-bar-value">{number(row.value)} <small>{unit}{row.value === 1 ? "" : "s"}</small></span>
   </div>)}</div>;
+}
+
+function startAtRight(element: HTMLDivElement | null) {
+  if (!element) return;
+
+  const scrollToEnd = () => {
+    const { clientWidth, scrollWidth } = element;
+    if (!clientWidth || scrollWidth <= clientWidth || element.closest("details:not([open])")) return;
+    element.scrollLeft = scrollWidth - clientWidth;
+    observer.disconnect();
+  };
+
+  // Closed details and sections that fit can become scrollable later.
+  const observer = new ResizeObserver(scrollToEnd);
+  observer.observe(element);
+  if (element.firstElementChild) observer.observe(element.firstElementChild);
+  scrollToEnd();
+  return () => observer.disconnect();
 }
 
 function Timeline({ rows, description, unit }: { rows: MonthCounts[]; description: string; unit: string }) {
@@ -32,8 +50,8 @@ function Timeline({ rows, description, unit }: { rows: MonthCounts[]; descriptio
   const plotWidth = width - 66;
   const barWidth = plotWidth / Math.max(1, rows.length);
   return <>
-    <div className="analytics-chart-scroll"><svg className="analytics-timeline" viewBox={`0 0 ${width} 240`} style={{ minWidth: width }} role="img" aria-label={description}>
-      {[0, 0.5, 1].map((fraction) => <g key={fraction}><line x1="52" x2={width - 8} y1={200 - fraction * 180} y2={200 - fraction * 180} stroke="#30394b" /><text x="45" y={204 - fraction * 180} textAnchor="end">{number(max * fraction)}</text></g>)}
+    <div className="analytics-chart-scroll" ref={startAtRight}><svg className="analytics-timeline" viewBox={`0 0 ${width} 240`} style={{ minWidth: width }} role="img" aria-label={description}>
+      {[0, 0.5, 1].map((fraction) => <g key={fraction}><line x1="52" x2={width - 8} y1={200 - fraction * 180} y2={200 - fraction * 180} stroke="var(--border)" /><text x="45" y={204 - fraction * 180} textAnchor="end">{number(max * fraction)}</text></g>)}
       {rows.map((row, i) => {
         let offset = 0;
         return <g key={row.month}>{statuses.map((status) => {
@@ -45,7 +63,7 @@ function Timeline({ rows, description, unit }: { rows: MonthCounts[]; descriptio
       })}
     </svg></div>
     <div className="analytics-legend">{statuses.map((status) => <span key={status}><i style={{ background: color(status) }} />{label(status)}</span>)}</div>
-    <details className="analytics-data"><summary>View monthly data</summary><div className="analytics-table-scroll"><table><caption>{description}</caption><thead><tr><th scope="col">Month (UTC)</th>{statuses.map((status) => <th scope="col" key={status}>{label(status)}</th>)}{unit === "changes" && <th scope="col">Unique posts</th>}</tr></thead><tbody>{rows.map((row) => <tr key={row.month}><th scope="row">{row.month}</th>{statuses.map((status) => <td key={status}>{number(row.counts[status] ?? 0)}</td>)}{unit === "changes" && <td>{number(row.tickets ?? 0)}</td>}</tr>)}</tbody></table></div></details>
+    <details className="analytics-data"><summary>View monthly data</summary><div className="analytics-table-scroll" ref={startAtRight}><table><caption>{description}</caption><thead><tr><th scope="col">Month (UTC)</th>{statuses.map((status) => <th scope="col" key={status}>{label(status)}</th>)}{unit === "changes" && <th scope="col">Unique posts</th>}</tr></thead><tbody>{rows.map((row) => <tr key={row.month}><th scope="row">{row.month}</th>{statuses.map((status) => <td key={status}>{number(row.counts[status] ?? 0)}</td>)}{unit === "changes" && <td>{number(row.tickets ?? 0)}</td>}</tr>)}</tbody></table></div></details>
   </>;
 }
 
@@ -54,7 +72,7 @@ function Cohorts({ rows }: { rows: AnalyticsReport["cohorts"] }) {
   return <>
     {rows.map((row) => <div className="analytics-cohort" key={row.year}><strong>{row.year}</strong><div className="analytics-cohort-stack" role="img" aria-label={`${row.year}: ${row.total} posts; ${statuses.map((status) => `${label(cohortStatus(status))} ${row.counts[status] ?? 0}`).join(", ")}`}>{statuses.map((status) => <span key={status} style={{ width: `${100 * (row.counts[status] ?? 0) / row.total}%`, background: color(status) }} title={`${label(cohortStatus(status))}: ${row.counts[status] ?? 0}`} />)}</div><span>{number(row.total)} posts</span></div>)}
     <div className="analytics-legend">{statuses.map((status) => <span key={status}><i style={{ background: color(status) }} />{label(cohortStatus(status))}</span>)}</div>
-    <details className="analytics-data"><summary>View yearly data</summary><div className="analytics-table-scroll"><table><caption>Outcomes by first recorded Tracked year</caption><thead><tr><th scope="col">Year</th><th scope="col">Posts</th><th scope="col">Completed</th><th scope="col">Closed</th><th scope="col">Reopened</th><th scope="col">Other</th><th scope="col">Completed share</th></tr></thead><tbody>{rows.map((row) => <tr key={row.year}><th scope="row">{row.year}</th><td>{number(row.total)}</td><td>{number(row.counts.complete ?? 0)}</td><td>{number(row.counts.closed ?? 0)}</td><td>{number(row.counts.open ?? 0)}</td><td>{number(row.total - (row.counts.complete ?? 0) - (row.counts.closed ?? 0) - (row.counts.open ?? 0))}</td><td>{number(100 * (row.counts.complete ?? 0) / row.total)}%</td></tr>)}</tbody></table></div></details>
+    <details className="analytics-data"><summary>View yearly data</summary><div className="analytics-table-scroll" ref={startAtRight}><table><caption>Outcomes by first recorded Tracked year</caption><thead><tr><th scope="col">Year</th><th scope="col">Posts</th><th scope="col">Completed</th><th scope="col">Closed</th><th scope="col">Reopened</th><th scope="col">Other</th><th scope="col">Completed share</th></tr></thead><tbody>{rows.map((row) => <tr key={row.year}><th scope="row">{row.year}</th><td>{number(row.total)}</td><td>{number(row.counts.complete ?? 0)}</td><td>{number(row.counts.closed ?? 0)}</td><td>{number(row.counts.open ?? 0)}</td><td>{number(row.total - (row.counts.complete ?? 0) - (row.counts.closed ?? 0) - (row.counts.open ?? 0))}</td><td>{number(100 * (row.counts.complete ?? 0) / row.total)}%</td></tr>)}</tbody></table></div></details>
   </>;
 }
 
@@ -123,12 +141,12 @@ export function Analytics({ luceneMode }: { luceneMode: boolean }) {
           <Bars rows={report.completion.buckets.map((row) => ({ label: row.label, value: row.count, status: "complete" }))} />
         </Card>
         <Card title="Total time in each status" note="Days added across posts, including repeat visits.">
-          <Bars rows={report.dwell.map((row) => ({ label: label(row.status), value: row.days, status: row.status }))} unit="days" />
-          <details className="analytics-data"><summary>View duration data</summary><table><caption>Recorded time by status</caption><thead><tr><th scope="col">Status</th><th scope="col">Post-days</th><th scope="col">Posts with time recorded</th></tr></thead><tbody>{report.dwell.map((row) => <tr key={row.status}><th scope="row">{label(row.status)}</th><td>{number(row.days)}</td><td>{number(row.tickets)}</td></tr>)}</tbody></table></details>
+          <Bars rows={report.dwell.map((row) => ({ label: label(row.status), value: row.days, status: row.status }))} unit="day" />
+          <details className="analytics-data"><summary>View duration data</summary><div className="analytics-table-scroll" ref={startAtRight}><table><caption>Recorded time by status</caption><thead><tr><th scope="col">Status</th><th scope="col">Post-days</th><th scope="col">Posts with time recorded</th></tr></thead><tbody>{report.dwell.map((row) => <tr key={row.status}><th scope="row">{label(row.status)}</th><td>{number(row.days)}</td><td>{number(row.tickets)}</td></tr>)}</tbody></table></div></details>
         </Card>
       </div>
       <Card title="Outcomes by Tracked year" note="Current outcomes, grouped by first recorded Tracked year.">{report.cohorts.length ? <Cohorts rows={report.cohorts} /> : <p>No recorded Tracked dates.</p>}</Card>
-      <Card title="Longest currently in Tracked" note="Up to 20 posts with a known Tracked start date."><div className="analytics-table-scroll"><table><thead><tr><th scope="col">Post</th><th scope="col">Tracked since (UTC)</th><th scope="col">Days</th></tr></thead><tbody>{report.oldestTracked.map((row) => <tr key={row.id}><th scope="row"><a href={row.url} target="_blank" rel="noreferrer">{row.title}</a></th><td>{row.since.slice(0, 10)}</td><td>{number(row.days)}</td></tr>)}</tbody></table></div></Card>
+      <Card title="Longest currently in Tracked" note="Up to 20 posts with a known Tracked start date."><div className="analytics-table-scroll" ref={startAtRight}><table><thead><tr><th scope="col">Post</th><th scope="col">Tracked since (UTC)</th><th scope="col">Days</th></tr></thead><tbody>{report.oldestTracked.map((row) => <tr key={row.id}><th scope="row"><a href={row.url} target="_blank" rel="noreferrer">{row.title}</a></th><td>{row.since.slice(0, 10)}</td><td>{number(row.days)}</td></tr>)}</tbody></table></div></Card>
     </>}
   </div>;
 }

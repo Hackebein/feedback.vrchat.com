@@ -9,7 +9,7 @@ export const REFINEMENT_ATTRS = [
   "board_name",
   "status",
   "category_name",
-  "aiCategories",
+  "tags",
   POST_AUTHOR_FACET,
   "voter_name",
   "comment_author_name",

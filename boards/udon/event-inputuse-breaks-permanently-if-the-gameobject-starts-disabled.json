@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "609b1f9b13a52e74b69b66c0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:25.853597Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -167,6 +163,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-12T00:21:47.266Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A disabled on start gameobject with a graph using InputUse, will permanently not fire any \"InputUse\" events on any other world upon exiting the world with the disabled gameobject. Restarting the game fixes it.\nFrom these pictures, Only picture \"B\" works. It only seems to break if the GameObject the graph is on starts disabled.\nTo clarify: The event \"InputUse\" still fires when you are in the world, but when you exit the world, or enter the same world again it never detects any \"InputUse\" until you restar VRChat, on any world that uses that event.\nAs a side note: The Udon behaviour still works, as I can fire other events in the same behaviour (not shown on pictures) But ONLY InputUse never fires again on any world until restart.\nSDK: 2021.04.21.11.57\nBuild: 1093 (not beta)",
   "error": null,
@@ -188,11 +185,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-02-12T18:53:29.790Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Event \"InputUse\" breaks permanently if the GameObject starts Disabled",
   "trendingScore": 2951.4093591617066,
   "urlName": "event-inputuse-breaks-permanently-if-the-gameobject-starts-disabled",
@@ -211,7 +213,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

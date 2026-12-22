@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "610a56f60f1772216b05b731",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T14:17:53.017612Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Electric violet Swallow",
     "aliasID": "65c2b464ed6eefce4cd86b08",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/677b1b3d835b8dc1f6b862bf31144a24.png",
+    "avatarURL": "https://canny-assets.io/images/8740adf242b6d4739c21697d67111903.png",
     "created": "2019-02-24T00:49:43.416Z",
     "name": "orels1",
     "serviceAccount": false,
@@ -264,7 +260,7 @@
         "alias": "Electric violet Swallow",
         "aliasID": "65c2b464ed6eefce4cd86b08",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/677b1b3d835b8dc1f6b862bf31144a24.png",
+        "avatarURL": "https://canny-assets.io/images/8740adf242b6d4739c21697d67111903.png",
         "created": "2019-02-24T00:49:43.416Z",
         "name": "orels1",
         "serviceAccount": false,
@@ -344,6 +340,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-04T08:59:34.261Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The 2019 Post Processing Layer component seems to have \"Directly To Camera Target\" automatically checked, while that option did not exist in 2018. Having that checked prevents the camera from updating the render texture, breaking some world cameras that use post processing and render to a texture.\n\n*Discovered the cause by upgrading the project to 2019, you can check the world below to see that it renders nothing in 2019, while working fine in 2018)*\n\nWorld link: https://vrchat.com/home/world/wrld_8397c6db-73a3-45f7-9bd6-c8ca9df6e703\nTo turn on the camera - you need to press the Stream Camera button at the DJ table (see screenshots)",
   "error": null,
@@ -364,11 +361,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-08-06T18:52:30.821Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "[1120] Cameras with Post Processing targeting Render Textures uploaded with 2018 - break in 2019",
   "trendingScore": 2951.6118853439157,
   "urlName": "1120-cameras-with-post-processing-targeting-render-textures-uploaded-with-2018-b",

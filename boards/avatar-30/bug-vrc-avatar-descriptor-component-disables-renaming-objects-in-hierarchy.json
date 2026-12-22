@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f2e139a22470972dc593999",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T13:53:33.456490Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Xenon Salamander",
     "aliasID": "65c2a247ed6eefce4c69876d",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/24624b14345abb94f3c5cc5f1e8480be.png",
+    "avatarURL": "https://canny-assets.io/images/314bf73feae20f461ab21dc5e7b366e7.png",
     "created": "2020-08-08T02:42:22.151Z",
     "name": "EvolvedAnt",
     "serviceAccount": false,
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-08T02:53:14.021Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I am unable to rename avatars in the hierarchy, unless I first collapse the VRC Avatar Descriptor in the Inspector window.\nSteps to reproduce:\nSet up an avatar with a fully filled out VCR Avatar Descriptor. (No need to change anything in Playable Layers).\nAttempt to change the name of the avatar in the hierarchy.\nWorkaround:\nCollapse the VRC Avatar Descriptor component in the inspector window. You can now rename the object. However, if you expand the component again, you will lose the ability to rename again.",
   "error": null,
@@ -98,11 +95,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-08T02:53:14.021Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "[BUG] VRC Avatar Descriptor component disables renaming objects in hierarchy.",
   "trendingScore": 2951.473242025463,
   "urlName": "bug-vrc-avatar-descriptor-component-disables-renaming-objects-in-hierarchy",
@@ -121,7 +123,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -176,7 +178,7 @@
       "alias": "Xenon Salamander",
       "aliasID": "65c2a247ed6eefce4c69876d",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/24624b14345abb94f3c5cc5f1e8480be.png",
+      "avatarURL": "https://canny-assets.io/images/314bf73feae20f461ab21dc5e7b366e7.png",
       "companies": [],
       "name": "EvolvedAnt",
       "urlName": null,

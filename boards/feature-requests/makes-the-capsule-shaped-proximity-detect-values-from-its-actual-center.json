@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6615773e34dee0a3642a9eef",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T13:41:53.611787Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-09T17:13:34.518Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It seems like the capsule-shape proximity receiver still max its float parameter as 1.0 at the tip of its shape, not even from its center. The exmaple image show that where it should be. I hope we can actually get a fully 1.0 float from the center of the capsule.",
@@ -55,11 +52,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6615773e34dee0a3642a9eef/1367425311.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-09T17:13:34.518Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Makes the Capsule-shaped Proximity detect values from its actual center.",
   "trendingScore": 2951.3977447271827,
   "updatedBy": "651d1fb48896d5c2716e843b",
@@ -79,7 +81,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

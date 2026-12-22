@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "689ad8099707215464f269b9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-14T23:34:13.148054Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Bronze Llama",
     "aliasID": "65c535e6ed6eefce4ca18550",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/3dfef80352e07b125c6564660e58ac37.png",
+    "avatarURL": "https://canny-assets.io/images/262f753ccafa2a48b0150979e4ea6a4f.png",
     "created": "2020-07-14T05:50:36.861Z",
     "name": "kb10uy",
     "serviceAccount": false,
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-12T05:58:33.381Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "On VRCAvatarDescriptor inspector, \"LipSync Mode\" dropdown is broken.\n\nChanging it on the inspector (Normal inspector view) never changes the actual value.\n\nAfter building avatar, or in Play Mode, the original value will be \"restored\".\n\nOnly doing that on Debug inspector view works well.\n\nThis confusing behavior has been confirmed for over 4 years.\n\nhttps://feedback.vrchat.com/avatar-30/p/bug-lipsync-mode-does-not-save\n\n---------------- (same content in Japanese)\n\nVRCAvatarDescriptor の \"LipSync Mode\" のドロップダウンの挙動が壊れています。\n\nインスペクター上で(Normal モードで)この項目を操作しても、実際の値は変化せずアバターのビルド後や Play Mode では変更前の値が「復元」されたように見えてしまいます。\n\nDebug モードでこの値を直接変更したときだけ実際の値も変化し、意図通りに動作します。\n\nこの紛らわしい挙動は 4 年以上前から同様の報告があるようです。\n\nhttps://feedback.vrchat.com/avatar-30/p/bug-lipsync-mode-does-not-save",
@@ -93,14 +90,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/689ad8099707215464f269b9/249406932.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/689ad8099707215464f269b9/986388184.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-08-18T15:55:49.208Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "[SDK 3.8.2] VRCAvatarDescriptor \"LipSync Mode\" doesn't work properly",
   "trendingScore": 2951.265067152778,
   "updatedBy": null,

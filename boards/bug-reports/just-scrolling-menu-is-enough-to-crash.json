@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b3dbd5acb17bd7f3247ea1a",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T23:02:22.294169Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Enthusiastic Mole",
     "aliasID": "65c27aabed6eefce4c6e02cb",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/8aee18f5605398cf18651c74365ef7d3.png",
+    "avatarURL": "https://canny-assets.io/images/cb56bc90e027d7b93da6a108fd036516.png",
     "created": "2018-03-07T13:31:04.903Z",
     "name": "kawashirov",
     "serviceAccount": false,
@@ -159,6 +155,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-07-05T06:40:26.963Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The menu probably most lagging thing in vrc, even more than some poor-made user's worlds. It consumes so much resorces, not every AAA shooter can eat that ammount of resources. Just a simple experiment: join vrc into default home world, open worlds menu and just scroll some lines. After few minutes you will see that game ate all your mem and if you continue you will crash. Even if you not push your game into crash contitions it will stay laggy until re-launch. Game doesn't free resources or doing that very slowly. If you go to heavy world you will see higger usage, when you leave it you will see memory freeing, but same not happens to menu.\n\nI guess in this case I don't need to post crash logs: it's obviously  because of memory lack.\n\nI think optimizing menu should be priority because it's literaly face of the game. Any new players joins the game will see it and will use it intensively, especially if they have no friends. And even experienced players can not avoid using the menu. \n\nMaybe it's better to use smaller previews, load/unload it more agressive with on-disk caching and not keep it in memory?\nMay be that happens because Unity trying to swap RAM and GPU's memory and in this case textures is not stored very efficiently in RAM? Is it possible to not relly on Unity's memory managment and try unloading manually even if it will cause some small game freezes?\n\nP.S. I only scrolling worlds in this experiment, also loading and viewing (standard) avatars causes even worst results.",
   "error": null,
@@ -182,11 +179,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b3dbd5acb17bd7f3247ea1a/2054893373.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 66,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2018-10-02T19:52:45.999Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings"
+  ],
   "title": "Just scrolling menu is enough to crash.",
   "trendingScore": 2951.7206381498017,
   "urlName": "just-scrolling-menu-is-enough-to-crash",

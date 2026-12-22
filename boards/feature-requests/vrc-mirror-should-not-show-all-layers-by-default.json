@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d573f3a768f133b4f4d65e2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "worlds.layers",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T05:52:04.599454Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,7 +35,7 @@
         "alias": "Huge Cat",
         "aliasID": "65ba012ced6eefce4cea0f7d",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d507f53db80e7351083467a447bf5959.png",
+        "avatarURL": "https://canny-assets.io/images/da72c3b122f8b39ad9508eb5bda8c162.png",
         "created": "2017-03-13T16:41:51.683Z",
         "name": "owlboy",
         "serviceAccount": false,
@@ -301,6 +296,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-16T23:41:46.735Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently when you set up a mirror in a world all the layers a selected to render in that  mirror by default. This has led to many beginner worlds having horribly unoptimized mirrors. This prefab should instead only have the default, player, and mirror reflection layers setup by default.",
   "error": null,
@@ -319,11 +315,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d573f3a768f133b4f4d65e2/1811629947.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 63,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-08-16T23:41:46.735Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "worlds.layers",
+    "sdk.vrcsdk"
+  ],
   "title": "VRC mirror should not show all layers by default",
   "trendingScore": 2951.6926461458334,
   "urlName": "vrc-mirror-should-not-show-all-layers-by-default",

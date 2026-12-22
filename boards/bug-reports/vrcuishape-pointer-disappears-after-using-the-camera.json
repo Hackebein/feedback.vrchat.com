@@ -1,9 +1,5 @@
 {
   "_id": "69183d21c9edee09d11e720c",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-16T15:45:38.835696Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-15T08:43:13.559Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Thank you for your continued work on the development and maintenance of VRChat.\n\nThere is an issue where the **VRCUiShape pointer stops appearing after using the VRChat camera**.\n\nThis can be reproduced consistently across multiple environments using the following steps:\n\n1. Confirm that the UI pointer is visible as usual\n\n2. Open the VRChat camera\n\n3. Close the camera\n\n4. The `VRCUiShape` pointer no longer appears afterward\n\nThe pointer **temporarily returns when opening the menu**, but the issue reoccurs each time the camera is used, making UI interaction unreliable.\n\nIf possible, I would appreciate it if this behavior could be investigated.\n\nThank you very much.",
@@ -58,14 +55,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69183d21c9edee09d11e720c/244500422.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69183d21c9edee09d11e720c/801266802.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-15T08:43:13.559Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "VRCUiShape pointer disappears after using the camera",
   "trendingScore": 2951.2421234589947,
   "updatedBy": null,
@@ -85,7 +87,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

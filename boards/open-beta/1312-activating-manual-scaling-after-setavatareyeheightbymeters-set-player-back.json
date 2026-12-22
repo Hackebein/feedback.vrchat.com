@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "649796dddb47d80933cc7419",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T16:22:20.393218Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,9 +8,9 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
-    "name": "DrBlackRat",
+    "name": "Rozenix",
     "serviceAccount": false,
     "urlName": null
   },
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-25T01:22:37.296Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nI've made a script that enforces the max / min height if someone joins with / switches to an Avatar that is bigger / smaller than what is allowed. I still want people to be able to change their height inside that limited range though.\n\nDoing this is currently impossible however, as enabling manual scaling puts the player back at their original / set height even if it's outside of the bounds I've set in my world.\n\n**Repro Steps:**  \n\n- Be in an Avatar with a normal height (between 1-4m)\n\n- Go to my Test world (https://vrchat.com/home/world/wrld_95b4a59b-472d-4c6d-9c7d-74b42a86b99f)  \n\n- Switch to an Avatar taller than 4m  \n\nIf you do this, you will notice that you will be set to a height of 4m for 5 seconds and then get switched back to your bigger height once I enable Manual Scaling again.\n\n# Expected Behavior:  \n\nEnabling Manual Scaling through Udon should not set the player back to their original / manually set height, especially not if their original / manually set height is above / below the set limits.  \n\nWith this current behavior it's impossible to create a system that enforces the min / max height while also still allowing people to change their height in a given range. Which is what I think most people would want to do for game worlds.\n\n# Attachments:  \n\nHere is a link to my script:  \n\nhttps://pastebin.com/c4aPARYF\n\nHere is a link to my test world:  \n\nhttps://vrchat.com/home/world/wrld_95b4a59b-472d-4c6d-9c7d-74b42a86b99f  \n\nHere is a video showcasing the issue:\n\nhttps://files.catbox.moe/p97atk.mp4",
@@ -99,14 +96,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/649796dddb47d80933cc7419/141360220.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/649796dddb47d80933cc7419/1773217784.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-06-26T15:12:24.613Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "[1312] Activating Manual Scaling after SetAvatarEyeHeightByMeters set player back to their original height",
   "trendingScore": 2951.459965504299,
   "updatedBy": null,

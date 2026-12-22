@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60f7773b42353319c4e418dd",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T09:11:54.614165Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -122,6 +117,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-21T01:24:11.233Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In Unity 2019, when a mesh in newly imported, the import settings of that mesh has \"Read/Write Enabled\" setting OFF  by default.\nThis causes a Very Poor rating with an obscure \"Polygons: 2147483647 - This avatar has too many polygons.\" message.\nMore importantly, there is no \"Auto Fix\" button proposed to alleviate this.\nHow to reproduce:\n- Find an FBX model of a mesh or create one\n- Place it into a Unity 2019 project, but do not include the .meta file\n- Add that FBX to the scene\n- Add a VRC Avatar Descriptor to the GameObject\n- Open the VRChat SDK control panel\nObserved:\n- A warning message \"Polygons: 2147483647 - This avatar has too many polygons.\" appears.\n- The warning message has no \"Auto Fix\" button.\nExpected:\n- The warning message should describe the problem more closely, and should describe that \"Read/Write Enabled\" is OFF on the avatar, regardless of the actual polygon count of the avatar.\n- There should be a \"Auto Fix\" button, that when clicked, should change the import settings of all concerned meshes of the avatar (just like like \"Legacy Blenshape Normals\" auto fix)",
   "error": null,
@@ -140,14 +136,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60f7773b42353319c4e418dd/676681891.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60f7773b42353319c4e418dd/797095817.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-08-04T22:23:52.419Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[U2019-VRCSDK3-AVATAR-2021.07.15.13.44] Newly imported meshes have \"Read/Write enabled\" toggled OFF by default, triggering a Very Poor obscure warning message with no auto-fix",
   "trendingScore": 2951.6125516567463,
   "urlName": "u2019-vrcsdk3-avatar-202107151344-newly-imported-meshes-have-readwrite-enabled-t",

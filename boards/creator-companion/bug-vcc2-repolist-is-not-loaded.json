@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "640aa08ea6fbe4451e4178dc",
-  "aiCategories": [
-    "loc.creator-companion",
-    "sdk.vpm"
-  ],
   "aiTaggedAt": "2026-06-10T15:29:33.486017Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-10T03:14:22.427Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Describe the bug:RepoList is not loaded.\n\nFurthermore, the situation has worsened since the previous version: it is no longer possible to retrieve information on packages related to UserRepo, and package updates cannot be performed from within VCC.(The situation does not change even after some time has passed since loading was displayed.)\n\nTo Reproduce:Steps to reproduce the behavior:\n\n-Close VCC (to avoid another issue [BUG] VCC ignores & restores changes to settings.json. #111)\n\n-add userRepo(s) in settings.json in some way (you may edit settings.json or use vpm cli)\n\n-Open VCC\n\n-Select project\n\n-Repolist does not change in the Loading state.\n\nExpected behavior:load UserRepoList so that User's VPM assets can be updated from VCC.\n\nDesktop (please complete the following information):\n\nOS: Windows 10 Pro:Version 22H2 Build 19045.2604\n\nAdditional context\n\nIt seems that if you have added even one User Repo, the RepoList will not load, and to be honest, it seems to have gotten even worse since the last version.I honestly don't think it will show up even if I wait an hour.\n\nIn particular, unlike the previous bug that froze and took a long time to load, this time the bug is even worse, as it will not load in the first place and will not allow User Repo assets to be updated.Currently, managing UserRepo by registering URLs in VCC requires knowledge of CLI, which is a difficult task, and there are not many users. However, considering the future management of avatar projects, it is absolutely necessary to develop this system.\n\nWe are looking forward to your response as soon as possible.\n\nAlso, the problem is that if you have added even one UserRepo via command line, when you create a new project, you will not be able to manipulate any of them, neither curated nor local, from RepoList. Quality of life is inevitably worsened by the inability to remove unnecessary assets. Something needs to be done about this. (At the very least, separate the UserRepo from the rest of the process, etc.)",
   "error": null,
@@ -138,11 +135,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/640aa08ea6fbe4451e4178dc/1593659017.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-03-13T15:25:15.416Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.creator-companion",
+    "sdk.vpm"
+  ],
   "title": "[BUG] [VCC2] RepoList is not loaded",
   "trendingScore": 2951.4768738277116,
   "urlName": "bug-vcc2-repolist-is-not-loaded",
@@ -161,7 +163,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -172,7 +174,7 @@
       "alias": "Jasmine Iguana",
       "aliasID": "65c27bd8ed6eefce4c9b5248",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/c67bdd22cd9c989150bb94a62c345125.png",
+      "avatarURL": "https://canny-assets.io/images/912184235a0f6a47f8a3c5913cb74508.png",
       "companies": [],
       "name": "名月院ミア",
       "urlName": null,
@@ -194,7 +196,7 @@
       "alias": "Wild strawberry Canidae",
       "aliasID": "65c26ed9ed6eefce4c854f57",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/032f03ba3dc3b6cd930c4d97ab158ee5.png",
+      "avatarURL": "https://canny-assets.io/images/438b91631076fbf2110e3c0d3ddf3089.png",
       "companies": [],
       "name": "anatawa12",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65b879f94aade6e18b65cae7",
-  "aiCategories": [
-    "loc.hud",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-13T12:44:48.683383Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-30T04:24:25.010Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue\n\nStrings (in buttons, tooltips, prompts) for clearing/dismissing notifications have inconsistent and incorrect wording. As there are now group announcements and votings appearing in notification, it is inappropriate to use `Decline` for all messages. `Dismiss` or `Clear` would both be more appropriate. Additionally, inconsistent wording exists through out relevent strings, with words `Decline`, `Dismiss`, `Clear`, `Remove` used mostly interchangeably. (*Fig 1&2*) A consistent word would be much better. Affected strings includes but not limited to:\n\n- `Decline All` 22839\n\n- `Decline all Notifications in currently viewed list.` 13641\n\n- `Clear All` 24121\n\n- `Are you sure you want to remove all notifications?` 34838\n\n- `Are you sure you want to remove all {0} Other notifications?` 34822\n\n- etc.\n\nAlso, why is this one string stuck in Simplified Chinese? (*Fig. 3*) Could be similar problem with the preset messages. Affected string is:\n\n- `Dismisses notification` 17573\n\n# Resolution\n\nI suggest that the `Decline all` wording should be changed to `Dismiss all` or `Clear all`. Generally, `Dismiss` and `Clear` may coexist, and all wording may be decided in case-to-case bases, like `Decline Friend Request`. However, the most general wording should be consistent.",
@@ -99,11 +96,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-01-30T04:24:25.010Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.hud",
+    "localization"
+  ],
   "title": "Inconsistent Wording in Notification",
   "trendingScore": 2951.412324118717,
   "updatedBy": null,
@@ -123,7 +125,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -145,7 +147,7 @@
       "alias": "Arctic lime Zebra",
       "aliasID": "65c279aded6eefce4c46a77a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/938abe7718cafd35c7a4ba08125bae2b.png",
+      "avatarURL": "https://canny-assets.io/images/ae5b53330d53775856f8f55ba0f0f1d6.png",
       "companies": [],
       "name": "Fizzytaco",
       "urlName": null,
@@ -167,7 +169,7 @@
       "alias": "Probable Elk",
       "aliasID": "65c2756eed6eefce4c9639c6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+      "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
       "companies": [],
       "name": "Tony_Lewis",
       "urlName": null,

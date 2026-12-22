@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ae8f9037dd79b7b2779d6cd",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T01:40:00.971380Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-01T23:32:19.017Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If a prefab contains a child with ObjectSync or Pickup, the spawn will not happen. \n\nLog error: Incorrect number of network IDs for object, expected 1 and found 2.\n\nCould not instantiate (prefabname).prefab: Could not assign IDs\n\nCan replicate by putting a simple pickup object under an empty parent, and making that a prefab.",
   "error": null,
@@ -93,11 +90,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ae8f9037dd79b7b2779d6cd/1611252170.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T21:09:21.623Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "SpawnObject will not spawn prefabs containing a child with Pickup or ObjectSync",
   "trendingScore": 2951.509790749008,
   "urlName": "spawnobject-will-not-spawn-prefabs-containing-a-child-with-pickup-or-objectsync",
@@ -116,7 +118,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

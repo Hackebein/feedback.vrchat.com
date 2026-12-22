@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f2fefc9e4df5767fb1e8475",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-10T13:47:55.876695Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -492,6 +487,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-09T12:44:57.712Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When an avatar is uploaded with a non-unity scale, animations when viewed by others are shifted.\nSee below (Left is the avatar wearer, right is from a secondary player's perspective)\nhttps://cdn.discordapp.com/attachments/730948173379535022/741992149494792263/2020-08-09_12-36-38-1.mp4\nThe avatar in question has a scale of ~0.454, which shifts the animation down.\nIf the model is scaled up (to say a scale of 1.4) then the animation is shifted up\nThis issue was also reproduced with another model, so it's unlikely to be a rigging issue.\nThe SDK 2.0 version of this avatar doesn't have the same issue. so I believe the issue to be SDK 3 exclusive",
   "error": null,
@@ -507,14 +503,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f2fefc9e4df5767fb1e8475/124751881.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f2fefc9e4df5767fb1e8475/327821731.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 89,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-06-16T08:54:15.439Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions",
+    "platforms.cross-platform"
+  ],
   "title": "[BUG] Avatars that arn't scale 1,1,1, get shifted when playing an animation such as 'Wave' or 'Die' on the remote side",
   "trendingScore": 2951.6182831960978,
   "urlName": "bug-avatars-that-arnt-scale-111-get-shifted-when-playing-an-animation-such-as-wa",

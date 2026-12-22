@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c1c504e27e0f170b9316983",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T16:01:10.602945Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Enthusiastic Mole",
     "aliasID": "65c27aabed6eefce4c6e02cb",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/8aee18f5605398cf18651c74365ef7d3.png",
+    "avatarURL": "https://canny-assets.io/images/cb56bc90e027d7b93da6a108fd036516.png",
     "created": "2018-03-07T13:31:04.903Z",
     "name": "kawashirov",
     "serviceAccount": false,
@@ -71,7 +67,7 @@
         "alias": "Enthusiastic Mole",
         "aliasID": "65c27aabed6eefce4c6e02cb",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/8aee18f5605398cf18651c74365ef7d3.png",
+        "avatarURL": "https://canny-assets.io/images/cb56bc90e027d7b93da6a108fd036516.png",
         "created": "2018-03-07T13:31:04.903Z",
         "name": "kawashirov",
         "serviceAccount": false,
@@ -107,6 +103,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-21T02:30:38.316Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I suggest to count Light with \"Type\" = \"Point\" and \"Render Mode\" = \"Not Important\" separatly from other varians of Lights.\nThat's because Not Important Point Lights are extremely cheap and (if supported by shader) in Forward rendering that type of light is rendered in main (ForwardBase) pass in vertex mode w/o any extra overhead on drawcalls. If it's not supported by shader, that type of light is ignored. \nSee:\nhttps://docs.unity3d.com/2017.4/Documentation/Manual/RenderTech-ForwardRendering.html ( What is \"Not Important\" )\nhttps://docs.unity3d.com/2017.4/Documentation/Manual/SL-UnityShaderVariables.html ( unity_4LightPosX0, unity_4LightPosY0, unity_4LightPosZ0, unity_4LightAtten0, unity_LightColor )\nhttps://docs.unity3d.com/2017.4/Documentation/Manual/SL-BuiltinFunctions.html ( float3 Shade4PointLights (...) )\nI think this type of lights can be good trade-off betwen light accuracy and performance and can be used in \"Good\" ranks.\n\nThis also can motivate avatar creators to use shaders that support all unity lighting features and can motivate shader creators to implement \"Not Important\" mode in their shaders.",
   "error": null,
@@ -124,11 +121,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c1c504e27e0f170b9316983/257248461.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 39,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-12-21T02:30:38.317Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "[680] Count \"Not Important\" Point Light separatly from other Lights",
   "trendingScore": 2951.410057926654,
   "urlName": "680-count-not-important-point-light-separatly-from-other-lights",

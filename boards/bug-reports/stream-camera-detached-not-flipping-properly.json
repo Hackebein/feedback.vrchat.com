@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e8ef473fee0077168332047",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T01:49:01.036206Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-09T10:09:55.361Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Was testing a detacted camera where the camera was deteached from the screen and controls.\nChanging the momement behavour to flip between movement behavour angles when it was on the eyes 0o the camera flipped to face me but then stoped working when I switched the camera to the next behavour mode.\nThe camera should flip back facing away from me but instead it does nothing and still faces me.\nThis breaks streaming with the detacted camera from screen where you have 2 modes one a walking talking head where the camera faces you 0.o and the other where you then flip the camera around to view whats infront of you.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-09T10:09:55.361Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Stream camera detached not flipping properly",
   "trendingScore": 2951.6761639467595,
   "urlName": "stream-camera-detached-not-flipping-properly",
@@ -73,7 +75,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

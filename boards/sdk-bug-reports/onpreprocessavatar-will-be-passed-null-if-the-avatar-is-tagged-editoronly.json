@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63acfaa1050a6c45056df2cb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T19:37:42.728862Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-29T02:25:37.135Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you tag your root Avatar with EditorOnly, the SDK will pass null to OnPreprocessAvatar callbacks. This causes difficult-to-diagnose null reference exceptions in libraries like Poiyomi shaders.\n\nThe SDK should probably either ignore the EditorOnly tag on the root object, or show a nice error message.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-29T02:25:37.135Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "OnPreprocessAvatar will be passed null if the Avatar is tagged EditorOnly",
   "trendingScore": 2951.491205029762,
   "urlName": "onpreprocessavatar-will-be-passed-null-if-the-avatar-is-tagged-editoronly",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

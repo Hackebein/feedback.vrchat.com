@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62f3f93936412a5d53dbdc5c",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-14T20:32:48.322257Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -303,6 +299,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-10T18:30:17.567Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version:\nw_2022.2.2p2b-72a8f4012d\nSDK3 Version:\n2022.07.26.21.44\nDescription of the bug:\nWhen playing YouTube live streaming with Auto Play in VRC AVPro Video Player, the video and audio are played back out of sync. The audio is played with a delay relative to the video.\nCalling VRCAVProVideoPlayer.PlayURL() to reload the playback will fix the misalignment and the audio will not be misaligned thereafter.\nOnly when playing in Auto Play, the video appears to start playing before the audio.\nHowever, it is not always misaligned, but sometimes it plays normally. I have tested this many times by joining my world, and it is often the case that the playback is out of sync.\nI am not sure how long this has been happening, but I am assuming that it has been happening since recent builds of VRChat, as it did not happen before.\nAny extra files? (output logs, screenshots):\nI don't think it is a world-specific issue, as I have confirmed that it occurs in several worlds, but here is the world ID I used in my testing.\nwrld_dd91e56e-04d5-48e1-86a5-1e84b2ee851b",
   "error": null,
@@ -323,11 +320,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62f3f93936412a5d53dbdc5c/40214534.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-05-13T13:58:49.890Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video"
+  ],
   "title": "[w_2022.2.2p2b-72a8f4012d] Audio is delayed relative to video when playing live streaming with Auto Play in VRC AVPro Video Player.",
   "trendingScore": 2951.3884626851855,
   "urlName": "w202222p2b-72a8f4012d-audio-is-delayed-relative-to-video-when-playing-live-strea",
@@ -346,7 +348,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -412,7 +414,7 @@
       "alias": "Gold Lark",
       "aliasID": "65c3e659ed6eefce4cb8b02f",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/50f649672e178a8a0ffda32202982b0f.png",
+      "avatarURL": "https://canny-assets.io/images/cf14581225c81f04708280d2d356a683.png",
       "companies": [],
       "name": "Penguin3",
       "urlName": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60d4c58076a7227df48b3744",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-13T00:52:07.937894Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -275,6 +270,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-24T17:48:48.348Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In my \"beat the dummy\" world where a dummy model can be hit by a baseball bat, the puppetmaster script is removed from the dummy and the collision armature doesn't attach to the model and falls to the floor. This can't be seen in the world since the collision armature is invisible, but I made a test world with the latest SDK and asset versions and the same thing happened, I attached meshes to the model to demonstrate. \nNo errors or warnings of scripts being stripped appears in the log even with the sdk logging and udon debug launch settings enabled\nThe world in question: https://vrchat.com/home/world/wrld_e62f332f-8935-4639-b54c-f07fad2a171a\nThe test world: https://vrchat.com/home/world/wrld_f66615d7-eb13-4701-bc5a-a1989ea888b8",
   "error": null,
@@ -295,11 +291,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60d4c58076a7227df48b3744/597800380.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 39,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-25T15:18:07.655Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "worlds"
+  ],
   "title": "Puppetmaster whitelisted component seemingly stripped",
   "trendingScore": 2951.38429703373,
   "urlName": "puppetmaster-whitelisted-component-seemingly-stripped",

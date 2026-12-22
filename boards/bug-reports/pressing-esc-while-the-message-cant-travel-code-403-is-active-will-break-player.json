@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63e729843f48db451b2aaf77",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.main-menu",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T00:47:11.880379Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-11T05:37:08.240Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRC Version: 1281\n\nWhen the message \"Cant travel.. You are not allowed to travel to that location. (Code:403)\" appears, you are given 1 option (okay) that you have to press to return back to the menu. However, if you press \"esc\" instead of \"Okay\" the main menu will close, but the \"cant travel\" message will remain on the screen, blocking your avatar movement. It will also lock the mouse movement and not allow you to move the mouse to press \"okay\" on the message. \n\nYou can still jump, crouch, and sit, but the \"cant travel\" menu will remain active along with mouse movement being locked. The only way to press \"Okay\" is to press TAB.\n\nVideo Demonstration: https://streamable.com/yrkk38",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-11T05:37:08.241Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.main-menu",
+    "client.controls"
+  ],
   "title": "Pressing ESC while the message \"cant travel\" (code 403) is active will  break Player Input",
   "trendingScore": 2951.483440029762,
   "urlName": "pressing-esc-while-the-message-cant-travel-code-403-is-active-will-break-player",
@@ -75,7 +77,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

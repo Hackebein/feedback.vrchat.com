@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5eecd83c863949385a572f84",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:14:29.853520Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-19T15:22:36.230Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "For Physics.Raycast, you need to define a mask. But using LayerMask.GetMask(\"MaskName\") will result into a strange situation where your code works in Unity but not in the VRChat client. There is no error message or log indicating that this function failed. The only way to get a working mask is to define it as int mask = 0b00000001_00000000_00000000_00000000; for mask with index 24 and so on. \n\nSince this function isn't working, it would be better to not have it exposed until it works, since this will just result into hours of \"why is my code not working\"-suffering.",
   "error": null,
@@ -99,11 +96,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5eecd83c863949385a572f84/2015796107.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-06-19T15:22:36.230Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "LayerMask.GetMask(\"MaskName\") broken",
   "trendingScore": 2951.665243677249,
   "urlName": "layermaskgetmaskmaskname-broken",
@@ -122,7 +124,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b8855403c842505504f1790",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-11T03:53:24.956846Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,7 +79,7 @@
         "alias": "Personal Bass",
         "aliasID": "65c33263ed6eefce4cf933b9",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/2a34d3a9960256b124cec1d170eee954.png",
+        "avatarURL": "https://canny-assets.io/images/20c22ba2d7ceac540ab269c1a73f009c.png",
         "created": "2018-09-29T08:36:42.355Z",
         "name": "Rantis",
         "serviceAccount": false,
@@ -166,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-30T20:36:16.229Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently the player's voice comes out of where the head bone is located. For puppet type models that move around via the hands and have a fake armature or other odd shaped avatar, the voice will come out of thin air nowhere near the mouth. It would be handy if there was a value in the avatar descriptor that would allow manually setting a bone for where your voice comes out of.  It would add a nice extra layer to some models",
   "error": null,
@@ -183,11 +179,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b8855403c842505504f1790/1617285611.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 59,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-08-30T20:36:16.230Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor",
+    "audio.voice"
+  ],
   "title": "Voice Location for Puppeteering",
   "trendingScore": 2951.4007406001983,
   "urlName": "voice-location-for-puppeteering",

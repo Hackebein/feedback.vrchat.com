@@ -1,10 +1,5 @@
 {
   "_id": "69bf572a96407c543aebd60e",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T16:29:51.554165Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-22T02:42:50.518Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In large crowded events, I turn avatar culling to limit number of avatars shown for the performance. However, when taking photos, I want to all people shown for better memories. In current implementation, I should manually turn off the culling before taking photo, and should restore then. That is troublesome. I would appreciate if there is a camera setting to bypass avatar culling option when a moment to take pictures (or making stream).\n\nJa:\n\n 大規模なイベントに参加するとき、アバターカリングの表示アバター数制限を有効にして処理を軽くしています。しかし、写真を撮るときは全員のアバターが映るようにしたいです。今の仕様では、撮影前にカリングをオフにし、撮影後に戻すという操作を手動で行う必要があり、手間がかかります。カメラの設定に、撮影の瞬間（またはストリーミングカメラを出している間）だけカリングを無視する設定を追加してくれたら嬉しいです。",
@@ -53,11 +49,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69bf572a96407c543aebd60e/126558495.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-03-22T02:42:50.518Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera",
+    "avatars.upload-performance"
+  ],
   "title": "Add avatar culling override feature on photo camera",
   "trendingScore": 2951.207582655547,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -88,7 +90,7 @@
       "alias": "Conventional Planarian",
       "aliasID": "65c2d749ed6eefce4c18b950",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/894d0bfbd1366bb1f91f8af319476a39.png",
+      "avatarURL": "https://canny-assets.io/images/642912de605cb6c768462361bd0629a8.png",
       "companies": [],
       "name": "Uttu",
       "urlName": null,
@@ -99,7 +101,7 @@
       "alias": "Probable Elk",
       "aliasID": "65c2756eed6eefce4c9639c6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+      "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
       "companies": [],
       "name": "Tony_Lewis",
       "urlName": null,

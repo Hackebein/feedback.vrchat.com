@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6708abefe1327db3816c974d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:06:30.528197Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-11T04:39:11.351Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, the only way to know if any player has fully initialized is with the OnPlayerRestored event. \n\nThe easiest way for any single UdonBehaviour to know if any random player's PlayerObject/PlayerData is \"ready\" is by having a global singleton UdonBehaviour that uses OnPlayerRestored and a list, which is then queried by other behaviours.\n\nIt would be much simpler - both organizationally and performance wise - to have this function built into the API rather than having it implemented by creators and linked as an UdonBehaviour throughout everyone's' projects.",
@@ -94,14 +91,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6708abefe1327db3816c974d/1997305527.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6708abefe1327db3816c974d/185081757.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-11T04:39:11.351Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Provide a \"bool Networking.IsPlayerRestored(VRCPlayerApi player)\" convenience function",
   "trendingScore": 2951.3439628472224,
   "updatedBy": null,

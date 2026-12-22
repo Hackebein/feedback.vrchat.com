@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c23bd062401e5223be43f6b",
-  "aiCategories": [
-    "loc.in-world",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-11T03:48:25.847639Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -174,7 +170,7 @@
         "alias": "Jasper Whippet",
         "aliasID": "65ba0a43ed6eefce4cd6588b",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/803c4ceb437a4f6a004011aefbacfa65.png",
+        "avatarURL": "https://canny-assets.io/images/6314c7d33b2fcbbcff9c2be0957aff3b.png",
         "created": "2018-04-28T22:47:18.692Z",
         "name": "Shadowriver",
         "serviceAccount": false,
@@ -222,6 +218,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-26T17:40:22.421Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Players often accidentally activate or grab objects in worlds. The most common thing I've seen is sitting in chairs unintentionally or switching into an avatar when trying to use a gesture that involves grabbing.\n\nSome way of toggling these interactions or otherwise disconnecting it from gestures would prevent this kind of accidental avatar swapping or sitting in chairs. This would be especially useful given the new avatar stations on avatars making chairs more common. \n\nAn alternative to a toggle might be a more complex button combination for activating or grabbing objects that is less easy to trigger accidentally when performing gestures.\n\nThanks!\n(I could not find a duplicate/related issue but if one exists please let me know and I'll delete this)",
   "error": null,
@@ -238,11 +235,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-12-26T17:40:22.421Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.controls"
+  ],
   "title": "Toggle for interactions with avatar stations, objects, and avatar pedestals",
   "trendingScore": 2951.6988291964285,
   "urlName": "toggle-for-interactions-with-avatar-stations-objects-and-avatar-pedestals",

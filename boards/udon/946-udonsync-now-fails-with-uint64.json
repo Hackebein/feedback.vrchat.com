@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5eef2b81910ae2670c65d710",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:10:25.425773Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -127,7 +123,7 @@
         "alias": "Xenon Salamander",
         "aliasID": "65c2a247ed6eefce4c69876d",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/24624b14345abb94f3c5cc5f1e8480be.png",
+        "avatarURL": "https://canny-assets.io/images/314bf73feae20f461ab21dc5e7b366e7.png",
         "created": "2020-08-08T02:42:22.151Z",
         "name": "EvolvedAnt",
         "serviceAccount": false,
@@ -205,6 +201,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-21T09:42:25.998Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since last Update (946):\nUdonSync now fails to accept UInt64 on client-side when network packets are received, claiming it is unsupported, while it is officially supported and worked before:\n-----------------------------------------------------------------------\n[FlatBufferNetworkSerializer] Caught ArgumentException while encoding UdonSync: Unsupported type UInt64\n-----------------------------------------------------------------------\nOur synced variable is declared like this:\n[HideInInspector, UdonSynced(UdonSyncMode.None)]\npublic ulong _syncData1 = 0;",
   "error": null,
@@ -223,11 +220,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5eef2b81910ae2670c65d710/915486536.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 41,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-07-16T20:24:19.376Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[946] UdonSync now fails with UInt64",
   "trendingScore": 2951.5632067576057,
   "urlName": "946-udonsync-now-fails-with-uint64",

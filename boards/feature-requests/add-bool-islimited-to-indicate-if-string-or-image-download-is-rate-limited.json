@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63fbd4784c209545113660d7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:31:21.535483Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-26T21:51:52.945Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Maybe I don't want to have the strings randomly requested in a queue and want to react to the rate limit to back off on making requests.\n\nAdd a new boolean on VRCStringDownloader to indicate if it is currently rate limited either due to the 5 second policy or other situation.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-26T21:51:52.945Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add Bool \"isLimited\" to indicate if String or Image Download is Rate Limited",
   "trendingScore": 2951.480311613757,
   "urlName": "add-bool-islimited-to-indicate-if-string-or-image-download-is-rate-limited",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

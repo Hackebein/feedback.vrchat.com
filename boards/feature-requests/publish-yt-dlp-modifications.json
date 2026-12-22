@@ -1,9 +1,6 @@
 {
   "__v": 0,
   "_id": "62f9343b8bd78244c3e2dd51",
-  "aiCategories": [
-    "vrchat-meta"
-  ],
   "aiTaggedAt": "2026-06-16T13:38:35.939044Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +8,7 @@
     "alias": "Lemon glacier Gecko",
     "aliasID": "65c29031ed6eefce4cbd2dfd",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/2945d827a3f541535c8fbd2fd102ee54.png",
+    "avatarURL": "https://canny-assets.io/images/aba46af8174bac87eb3c45b1fe34f18d.png",
     "created": "2019-08-18T01:32:20.990Z",
     "name": "nil",
     "serviceAccount": false,
@@ -33,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-14T17:43:23.251Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat uses a version of yt-dlp with secret modifications. This is allowed by the yt-dlp license, but it puts VRChat users at risk.\nYouTube occasionally makes changes that break yt-dlp. Even if VRChat immediately updates to the latest release version as soon as it comes out, it's not good enough, and some users will try upgrading it themselves because watching videos is critical to them. Right now, some users are replacing VRChat's yt-dlp with an unofficial build of the regular yt-dlp made by a yt-dlp contributor.\nIf these modifications made by the VRChat team are truly important, at a minimum, the VRChat team needs to make VRChat yt-dlp visually distinct from the official yt-dlp. The icon, the filename, and the file properties should be different. The command line --version output being different would be nice, but probably most users don't check there. Changing the appearance of the file makes it obvious that it is not the official yt-dlp and replacing it with the latest official yt-dlp is not a direct upgrade. The easiest way to check currently is to compare file hashes, and the average user isn't going to do that.\nAdditionally, VRChat should publish the modifications being made so that it is possible to create an unofficial replacement which contains the same changes. Somebody, probably from the community, could create a build service that applies the same modifications to a copy of the source code for the regular yt-dlp and produces an exe file. To prevent people from running an unpatched version, it needs to be obviously incorrect to do so and there needs to be an easy way to do it correctly.\nIt would also be great if VRChat's logic for replacing yt-dlp was better. Even if the previous two actions are taken, it's possible a user will install a special, patched yt-dlp to fix a problem and then forget about it, leading to problems later when their yt-dlp is outdated and VRChat cannot replace it with a new version. If VRChat could somehow recognize that a file is a replacement for eg 2022.08.08 and not replace that file with 2022.08.08, users would not need to permanently prevent VRChat from replacing the file. Maybe VRChat could check a file property or something to see if the version matches the expected version. Maybe VRChat could name the file something like vrc-yt-dlp-2022.08.08-r0.exe and not replace it if it already exists.",
   "error": null,
@@ -48,14 +46,18 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62f9343b8bd78244c3e2dd51/1002286563.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62f9343b8bd78244c3e2dd51/1392104759.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-14T17:43:23.251Z",
   "subCategoryID": null,
+  "tags": [
+    "vrchat-meta"
+  ],
   "title": "publish yt-dlp modifications",
   "trendingScore": 2951.540356101723,
   "urlName": "publish-yt-dlp-modifications",

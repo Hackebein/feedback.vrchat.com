@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6650de5bc79f24894c0397f6",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T15:13:30.778679Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-24T18:37:15.996Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Upon switching to any avatar, be it sdk 3.0, 2.0, self uploaded or VRChat official. Stepping on an inclined surface or positioning ones self over a ledge causes the avatar to start hopping in place continuously. Observing the debug menu shows the Grounded parameter rapidly jittering from True to False along with the VelocityY Value as well as VelocityMagnitude with the Locomotion layer state shifting from \"Stand\" to \"Walking\" (or their respective names on other avatars) repeatedly. I've experienced this quirk for a little over a year now and it can be reproduced in any world.\n\nThis seems to be an issue specifically affecting me, as none of my friends are able to replicate it. Posting as a bug in the hopes anyone else is encountering this problem.",
@@ -96,14 +91,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6650de5bc79f24894c0397f6/454601665.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6650de5bc79f24894c0397f6/99258477.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-24T18:37:15.996Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "avatars.descriptor"
+  ],
   "title": "All avatars getting stuck in locomotion state loop on inclines and ledges on desktop",
   "trendingScore": 2951.3857940939156,
   "updatedBy": null,
@@ -123,7 +125,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

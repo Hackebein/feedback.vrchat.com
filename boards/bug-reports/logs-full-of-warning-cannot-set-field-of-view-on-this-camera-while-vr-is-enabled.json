@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cd440f815b9723441b22a62",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-12T23:18:37.865118Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-09T15:02:16.237Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've been trying to do some research to figure out the name of a guy who started dropping portals to a crasher world around our group the other day, but I've been stymied by hundreds of errors in the log:\n\n\"2019.05.07 21:40:01 Warning    -  Cannot set field of view on this camera while VR is enabled.\"\n\nThere's like a dozen at a time with the same time stamp indicating its outputting the same error several times a second! \n\nThis is likely slowing the game down, so it's probably worth looking into either fixing it, or at least changing the error system so it can't output the same error more than once every 10 seconds or so.",
   "error": null,
@@ -93,11 +90,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T18:08:10.775Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Logs full of \"Warning - Cannot set field of view on this camera while VR is enabled.\"",
   "trendingScore": 2951.4518018419312,
   "urlName": "logs-full-of-warning-cannot-set-field-of-view-on-this-camera-while-vr-is-enabled",
@@ -116,7 +118,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

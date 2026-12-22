@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d6de5b59204264ac01509f8",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T03:21:54.195633Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,7 +36,7 @@
         "alias": "Taupe Cod",
         "aliasID": "65c2a2d2ed6eefce4c7e263b",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/78177433d39751978adef85ff40750ac.png",
+        "avatarURL": "https://canny-assets.io/images/d056058eb130bdb52fb02e1dfb031dfd.png",
         "created": "2023-05-04T18:32:52.442Z",
         "name": "JanSharp",
         "serviceAccount": false,
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-03T04:01:57.649Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "OnOwnershipTransfer fires only on the client which had previously owned the object, but now no longer owns it. No other use will get this event. Since \"transfer\" doesn't specify a direction, it may be confusing to users. Please rename OnOwnershipTransfer to OnOwnershipLost for clarity.\n\nThere is no documentation for OnOwnershipTransfer to know what the intended behavior is. https://docs.vrchat.com only mentions this trigger in the update notes when it was introduced and nowhere else.\n\nRelated Canny:\nhttps://vrchat.canny.io/feature-requests/p/sdk-add-onownershipacquired-trigger-that-fires-when-a-user-gains-ownership-of-an",
   "error": null,
@@ -95,11 +92,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d6de5b59204264ac01509f8/686133380.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-09-03T04:01:57.649Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[SDK] Rename OnOwnershipTransfer to OnOwnershipLost for clarity",
   "trendingScore": 2951.383634938823,
   "urlName": "sdk-rename-onownershiptransfer-to-onownershiplost-for-clarity",

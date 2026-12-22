@@ -1,10 +1,5 @@
 {
   "_id": "691a60f8c1a447610469d974",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T20:26:08.436802Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +7,7 @@
     "alias": "Daily Bear",
     "aliasID": "65c29c85ed6eefce4c8cc730",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/60410845c685fa7c91977330c41df5fd.png",
+    "avatarURL": "https://canny-assets.io/images/e944c181edac24bf322d7a0eb6bf081f.png",
     "created": "2023-09-06T21:02:11.010Z",
     "name": "hdorriker",
     "serviceAccount": false,
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-16T23:40:40.770Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There are some types of gameplay in VRChat which require distances larger than single-precision floating point is able to handle. Normally, games implement a system that moves the world instead of the player (KSP, Outer Wilds, and nearly all other games that involves distances greater than a few hundred meters). There have been many attempts at implementing this in Udon in VRChat with limited success. Usually these systems break down as they run into syncing capacity or other issues, and there are exceptionally few ways to actually achieve this with what VRChat allows.\n\nHere are some reasons why this feature is an inevitability, it's going to become necessary eventually:\n\n1. A built-in solution would eliminate the need to resync the world-relative positions and rotations of all players on every frame through Udon. This information already exists, why are we sending it twice?\n\n2. This would massively improve the visual quality of worlds on Android by overcoming the depth precision issue. It is extremely unlikely that Qualcomm will change their GPU architecture to fix this on their side since they don't see it as a problem, this is the only way to overcome this issue (it's not going away).\n\n3. The un-modifiable collision matrix leaves only extremely difficult options available to those wanting to make social travelling worlds that are more complex and interactive than linear \"train\" style worlds. I cannot overstate the astronomical difficulty of implementing separate \"collision\" and \"visible\" worldspaces in Udon. There's a reason why almost nobody ever does this.\n\n4. This could reduce clipping plane issues in some situations by keeping players closer to origin in general.\n\n5. This would make a variety of new types of worlds possible which are currently either impossible or too difficult to build.",
@@ -53,11 +49,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691a60f8c1a447610469d974/686402760.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-16T23:40:40.770Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers",
+    "sdk.udon"
+  ],
   "title": "Built-In Moving World Option",
   "trendingScore": 2951.2417965277778,
   "updatedBy": "64f8e8d313b550392ac6b63b",
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -88,7 +90,7 @@
       "alias": "Daily Bear",
       "aliasID": "65c29c85ed6eefce4c8cc730",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/60410845c685fa7c91977330c41df5fd.png",
+      "avatarURL": "https://canny-assets.io/images/e944c181edac24bf322d7a0eb6bf081f.png",
       "companies": [],
       "name": "hdorriker",
       "urlName": null,

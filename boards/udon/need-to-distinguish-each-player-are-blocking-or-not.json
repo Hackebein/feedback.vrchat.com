@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6703d8c0927bdb53498e86d3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:15:18.924744Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Mandarin Kite",
     "aliasID": "65c27aabed6eefce4c6e0246",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/e59a59b4211baabe0186d02ad5843311.png",
+    "avatarURL": "https://canny-assets.io/images/a42f85e7502b7186af40aaae15eb7a9e.png",
     "created": "2020-08-19T09:56:06.909Z",
     "name": "Yodokoro",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-07T12:49:04.626Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I'm developing an asset in Udon that will allow players to teleport, send message, and perform other actions towards other players in the instance.\n\nI'd like the UI to not show players who are blocked by me, or players who are blocking me.\n\nI'd like Udon to provide a feature that can make such a determination.\n\nFor example, something like VRCPlayerApi.IsBlocking.\n\nSuch a feature would also help prevent accidents where two people who are blocking each other end up matching up in worlds that encourage random interactions between users.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6703d8c0927bdb53498e86d3/1730209870.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-07T12:49:04.626Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Need to distinguish each player are blocking or not",
   "trendingScore": 2951.3464787700536,
   "updatedBy": null,

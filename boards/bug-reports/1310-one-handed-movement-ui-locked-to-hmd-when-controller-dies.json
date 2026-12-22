@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64898943ed649e0908436d24",
-  "aiCategories": [
-    "loc.in-world",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-12T20:57:51.477728Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Aegean blue Kangaroo",
     "aliasID": "65c26da3ed6eefce4c4d0953",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/d38f0bdb7eb40aa9203789d4fe4183e2.png",
+    "avatarURL": "https://canny-assets.io/images/68d7e99638eb2a262954d59018e530e8.png",
     "created": "2020-08-08T02:13:34.907Z",
     "name": "ZenithVal",
     "serviceAccount": false,
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-14T09:32:51.631Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When a controller dies, one handed movement kicks in as it should; this works perfectly. But if the hand that is displaying the One Handed UI dies, it will be locked to the HMD.\n\nIf there's no controller to provide input at all, the One Handed UI should vanish for that controller instead of being locked to the HMD. Alternatively, change the default disabled position to just be out of view of the HMD. It serves no purpose to leave it locked in view if you can't interact with it in any way.\n\nSince it's part of the VRC UI it overrides brightness gimmicks you can do in the world or on an avatar. So you get bright white arrows locked to the HMD on a darkened background; this could legitimately risk causing burn in for anyone who might pass out with the headset on and has their controllers die.\n\nThis has been an issue for a long time but I haven't seen it properly documented before.",
@@ -96,13 +93,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64898943ed649e0908436d24/1510198816.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-06-14T17:37:53.531Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.controls"
+  ],
   "title": "[1310] One handed movement UI locked to HMD when controller dies",
   "trendingScore": 2951.462262797619,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64ea40659f9e0d092f8274b1",
-  "aiCategories": [
-    "loc.website",
-    "web.groups"
-  ],
   "aiTaggedAt": "2026-06-15T00:36:20.994230Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -88,7 +84,7 @@
         "alias": "Unexpected Chipmunk",
         "aliasID": "65c289f2ed6eefce4cc569d8",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/0da534bd41b5a0e340cf5af07bbc48fc.png",
+        "avatarURL": "https://canny-assets.io/images/fb993bd817877def3d42fcd300222fd8.png",
         "created": "2023-05-18T15:04:03.155Z",
         "name": "Decay",
         "serviceAccount": false,
@@ -186,7 +182,7 @@
         "alias": "Celadon Mouse",
         "aliasID": "65c29d4ced6eefce4caa8109",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/3751386e1381b9d83830bc18d5d22ac8.png",
+        "avatarURL": "https://canny-assets.io/images/aace16c313f21050a572cc5d9c9a98f1.png",
         "created": "2020-07-03T14:57:38.659Z",
         "name": "miner28_3",
         "serviceAccount": false,
@@ -224,6 +220,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-26T18:11:49.872Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The website uses the following API endpoint to populate the Group Member List:\n\ngroups/{groupId}/members?n=25&offset=0\n\nThis endpoint takes in two query  params: n (number of users to get) and offset (number of users to skip over before starting to list them).\n\nWhen this latter offset value is higher than 5,000, an error such as the following is returned:\n\n{\"error\":{\"message\":\"offset＝5100 is much too high․ refine your search you savages․\",\"status_code\":400}}\n\nThe message in this error code seems to imply that this error was intended to prevent requests of member blocks that are too large. However, this condition is being applied to the offset parameter as well, which is unrelated to the size of the request.\n\nAs a result of this, the Group Member List page on the website will stop working after scrolling through 5,000 users.",
@@ -243,11 +240,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64ea40659f9e0d092f8274b1/1821854512.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 53,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-29T17:29:20.029Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.groups"
+  ],
   "title": "Website Group Member List stops working after 5,000 users",
   "trendingScore": 2951.419107098214,
   "updatedBy": null,

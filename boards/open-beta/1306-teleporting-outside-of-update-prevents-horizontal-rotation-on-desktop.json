@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6478edcc2c284b95ac880856",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:20:24.359995Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +156,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-01T19:13:16.342Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Create a new Udon program and add an event such as LateUpdate or FixedUpdate.\n\n2. Get the local player and get their rotation and position.\n\n3. Teleport the player using their own rotation and position.\n\n4. Try looking left or right using any form of input.",
@@ -179,11 +175,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-06-09T18:54:31.708Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1306] Teleporting outside of Update prevents horizontal rotation on desktop",
   "trendingScore": 2951.4630844593253,
   "updatedBy": null,

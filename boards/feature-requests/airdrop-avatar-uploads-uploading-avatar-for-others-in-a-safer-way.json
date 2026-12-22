@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "676e615ae494d33c35d6ce25",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:24:20.721327Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-27T08:12:10.106Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "A significant issue exists with users giving random people their VRChat account to upload an avatar. A way a user could send an avatar upload to another user account and get an email about it or a notification on the website saying a user is requesting to upload an avatar to their account. The user then could accept or decline the upload. There could also be a system like 2FA where a user could give another user a code that lasts 24 hours, which they could provide to the user if they want to upload the avatar and follow the steps I mentioned earlier. Alongside that, there could be a disclaimer stating that the user accepting the avatar upload is responsible for the avatar being uploaded to their account and that VRChat recommends checking their avatar in a private lobby before taking it out in public. This new proposed function would prevent users from giving out their private info and having their accounts deleted or getting wrongfully banned for unauthorized account access.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/676e615ae494d33c35d6ce25/154520458.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-12-27T08:12:10.106Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Airdrop Avatar Uploads (Uploading avatar for others in a safer way)",
   "trendingScore": 2961.8398974577103,
   "updatedBy": null,

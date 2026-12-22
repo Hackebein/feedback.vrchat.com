@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b5e650d0c525051dd5a3339",
-  "aiCategories": [
-    "loc.website",
-    "web.worlds"
-  ],
   "aiTaggedAt": "2026-06-13T02:37:30.940072Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -177,7 +173,7 @@
         "alias": "Enthusiastic Mole",
         "aliasID": "65c27aabed6eefce4c6e02cb",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/8aee18f5605398cf18651c74365ef7d3.png",
+        "avatarURL": "https://canny-assets.io/images/cb56bc90e027d7b93da6a108fd036516.png",
         "created": "2018-03-07T13:31:04.903Z",
         "name": "kawashirov",
         "serviceAccount": false,
@@ -343,7 +339,7 @@
         "alias": "Ultimate Zebra",
         "aliasID": "65c282bbed6eefce4caf92fc",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d694ff4c35de5e863bb3f36395ba38ed.png",
+        "avatarURL": "https://canny-assets.io/images/c897577bc2ecdbe23a48ea68323ed873.png",
         "created": "2021-01-30T18:43:42.944Z",
         "name": "Loppy The Bunny",
         "serviceAccount": false,
@@ -391,6 +387,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-07-30T01:08:29.724Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently when looking at active worlds, the user count reflects all public instances of that world. This means that any instance that calls back to the API (this includes friends+ and friends only) are reflected in the user count. However, you can only join on public instances of these worlds, so why doesn't the user count accurately reflect that? You can go to any 50+ user world in the active worlds list, and you'll only receive instances with 2 or 3 users amounting to only a fraction of what the active world list tells you.",
   "error": null,
@@ -408,11 +405,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b5e650d0c525051dd5a3339/1878816933.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 86,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T21:20:53.606Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.worlds"
+  ],
   "title": "User count should only reflect joinable instances",
   "trendingScore": 2951.4213260433203,
   "urlName": "user-count-should-only-reflect-joinable-instances",

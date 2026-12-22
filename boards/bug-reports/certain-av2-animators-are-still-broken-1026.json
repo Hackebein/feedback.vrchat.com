@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5fc17c5a0490cc5fe8a329c4",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-10T16:26:12.034446Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -280,6 +275,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-27T22:23:22.049Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Animators are still broken for some AV2 avatars, and I've especially noticed this with ones that toggle gameobjects - for example, you used to be able to have one or more gestures that'd enable a trail/light/etc, and then another set of gestures that'd disable them, with whatever object you were toggling being off by default. Now every animation clip seems to play/initialize simoultaneously upon avatar load, which completely breaks the animator's intended functionality (starts with trails/lights on by default with no way to turn them off, etc)\n\nThis started happening in build 1004, and has continued right through the most recent beta that closed on the 25th. Hoping this gets fixed soon c:\nThis issue seems to be related to these other posts:\nhttps://feedback.vrchat.com/open-beta/p/1019-av2-inventory-systems-broken (Marked as Complete, though I personally didn't see any difference)\nhttps://feedback.vrchat.com/bug-reports/p/1004-some-animations-are-playing-repeatedly (Seems to be the same/a very similar issue, with more focus on SDK3 avatars)\n\n12/3/2020 edit: Can confirm that this is still happening in today's release, gesture-toggled things are still broken",
   "error": null,
@@ -297,11 +293,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-11-27T22:23:22.049Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars",
+    "platforms.cross-platform"
+  ],
   "title": "Certain AV2 animators are still broken [1026]",
   "trendingScore": 2951.6432405257938,
   "urlName": "certain-av2-animators-are-still-broken-1026",
@@ -320,7 +322,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

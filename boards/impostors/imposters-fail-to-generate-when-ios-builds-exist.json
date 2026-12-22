@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6830f55f513fb95e9913a70a",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-10T15:47:49.737663Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -192,6 +188,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-23T22:23:27.220Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Finally just realised why my imposters kept failing, here's what I found.\n\nAn avatar with a PC and android version uploaded generate imposters just fine. If you attempt to generate an imposter for an avatar with a PC, android and iOS version, a failure message will be displayed in game after a few minutes.\n\nI was unaware android avatars would auto convert and display on iOS, so was uploading an iOS avatar identical to the android one. Doing this broke imposter generation. Deleting and re-uploading the avatar without the iOS version successfully generated imposters.\n\nI kinda think this is not supposed to happen so here we are",
@@ -208,14 +205,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6830f55f513fb95e9913a70a/1403137110.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6830f55f513fb95e9913a70a/462069334.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-06-03T13:37:51.795Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.impostors"
+  ],
   "title": "Imposters fail to generate when IOS builds exist",
   "trendingScore": 2951.284870737434,
   "updatedBy": null,
@@ -235,7 +237,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

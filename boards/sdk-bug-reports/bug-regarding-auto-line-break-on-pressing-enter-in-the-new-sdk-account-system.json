@@ -1,10 +1,5 @@
 {
   "_id": "69dfa2b7e7d5bad226fa71d5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "account.auth"
-  ],
   "aiTaggedAt": "2026-06-14T21:32:31.161665Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -262,6 +257,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-15T14:37:43.008Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The latest version of the VRC SDK for Unity has added an auto-line-break feature when pressing Enter while entering usernames and passwords. However, because my input method is not native English, every time I need to type a lowercase letter, I have to press Enter to confirm it. Due to the auto-line-break feature, pressing Enter automatically triggers the login process. This forces me to dismiss the incorrect password error popup with OK, then click back into the password field with the mouse to continue typing the rest of my password. While the auto-line-break on Enter might save a tiny bit of time, trust me, it is extremely unfriendly to many non-English input methods, and many users actually end up wasting more time because of it. I hope you can remove the newly added auto-line-break on Enter feature, or add an option that lets users disable it.For details, please refer to the video file attached to the request.",
@@ -287,14 +283,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69dfa2b7e7d5bad226fa71d5/1028451272.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69dfa2b7e7d5bad226fa71d5/428484340.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-04-21T15:45:22.495Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "account.auth"
+  ],
   "title": "Bug Regarding Auto Line Break on Pressing Enter in the New SDK Account System",
   "trendingScore": 2951.197773823809,
   "updatedBy": null,
@@ -314,7 +316,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

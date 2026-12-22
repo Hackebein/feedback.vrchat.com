@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6103fbdeb1e1d552dacf0fa4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:55:27.869171Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-30T13:17:18.067Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "1. Expand your Editor window (e.g. onto part of a second monitor)\n2. Move variables list into the expanded region\n3. Reduce the Editor window size back to original\nexpected: variables list moves to stay within graph window bounds (minimap does this)\nactual: variables list maintains position relative to larger window and thus disappears\nVery confusing if you don't know to look for it.",
   "error": null,
@@ -60,11 +57,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-07-30T13:17:18.067Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Variables list in Graph can get lost if you resize the Editor window",
   "trendingScore": 2951.6132097619047,
   "urlName": "variables-list-in-graph-can-get-lost-if-you-resize-the-editor-window",
@@ -83,7 +85,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

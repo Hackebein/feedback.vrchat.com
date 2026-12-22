@@ -1,9 +1,5 @@
 {
   "_id": "691feb34248c31091ab46f28",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-08-01T10:53:42.775319Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Sunglow Shark",
     "aliasID": "65c2a2c2ed6eefce4c7bc15b",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/b3dea560a47125c26e0b431294265771.png",
+    "avatarURL": "https://canny-assets.io/images/f8c564e717b251f1d337b35dc516ed0c.png",
     "created": "2018-09-23T18:50:48.627Z",
     "name": "Entorix",
     "serviceAccount": false,
@@ -39,7 +35,7 @@
         "alias": "Papaya whip Echidna",
         "aliasID": "65c65be0ed6eefce4c038fc6",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/1a7b5e3eb6b7d37c55e0dd63e5b1b175.png",
+        "avatarURL": "https://canny-assets.io/images/9ce61e784f239163002e675db124d893.png",
         "created": "2019-06-08T05:35:16.508Z",
         "name": "Ericbazinga",
         "serviceAccount": false,
@@ -172,6 +168,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-21T04:31:48.690Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Feature request:\n\n- A component in the Avatars SDK that allows you to attach game objects directly to the viewpoint of a player (Player Camera instead of the head)\n\nUse Cases:\n\n- HUD elements that track relative to your view, not your head (without special shaders)\n\n- Compatibility with the upcoming Third Person Camera as well as First Person and VR\n\n- Better HUD support for Quest (no custom shaders needed)",
@@ -191,11 +188,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691feb34248c31091ab46f28/612012458.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 48,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-21T04:31:48.690Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "[Avatars SDK] Viewpoint Constraint Component",
   "trendingScore": 2962.136727283022,
   "updatedBy": "5ba7e0881a53843243b76790",

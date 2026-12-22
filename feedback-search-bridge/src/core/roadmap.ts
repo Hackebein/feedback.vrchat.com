@@ -1,3 +1,4 @@
+import { ensureBridgeTheme } from "./bridge-theme";
 import { currentSlug, isLocationCovered, onRouteChange } from "./coverage";
 import { buildPostMeta, postMetaFromHit } from "./list-augment";
 import { getNativeFetch } from "./intercept";
@@ -26,7 +27,7 @@ const COLUMNS: Column[] = [
     preset: { refinements: { status: ["interested"] }, sort: "statusChanged_desc" },
   },
   {
-    title: "In Process",
+    title: "In Progress",
     color: "#f59e0b",
     preset: { refinements: { status: ["in progress"] }, sort: "statusChanged_desc" },
   },
@@ -46,28 +47,73 @@ const COLUMNS: Column[] = [
 const CHEVRON_SVG =
   '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-up chevron" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg>';
 
-// The columns reuse Canny's own roadmap classes so they inherit native card
-// styling; we only restore the side-by-side column layout (Canny's grid
-// collapses to a single track inside our container) plus the loading hint.
 const ROADMAP_CSS = `
-#${ROADMAP_ID} { margin: 16px 0 24px; }
+/* The current Overview uses a horizontal grid. Older Canny pages use .roadmapView. */
+${HOME_CONTAINER_SELECTOR}:has(> #${ROADMAP_ID}) > .mt-10:has(h2):has(.grid-flow-col),
+.subdomainHomeContents:has(#${ROADMAP_ID}) .roadmapView:not(#${ROADMAP_ID}) { display: none; }
+#${ROADMAP_ID} {
+  margin: 40px 0 0;
+  color: var(--vrcfb-text);
+}
+#${ROADMAP_ID} h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+}
 #${ROADMAP_ID} .roadmapColumns {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: 12px;
   align-items: start;
   overflow: visible;
 }
 #${ROADMAP_ID} .roadmapColumn {
   min-width: 0;
+  border: 1px solid var(--color-surface-border, var(--vrcfb-border));
+  border-radius: 12px;
+  background: var(--color-surface-page, var(--vrcfb-raised));
+  overflow: hidden;
+}
+#${ROADMAP_ID} .columnHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-surface-border, var(--vrcfb-border));
+}
+#${ROADMAP_ID} .columnHeader .dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+}
+#${ROADMAP_ID} h3 { margin: 0; font-size: 14px; }
+#${ROADMAP_ID} .scrollContainer { max-height: 23rem; overflow: auto; }
+#${ROADMAP_ID} .posts { display: grid; gap: 6px; padding: 8px; }
+@media (max-width: 920px) {
+  #${ROADMAP_ID} .roadmapColumns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  #${ROADMAP_ID} .roadmapColumns { grid-template-columns: minmax(0, 1fr); }
 }
 #${ROADMAP_ID} .vrcfb-roadmap-note {
   padding: 8px 4px;
   font-size: 13px;
-  opacity: 0.6;
+  color: var(--vrcfb-muted);
 }
 #${ROADMAP_ID} .postListItem {
+  display: flex;
+  gap: 9px;
   align-items: flex-start;
+  border: 1px solid var(--color-surface-border, var(--vrcfb-border));
+  border-radius: 8px;
+  padding: 8px;
+  background: var(--color-surface-nested, var(--vrcfb-raised));
+  box-shadow: var(--surface-shadow, none);
+}
+html.darkTheme #${ROADMAP_ID} .postListItem {
+  --post-votes-background: var(--color-gray-40, var(--vrcfb-hover));
 }
 #${ROADMAP_ID} .postVotesV2 {
   flex: 0 0 auto;
@@ -77,9 +123,18 @@ const ROADMAP_CSS = `
 #${ROADMAP_ID} .postLink {
   flex: 1 1 auto;
   min-width: 0;
+  color: inherit;
+  text-decoration: none;
 }
+#${ROADMAP_ID} .postTitle {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+#${ROADMAP_ID} .postLink:hover .postTitle { text-decoration: underline; }
 #${ROADMAP_ID} .boardName {
   text-transform: none;
+  color: var(--vrcfb-muted);
 }
 `;
 
@@ -150,6 +205,7 @@ function setVoteAppearance(
 
 function ensureStyles(target: Window & typeof globalThis): void {
   const doc = target.document;
+  ensureBridgeTheme(doc);
   if (doc.getElementById(STYLE_ID)) {
     return;
   }
@@ -325,15 +381,12 @@ function buildRoadmap(
   const doc = target.document;
   const root = doc.createElement("section");
   root.id = ROADMAP_ID;
-  // Reuse Canny's roadmap class so the native column borders, header bars, and
-  // title styling apply; the hide rule excludes our id.
-  root.className = "roadmapView";
 
   const header = doc.createElement("header");
   header.className = "header";
   const heading = doc.createElement("h2");
   heading.className = "textV2 headingMd";
-  heading.textContent = "Roadmap";
+  heading.textContent = "Feedback highlights";
   header.appendChild(heading);
   root.appendChild(header);
 

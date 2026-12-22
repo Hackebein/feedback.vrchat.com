@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66caef4cfd3386adcb2ba922",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T01:58:33.386254Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-25T08:46:04.363Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In PCVR (SteamVR), the A and X buttons on the Quest2 controller are not assigned properly.\n\nIn the world gimmick, the element originally activated by the A button does not work, and pressing the X button causes A to react at the same time.\n\nThis problem can be seen in the world using the chikuwa vehicle system.(ex. https://vrchat.com/home/world/wrld_2a3df68a-86a8-4949-86a3-f4cac379ac0a)\n\nGo to the front of the UI panel for key configurations and select the VR HandSteer Full preset.\n\nThe A button will be assigned to Turn Signal R and the X button to Turn Signal L, but it should not work correctly.\n\nYou can check it in the test area at the bottom of the UI panel.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66caef4cfd3386adcb2ba922/1337945609.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-25T08:46:04.363Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.controls"
+  ],
   "title": "The A button on the Quest controller does not work properly with the world gimmick",
   "trendingScore": 2951.3602130968916,
   "updatedBy": null,
@@ -78,7 +80,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

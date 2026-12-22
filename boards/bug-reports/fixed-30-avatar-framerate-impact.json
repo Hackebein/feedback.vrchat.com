@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5fcd4641be20e619f7b8b13f",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:44:49.831830Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-12-06T20:59:45.331Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Update: This issue was likely related to Postprocessing issues that were present on the oculus VRC client; with the resolution of that issue, this issue was also resolved.\n\nHello,\nAfter the most recent updates, I've found that having any 3.0 avatar in view absolutely annihilates my framerate, making it quite hard to stay in that \"world\" for prolonged periods of time as it induces sickness and frequent crashes.\nI do not know if this is an issue specific to my hardware but the impact is very clear.\nHiding/showing the 3.0 avatar in question has a VERY notable impact and is easy to spot.\nGraphics: RTX 30 series\nCPU: Ryzen 9 3900x \nHMD: Oculus (Rift S)\nIf anyone else here has tested this, please leave your input on this.\nThanks!\n-Fuzzout\n\n\nThe below error is the final entry in the VRChat log as my game unceremoneously froze and shut down; the behavior of the client was precisely what I've observed before when quickly turning my head and having 3.0 avatar go in/out of view.\n\nError      -  A multisampled texture being bound to a non-multisampled sampler. Disabling in order to avoid undefined behavior. Please use Texture2DMS in the shader.",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-12-06T20:59:45.331Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "avatars.upload-performance"
+  ],
   "title": "[Fixed] 3.0 Avatar - Framerate Impact",
   "trendingScore": 2951.643543346561,
   "urlName": "fixed-30-avatar-framerate-impact",
@@ -116,7 +118,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68081eb9965a54afc657f4a3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:11:07.624678Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-22T22:56:57.354Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "With the new 3.8.1-beta.1 SDK, a bunch of accessors have been added to allow for far-clip and culling distances to be applied at runtime to the main camera, and hand-held camera. \n\nI feel like it would also be a good idea to add these same accessors to the portable mirror to allow for some nice optimisations, and privacy related functionality. \n\nAlso I believe the portable mirror doesn't fully respect the far clipping plane set by the main camera currently so being able to set it via udon would be good.",
@@ -59,11 +56,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68081eb9965a54afc657f4a3/1317854774.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-22T22:56:57.354Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Portable Mirror Clip / Cull Accessors",
   "trendingScore": 2951.2972631117727,
   "updatedBy": null,
@@ -83,7 +85,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -94,7 +96,7 @@
       "alias": "Iced lavender Kangaroo",
       "aliasID": "65c2a213ed6eefce4c61edaa",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/6ec79f35fbe046b69de0d7f148d8febe.png",
+      "avatarURL": "https://canny-assets.io/images/3903cc4101707c2d6492efb999a0da5d.png",
       "companies": [],
       "name": "Natsumi-sama",
       "urlName": null,

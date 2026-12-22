@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66c7cb3d7af74e94dd8d9c64",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T20:43:38.787366Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Silver Chimpanzee",
     "aliasID": "6606eac3e5d26962aaa3be08",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/ee571169732793b014a92503d91a0e72.png",
+    "avatarURL": "https://canny-assets.io/images/04d0831758b6cad0e108c5ce12e57120.png",
     "created": "2023-11-26T23:03:28.382Z",
     "name": "Glαx",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-22T23:35:25.026Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "On all GameObjects in my Avatar Project, the first Contact Receiver is missing on the uploaded Avatar within the Game. This includes Bones and empty GameObjects.\n\nWhen I run the preview within Unity, all Contacts are normal and present as expected.\n\nSome test-cases:\n\nI have a GameObject with 1 Contact Receiver: It is missing\n\nI have a GameObject with 2 Contact Receivers: The \"first\" (topmost) contact is missing\n\nI have a GameObject with Contact Receiver, and a Constraint before it: The Contact is missing.\n\nPlacing a \"dummy\"-Contact Receiver above/before in the hierachy of the GameObject in each case yields the expected Receivers present, and the dummy missing.\n\nTested on Unity 2022.3.22f1 with SDK Versions 3.5.0 and above.\n\nGameVersion as far as I can remember for at least a month.\n\nContact Senders work as expected.\n\nContact Receivers are of different types (Spheres, Capsules, Custom Collision Tags, Standard Collision Tags, Different Receiver Types)",
@@ -53,11 +50,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-22T23:35:25.026Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "First Contact Receiver Component in Hierachy is not uploaded with Avatar",
   "trendingScore": 2951.3611981365743,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -88,7 +90,7 @@
       "alias": "Silver Chimpanzee",
       "aliasID": "6606eac3e5d26962aaa3be08",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/ee571169732793b014a92503d91a0e72.png",
+      "avatarURL": "https://canny-assets.io/images/04d0831758b6cad0e108c5ce12e57120.png",
       "companies": [],
       "name": "Glαx",
       "urlName": null,

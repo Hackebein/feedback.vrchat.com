@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5dfc73dcded6662b8ff4cf90",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T01:52:23.099741Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-20T07:10:20.627Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When existing content is loaded into the Unity 2018-based versions of VRC, materials with a HDR colour will appear incorrect, due to Unity changing how HDR colour values are interpreted. A tool to fix this is now provided in the SDK. \nBut for content already uploaded with no other issues, this means updating Unity, resolving new issues caused by the update, and rebuilding data that the Unity editor is no longer compatible with (i.e. LightingData). This is no small task, and a sizeable time investment. \nIt would save a lot of effort if VRC's client modified older content when loading to either apply the gamma transform to the colours of materials, or apply the gamma flag to the material properties.",
   "error": null,
@@ -136,11 +133,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5dfc73dcded6662b8ff4cf90/707291985.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-31T22:53:40.034Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[890] Process materials while loading old content to correct colour space",
   "trendingScore": 2951.635986727844,
   "urlName": "890-process-materials-while-loading-old-content-to-correct-colour-space",
@@ -159,7 +161,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

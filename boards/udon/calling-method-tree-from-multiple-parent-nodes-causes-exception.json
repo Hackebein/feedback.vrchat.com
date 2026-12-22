@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5fb87933e7b25d74141b9e30",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:12:54.404906Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -166,6 +162,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-21T02:19:31.364Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Steps to reproduce:\n1. Create multiple parent nodes with flow exit (Set int in this case)\n2. Connect two or more of them to the entry of another node (For in this case)\nExpected Behaviour:\n- Every parent node will properly transition into activating the following node\nActual Behaviour: \n- Unity throws the exception \"An Item with the same key has already been added\" within System.Collections.Generic.Dictionary\nTraceback tree and Udon node tree are added as images.",
   "error": null,
@@ -186,11 +183,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-01-16T01:48:53.341Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Calling method tree from multiple parent nodes causes exception",
   "trendingScore": 2951.6394520949075,
   "urlName": "calling-method-tree-from-multiple-parent-nodes-causes-exception",
@@ -209,7 +211,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -231,7 +233,7 @@
       "alias": "Elaborate Swordtail",
       "aliasID": "65c26ed9ed6eefce4c854ff1",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/76d584a58bbb6a2eca29ddfc76815d46.png",
+      "avatarURL": "https://canny-assets.io/images/c8929b532f616bed826fd2187547dbbe.png",
       "companies": [],
       "name": "Jasper Raine",
       "urlName": null,
@@ -253,7 +255,7 @@
       "alias": "Celadon Mouse",
       "aliasID": "65c29d4ced6eefce4caa8109",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/3751386e1381b9d83830bc18d5d22ac8.png",
+      "avatarURL": "https://canny-assets.io/images/aace16c313f21050a572cc5d9c9a98f1.png",
       "companies": [],
       "name": "miner28_3",
       "urlName": null,

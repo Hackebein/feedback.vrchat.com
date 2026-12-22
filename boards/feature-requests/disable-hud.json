@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a5bc1de29ed876b4c73fc80",
-  "aiCategories": [
-    "loc.hud",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-14T11:53:25.970516Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-01-14T20:47:26.658Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I encountered a bug (on WINE/Linux, probably not your bug) where the semicylindrical HUD (mute/talking, etc.) is scrambled. CTRL+H does not hide it for me. I suspect that you are hiding the widgets on the HUD (making it full alpha) instead of removing it from the scene. It even covers the initial setup menu. I could work around this issue if (1) the HUD geometry was completely removed when hidden, and/or (2) a launch option was added to disable this particular HUD layer. All the other UI elements and rendering features I have encountered in the game work fine for me so far. (resubmitting request here per instructions)",
   "error": null,
@@ -93,11 +90,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a5bc1de29ed876b4c73fc80/1375329505.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-12-27T11:41:29.255Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.hud",
+    "client.settings"
+  ],
   "title": "Disable HUD?",
   "trendingScore": 2961.2763027961346,
   "urlName": "disable-hud",
@@ -116,7 +118,7 @@
       "alias": "Lichen Shrimp",
       "aliasID": "6aa33470250b281ba81236a4",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d4590ed27e041c1c8c98dbc3a60b8df9.png",
+      "avatarURL": "https://canny-assets.io/images/6f380f669cd78d65ab529196f4ac89e6.png",
       "companies": [],
       "name": "Vérα",
       "urlName": null,
@@ -127,7 +129,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

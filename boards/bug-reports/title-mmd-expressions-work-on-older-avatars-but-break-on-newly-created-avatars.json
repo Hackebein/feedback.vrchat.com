@@ -1,9 +1,5 @@
 {
   "_id": "68cb7b2db1bf35bc1ef4c88a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-13T02:11:15.531392Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-18T03:23:25.046Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Description:\n\nI have observed a reproducible issue with MMD facial expressions in VRChat:\n\nAvatars created in a project in February 2025 function correctly in MMD worlds, with facial expressions working as expected.\n\nWhen creating a new avatar in the same project, MMD expressions break.\n\nCreating a completely new avatar in a new project also results in broken expressions.\n\nEnvironment:\n\nLatest Modular Avatar (MA) version\n\nLatest VRChat SDK\n\nNo unofficial MMD extensions installed\n\nObservations:\n\nThe issue seems related to certain settings present in older avatars—such as Animator layers, BlendShape mappings, or Face Mesh references—that are not automatically applied to new avatars.\n\nThis difference causes new avatars to fail in MMD worlds while older avatars continue to work correctly.\n\nSteps to Reproduce:\n\nOpen the February 2025 project and upload the old avatar → expressions work correctly.\n\nDuplicate or create a new avatar in the same project → expressions break in MMD worlds.\n\nCreate a new project, import MA and SDK, create a new avatar → expressions break.\n\nExpected Behavior:\n\nFacial expressions should work consistently in MMD worlds for both old and new avatars.\n\nAdditional Notes:\n\nThis appears independent of the project or Unity version; the problem persists even in a clean project with only official MA and SDK.\n\nIt may indicate a regression or missing migration in MA/SDK affecting new avatars.\n\nRequest:\n\nConfirmation if this is a known issue.\n\nGuidance on how to make new avatars compatible with MMD worlds without manually copying all settings from older avatars.",
@@ -94,14 +91,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68cb7b2db1bf35bc1ef4c88a/2083385956.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68cb7b2db1bf35bc1ef4c88a/1168977352.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-09-18T03:23:25.046Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "Title: MMD Expressions Work on Older Avatars but Break on Newly Created Avatars",
   "trendingScore": 2951.257753621032,
   "updatedBy": null,
@@ -121,7 +123,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

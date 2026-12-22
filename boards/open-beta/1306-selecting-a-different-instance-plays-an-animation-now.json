@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6479150fc5317e939f551111",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:20:23.003664Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -14,9 +8,9 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
-    "name": "DrBlackRat",
+    "name": "Rozenix",
     "serviceAccount": false,
     "urlName": null
   },
@@ -127,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-01T22:00:47.202Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue: \n\nWhen selecting a different Instance of a world the menu now does the same animation as if you were clicking on a different world. (flying in from the side)\n\nWhile I think it's good to have something that indicates that you have selected a different instance, I think what it currently does is a bit too much. It's really distracting and just too much movement for something like this.\n\n# Suggestion:\n\nEither completely remove the animation (that's how it currently is on live) or replace it with something more subtle. As the current animation is too distracting and moves too much.\n\n# Attachments:\n\nHere is a video showcasing the issue:\n\nhttps://files.catbox.moe/k8nkg8.mp4\n\nAnd here is a video showcasing how it looks on live:\n\nhttps://files.catbox.moe/msewyo.mp4",
@@ -145,11 +140,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-06-09T18:54:53.267Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "open-beta"
+  ],
   "title": "[1306] Selecting a different Instance plays an animation now",
   "trendingScore": 2951.4630822304894,
   "updatedBy": null,

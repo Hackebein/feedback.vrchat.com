@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6792076c40b1f976e775037e",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.quick-menu",
-    "groups.instances",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T23:38:39.238316Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-23T09:10:04.910Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Navigation is unreliable for Groups Activity/Instances.\n\nPreparation:\n\nPut \"Profile\" on a sidewing in MM\n\nReproduce:\n\n1. Open QM\n\n2. Click Groups-Button\n\n3. In Group Activity Tab, choose any instnace\n\n4. In Sidewing, Click on Status\n\n5. Close/Update Status\n\n6. Close MM\n\n7. Open QM\n\n8. Click Groups-Button\n\nExpected Behaviour:\n\nAs in step 3: I'm looking at the Group Activity Tab\n\nCurrent Behaviour:\n\nI'm looking at the instance i choosed in Step 3.\n\nFollow up Bug:\n\n9. Clicking on an Instance in a side wing after step 8, makes the \"<-\" Button non-functional",
@@ -138,11 +133,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6792076c40b1f976e775037e/1480298458.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-01-30T16:45:14.516Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.quick-menu",
+    "groups.instances",
+    "client.settings"
+  ],
   "title": "MM, Wrong Navigation",
   "trendingScore": 2951.317670522487,
   "updatedBy": null,
@@ -162,7 +164,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -173,7 +175,7 @@
       "alias": "Probable Elk",
       "aliasID": "65c2756eed6eefce4c9639c6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+      "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
       "companies": [],
       "name": "Tony_Lewis",
       "urlName": null,

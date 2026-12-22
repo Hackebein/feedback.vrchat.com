@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "630fb47532026144c18c0343",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions",
-    "avatars.accessories"
-  ],
   "aiTaggedAt": "2026-06-16T11:54:15.059399Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-31T19:20:21.635Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I was making a weapon to give a friend, and I tried to put everything on an animator on the weapon to make it work.. but found there was no way to actually make said animator receive any parameters that were triggered. In this case I was grabbing a bone on the weapon's armature, to get the Switch_IsGrabbed bool to say true. The behavior I was hoping for was that the weapon's animator would see that parameter change, and thus run the sequence of animations on itself, but instead what I got was it ignoring the parameter, even though it was in both my personal animator, parameters file, and it's own animator parameter and thus doing nothing at all. \nAdding this would make it much easier for people who make attachments and weapons for avatars to make them packages that could easily be given without the need to clutter a player's own FX layer with extra layers. All you would need to do is add the instructions \"add this parameter(bool) to your FX layer and Parameters file\" and then all the work would be done inside the attachment/weapon/clothing. \n\nif it's not affecting my personal avatar in any way\nwhy do the parameters need to be on my avatar? Why do the animation layers need to be on my avatar, and not on the attachment with it's own animations, armature, and textures? \nthe attachment is the only thing that needs them, so it can say \"hey this parameter of mine was toggled, so let's do this\"\n if the weapons own animator worked like that then the whole system of doing a parent constraint could be in-weapon too\n\"put this ball on your right hand, put this ball on your left, but this ball on your back or hip\"\n\nanimator inside says \"player grabbed the barrel with left hand(physbone_isgrabbed) , switch parent constraints and aim constraint to two-handed mode\"\n\ninside the gun's animator would also be a layer that says \"if gestureright = fist, shoot\" , as you (the creator) would put GestureRight, GestureLeft on it's layer parameters\n\n\nthis would also remove the need for things like VRlabs avatars 3.0 manager that merge FX and Parameters because they would be self-contained on the weapon/attachment/clothing\n\nI don't think this would be -too- hard to accomplish, it seems like something rather trivial to set in the SDK since avatars 3.0 and unity in general can do so many things. \nThis also helps your idea of a future \"player market\" because it makes things that are easier to sell to a player. \nEven moreso if you make it so that the parameters can be triggered without having to be added to the player's own FX, meaning all they have to do is add the attachment/weapon/clothing in unity, upload, and go.  \nI hope you consider this post, as it would make the process of sharing or selling creations much easier",
   "error": null,
@@ -96,11 +92,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-31T19:20:21.635Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions",
+    "avatars.accessories"
+  ],
   "title": "[Feature Request] Animators that receieve parameters for sub-meshes",
   "trendingScore": 2951.532534384921,
   "urlName": "feature-request-animators-that-receieve-parameters-for-sub-meshes",
@@ -119,7 +121,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

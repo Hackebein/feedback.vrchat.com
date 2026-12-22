@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b82c18008ab482b28273119",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-13T00:15:09.207592Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,7 +35,7 @@
         "alias": "Huge Cat",
         "aliasID": "65ba012ced6eefce4cea0f7d",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d507f53db80e7351083467a447bf5959.png",
+        "avatarURL": "https://canny-assets.io/images/da72c3b122f8b39ad9508eb5bda8c162.png",
         "created": "2017-03-13T16:41:51.683Z",
         "name": "owlboy",
         "serviceAccount": false,
@@ -580,6 +575,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-26T15:04:32.802Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'm doing a function that requires an OnTimer event and that activates to the interaction of an object. When you activate it the first time it works correctly, but after the first time it seems to be unpredictable the way it acts because sometimes it's activated immediately and sometimes it activates after a few seconds.\n\nJust to give you a practical example, I have a cube with OnInteract, an empty inside the cube with the OnTimer set to 10/15 seconds and another cube always inside the first cube. Now, the interact will activate the OnTimer gameObject and the OnTimer, after 10/15 seconds, will have to show the second cube. As I said before, the cube the first time is shown correctly, the times after it is activated immediately, and rarely it happened to me that it was activated after a few seconds, but not the time that I specified\n\nEDIT: I forgot to specify, I checked Reset on Enable on the timer",
   "error": null,
@@ -594,14 +590,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b82c18008ab482b28273119/293215289.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b82c18008ab482b28273119/507322523.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 63,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-04-12T18:41:49.930Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon",
+    "open-beta"
+  ],
   "title": "OnTimer doesn't work properly",
   "trendingScore": 2951.704533622685,
   "urlName": "ontimer-doesnt-work-properly",

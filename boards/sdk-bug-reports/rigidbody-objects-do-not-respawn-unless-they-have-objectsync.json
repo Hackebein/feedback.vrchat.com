@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e0031037c9637437ce39449",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:07:52.128594Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-23T03:14:11.265Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If a rigidbody object falls off the world and \"Object Behavior At Respawn Height\" is set to \"Respawn\" in the VRC_Scene Descriptor, it will not respawn unless it has a VRC_Object Sync component on it. In other words, unsynced physics objects do not respawn if they fall off the world. This affects things like Local Pickups that shouldn't be synced but can still fall off the world and be lost forever.\nIt should be noted that setting \"Object Behavior At Respawn Height\" to \"Destroy\" will still destroy an unsynced object, it is only respawning that doesn't work.",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e0031037c9637437ce39449/1463099628.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-12-23T03:14:11.265Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Rigidbody objects do not respawn unless they have ObjectSync",
   "trendingScore": 2951.684621076389,
   "urlName": "rigidbody-objects-do-not-respawn-unless-they-have-objectsync",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -85,7 +87,7 @@
       "alias": "Fortunate Swordtail",
       "aliasID": "65c28035ed6eefce4c4b50d2",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/104509521add4649707113852571df4f.png",
+      "avatarURL": "https://canny-assets.io/images/b436c853245a94065fcf4f236b850fdf.png",
       "companies": [],
       "name": "Krysiek",
       "urlName": null,
@@ -96,7 +98,7 @@
       "alias": "Average Loon",
       "aliasID": "65c28318ed6eefce4cbdb922",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/5e9e56b40ba74fb6413337fc4a41c034.png",
+      "avatarURL": "https://canny-assets.io/images/0d220b251bf4d112c09495188ae07ae0.png",
       "companies": [],
       "name": "Faxmashine",
       "urlName": null,

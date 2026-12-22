@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f2f8860489155684c038bf0",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T13:42:33.930660Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -89,7 +85,7 @@
         "alias": "Frozen Emu",
         "aliasID": "65c29c85ed6eefce4c8ccad4",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/02280587074a5f85ba0e7046d47d8008.png",
+        "avatarURL": "https://canny-assets.io/images/7160e8de58d81278f64ea5f230cba6d4.png",
         "created": "2018-08-21T16:09:13.064Z",
         "name": "Lyuma",
         "serviceAccount": false,
@@ -197,7 +193,7 @@
           "alias": "Frozen Emu",
           "aliasID": "65c29c85ed6eefce4c8ccad4",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/02280587074a5f85ba0e7046d47d8008.png",
+          "avatarURL": "https://canny-assets.io/images/7160e8de58d81278f64ea5f230cba6d4.png",
           "created": "2018-08-21T16:09:13.064Z",
           "name": "Lyuma",
           "serviceAccount": false,
@@ -221,6 +217,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-09T05:23:44.955Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Just being in some worlds with a 3.0 avatar causes extreme glitching in rapid succession. When looking at the debug menu, you can see the Grounded parameter is freaking out, between the values True and False.\nWe noticed it happens less on solid box mesh, apparently happening the most on mesh colliders. It can also happen on slopes such as stairs.\nIt also affects 2.0 avatars if you were glitching in a 3.0 and swap avatars. You need to rejoin to fix it.\nThis is a video showing the rapid flickering of the value and my model in-game.\nhttps://twitter.com/Zoidberg656Art/status/1292330563827896321?s=20",
   "error": null,
@@ -239,11 +236,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f2f8860489155684c038bf0/1788223725.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 54,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2020-08-11T05:26:11.383Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "3.0 Avatars Flicker While Standing.",
   "trendingScore": 2951.4997442328045,
   "urlName": "30-avatars-flicker-while-standing",

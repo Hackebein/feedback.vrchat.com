@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "655c1ab489d77d234c554aa3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-10T15:49:43.066570Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Daffodil yellow Reptile",
     "aliasID": "65c28a4bed6eefce4cd292eb",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/d38ffde58e38ff5c6b96a44db2e239d3.png",
+    "avatarURL": "https://canny-assets.io/images/63bfc117b72504db1ef446e1eb81e6d8.png",
     "created": "2021-02-24T06:04:01.493Z",
     "name": "kitlith",
     "serviceAccount": false,
@@ -132,7 +128,7 @@
         "alias": "Daffodil yellow Reptile",
         "aliasID": "65c28a4bed6eefce4cd292eb",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d38ffde58e38ff5c6b96a44db2e239d3.png",
+        "avatarURL": "https://canny-assets.io/images/63bfc117b72504db1ef446e1eb81e6d8.png",
         "created": "2021-02-24T06:04:01.493Z",
         "name": "kitlith",
         "serviceAccount": false,
@@ -219,7 +215,7 @@
         "alias": "Daffodil yellow Reptile",
         "aliasID": "65c28a4bed6eefce4cd292eb",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d38ffde58e38ff5c6b96a44db2e239d3.png",
+        "avatarURL": "https://canny-assets.io/images/63bfc117b72504db1ef446e1eb81e6d8.png",
         "created": "2021-02-24T06:04:01.493Z",
         "name": "kitlith",
         "serviceAccount": false,
@@ -299,6 +295,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-21T02:49:24.883Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Avatar SDK version 3.4.1\n\nReproduction Steps:\n\n1. Create a new Avatar project using the VCC. \n\n2. Select any GameObject and click \"Add Component\"\n\n3. Search for \"Impostor\", \"VRCImpostor\", or anything similar.\n\n4. Notice that the component doesn't show up.\n\nWorkaround:\n\n1. Go to \"Packages/VRChat SDK - Avatars/Runtime/VRCSDK/Plugins\" in the project view.\n\n2. Expand \"VRCSDK3A\"\n\n3. Drag and Drop \"VRCImpostorSettings\" onto a game object in the hierarchy or inspector\n\n4. Observe that you get the default unity inspector layout for the component, rather than the nice looking ones that VRChat creates.",
@@ -318,11 +315,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/655c1ab489d77d234c554aa3/301836072.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-11-04T21:06:49.775Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.impostors"
+  ],
   "title": "The VRCImpostorSettings component is Unsearchable and is missing an Editor",
   "trendingScore": 2951.339148880622,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "636b25e81b1c304f585d0408",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-13T19:36:14.014816Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Wineberry Leopard",
     "aliasID": "65c26da3ed6eefce4c4d098e",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/923068e7728e418e6065d38a1522d116.png",
+    "avatarURL": "https://canny-assets.io/images/7a6e8522d92de0383485dc6b1e65791f.png",
     "created": "2018-12-15T03:31:59.071Z",
     "name": "bd_",
     "serviceAccount": false,
@@ -120,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-09T04:00:40.141Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, debug information used to show current animator states in the in-game AV3 debug menu is captured as part of VRCSdkControlPanelAvatarBuilder3A.ValidateFeatures(), which is invoked prior to running avatar preprocessing hooks. As a result, if any avatar preprocessing hooks manipulate AV3 animator controller, these states show up as [UNKNOWN] in the in-game debug menu.\nThis debug state computation should be done after all preprocessing hooks are completed instead. Or, alternately, an API should be provided to recompute these values (it's possible to invoke ValidateFeatures from an editor script/preprocess hook as a workaround, but it's kind of obvious that this is not a supported API today)",
   "error": null,
@@ -135,14 +131,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/636b25e81b1c304f585d0408/271757086.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/636b25e81b1c304f585d0408/1840822926.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-09-11T23:19:59.258Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.descriptor"
+  ],
   "title": "Animator debug information needs to be captured after invoking preprocess avatar hooks",
   "trendingScore": 2951.438790656415,
   "urlName": "animator-debug-information-needs-to-be-captured-after-invoking-preprocess-avatar",

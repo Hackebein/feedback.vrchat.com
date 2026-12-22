@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "607b42b917eefa2cd168adb9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:59:05.419230Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -165,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-17T20:19:05.396Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In an object pool with objects with an UdonBehaviour inside, running TryToSpawn to get a Behaviour, then firing RequestSerialization on that Behaviour, will not fire that data - it's as if the Serialization never happened.\nIn addition, RPCs cannot be fired from recently-enabled object pooled Behaviours. (OnEnable -> fire an All RPC to self only is received locally if you are remote, and is never received by the owner even if they fire it).",
   "error": null,
@@ -182,11 +179,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-05-17T18:41:14.771Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Recently-Enabled Object Pooled UdonBehaviours Cannot Send or Receive Any Network Data (Serializations or RPCs)",
   "trendingScore": 2951.6223600281087,
   "urlName": "recently-enabled-object-pooled-udonbehaviours-cannot-send-or-receive-any-network",
@@ -205,7 +207,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -227,7 +229,7 @@
       "alias": "Celadon Mouse",
       "aliasID": "65c29d4ced6eefce4caa8109",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/3751386e1381b9d83830bc18d5d22ac8.png",
+      "avatarURL": "https://canny-assets.io/images/aace16c313f21050a572cc5d9c9a98f1.png",
       "companies": [],
       "name": "miner28_3",
       "urlName": null,
@@ -238,7 +240,7 @@
       "alias": "Wineberry Leopard",
       "aliasID": "65c26da3ed6eefce4c4d098e",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/923068e7728e418e6065d38a1522d116.png",
+      "avatarURL": "https://canny-assets.io/images/7a6e8522d92de0383485dc6b1e65791f.png",
       "companies": [],
       "name": "bd_",
       "urlName": null,

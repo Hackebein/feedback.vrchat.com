@@ -1,11 +1,5 @@
 {
   "_id": "68fe1970b218e43c2064c4b5",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.mobile-app",
-    "platforms.mobile.ios",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T15:15:47.705654Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +7,7 @@
     "alias": "Quicksilver Limpet",
     "aliasID": "65c2a326ed6eefce4c8a44f4",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/ccc52f53341d2f0baa63504b0e71b2fc.png",
+    "avatarURL": "https://canny-assets.io/images/a6b0b05c0b2e15640f4632826c6bbe84.png",
     "created": "2019-12-07T02:28:29.930Z",
     "name": "kurotu",
     "serviceAccount": false,
@@ -81,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-26T12:52:00.895Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Now iOS users can use their own Android avatars by auto conversion even when the avatar doesn't support iOS. However the iOS client shows error avatars for other players' avatars which don't support iOS. This means that users can't notice the avatar is not able to be seen by other players. It's inconsistent.\n\nIn my memory, closed beta client was able to show such Android avatars (Sorry, I forgot the build number). Please fix this issue to show Android avatar for iOS.\n\nBy this, iOS users can see more avatars and existing users don't have to re-upload lots of their avatars.\n\nRelated: https://feedback.vrchat.com/ios-mobile-beta/p/request-convert-avatars-for-ios-from-android-build-at-runtime-as-well-as-worlds\n\niOS: Build 1726\n\nJapanese summary:\n\nClosed BetaではAndroid対応でiOS非対応のアバターも自動変換によって表示することができていた。正式リリースではエラーアバターが表示されるようになってしまったので直してほしいという不具合報告。\n\n自分のAndroidアバターは表示できるのに他人のAndroidアバターは表示できないという不整合が発生しており、自分のアバターが他人から見えないことに気づくことができない問題もある。",
@@ -97,14 +92,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fe1970b218e43c2064c4b5/919463418.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fe1970b218e43c2064c4b5/945743026.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-10-27T14:48:55.434Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.mobile-app",
+    "platforms.mobile.ios",
+    "avatars.upload-performance"
+  ],
   "title": "Android avatars not converted for iOS at runtime",
   "trendingScore": 2951.2478349702383,
   "updatedBy": "5deb0e4d299b3347978ea6a2",

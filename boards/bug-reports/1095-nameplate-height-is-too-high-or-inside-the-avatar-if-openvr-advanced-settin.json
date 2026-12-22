@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "60a5a5b82a39154bacf89709",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T14:16:16.383969Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-19T23:56:40.344Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The position of the nameplate height is either too high or too low (inside the avatar), depending on OpenVR Advanced Settings placespace mover height before calibration.\nSteps to reproduce:\n- Be in full body tracking\n- Use playspace mover to move up (or move downwards), or have a miscalibrated playspace floor height\n- Calibrate avatar\n- Reset playspace or playspace move back to have feet properly on the floor\nObserved:\n- Other players in the instance will see the nameplate way above the avatar, or inside the avatar",
   "error": null,
@@ -94,11 +89,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-19T23:56:40.344Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "[1095] Nameplate height is too high or inside the avatar if OpenVR Advanced Settings playspace is moved up or down before calibration",
   "trendingScore": 2953.894137629438,
   "urlName": "1095-nameplate-height-is-too-high-or-inside-the-avatar-if-openvr-advanced-settin",

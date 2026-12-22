@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "636680567d604f0b55afa4f2",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T15:55:04.004977Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-05T15:25:10.286Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I’m WD-ON and have a few Contact systems. Some are set up by default with the Sender/Receiver not touching—value of 0–while others are set up with the Sender/Receiver pair superimposed, for a default value of 1.\nWhen the avatar is freshly reset, there’s no problem. Everything works perfectly (even getting in and out of stations, which used to be a problem!). However, when I change worlds, all my Contact systems that are 1 by default get stuck (iirc they get stuck at 1, but they definitely get stuck). The ones that were 0 by default are fine, they keep working.\nPlease fix this so I don’t have to figure out some crazy hacky way to arrange my affected Contact systems so they’re 0 at default instead. They really will not work as well that way around x(",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-11-05T15:25:10.286Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "[Bug] Contact Float Parameter Default Values Must Be 0, Not 1, To Survive World Swap",
   "trendingScore": 2951.5043145535715,
   "urlName": "bug-contact-float-parameter-default-values-must-be-0-not-1-to-survive-world-swap",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -85,7 +87,7 @@
       "alias": "Arctic lime Zebra",
       "aliasID": "65c279aded6eefce4c46a77a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/938abe7718cafd35c7a4ba08125bae2b.png",
+      "avatarURL": "https://canny-assets.io/images/ae5b53330d53775856f8f55ba0f0f1d6.png",
       "companies": [],
       "name": "Fizzytaco",
       "urlName": null,

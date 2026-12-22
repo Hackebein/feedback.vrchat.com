@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66a57e935627324851e00945",
-  "aiCategories": [
-    "loc.pc-client",
-    "open-beta",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-08-01T16:36:20.031428Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -292,7 +287,7 @@
         "alias": "Unlikely Emu",
         "aliasID": "65c282bbed6eefce4caf92a4",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/89711696e2b573a62aea01cebfa51e8a.png",
+        "avatarURL": "https://canny-assets.io/images/8527eb8bb480eec96e83dfb680229380.png",
         "created": "2020-12-06T23:21:09.190Z",
         "name": "Smash-ter",
         "serviceAccount": false,
@@ -714,6 +709,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-27T23:11:15.247Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "My constraint-based clone system \"Dextro's Clone System for VRChat\" or \"DexClone\" (https://dextrovr.gumroad.com/l/DexClone) is encountering issues with conversion to VRC Constraints in the current Open Beta.\n\n-Upon toggling on the constrained \"clone\" avatar, the VRChat client hitches significantly, and continues to hitch on each toggle off or on again\n\n-One (optional) feature of the system is to record a small animation and play it back on your avatar. In the Beta attempting to use this feature absolutely destroys performance, throwing the clone avatar around and dropping to 2 FPS.\n\n-Another option on the system is to \"mirror\" your clone by scaling it -1 along the X axis, and copying the local position and rotation to that -1 scaled space. In the Beta this causes all of the clone's limbs to contort and spasm out.\n\nVideo of broken behavior in 1482:\n\nhttps://cdn.discordapp.com/attachments/1164113725817638963/1266893869149192213/2024-07-27_17-47-24.mp4?ex=66a6ce5c&is=66a57cdc&hm=dfa88f50fd9fb0e4fa7dda724e37f965e51b09ddb81b77d7421f8b1fa7b7788b&\n\nVideo of correct behavior in Live (1472):\n\nhttps://cdn.discordapp.com/attachments/1164113725817638963/1266893883988770846/2024-07-27_17-50-51.mp4?ex=66a6ce5f&is=66a57cdf&hm=e219a3145ebb11f3601c1c269d66c0471e981524b3f5929c69904f47f88eb127&\n\nAvatar used to test: avtr_6427893a-ad1a-4106-993c-62621a56ce23\n\nIt should be noted that while, yes, this system does use a *lot* of constraints for the recording and playback feature, only about 150 of them are actually enabled on any given frame. Since stock Unity constraints seem to handle it just fine, pegged to 165 FPS on my system, I would not consider VRC constraints more performant at 2 FPS.",
@@ -730,14 +726,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66a57e935627324851e00945/250499222.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66a57e935627324851e00945/2005453334.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-31T19:50:43.622Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "open-beta",
+    "avatars.dynamics"
+  ],
   "title": "[1482] VRC Constraints performance issues and broken behavior with clone systems",
   "trendingScore": 2954.810054795034,
   "updatedBy": null,

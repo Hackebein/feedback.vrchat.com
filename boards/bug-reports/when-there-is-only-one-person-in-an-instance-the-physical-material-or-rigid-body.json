@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "609615f4f171910c8c6beab0",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-14T11:50:34.307367Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-08T04:39:16.335Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version:\nVRChat 2021.2.1\nDescription of the bug:\nWhen there is only one person in an instance, the physical material or rigid body behaves incorrectly.\nAs an example, a ball hit in the world of YAKYUBAN (baseball) does not fly correctly when alone. (It doesn't increase the distance, and it doesn't roll when you hit a falling ball.)\nIt works correctly when there is more than one person in the instance.\nSteps to reproduce (how did you encounter the bug?):\nCompare the case where batting is done in this world with one person in the instance and the case where batting is done with multiple people in the instance.\nhttps://vrchat.com/home/world/wrld_f98e3979-d9d6-4764-b9a4-e5dbcedc83d5",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/609615f4f171910c8c6beab0/827193072.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-08T04:39:16.335Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "When there is only one person in an instance, the physical material or rigid body behaves incorrectly.",
   "trendingScore": 2951.6236816617065,
   "urlName": "when-there-is-only-one-person-in-an-instance-the-physical-material-or-rigid-body",

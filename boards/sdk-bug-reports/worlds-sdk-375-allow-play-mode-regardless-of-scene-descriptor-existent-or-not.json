@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67590d88c208a52fca3798f9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim"
-  ],
   "aiTaggedAt": "2026-06-14T03:13:44.649251Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Maximum Otter",
     "aliasID": "65c2824ced6eefce4c9ed3d3",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/de46ef2ba41f1cbe3ddfc0f1ab1a1454.png",
+    "avatarURL": "https://canny-assets.io/images/861b9974fbb9c1dc143af54eebba09a2.png",
     "created": "2021-02-13T20:54:20.099Z",
     "name": "BluWizard",
     "serviceAccount": false,
@@ -93,7 +89,7 @@
         "alias": "Inquisitive Pinniped",
         "aliasID": "65c26da3ed6eefce4c4d076c",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d918f5784a32f1e4ae416808c4ef9e9b.png",
+        "avatarURL": "https://canny-assets.io/images/b53a212951dfc659e9749e61d9874e2b.png",
         "created": "2020-08-11T00:07:19.781Z",
         "name": "Jar",
         "serviceAccount": false,
@@ -199,6 +195,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-11T03:56:56.480Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "As of the latest SDK, I can no longer debug certain things, or go into Play Mode, WITHOUT a Scene Descriptor added into the Scene. This was previously possible in earlier versions of the SDK.\n\nI know you are begging the user to use ClientSim, but please allow Play Mode to work without a Scene Descriptor. Just simply disable ClientSim when there's no Scene Descriptor in the current Scene. Simple as that. Just allow Play Mode and change the error to say \"There's no Scene Descriptor. ClientSim will not operate.\"\n\nReason being is that I use a blank World Project for debugging things that are unrelated to Udon or the World itself, such as testing Particles and Vertex Shader effects.\n\nI will also echo that even **Disabling ClientSim manually STILL BLOCKS Play Mode.**\n\nPlease fix this. Attached is a screenshot of the Error that will always appear when attempting Play Mode without a Scene Descriptor, and ClientSim settings.",
@@ -221,11 +218,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67590d88c208a52fca3798f9/706107485.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-05-30T18:51:40.402Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim"
+  ],
   "title": "[Worlds SDK 3.7.5] Allow Play Mode regardless of Scene Descriptor existent or not.",
   "trendingScore": 2951.285909302249,
   "updatedBy": "60283c7c4c9a9639a694c668",

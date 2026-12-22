@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "682cf89636bfcfc72a9fd641",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:37.573945Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-20T21:48:06.554Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "- vrc_AvatarV3SittingLayer2 (the cross-legged sitting pose) has an extra (unneeded?) VRC Animator Temporary Pose Space for v2 avatars.\n\n- vrc_AvatarV3SittingLayer (the default sitting pose) does not have this.\n\n- It Enters Pose Space but there is no Exit downstream.\n\n- Could it be unneeded? Or is vrc_AvatarV3SittingLayer actually missing this?\n\n- If this is needed, should it connect to RestoreTracking instead to Exit Pose Space?",
@@ -99,11 +95,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/682cf89636bfcfc72a9fd641/347878177.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-27T18:56:44.418Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.descriptor"
+  ],
   "title": "[Avatar SDK] Animation controller vrc_AvatarV3SittingLayer2 has an extra (unneeded?) VRC Animator Temporary Pose Space for v2 avatars",
   "trendingScore": 2951.2867935962304,
   "updatedBy": null,
@@ -123,7 +125,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

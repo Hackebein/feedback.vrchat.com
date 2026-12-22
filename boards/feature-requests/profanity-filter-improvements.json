@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "661ab477c1478dbdfab96632",
-  "aiCategories": [
-    "loc.website",
-    "loc.in-world",
-    "web.profiles",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-13T11:51:11.171499Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-13T16:36:07.311Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This is a follow-up from the canny that was recently closed:\n\nhttps://feedback.vrchat.com/website/p/amazing-is-banned-word-in-bio\n\nI believe that the root problem has not been resolved. After thinking it over, I have a potential long-term solution to suggest.\n\nIn VRChat, we see many bios, avatar/world descriptions, group descriptions, and chatboxes containing offending words. \n\nThat said, we also know that the actual profanity filter is not perfect; it flags legitimate words, and many people don't understand why their bios/descriptions get messed and think it's a bug.\n\nSo first, I think both the VRC clients and the website need more transparency when this is happening. Let us know when we use forbidden words instead of mixing them together. This could be a simple error message.\n\nLong Term Solution:\n\nVRChat may benefit of an option to toggle bad language visibility, aka a Profanity Filter setting! When enabled, which could be the default state, words that matches the profanity rules get replaced with **** or ♥♥♥♥ or [REDACTED] or something that clearly indicate that this word is not allowed. Ideally, the profanity filter may enforce bios, avatars and worlds descriptions, groups descriptions and even chatbox messages.\n\nWhen disabled, the profanity filter does not filter anything so bad language can be seen in both VRC clients and VRC website.",
@@ -100,11 +95,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/661ab477c1478dbdfab96632/757886144.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-13T16:36:07.311Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "loc.in-world",
+    "web.profiles",
+    "client.chatbox"
+  ],
   "title": "Profanity Filter Improvements",
   "trendingScore": 2951.189184293632,
   "updatedBy": "60c0e22718009c104862d5bc",

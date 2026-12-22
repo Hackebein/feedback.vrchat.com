@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5db2e30f4061d41d3f11a60d",
-  "aiCategories": [
-    "loc.in-world",
-    "social.instances"
-  ],
   "aiTaggedAt": "2026-06-15T07:57:24.831306Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,7 +35,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-10-25T11:57:03.192Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When requesting an invite to a friend in an Invite Only (or Friends Only) let the sender know if the creator of the instance can invite you or not.\n\nLike, if my friend is in a Friends Only world, where i don't have the host of the instance in my friends list from, let me know that i don't have them on my friends list, so i won't be able to join.\n(Maybe let me know the name of the user who created the instance, just a maybe)\n\nor when my friend is in an Invite Only (not Invite+) and i request an invite off of them, but the instance isn't hosted by them, let me know about it, and give them the option to forward it to the instances creator to invite me instead, so i won't bother my friend with invites when i try to send them, but aren't aware of them being in an instance i simply can't join cause of Friends Only (when i don't have the creator of the instance as a friend) or invite Only (when my friend didn't create the instance themselves).",
   "error": null,
@@ -92,11 +89,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 63,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-10-25T11:57:03.193Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.instances"
+  ],
   "title": "When requesting an invite to a friend in an Invite Only (or Friends Only) let the sender know if the creator of the instance can invite you or not.",
   "trendingScore": 2951.6599305324075,
   "urlName": "when-requesting-an-invite-to-a-friend-in-an-invite-only-or-friends-only-let-the",

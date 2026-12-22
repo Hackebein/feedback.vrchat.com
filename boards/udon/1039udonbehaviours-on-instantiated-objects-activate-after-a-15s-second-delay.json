@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6008574882da0879fad8fdc1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:11:47.718444Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -281,6 +277,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-20T16:16:08.444Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since this update, UdonBehaviours on instantiated objects seem to be inactive for 1.5 seconds rendering any time-sensitive functions on the object broken.\nThe missiles on my aircraft prefab/worlds are affected by this, because they now take 1.5s to start homing in on their target after firing, which is a very long time for a short-range missile.\nIf the aircraft's target changes in those 1.5s it takes the new(wrong) target because it can only read the target in Start()\nTest world:\nvrchat://launch?ref=vrchat.com&id=wrld_39a158bf-4899-4065-8696-e369b9f98d79\nHere we have a button to instantiate a cube. The cube is white. The cube has an UdonBehaviour with a Start() function to make change it to a red material.\nThe instantiated cubes take around 1.5 seconds to turn red.",
   "error": null,
@@ -296,14 +293,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6008574882da0879fad8fdc1/1902796559.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6008574882da0879fad8fdc1/1349566749.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-02-02T22:21:11.171Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1039]Udonbehaviours on Instantiated objects activate after a 1.5s second delay",
   "trendingScore": 2951.63549015873,
   "urlName": "1039udonbehaviours-on-instantiated-objects-activate-after-a-15s-second-delay",

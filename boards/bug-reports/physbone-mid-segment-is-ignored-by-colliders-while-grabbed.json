@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67195e81efc5e3b85bb814c2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T00:30:58.132260Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-23T20:37:21.265Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "While grabbing a Physbone, Physbone colliders are ignoring its capsule segment as if the setting \"Bones As Sphere\" was enabled on the collider.\n\nSee attached video:\n\nOn my left hand I added two colliders for the Physbone on my right hand.\n\nThe upper collider has the \"Bones As Sphere\" option unchecked.\n\nThe lower collider has the \"Bones As Sphere\" option checked.\n\nWhile not grabbing the Physbone it behaves as expected and is colliding with it's middle segment.\n\nWhen I grab the Physbone with my left hand it is only colliding on it's end point, which I would expect only if I had the \"Bones As Sphere\" option checked on the upper Physbone.",
@@ -107,11 +104,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67195e81efc5e3b85bb814c2/229219184.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-10-24T15:21:11.624Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Physbone mid segment is ignored by colliders while grabbed",
   "trendingScore": 2951.3414707010584,
   "updatedBy": null,

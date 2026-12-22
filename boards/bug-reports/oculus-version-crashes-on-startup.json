@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f0895422b92dc0493f207c4",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T00:11:06.987310Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -173,6 +168,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-10T16:20:18.152Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Version: 2020.3.1:950\nDescription of the bug:\nOculus version of VRChat, version 2020.3.1:950 crashes on startup.\nShows loading bar, as in the attached picture, for a few seconds before disappearing.\nNo crash log is generated. Crashes even in desktop mode.\nTalked about it with 2 friends of mine who also have Oculus Rift and they experience the exact same issue. Other reports on the Discord are the same.\nSteps to reproduce (how did you encounter the bug?):\nStart via Oculus launcher or otherwise.\nAny extra files? (output logs, screenshots):\nSee attachments. No crash log generated.",
   "error": null,
@@ -193,11 +189,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f0895422b92dc0493f207c4/272107321.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-07-13T23:25:28.862Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.settings"
+  ],
   "title": "Oculus version crashes on startup",
   "trendingScore": 2951.663420715939,
   "urlName": "oculus-version-crashes-on-startup",

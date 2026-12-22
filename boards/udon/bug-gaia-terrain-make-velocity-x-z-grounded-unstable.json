@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "60b3e0a30ed3842dac9fd2df",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "sdk.udon",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-16T05:56:26.379418Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-30T18:59:47.924Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When 3.0 avatar stand on that type of terrain in Udon World, the Velocity X & Z change without moving direction causing the model to vibrate because the blend tree blend between still and walk really fast.\nWalking animation are affected as well.\nWith my naked eye I saw the value go up to +-0.05. It might depend of the map movement speed, how far we are from the origin or other factor ? \n\nCan't say, but the common factor was Udon, terrain & vehicule.",
   "error": null,
@@ -60,11 +55,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-30T18:59:47.925Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "sdk.udon",
+    "avatars.fbt"
+  ],
   "title": "[BUG] Gaia terrain make Velocity X, Z & Grounded unstable",
   "trendingScore": 2951.620436226852,
   "urlName": "bug-gaia-terrain-make-velocity-x-z-grounded-unstable",
@@ -83,7 +85,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

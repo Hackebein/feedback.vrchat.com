@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "650f02f0bf37675a647e3bd4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T20:00:55.128825Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Wild strawberry Canidae",
     "aliasID": "65c26ed9ed6eefce4c854f57",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/032f03ba3dc3b6cd930c4d97ab158ee5.png",
+    "avatarURL": "https://canny-assets.io/images/438b91631076fbf2110e3c0d3ddf3089.png",
     "created": "2020-02-19T02:48:52.222Z",
     "name": "anatawa12",
     "serviceAccount": false,
@@ -161,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-23T15:23:28.075Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In VRCSDK 3.3.0, timeout for uploading contents are only 30 seconds.\n\nPlease extend the timeout period for uploading contents.\n\nBecause of short timeout period, contents creators with low-speed internet users cannot update contents with VRCSDK 3.3.0.\n\nSome user has low speed internet around 1Mbps for upload speed.\n\n(It's not rare to have much lower speed in download so most users with 1Mbps upload have more speed for downloading, at least in Japan.)\n\nUnder 1Mbps connection, with 30 seconds, we can only upload 3.75Mbytes.\n\nMany avatars and almost all worlds are more than 3.75Mbytes, so I think this is too short.\n\n(As far as I know, in VRCSDK 3.2.0, we can spend more than 10 min to upload contents.)",
@@ -180,11 +177,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/650f02f0bf37675a647e3bd4/485576957.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-10-13T00:16:33.098Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Upload timeout in VRCSDK 3.3.0 is too short.",
   "trendingScore": 2951.4318982208997,
   "updatedBy": null,

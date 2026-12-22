@@ -1,9 +1,5 @@
 {
   "_id": "69bcc3a1e7d3886be986bfab",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-07-27T21:20:38.935565Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-20T03:48:49.285Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I was playing the Suika game and streaming some music over VRCDN.\n\nThen suddenly my Internet connection became very unstable.\n\nMy stream stopped, and while I was trying to figure out what was wrong with it, I got the \"connection to VRChat timed out\" message.\n\nAfter a couple retries a managed to get back into the world, but the game was not functioning - all players and their games were frozen, their avatars weren't loading, and as I noticed later, the persistence data hadn't loaded either (I had only 1 Melbux instead of 425 billion).\n\nAfter half a minute I got another \"connection timeout\" message and rejoined the world again. This time it was working, but very sluggish, and my persistence data didn't restore - it was gone at this point.\n\nHere's a recording of all of this happening:\n\nhttps://youtu.be/rL3wOgvS0rQ\n\nAlso attaching the log file and two screenshots: the first shows that I had 425B Melbux before the disconnection, and second shows me having only 1 after rejoining.",
@@ -147,20 +144,25 @@
   ],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 9,
+  "maxScore": 11,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69bcc3a1e7d3886be986bfab/1419399346.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69bcc3a1e7d3886be986bfab/1010361506.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 9,
+  "portalFields": [],
+  "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-03-23T15:16:25.585Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "Connection issues can wipe your persistence data",
-  "trendingScore": 2968.272096266653,
+  "trendingScore": 2968.78896140813,
   "updatedBy": null,
   "urlName": "connection-issues-can-wipe-your-persistence-data",
   "viewerIsAuthor": false,
@@ -173,6 +175,28 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "625692fb86e19b6857d73248",
+      "alias": "Plum Crow",
+      "aliasID": "65c36fe9ed6eefce4ca2de63",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/307d3556492abeffdd19672da0ab5d42.png",
+      "companies": [],
+      "name": "flower_elf",
+      "urlName": null,
+      "voteID": "6af6f2e8a5c66397892c5973"
+    },
+    {
+      "_id": "643a163c4841a3092345f4a3",
+      "alias": "Tangerine Warbler",
+      "aliasID": "65c28339ed6eefce4cc2dd86",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/fdd04b3396582653663332348d64be37.png",
+      "companies": [],
+      "name": "DnutCfe-Obscura",
+      "urlName": null,
+      "voteID": "6af689a654bfbdee4572ed6c"
+    },
     {
       "_id": "67ad43caa208a6b8e7799a0e",
       "alias": "Rear Canid",

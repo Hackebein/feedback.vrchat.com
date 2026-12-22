@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e778b4ba9de0b297d1f6bac",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:36.085311Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -206,6 +202,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-03-22T15:59:07.831Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Test world wrld_da18de08-ec10-4405-82ee-e8db04cfa5fe\nWorld contains a Udon Behaviours on an object that is a child of one other object\nThe only thing this Behaviour does is log to the console a single message on Start()\nExpected:\n\"GRAPH AAAAAAAAAA\" logged in the game console\nActual:\nThe Behaviour doesn't log anything, indicating that it failed to run.\nMoving the object such that it is on the scene root, allows the message to be logged to the ingame console.\nThis issue occurs ingame only, this works fine in the editor\n\nVRCSDK3-2020.03.21.12.04\nUDONSDK-2020.03.21.12.24",
   "error": null,
@@ -224,11 +221,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e778b4ba9de0b297d1f6bac/1306202956.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-09-18T23:59:07.236Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[906] Behaviours on GameObjects that are children of other GameObjects fail to Initialise",
   "trendingScore": 2951.6524910218254,
   "urlName": "906-behaviours-on-gameobjects-that-are-children-of-other-gameobjects-fail-to-ini",

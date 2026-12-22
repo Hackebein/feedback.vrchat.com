@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ef7c03d2cd6743f7440a3be",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:53:37.436334Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-27T21:55:09.014Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In many graph languages these days, they include a \"portal\" feature to help with unwieldy, complex, and long graphs. \n\nWith the new addition of groups, it is very useful for organizing complex graphs, however, the issue arises when you want to use outputs of these groups to other groups or sections of functionality. This would in effect create long and unsightly noodle connections which are hard to manage, harder to read, harder to understand, and more error prone because of that. If you have to ask yourself, \"what is this connecting to?\", because it's off of the screen, it's a bad sign.\n\nPortals solve these issues by allowing the output of one node to effectively enter a \"portal\", and it can connect to the same named exit portal which then connects to a nodes input, all while hiding the noodle and at the same time telling you which portal it is, thus allowing you to know where it's coming from without following a really long noodle connection.\nIn my opinion, Gaea did it the best, as can be seen below.",
   "error": null,
@@ -58,11 +55,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-06-27T21:55:09.014Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Udon graph portals - For organizing complex graphs",
   "trendingScore": 2951.6657381498017,
   "urlName": "udon-graph-portals-for-organizing-complex-graphs",
@@ -81,7 +83,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

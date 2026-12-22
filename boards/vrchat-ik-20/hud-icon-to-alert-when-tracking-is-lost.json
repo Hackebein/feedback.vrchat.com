@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64cc3a0d5a8ba50951aa1afa",
-  "aiCategories": [
-    "loc.hud",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:20:40.801625Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Heliotrope Toucan",
     "aliasID": "65c2ce58ed6eefce4c18485e",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/24a63d10a070698b3005f310606a5c0a.png",
+    "avatarURL": "https://canny-assets.io/images/a036acd2a76cd4ec41a8e5dde1aea45e.png",
     "created": "2020-09-02T18:27:32.786Z",
     "name": "Libes",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-03T23:36:45.292Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "With the “Freeze Trackers on Disconnect” feature, when a tracker freezes it may be difficult for users to notice their tracker is drifting.  Previously when a tracker would drift, the tracker would fly away, being very noticeable that it was having difficulty being seen.  An opt in HUD element that only appears when a tracker losing tracking or something similar to that may be nice to have to avoid situations where you lose tracking without realizing.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64cc3a0d5a8ba50951aa1afa/479942591.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-03T23:36:45.293Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.hud",
+    "avatars.fbt"
+  ],
   "title": "HUD Icon to alert when tracking is lost",
   "trendingScore": 2951.448182278439,
   "updatedBy": null,

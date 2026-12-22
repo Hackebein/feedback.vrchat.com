@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e6127bcb4ffac1f3cee11e0",
-  "aiCategories": [
-    "loc.website",
-    "web.worlds",
-    "web.profiles"
-  ],
   "aiTaggedAt": "2026-06-15T17:46:16.118161Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +156,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-03-05T16:24:28.807Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When searching for worlds or users on the website the first request is always (searching for tutorial word in worlds used as an example):\n\n\"&search=tutorial&n=12&sort=popularity&order=descending\"\n\nThen when you press the arrow to load more worlds it jumps to:\n\n\"&search=tutorial&n=12&sort=popularity&order=descending&offset=24\"\n\nIn this search the search has been offset by 24 instead of 12 like it should be skipping over 12 worlds that should be included in the search.\n\nAs well as for the fact that the search for tutorial only has 21 results meaning trying to load more just does nothing.",
   "error": null,
@@ -181,11 +177,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e6127bcb4ffac1f3cee11e0/812123360.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-03-09T21:41:54.126Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.worlds",
+    "web.profiles"
+  ],
   "title": "Search getting offset wrong hiding worlds/users from search",
   "trendingScore": 2951.6801845535715,
   "urlName": "search-getting-offset-wrong-hiding-worldsusers-from-search",
@@ -204,7 +206,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -270,7 +272,7 @@
       "alias": "Probable Elk",
       "aliasID": "65c2756eed6eefce4c9639c6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+      "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
       "companies": [],
       "name": "Tony_Lewis",
       "urlName": null,

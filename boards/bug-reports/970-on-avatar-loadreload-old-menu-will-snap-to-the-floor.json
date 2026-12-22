@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f2e38f98464150716fffc3f",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:07:43.174537Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,7 +35,7 @@
         "alias": "Likely Yak",
         "aliasID": "65c28070ed6eefce4c542d22",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/ff48cf2cbcaf49bf4a11d9a23934f7d0.png",
+        "avatarURL": "https://canny-assets.io/images/f99f93bb55541e875986b924283e650c.png",
         "created": "2020-06-13T11:53:30.473Z",
         "name": "-WildCat-",
         "serviceAccount": false,
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-08T05:32:41.405Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Description:\nJust to clarify this is the older style square menu, not the new flick menu.\nChanging certain settings or changing avatars can result in the position of the menu snapping to under the ground.\nEasiest reproduction steps:\n1. Open the Safety menu \n2. Open performance options\n3. Press Okay.\n4. Your avatar will reload and the menu position will now be in the ground.\nNote: This appears to be a continuation of a previous issue where if you are changing avatars and have the menu open it will alter the menu position. Now it just shoves it into the floor instead of staying up at close to eye level.",
   "error": null,
@@ -95,11 +91,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-08T05:32:41.405Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "client.settings"
+  ],
   "title": "[970] On avatar load/reload, old menu will snap to the floor",
   "trendingScore": 2951.657616987434,
   "urlName": "970-on-avatar-loadreload-old-menu-will-snap-to-the-floor",

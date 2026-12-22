@@ -1,10 +1,5 @@
 {
   "_id": "68f5383d32810fb88b550bec",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-10T16:04:07.199016Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +7,7 @@
     "alias": "Vervain Falcon",
     "aliasID": "65c291bded6eefce4cf7d1c9",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/8d81cbc0223ea27f01194fd52bac1587.png",
+    "avatarURL": "https://canny-assets.io/images/c490447619bb5b97eb56328b14d89423.png",
     "created": "2021-07-14T08:21:21.138Z",
     "name": "BobyStar",
     "serviceAccount": false,
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-19T19:13:01.005Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There currently isn't a way to check how much data a local user's persistence data takes up in the PlayerData or PlayerObject data 100kb limits on the server. We could manually count the bytes, however, it's noted in the docs that VRChat uses a compression format meaning the final size is unknown compared to the raw byte size: https://creators.vrchat.com/worlds/udon/persistence/#limitations\n\nFunctions like `Networking.GetPlayerDataCompressedSize()` and `Networking.GetPlayerObjectDataCompressedSize()` would help with worlds storing large sets of data by returning a byte count of the compressed file size for specifically the local player. This would also be better than manually counting due to other unknown extra information that may be appended on the data.",
@@ -50,14 +46,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68f5383d32810fb88b550bec/1657922870.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68f5383d32810fb88b550bec/2129516278.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-10-19T19:13:01.005Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.persistence"
+  ],
   "title": "Add Persistence Get Final Size Function",
   "trendingScore": 2951.2512783802567,
   "updatedBy": "60ee9e81572cc51ad4e847e6",

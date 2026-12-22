@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "656afb2bb051bdf7585fc3f1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T20:00:43.123928Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-02T09:38:51.589Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Whenever I set up the albedo with a defined alpha channel in the shader, does not actually makes it transparent or translucent. Instead, gets replaced with either infinite padding (Transparent) or remains unchanged (Translucent) if the image is set to \"Alpha is Transparency\" in the image options. It acts just like an opaque shader.\n\nThis is a demonstration of the alpha channel transparency issue: https://drive.google.com/file/d/1xad_QD6_bHXvPhaDnhBxPCnZ8RSBTauL/view?usp=sharing",
@@ -97,11 +94,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-02T09:38:51.589Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Standard Lite Albedo (RGB) Transparency (A) does not work when using texture with alpha channel",
   "trendingScore": 2951.4207909771826,
   "updatedBy": "6511e6ce69f4fe322deeb2de",
@@ -121,7 +123,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

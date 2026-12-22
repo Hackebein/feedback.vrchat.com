@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65eca29ae2653a00c8357dab",
-  "aiCategories": [
-    "loc.website",
-    "web.home"
-  ],
   "aiTaggedAt": "2026-06-13T23:03:43.283121Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -155,6 +151,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-09T17:55:38.725Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue\n\nAnnouncement images currently do not scale properly, due to the use of `<img />`. Instead, `background-image` on the parent DIV should be used, alongside `aspect-ratio` in portrait mode.\n\n# Problematic Code Example\n\n- Landscape\n\n```\n\n<div class=\"col-12 col-sm-6 col-md-6 col-lg-5 col-xl-5 d-none d-sm-block\">\n\n<img src=\"https://api.vrchat.cloud/api/1/file/file_f400a4ff-aed6-4b81-a02f-db4c832a3db4/1/file\" class=\"css-rlkrvh efpyl680\">\n\n</div>\n\n```\n\n- Portrait\n\n```\n\n<div class=\"col-12 d-sm-none\">\n\n<img src=\"https://api.vrchat.cloud/api/1/file/file_f400a4ff-aed6-4b81-a02f-db4c832a3db4/1/file\" class=\"css-rlkrvh efpyl680\">\n\n</div>\n\n```\n\n# Fixed Code Example\n\n- Landscape\n\n```\n\n<div class=\"col-12 col-sm-6 col-md-6 col-lg-5 col-xl-5 d-none d-sm-block\" style=\"background: no-repeat center url('https://api.vrchat.cloud/api/1/file/file_f400a4ff-aed6-4b81-a02f-db4c832a3db4/1/file'); background-size: cover;\"></div>\n\n```\n\n- Portrait\n\n```\n\n<div class=\"col-12 d-sm-none\" style=\"background: no-repeat center url('https://api.vrchat.cloud/api/1/file/file_f400a4ff-aed6-4b81-a02f-db4c832a3db4/1/file'); background-size: cover; aspect-ratio: 16/9;\"></div>\n\n```\n\n# Explanation\n\n- Not all rendering engines handle `<img />` sizing the same way as `<div />`; In WebKit, for example, a height of `100%` inside a flex-item causes the flex-item the image is within to **scale to the height of the parent container.** The image is sizing to *100% the parent container and not the immediate parent which it is within.*\n\n- DIVs however scale normally, and, for the seemingly desired implementation (image fills DIV, DIV is height of announcement in landscape and the width of the announcement in 16:9 in portrait), setting the `background` property with a separate `background-size` is preferable.\n\n- In this case, in both landscape and portrait, setting the `background` property of the DIVs, which originally contained the image, to `no-repeat center ('image-url')` ensures that they display the image as their background, center-aligned.\n\n- Setting the `background-size` to `cover` ensures that the image scales to fill the container **without** resizing it. This property cannot be set in the combined `background` property for compatibility reasons.\n\n- **In portrait mode**, setting the `aspect-ratio` property of the DIV containing the image to `16/9` allows the browser to intrinsically set its `height` to 9/16ths its `width`. Without this the image has a height of `0`.\n\n- **In both cases, the **`<img />`** is removed entirely, as it is not needed.**\n\n# Environment\n\n- macOS Sonoma\n\n- Safari 17.3 (19617.2.1.11.3)\n\n- WebKit\n\n# Attachments\n\n- Before and after pictures of an announcement, displaying both the problem, and the results of the fix.",
@@ -179,11 +176,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65eca29ae2653a00c8357dab/1101731516.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-04-09T17:52:45.834Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.home"
+  ],
   "title": "Announcement Images Improperly Scaled Due To <img />",
   "trendingScore": 2951.3977423544975,
   "updatedBy": "5a9b3ad0f5e0532e3ea468be",
@@ -203,7 +205,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -225,7 +227,7 @@
       "alias": "Enthusiastic Mole",
       "aliasID": "65c27aabed6eefce4c6e02cb",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/8aee18f5605398cf18651c74365ef7d3.png",
+      "avatarURL": "https://canny-assets.io/images/cb56bc90e027d7b93da6a108fd036516.png",
       "companies": [],
       "name": "kawashirov",
       "urlName": null,

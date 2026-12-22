@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67ec627338b34ae7eee2db59",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T23:33:54.380144Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -397,6 +392,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-01T22:02:27.847Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "-Issue began on 4/1/2025 AEST.\n\n-The \"Error\" avatar is displayed in local testing(see img1)\n\n-However, the correct avatar is displayed in the player's profile.(see img1)\n\n-The \"Error\" avatar is unable to use VRCStations.\n\n-A similar situation has happened numerous times before, but it is solved by either launching VR Chat in steam (not local testing) or changing the client installation path(see img3)\n\nThings I've tried to solve this:\n\n-Switching to another avatar\n\n-Clearing local profile data and Local avatar Data(see img2)\n\n-Changing the installation path\n\n-launching VR Chat on steam.\n\n-Upgrading and downgrading SDKBase in the VRC Companion app.\n\n-Reinstalling SDKBase\n\n-Reinstalling VR Chat on steam.\n\n-Running Local testing on a different computer",
@@ -429,11 +425,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ec627338b34ae7eee2db59/976513899.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-04-23T18:58:27.858Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Local testing displays the \"Error\" avatar.[screenshots & logs attached]",
   "trendingScore": 2951.2970896246693,
   "updatedBy": null,
@@ -453,7 +455,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

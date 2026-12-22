@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6618f850d3abdfa359c95894",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T20:01:01.602945Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Wild strawberry Canidae",
     "aliasID": "65c26ed9ed6eefce4c854f57",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/032f03ba3dc3b6cd930c4d97ab158ee5.png",
+    "avatarURL": "https://canny-assets.io/images/438b91631076fbf2110e3c0d3ddf3089.png",
     "created": "2020-02-19T02:48:52.222Z",
     "name": "anatawa12",
     "serviceAccount": false,
@@ -165,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-12T09:01:04.482Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Description of the bug:\n\nThe VRCSDK 3.5.3-beta.2 contains several breaking changes to public API so it MUST be 3.6.0.\n\nAs I suggested and you declared in the [Developer Update](https://ask.vrchat.com/t/developer-update-12-october-2023/20354#concept-brandingbreakingbumps-7), the current VRCSDK is using x.y.z where y will be incremented if the changes are breaking ones。\n\nHere's incomplete list of breaking changes:\n\n- `VRC.SDKBase.Validation.ShaderValidation` class is removed and methods are moved to `VRC.SDKBase.Validation.ValidationUtils` class (as described in the changelog).\n\n  Removing (including moving) public API is the most popular type of breaking change.\n\n- Some methods of `VRC.SDKBase.Validation.ValidationUtils` have added optional parameters (as described in the changelog).\n\n  This change is not huge as the previous since it will not break the existing source code and only breaks pre-compiled DLLs.\n\n- The `VRC.SDKBase.Validation.ShaderValidation` class has been moved from `VRC.SDKBase.asmdef` assembly to `VRCSDKBase.dll`\n\n  This change is exactly the same as removing `VRC.SDKBase.Validation.ShaderValidation` class from `VRC.SDKBase.asmdef`\n\n  and re-adding `VRC.SDKBase.Validation.ShaderValidation` to `VRCSDKBase.dll`.\n\n  For assembly definitions, we have to declare which assemblies (including DLLs if Auto Referenced is disabled) are referenced.\n\n  I think it's relatively rare but we can reference `VRC.SDKBase.asmdef` and not `VRCSDKBase.dll` in previous codes.\n\n  In addition, this change breaks pre-compiled DLLs because pre-compiled DLLs will distinguish also with assembly names.",
@@ -184,11 +181,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6618f850d3abdfa359c95894/1391500923.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 44,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-06T17:54:13.428Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "VRCSDK 3.5.3-beta.2 contains several breaking changes to public API so it MUST be 3.6.0",
   "trendingScore": 2951.3903241170638,
   "updatedBy": null,

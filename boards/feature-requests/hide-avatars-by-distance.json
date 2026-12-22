@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "62e370e246065244acc3a96d",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.impostors",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-16T09:51:36.991089Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-29T05:32:18.062Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This will increase performance by a lot. The  reason why performance is so bad in large and public worlds is because many poor avatars. But I like to see people avatars with shaders. And Avatar Hider (mod) was the best solution. When someone gets close to me their avatar becomes visible.\n(Hide only the avatars, not nameplates. Otherwise you don't know where people are.)\n**What settings it needs**\n- Range: All avatars closer then this will be visible, all avatars farther will not, except exclusions.\n- Exclude friends.\n- Exclude showen avatars.\n- Also hide the robot.\n- Use fallback instead of robot.\n**Dynamic version**\nInstead of showing every avatar within the set range. Show a max amount of avatars. This way you don't need to change the range when you are in a busy small world. And the closest 10 (for example) will always be visible. And then you can also see avatars from far when not many are close.\n**Settings**\n- Have a max distance.\n- Max amount of visible avatars.\nThis is 1 of my favorite mods because it increases performance so much. Why are avatars on the other side of the map, or not in field of view loaded in the VRAM? Because the avatars are hidden, they get loaded out of VRAM which increase fps.",
   "error": null,
@@ -97,11 +93,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62e370e246065244acc3a96d/328096057.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-07-29T05:32:18.062Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.impostors",
+    "client.settings"
+  ],
   "title": "Hide avatars by distance",
   "trendingScore": 2951.539867299934,
   "urlName": "hide-avatars-by-distance",
@@ -120,7 +122,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

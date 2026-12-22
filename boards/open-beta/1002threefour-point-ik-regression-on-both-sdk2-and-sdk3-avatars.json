@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5f91cde8fe5081151ba5da4c",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T15:48:36.699963Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -270,6 +264,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-10-22T18:22:32.702Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This does not happen on Live, but it did happen before the IK was \"fixed\" on Live\n\nAvatars' legs will start moving backwards, making the character look like its slightly leaning (image 1)\nRemoving toe bones will cause the avatar's foot IK to stabilize forwards (image 2)\n\nLeg IK for 2.0 avatars also regressed (image 3) on the beta compared to Live (image 4) (which is also still broken because the idle animation isn't meant to spread the avatar's legs like that)\n\nAdditionally, moving to the left and right will make the chest rotate towards that direction when the user stops, and doing it while being crouched will cause legs to be misplaced (image 5)\nThis also happens without auto footsteps",
   "error": null,
@@ -293,11 +288,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-10-27T23:45:02.119Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt",
+    "open-beta"
+  ],
   "title": "[1002]Three/four-point IK Regression on both SDK2 and SDK3 avatars",
   "trendingScore": 2951.6498557357804,
   "urlName": "1002threefour-point-ik-regression-on-both-sdk2-and-sdk3-avatars",
@@ -316,7 +318,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -327,7 +329,7 @@
       "alias": "Elaborate Swordtail",
       "aliasID": "65c26ed9ed6eefce4c854ff1",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/76d584a58bbb6a2eca29ddfc76815d46.png",
+      "avatarURL": "https://canny-assets.io/images/c8929b532f616bed826fd2187547dbbe.png",
       "companies": [],
       "name": "Jasper Raine",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62ab1b64b3a6400bb37eee0d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-16T02:01:46.466078Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -169,7 +165,7 @@
         "alias": "Burnt sienna Barnacle",
         "aliasID": "65c29031ed6eefce4cbd3060",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/a83ef02fc702b31e27d354e060cc6e4f.png",
+        "avatarURL": "https://canny-assets.io/images/5ccbf18627048516f0123e68d6294a53.png",
         "created": "2020-09-29T15:49:36.267Z",
         "name": "TheDefreeze",
         "serviceAccount": false,
@@ -279,7 +275,7 @@
           "alias": "Burnt sienna Barnacle",
           "aliasID": "65c29031ed6eefce4cbd3060",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/a83ef02fc702b31e27d354e060cc6e4f.png",
+          "avatarURL": "https://canny-assets.io/images/5ccbf18627048516f0123e68d6294a53.png",
           "created": "2020-09-29T15:49:36.267Z",
           "name": "TheDefreeze",
           "serviceAccount": false,
@@ -303,6 +299,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-16T12:00:36.635Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Windows Media Foundation should support higher than the current resolution of 720p that is restricted by VRChat today.\nhttps://docs.microsoft.com/en-us/windows/win32/medfound/h-264-video-decoder\n> Windows 7 = 1920 x 1088 \n> Windows 10 = 4096 x 2304 (max guaranteed resolution for DXVA acceleration is 1920 × 1088)\nGiven this, are you able to increase maximum resolution to 1080p with the AVPro component?\nThe result would be vastly improved experiences in the majority of club/festival worlds for UVMapping visuals, more space for data (VRSL, ShaderMotion), and any other video channel content.",
   "error": null,
@@ -320,11 +317,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 42,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-16T12:00:36.635Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "worlds.video"
+  ],
   "title": "Increase Resolution of Video Players",
   "trendingScore": 2951.4194623363096,
   "urlName": "increase-resolution-of-video-players",

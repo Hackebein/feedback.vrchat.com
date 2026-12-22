@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "607e4772f8830c53e7edcfcf",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T15:13:24.154624Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -190,7 +184,7 @@
         "alias": "Average Loon",
         "aliasID": "65c28318ed6eefce4cbdb922",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/5e9e56b40ba74fb6413337fc4a41c034.png",
+        "avatarURL": "https://canny-assets.io/images/0d220b251bf4d112c09495188ae07ae0.png",
         "created": "2020-10-16T23:02:15.960Z",
         "name": "Faxmashine",
         "serviceAccount": false,
@@ -324,6 +318,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-20T03:16:02.801Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "[Tested on build 1078]\nWhen the player is airborne, the acceleration to their movement speed is tied to framerate.\nTo break this down: 'Movement speed' is the values that you set in the VRCWorld prefab, so strafeSpeed runSpeed and walkSpeed. 'Acceleration' is the time it takes to reach that speed, specifically when not grounded. Note that when you are grounded there is no acceleration; the transition from a standstill to runSpeed is always instant.\nSo for example: If you're airborne but not moving laterally, at 90 FPS it takes you about 0.21 seconds to reach your runSpeed. It doesn't matter how big or small, this acceleration is constant with the framerate. So at lower framerates the acceleration takes longer. Here are some benchmarks (approximate):\n144 FPS = 0.21 sec\n90 FPS = 0.21 sec\n72 FPS = 0.26 sec\n45 FPS = 0.42 sec\n24 FPS = 0.79 sec\n11 FPS = 1.73 sec\nVideo of the benchmarking:\nhttps://youtu.be/BbpW2yByN0k\nWhat's going on in this video: The player is floating 1 meter off the ground with a gravity strength of 1e-06 (near 0) which is why the Velocity is going up even though there's no visible movement. The 'Run Speed' is the player's set runSpeed, and 'Time to reach' is how long it took for the player's velocity to reach the Run Speed while running, on desktop, in seconds, starting from 0.01 velocity. After the timer stops I respawn myself and reset the timer then do it again. Note that the time to reach is always slightly different because of the gravity adding a little bit to the velocity. Also not shown in the video but for some reason odd numbers would take ever so slightly longer to reach.\nIf you want to test for yourself here's my demug world (originally debug but vrchat corrected it):\nhttps://vrch.at/hoosegow-latekanaya-73fb9\nThe world lets you change the runSpeed and enable gravity. You can reset yourself instantly by pressing 'E' on your keyboard.\nI understand that this is a REALLY minor issue for the vast majority of worlds, but this is crippling to any kind of momentum based games that require precision strafing. For example: the surf prefab, that I am trying to make, and have hit a brick wall because this issue is incredibly difficult to work-around.\nSo if you could fix it I would be REALLY REALLY REALLY thankful!!",
   "error": null,
@@ -339,14 +334,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/607e4772f8830c53e7edcfcf/229029525.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/607e4772f8830c53e7edcfcf/320251927.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 149,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-04-20T03:16:02.801Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.controls"
+  ],
   "title": "Airborne movement speed acceleratio is tied to framerate",
   "trendingScore": 2961.4838244145008,
   "urlName": "airborne-movement-speed-acceleratio-is-tied-to-framerate",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66d7a7933d9c914b35d74262",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-08-14T22:09:37.315981Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-04T00:19:31.549Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Shoulder animation/tracking has a bug that cannot be controlled using the VRC Animator Tracking Control component\n\nHow to reproduce the defect:\n\n1. Use the VRC Animator Tracking Control component, Set “Left hand”, “Right hand” and “Hips” to “Animation”.\n\n2. In VRChat (VR Mode), bring the controller close to the shoulder. You can see that the avatar's shoulders are not in “Animation” but remain in “Tracking” mode.\n\nExpected behavior:\n\nIf “Left hand” and “Right hand” are set to “Animation”, the shoulder movement will also follow the settings.",
@@ -98,11 +95,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-04T00:19:31.550Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "VRC Animator Tracking Control component cannot control shoulder movement",
   "trendingScore": 2954.249492036514,
   "updatedBy": null,
@@ -133,7 +135,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -144,7 +146,7 @@
       "alias": "Aegean blue Kangaroo",
       "aliasID": "65c26da3ed6eefce4c4d0953",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d38f0bdb7eb40aa9203789d4fe4183e2.png",
+      "avatarURL": "https://canny-assets.io/images/68d7e99638eb2a262954d59018e530e8.png",
       "companies": [],
       "name": "ZenithVal",
       "urlName": null,

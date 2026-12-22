@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6825b792fb8128b9d1ebf2d5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T00:08:20.602130Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -88,7 +83,7 @@
         "alias": "Patient Marlin",
         "aliasID": "65c279afed6eefce4c4712f2",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/fefad1833a043eeac3305271de7fc318.png",
+        "avatarURL": "https://canny-assets.io/images/338fc7cf3562eac240160245de34ce06.png",
         "created": "2022-07-26T00:50:29.183Z",
         "name": "｜KitKat｜",
         "serviceAccount": false,
@@ -129,6 +124,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-15T09:44:50.043Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When returning a pool object to VRCObjectPool, VRCObjectPool needs to be moved to StartPosition/StartRotation once the pool object is deactivated. That too locally.\n\nCurrently the position reset is working when the pool object spawns from the VRCObjectPool.\n\nFor example, the pool object has a VRCObjectSync and is scripted to return to the VRCObjectPool when it hits the Return collider. When it contacts the collider, the Pool object just deactivates and stays there. So the next time the pool object is called with TryToSpawn, it will contact the collider again immediately after it becomes active, reset its position, and return.\n\nIn practice, this behavior is random depending on network conditions, such as when the owner of the VRCObjectPool and the owner of the pool object are different.\n\nTranslated with www.DeepL.com/Translator (free version)",
@@ -148,11 +144,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6825b792fb8128b9d1ebf2d5/1233907162.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-15T14:51:46.348Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "sdk.vrcsdk"
+  ],
   "title": "Objects returned to VRCObjectPool are not reset to position/rotation",
   "trendingScore": 2951.2906098164685,
   "updatedBy": null,

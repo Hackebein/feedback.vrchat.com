@@ -1,11 +1,5 @@
 {
   "_id": "6927bd20012b3209d728830e",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "audio.voice",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-07-10T00:06:47.442069Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +7,7 @@
     "alias": "Electric violet Jay",
     "aliasID": "65dd58c00129d7ae440c2b05",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/660596ba46e5ce7cdc64a7dc7407e95c.png",
+    "avatarURL": "https://canny-assets.io/images/f8c07277a7bd1e3dd473c546d5518f84.png",
     "created": "2022-07-27T15:03:16.967Z",
     "name": "Tukumomi",
     "serviceAccount": false,
@@ -167,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-27T02:53:20.258Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Around November 22nd, even though I have not enabled Noise Suppression in the VRChat settings, quiet voices, such as whispering, have started to cut out as if noise canceling is being applied. (It was working fine before that date.)\n\nSince microphone tests in Steam friend calls, Discord, etc., show no issues, I believe this is a problem specific to VRChat.\n\nThe observed behavior is that the microphone indicator lights up for the speaker, but the sound cuts out for the listener. This phenomenon still occurs even when the Mic Activation Threshold is set to 0. I believe that voices sound fine when I am on the Desktop version. (This issue occurs in both the regular and Beta versions of VRChat.)\n\nCurrently, this issue is affecting me and about four of my friends, and it is frequently making conversations unintelligible, which is very frustrating. I sincerely hope this can be fixed promptly.\n\n---------------------------------------------------------------------\n\n[JP]\n\n「ノイズ抑制をオフにしてもマイク入力時の小さな声が途切れる」\n\n11/22前後あたりから、VRCの設定でNoise Suppressionを入れていないにもかかわらず囁き声などの小さな声がノイズキャンセリングがかかったように途切れるようになりました。\n\n(それ以前は問題なく聞こえていました。)\n\nSteamのフレンド通話、Discord等でマイクをテストする限りだと問題はないのでVRC固有の問題かと思います。\n\n話してる側ではマイクが反応してるのにもかかわらず、聞いている側ではマイクが途切れる、といった挙動を取るようです。\n\nこの現象はMic Activation Thresholdを0にしても発生します。\n\nDesktop時は特に問題なく声が聞こえているように思います。\n\n(この問題はVRCの通常版、β共に発生します。)\n\n今のところ私含め4人ほどのフレンドの間で発生しており、話していることが聞き取れないことが多々発生しており非常に困っていますので、早期に修正されることを願います。",
@@ -183,14 +178,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6927bd20012b3209d728830e/83564458.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6927bd20012b3209d728830e/748343850.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:51:01.123Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "audio.voice",
+    "open-beta"
+  ],
   "title": "Soft voices are cutting out in VRChat even with Noise Suppression disabled.",
   "trendingScore": 2951.1672310152117,
   "updatedBy": "62e153b4cfa49b44a3addd19",

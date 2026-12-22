@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5cafdfa04af0dc04fd7b3011",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T02:30:40.478381Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-04-12T00:45:20.174Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Trying to upload my model but I keep getting this error [7, 404, Get, 2] Request Finished with Error! saying Avatar not found, I've tried to use different versions of unity but did not work, tried to uninstall everything and reinstall it nothing worked I don't know what to do now here is the full error: [API] [7, 404, Get, 2] Request Finished with Error!\nhttps://api.vrchat.cloud/api/1/avatars/avtr_67438a2e-bea1-4cf8-9bf8-4f170258f473?apiKey=JlE5Jldo5Jibnk5O5hTx6XVqsJu4WJ26&organization=vrchat\n\nNo Exception\nAvatar not found\nUnityEngine.Debug:LogErrorFormat(Object, String, Object[])\nVRC.Core.Logger:LogErrorFormat(Int32, Object, String, Object[])\nVRC.Core.Logger:LogErrorFormat(DebugLevel, String, Object[])\nVRC.Core.APIResponseHandler:HandleReponse(Int32, HTTPRequest, HTTPResponse, ApiContainer, Int32, Boolean)\nVRC.Core.<SendRequestInternal>c__AnonStoreyC:<>m__13(HTTPRequest, HTTPResponse)\nVRC.Core.BestHTTP.HTTPRequest:CallCallback()\nVRC.Core.BestHTTP.ConnectionBase:HandleCallback()\nVRC.Core.BestHTTP.HTTPManager:OnUpdate()\nVRC.Core.BestHTTP.HTTPUpdateDelegator:Update()\n\n\n\nAny help with this would be great anything I try to do nothing works, thanks for the help in advance.",
   "error": null,
@@ -96,11 +92,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-04-12T18:33:12.193Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Unity 404 error",
   "trendingScore": 2951.7046888458995,
   "urlName": "unity-404-error",
@@ -119,7 +121,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

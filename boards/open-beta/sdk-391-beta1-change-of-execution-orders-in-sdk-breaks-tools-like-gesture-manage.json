@@ -1,9 +1,5 @@
 {
   "_id": "68fc9813f2fc941c981ba2cf",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-07-10T00:06:45.750797Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Maximum Otter",
     "aliasID": "65c2824ced6eefce4c9ed3d3",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/de46ef2ba41f1cbe3ddfc0f1ab1a1454.png",
+    "avatarURL": "https://canny-assets.io/images/861b9974fbb9c1dc143af54eebba09a2.png",
     "created": "2021-02-13T20:54:20.099Z",
     "name": "BluWizard",
     "serviceAccount": false,
@@ -218,6 +214,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-25T09:27:47.090Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Basically, a method used in Gesture Manager relies on the SDK for the tool to even work in the first place. Because of this change, Gesture Manager 3.9.6 (the latest version) no longer works.\n\nSome tools may be affected by whichever method changes GM uses. So, because of this, I highly request to change this Beta to SDK v3.10.0 instead.\n\nThis is a wake up call that big releases should no longer invoke patch version numbers. I know it’s an inconvenience for the Curated Packages, but there needs to be a better way of handling these changes. So, again, please switch 3.9.1 to 3.10.0 instead for the VRChat Dynamics for Worlds update. It’s just the right thing to do.\n\nRelated Post: https://feedback.vrchat.com/open-beta/p/vrcsdk-391-beta1-breaks-the-constructor-compatibility-of-vrcphysbonebasepermissi",
@@ -237,11 +234,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fc9813f2fc941c981ba2cf/1414142349.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:57:20.366Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK 3.9.1-beta.1] Change of execution orders in SDK breaks tools like Gesture Manager",
   "trendingScore": 2951.166216453373,
   "updatedBy": "60283c7c4c9a9639a694c668",

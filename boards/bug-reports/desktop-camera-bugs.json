@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63896f67e6cebb0c8a405731",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T20:18:08.259767Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-02T03:22:15.544Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Not even sure why this hasn't been tested or mentioned, but here are the bugs that I've noticed.\n\n-Desktop Camera Controls get buggy when sitting down on a chair. First, if sitting down and hold down the mouse wheel for the first time, your head with shake left-right at supersonic speed. Once you let go of the wheel, it snaps your head straight forward and you become horizontally challanged until you stand or open-close the main menu (not to confused with the quick menu). When sitting down and trying to move camera, it will only be possible by pressing E/Q and if you try to move it by WASD, it will move your character, therefore standing you up.\n\n-If you will have your Desktop Camera out while you are switching avatar, when you avatar switches, it will move the UI/Screen/Whatever you want to call, closer to your face. It will happen every time you switch while having the camera out and it only resets back when you rejoin the world/restart your game.\n\n-Minor bug, but still is weird. If you are moving the camera, hold any direction keys and then let go of the mouse wheel without letting go of the directions keys (WASD), it will move you by an inch and if you move yourself (Holding right mouse button) and quickly switch to controlling the camera, when you will get back to controlling yourself, your legs will go in random places. Basically, IK bug.",
   "error": null,
@@ -54,11 +50,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-02T03:22:15.544Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.camera"
+  ],
   "title": "Desktop Camera Bugs.",
   "trendingScore": 2951.4979539732144,
   "urlName": "desktop-camera-bugs",
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

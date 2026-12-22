@@ -1,9 +1,5 @@
 {
   "_id": "6907224310c0e579cffa23f3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T11:48:54.379753Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Eggplant Swordfish",
     "aliasID": "65c27264ed6eefce4c180a06",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/72831d842128428cc1508b45b904ade7.png",
+    "avatarURL": "https://canny-assets.io/images/89498eb5f40ad100cc3d1598e4dc8ec6.png",
     "created": "2020-08-20T03:50:15.808Z",
     "name": "narazaka",
     "serviceAccount": false,
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-02T09:20:03.880Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, PhysBone Global Colliders in worlds collide with all colliders, but in many cases, it would be sufficient for them to collide only with specific ones.\n\nIt might be a good idea to add a tag specification—similar to Contacts—in the PhysBone Collider settings, separate from the reference, so that only specific colliders are calculated.\n\nja:\n\nワールドのPhysBone Global Colliderは全てのコライダーに衝突しますが、特定コライダーのみ衝突すれば良いケースも多いと思います。 PhysBoneのCollider設定に、参照とは別にContactsと同じようなタグ指定を加えて、特定コライダーのみを計算するようにすると良いのではないでしょうか？",
@@ -55,14 +52,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6907224310c0e579cffa23f3/1364902425.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6907224310c0e579cffa23f3/1038343355.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-02T09:20:03.880Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Identify PhysBone Colliders by name (tag)",
   "trendingScore": 2951.2467369296983,
   "updatedBy": null,

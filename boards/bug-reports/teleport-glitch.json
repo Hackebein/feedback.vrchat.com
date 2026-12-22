@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "58cbf6d8ed55f403ae8e8f11",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T01:56:07.855864Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-03-17T14:46:48.041Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've setup a moving object as a trigger that teleports the player after \"OnAvatarHit\".  The teleport works properly if the player is moving by pressing a move direction. However, if the player is still and gets hit by the moving teleporter object then only the image of the avatar teleports for a couple seconds and the player's camera doesn't follow.  The avatar image quickly snaps back to where the player camera is located. \n\nThanks in advance for any help with this issue!",
   "error": null,
@@ -141,11 +137,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/58cbf6d8ed55f403ae8e8f11/74179075.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2017-09-08T20:19:14.499Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Teleport Glitch",
   "trendingScore": 2950.83874864418,
   "urlName": "teleport-glitch",
@@ -164,7 +166,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

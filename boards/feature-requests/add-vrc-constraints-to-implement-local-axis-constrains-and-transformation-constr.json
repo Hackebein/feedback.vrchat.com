@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6690aa94f2171018d3608c7a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T20:18:15.541302Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -85,7 +81,7 @@
         "alias": "Unlikely Emu",
         "aliasID": "65c282bbed6eefce4caf92a4",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/89711696e2b573a62aea01cebfa51e8a.png",
+        "avatarURL": "https://canny-assets.io/images/8527eb8bb480eec96e83dfb680229380.png",
         "created": "2020-12-06T23:21:09.190Z",
         "name": "Smash-ter",
         "serviceAccount": false,
@@ -122,6 +118,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-12T04:01:24.750Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Blenderのボーンコンストレイントにはコンストレイントの軸をローカル軸かワールド軸か選択できるオプションや、トランスフォーム変換コンストレイント(Position入力からRotation出力への変換やＸ軸入力からＹ軸出力への変換等ができます)などがあります。\n\nこれらは一つの入力からより高度な動作を制御するのに使える為実装して欲しい機能です。\n\n例えば添付ファイルはローカル軸->ローカル軸のRotationコンストレイントを使って腕の動きに合わせてずり落ちる服を再現しています。\n\n現状ではUnityでこれを再現するためには軸変換のために空オブジェクトを差し込む必要があり、更にジンバルロックのためどうしても変換できない軸があり非常に困難です。\n\nまた、トランスフォーム変換コンストレイントが使えれば更にコンストレイントコンポーネント数を減らすこともできるので出来れば今あるコンストレイントのリストに加えて実装して欲しい機能です。\n\n(DeepL Translate)\n\nBlender's bone constraints include an option to choose between local or world axis for the constraint, and a Transformation constraint (i.e., Position input to Rotation output, X-axis input to Y-axis output, etc.).\n\nThese are features that I would like to see implemented, as they can be used to control more advanced movements from a single input.\n\nFor example, the attached file uses a Local-axis->Local-axis Rotation constraint to reproduce clothing that slips down as the arms move.\n\nCurrently, in order to reproduce this in Unity, it is necessary to insert an empty object to convert the axes, and there are axes that cannot be converted due to gimbal lock, making it very difficult.\n\nAlso, if the Transformation constraint can be used, the number of constraint components can be further reduced, so if possible, I would like to see this feature implemented in addition to the current list of constraints.",
@@ -140,14 +137,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6690aa94f2171018d3608c7a/944986563.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6690aa94f2171018d3608c7a/924276497.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 27,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-07-12T12:38:17.140Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Add VRC Constraints to implement Local-axis constrains and Transformation constraint.",
   "trendingScore": 2951.381175171895,
   "updatedBy": null,

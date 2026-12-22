@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a6f901f6feffe4d02a06141",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-22T17:56:11.423951Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -166,6 +162,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-01-29T21:20:31.670Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "With the way malicious players are stealing avatars by ID, maybe it could be mitigated by allowing avatars to be private at the database level? You could set the toggle when uploading.\n\nAvatar change requests could be denied by the server if the requesting player doesn't match the owner, or clients could refuse to load a player's avatar if they're not the owner",
   "error": null,
@@ -182,11 +179,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-01-29T21:20:31.670Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "database-level avatar security",
   "trendingScore": 2951.0969592096562,
   "urlName": "database-level-avatar-security",

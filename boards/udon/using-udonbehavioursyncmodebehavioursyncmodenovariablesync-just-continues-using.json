@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "671fe60bbfee272af23e4e9f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:37:55.999245Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-28T19:29:15.030Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When adding\n\n[UdonBehaviourSyncMode(BehaviourSyncMode.NoVariableSync)]\n\nto an udon# class, It will just continue using the last setting.\n\nFor example if you add\n\n[UdonBehaviourSyncMode(BehaviourSyncMode.Continuous)]\n\nand then compile, then change it to\n\n[UdonBehaviourSyncMode(BehaviourSyncMode.NoVariableSync)]\n\nand compile again, you get the expected behavior, and calling SendCustomNetworkEvent() works.\n\nIf you then change it to\n\n[UdonBehaviourSyncMode(BehaviourSyncMode.None)] \n\nand compile, then change it to\n\n[UdonBehaviourSyncMode(BehaviourSyncMode.NoVariableSync)]\n\nand compile again It will continue to behave exactly as if it's still set to None. SendCustomNetworkEvent() does not work.\n\nThis is on an object that doesn't have any other scripts on it. I haven't tested the case with other scripts.\n\nYou can look at the debug inspector to confirm that this is what is happening.\n\nFrom the documentation:\n\n\"NoVariableSync:\n\nEnforces that there are no synced variables on the behaviour, hides the sync mode selection dropdown, and allows you to use the behaviours on GameObjects that use either Manual or Continuous sync.\"\n\nIt seems like the case where a script using NoVariableSync being used on an object that doesn't have another script on it may have been overlooked.\n\nSince I'm updating a script in a prefab I'm releasing from None to NoVariableSync because I want to use network events now, it's not going to work for anyone updating to the new version. I am forced to set it to Continuous. Does anyone know if it makes any difference to bandwidth usage?",
@@ -93,14 +90,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/671fe60bbfee272af23e4e9f/179399645.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/671fe60bbfee272af23e4e9f/121261449.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-12-17T18:20:16.047Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Using [UdonBehaviourSyncMode(BehaviourSyncMode.NoVariableSync)] just continues using last set value on an object with no other scripts",
   "trendingScore": 2951.326094602902,
   "updatedBy": null,

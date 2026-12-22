@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a13a1ad800601376547fdae",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-11T09:59:07.387444Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,7 +35,7 @@
         "alias": "Cerulean Walrus",
         "aliasID": "65c2c188ed6eefce4c8dca22",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/41ca2a005a3748c1b23845bb678bce80.png",
+        "avatarURL": "https://canny-assets.io/images/8c0ad2fb8da4f6107d9120911096bf2b.png",
         "created": "2017-10-01T10:07:41.630Z",
         "name": "MotoFckr9k",
         "serviceAccount": false,
@@ -157,6 +153,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-11-21T03:46:53.397Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Visemes should be detected automatically by the SDK but they aren't.\n\nThe function for that is already in the SDK but it is bugged for some reason. I tried to look into it and it seems that the \"avatarDescriptor.VisemeBlendShapes\" in VRCAvatarDescriptorEditor.cs is not a list of strings as it should be.",
   "error": null,
@@ -174,11 +171,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a13a1ad800601376547fdae/911893754.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-08-08T07:35:19.799Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Visemes do not get detected automatically",
   "trendingScore": 2950.9886388293653,
   "urlName": "visemes-do-not-get-detected-automatically",

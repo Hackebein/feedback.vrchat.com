@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67cc1e5e476aaa1aae029849",
-  "aiCategories": [
-    "loc.loading-screen",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T01:24:47.363325Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Eggplant Swordfish",
     "aliasID": "65c27264ed6eefce4c180a06",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/72831d842128428cc1508b45b904ade7.png",
+    "avatarURL": "https://canny-assets.io/images/89498eb5f40ad100cc3d1598e4dc8ec6.png",
     "created": "2020-08-20T03:50:15.808Z",
     "name": "narazaka",
     "serviceAccount": false,
@@ -87,7 +83,7 @@
         "alias": "Eggplant Swordfish",
         "aliasID": "65c27264ed6eefce4c180a06",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/72831d842128428cc1508b45b904ade7.png",
+        "avatarURL": "https://canny-assets.io/images/89498eb5f40ad100cc3d1598e4dc8ec6.png",
         "created": "2020-08-20T03:50:15.808Z",
         "name": "narazaka",
         "serviceAccount": false,
@@ -138,6 +134,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-08T10:39:26.310Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Based on the behavior of the early implementations, I suspect that “server processing” is a process to collect information about the avatar's performance rank, etc.\n\nThis seems to me to be invalidated by time, which is odd. Because if the avatar's data is identical, there should be no need to update it, regardless of time.\n\nWe do not know what triggers the need for “server processing”.\n\nMaybe it's not time, but when the decision logic changes, it invalidates? That would make sense.\n\nI would like to know more about “Server processing”, which is the highest annoyance I currently feel in VRChat.\n\n日本語:\n\n初期の実装の動作からすると、\"Server processing\"はアバターのパフォーマンスランクなどの情報を収集するための処理ではないかと思う。\n\nこれは私には時間によってinvalidateされているように思えるが、これは奇妙なことだ。アバターのデータが同一であれば、時間に関係なく更新する必要はないはずだからだ。\n\n我々には何をトリガーに\"Server processing\"が必要になるのか分からない。\n\nもしかして時間ではなく判定ロジックが変わったときにinvalidateしたりしているのだろうか？それなら理解できる。\n\n現在VRChatで感じる煩わしさの最高峰である\"Server processing\"についての詳細が知りたいです。",
@@ -154,14 +151,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67cc1e5e476aaa1aae029849/60803330.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67cc1e5e476aaa1aae029849/539163602.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-03-10T16:23:18.596Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "avatars.upload-performance"
+  ],
   "title": "\"Server processing\" results seems to be invalidated by time. Is it necessary?",
   "trendingScore": 2951.308618128307,
   "updatedBy": null,

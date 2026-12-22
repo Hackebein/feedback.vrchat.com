@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "600d8e51ec87b47bb4676bf0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T13:56:33.058399Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -129,7 +125,7 @@
         "alias": "Frozen Emu",
         "aliasID": "65c29c85ed6eefce4c8ccad4",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/02280587074a5f85ba0e7046d47d8008.png",
+        "avatarURL": "https://canny-assets.io/images/7160e8de58d81278f64ea5f230cba6d4.png",
         "created": "2018-08-21T16:09:13.064Z",
         "name": "Lyuma",
         "serviceAccount": false,
@@ -307,6 +303,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-24T15:12:17.330Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is an Avatars 3.0 feature request.\nAs an avatar creator, I would like to be able to measure one or several distances between 2 transforms of my choosing.\nThose distances would be calculated each frame and would be exposed to the playable layer animators.\nAn optional choice would be provided so that the measured distance in Unity units could be inverse lerped into a normalized distance between 0.0 and 1.0 based on a minimum and maximum distance that I would set in advance for that measurement.\nAdditionally, if at least one of the two transforms is disabled, then the measured distance is always 0.0.\nBy exposing a method to measure one or several distances on the avatar, I could make:\nA: Pocket items. Measure the distance between the hand and a pocket. When the hand starts doing a fist gesture near that pocket by comparing the distance, the animator drives a synced boolean to put an item on that hand, making it seem like an object was just picked up from that pocket.\nB: Clap hands particle without collider. Measure the distance between the two hands. In the FX layer, add a condition so that whenever the measured distance ends up below 0.3 units, a hands clap particle can be seen.\nC: Distance-based emissive material. Read the distance between the hand and another object on the avatar, with a minimum distance of 0.2 and a maximum distance of 2. An animation with Normalized Time reads that normalized distance, and animates the color of a material, making it emissive as the hand becomes close to that object.\nD: Velocity measurement. Every tenth of a second, two transforms are moved around alternatively based on the hand position. By measuring the distance between the two transforms, we can deduce the velocity of the hand, and play an effect based on that hand velocity.\nE: Scale an object based on distance. In the Gesture layer, an animation with Normalized Time or a Blend Tree reads the normalized distance between the two hands in order to scale that object linearly.",
   "error": null,
@@ -325,11 +322,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/600d8e51ec87b47bb4676bf0/327600458.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 298,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-11-05T16:10:54.454Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[Feature request] Add an Avatars 3.0 component to measure the distance between two transforms",
   "trendingScore": 2951.3389800694445,
   "urlName": "feature-request-add-an-avatars-30-component-to-measure-the-distance-between-two",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "672d8986c1b4f42d49fcd7f7",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-12T22:22:05.260514Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -126,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-08T03:46:14.513Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "easy to reproduce in: https://vrchat.com/home/world/wrld_765d95e9-c9f6-4906-af91-7968aa935ef6\n\nWorld is using this script: https://github.com/jetdog8808/Platform-Link\n\nTo reproduce the issue on desktop. Stand on a platform and set the fps cap to be higher then your screens refresh rate, or to unlimited. \n\nseams to be a issue when the fps is higher then the fixed update rate.\n\nI've also noticed a similar behavior in vr but its been harder to reproduce consistently. \n\na temp fix i found was to only teleport the play on fixedupdate, but that will cause stuttering which could make people sick.",
@@ -151,14 +148,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672d8986c1b4f42d49fcd7f7/1442140908.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672d8986c1b4f42d49fcd7f7/678805992.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 39,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-11-12T15:32:10.196Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "high fps teleporting breaking grounded check.",
   "trendingScore": 2951.3207633978177,
   "updatedBy": null,

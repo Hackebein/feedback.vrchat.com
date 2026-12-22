@@ -1,9 +1,5 @@
 {
   "_id": "69c8dd841fd88cf834656a3a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-11T09:49:02.399215Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Wild strawberry Canidae",
     "aliasID": "65c26ed9ed6eefce4c854f57",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/032f03ba3dc3b6cd930c4d97ab158ee5.png",
+    "avatarURL": "https://canny-assets.io/images/438b91631076fbf2110e3c0d3ddf3089.png",
     "created": "2020-02-19T02:48:52.222Z",
     "name": "anatawa12",
     "serviceAccount": false,
@@ -112,6 +108,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-29T08:06:28.167Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "VRCSDK 3.10.3-beta.1 added a new VRCRaycast component.\n\nHowever, all fields on the component are private, even fields visible in the inspector, which makes it difficult to configure or read the configuration from scripts.\n\nPlease make fields visible in the inspector public or provide public properties to access them, so that we can read and write the configuration from scripts without needing to use reflection or SerializedObject (which is also reflection-like).\n\nThere are some use cases that requires reading of the configuration fields.\n\nFor example, my Avatar Optimizer requires read access to the raycast configuration to determine which parts of the avatar are safe to optimize and which should be left unchanged.\n\nI don't know why the fields are private currently, but if you're concerned about future breaking changes, it's common practice in C# to expose fields through public properties with private backing fields.\n\nProperties allow you to control access and add logic in the future without breaking existing code.\n\nIf a fields' type or name needs to change, you can cast the value to the new type or redirect it to a new field while keeping the property's name and type the same for backward compatibility.",
@@ -128,14 +125,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69c8dd841fd88cf834656a3a/1924368670.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69c8dd841fd88cf834656a3a/1092460362.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 71,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-04-02T16:58:44.541Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK 3.10.3-beta.1] Please expose VRCRaycast configuration fields as public",
   "trendingScore": 2951.204229440769,
   "updatedBy": "5e4ca2145f9b3726b3b389e7",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68a9bccf02f17a310ad452aa",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T16:40:34.734685Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-23T13:06:23.411Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "[ SUMMARY ]\n\n・Please expose the local audio output latency (time from audio scheduled by the engine to sound at the user’s speakers/headphones) to Udon.\n\n・With this value, world creators can apply a per-client offset to video playback so audio and video stay in sync on each device.\n\n[ PROBLEM ]\n\n・Audio output latency varies widely by user (hardware, OS/driver, platform, buffer sizes).\n\n・Udon currently cannot read that latency, so creators rely on manual sliders or fragile periodic seek/pause nudges.\n\n・Result: noticeable desync during watch parties, karaoke, concerts, rhythm content, and story scenes.\n\n[ PROPOSAL (Udon API surface; read-only, local) ]\n\n・float GetLocalAudioOutputLatencySeconds()\n\nReturns the estimated end-to-end local output latency in seconds (local only).\n\n・(optional) double GetLocalDSPTime()\n\nExposes local audio DSP time for precise scheduling.\n\n・(optional) bool TryGetLocalAudioOutputLatency(out float seconds)\n\nSafe getter with failure fallback.\n\n・(optional) Low-frequency refresh or change notification (approx. 1–2 Hz) if latency can vary at runtime.\n\n[ ADDITIONALLY HELPFUL (not required) ]\n\n・int GetOutputSampleRate()\n\n・void GetDSPBuffer(out int bufferSizeSamples, out int numBuffers)\n\n[ HOW CREATORS WOULD USE IT ]\n\n1. Read GetLocalAudioOutputLatencySeconds() on each client.\n\n2. When starting or resyncing video, apply that value as a local offset (small seek or short pause) so visual frames align to what the user actually hears.\n\n3. Keep existing network sync as is; this request enables only a local correction.\n\n[ KEY USE CASES ]\n\n・Karaoke / lip-sync shows: align mouth movements and lyrics to the user’s real heard audio.\n\n・Watch parties / cinemas: reduce clap-test drift between audio and video.\n\n・Rhythm / DJ / club worlds: visuals land on beat for each attendee.\n\n・Cutscenes / story events: tighter A/V cohesion improves immersion.\n\n[ EXPECTED BEHAVIOR AND CONSTRAINTS ]\n\n・Read-only numeric data; no privacy issues.\n\n・Local-only value; creators implement their own offset logic.\n\n・Reasonable update cadence (on change or around 1–2 Hz) is sufficient.\n\n・If unsupported on a platform, return 0 or a defined “unsupported” state.\n\n[ WHY THIS MATTERS ]\n\n・A single float (local audio output latency) lets creators deliver professional-grade A/V sync.\n\n・It removes device-dependent guesswork and yields a consistent viewing/listening experience with a minimal, safe API.\n\n[ ACCEPTANCE CRITERIA ]\n\n・Udon can query a local audio output latency value (seconds).\n\n・On typical hardware, creators can keep A/V sync within approximately ±20–40 ms using this value.\n\n・Clear, documented fallback behavior when the value is unavailable.",
@@ -141,14 +138,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68a9bccf02f17a310ad452aa/1640416097.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68a9bccf02f17a310ad452aa/1805799181.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 59,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-08-23T13:06:23.411Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose Local Audio Output Latency to Udon (to enable client-side A/V sync)",
   "trendingScore": 2951.263856441799,
   "updatedBy": null,

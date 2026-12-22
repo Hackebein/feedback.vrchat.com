@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "672bd4bf8853da5d6829a463",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence",
-    "platforms.pc.steam",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:04:37.821560Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -390,6 +384,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-06T20:42:39.716Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "On most every world supporting persistence that I try, everything saves and loads fine while in Desktop mode. However, swapping into VR mode results in nothing loading and until recently nothing was saving either. I even tested if it matters whether you start with Desktop mode, or VR mode, that doesn't seem to matter.\n\nTested with \"Picture Loader\" by DrBlackRat. (Data was cleared for testing beforehand.)\n\n- (VR mode) Loads into world.\n\n- Pictures are all empty as nothing has yet been saved.\n\n- Enters URLs to load photos and they load in. \n\n- Waits a bit to give them plenty of time to save.\n\n- Loads into another instance of world.\n\n- None of the pictures are loading.\n\n- Leaves world.\n\n- (Desktop mode) Loads into world.\n\n- Pictures surprise me when they load in. (Before VR mode couldn't even update the saved data.)\n\n- Edits which photos are displayed.\n\n- Waits a bit to give them plenty of time to save.\n\n- Loads into another instance of world.\n\n- Every picture loads correctly.\n\n- Leaves world.\n\n- (VR mode) Loads into world.\n\n- Nothing loads, as expected.\n\n- Leaves world.\n\n- (Desktop mode) Loads into world.\n\n- Everything loads, as expected.\n\n- Leaves world.\n\nThis is the most common thing that I have experienced in this beta. Things work well on Desktop mode but refuse to load correctly for VR mode. However, I do want to note that there are a couple worlds that seem to be only partly affected by this bug. At first, I thought these might be separate bugs, but now I am not so sure. Here, I have documented my testing of each world that is only partly affected.\n\nTested with \"Persistence Custom Tag PoC （persistence-beta）\" by NEET ENGINEER. (Data was cleared for testing beforehand.)\n\n- (Desktop mode) Loads into world.\n\n- Activates \"Show Icon\" and \"Show Text\".\n\n- Enters in Character A's image URL and name.\n\n- Waits around so they will save.\n\n- Loads into another instance of world.\n\n- Character A's image and name load in properly.\n\n- Leaves world.\n\n- (VR mode) Loads into world.\n\n- It recalls that I enabled \"Show Icon\" and \"Show Text\".\n\n- It recalls Character A's name.\n\n- It doesn't recall Character A's image.\n\n- Loads into another instance of world.\n\n- No change.\n\n- Enters in Character B's image URL and name.\n\n- Waits around so they will save.\n\n- Leaves world.\n\n- (Desktop mode) Loads into world.\n\n- It recalls that I enabled \"Show Icon\" and \"Show Text\".\n\n- It recalls Character B's name.\n\n- It recalls Character B's image.\n\n- Enters in Character C's image URL and name.\n\n- Waits around so they will save.\n\n- Leaves world.\n\n- (VR mode) Loads into world.\n\n- It recalls that I enabled \"Show Icon\" and \"Show Text\".\n\n- It recalls Character C's name.\n\n- It doesn't recall Character C's image.\n\n- Leaves world.\n\nTested with \"Simple Persistent RPG\" by Creator Support. (Data was cleared for testing beforehand.)\n\n- (VR mode) Loads into world.\n\n- Spawns in default position.\n\n- Chooses Red class.\n\n- Levels up to level 2.\n\n- Faces back of robots and waits for save.\n\n- Loads into another instance of world.\n\n- Spawns behind robots.\n\n- Missing class and level.\n\n- Chooses Blue class.\n\n- Levels up to level 3.\n\n- Faces side of robots and waits for save.\n\n- Leaves world.\n\n- (Desktop mode) Loads into world.\n\n- Spawns beside robots.\n\n- Missing class and level. (I guess VR mode still doesn't always save to Desktop mode.)\n\n- Chooses Green class.\n\n- Levels up to level 2.\n\n- Faces front of robots and waits for save.\n\n- Loads into another instance of world.\n\n- Spawns in front of robots.\n\n- Keeps Green class and level 3.\n\n- Doesn't move much but waits for save.\n\n- Leaves world.\n\n- (VR mode) Loads into world.\n\n- Spawns in front of robots.\n\n- Missing class and level.\n\n- Moves in front of sign and waits for save.\n\n- Leaves world.\n\n- (Desktop mode) Loads into world.\n\n- Spawns in front of sign.\n\n- Still missing class and level.\n\n- Leaves world.\n\nI must stress, those two are exceptions to the rule, most worlds I join just fail to load up anything for VR mode. But there are still two more exceptions that are not affected by the bug at all, \"Persistent Idle Game\" and \"HealthBar Persistence Example\" both by Creator Support. So maybe something with how the worlds were built affects this? Sadly, I can't help much with that as I'm not a world creator. I can't give any insight into the world code behind the bug. Last thing I could maybe do is start gathering a list of worlds affected or ask world creators to look into the bug as well.",
@@ -409,11 +404,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672bd4bf8853da5d6829a463/32195896.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-06-10T16:00:58.664Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence",
+    "platforms.pc.steam",
+    "open-beta"
+  ],
   "title": "Desktop-Persistence Works Where VR-Persistence Doesn't",
   "trendingScore": 2951.282504517196,
   "updatedBy": null,
@@ -433,7 +435,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

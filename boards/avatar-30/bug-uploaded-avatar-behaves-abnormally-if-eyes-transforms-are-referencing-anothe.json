@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f0dafcea289c5537392545d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T13:52:57.006629Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-14T13:14:54.752Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the VRC Avatar Descriptor, given that the Eyes are referencing transforms that are outside of the avatar, when the avatar is uploaded and tested in-game, then it behaves abnormally.\nThe most flagrant behavior that is locally testable is that the avatar is not visible at all on mirrors.\n\nReferencing an external transform happens easily when a VRC Avatar Descriptor is copied between avatars (especially when migrating old avatars to Avatars 3.0), so the mistake isn't totally obvious after uploading the avatar.",
   "error": null,
@@ -57,11 +53,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-07-14T13:14:54.752Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "[BUG] Uploaded avatar behaves abnormally if Eyes transforms are referencing another avatar",
   "trendingScore": 2951.663248123347,
   "urlName": "bug-uploaded-avatar-behaves-abnormally-if-eyes-transforms-are-referencing-anothe",
@@ -80,7 +82,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -102,7 +104,7 @@
       "alias": "Wineberry Leopard",
       "aliasID": "65c26da3ed6eefce4c4d098e",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/923068e7728e418e6065d38a1522d116.png",
+      "avatarURL": "https://canny-assets.io/images/7a6e8522d92de0383485dc6b1e65791f.png",
       "companies": [],
       "name": "bd_",
       "urlName": null,

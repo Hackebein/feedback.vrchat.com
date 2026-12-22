@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ee3a906e89a017209d1179b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:53:39.619902Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-12T16:10:46.153Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you have an UdonBehaviour on the same object as a Rigidbody, when the rigidbody's physics sleep, the UdonBehaviour's synced variables stop updating.\nTest world:\nwrld_27232a3c-bd71-4cad-adc3-1c930c9bdbee\nTest world's project files:\nhttp://www.mediafire.com/file/tfkb99lfa14g5vr/RigidUdonSync_canny.zip/file",
   "error": null,
@@ -99,11 +96,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ee3a906e89a017209d1179b/1233677233.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-06-12T16:10:46.153Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Udon Synced Variables on Rigidbody object don't sync when rigidbody is asleep.",
   "trendingScore": 2951.6346854629633,
   "urlName": "udon-synced-variables-on-rigidbody-object-dont-sync-when-rigidbody-is-asleep",

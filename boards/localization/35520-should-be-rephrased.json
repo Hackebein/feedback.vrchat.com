@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "668feda4170c69f2d63b9c79",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:27:18.294679Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Chief Finch",
     "aliasID": "65ba04aeed6eefce4c43afb3",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/575350801cbed45c96fcc61a8ff3f45f.png",
+    "avatarURL": "https://canny-assets.io/images/5fa5de7c0bca31248d0dc1f8af3dff72.png",
     "created": "2018-03-01T17:01:56.340Z",
     "name": "naqtn",
     "serviceAccount": false,
@@ -85,6 +81,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-11T14:35:16.606Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The string in question is this: 35520 `Local player is null!`\n\nAnd the context is:\n\n```\n\nLocal player is a networking term to refer to the player that is using the client. A player being a general gaming and networking term in this case specifically meaning an instance of a user in a networked instance.\n\nThis is shown in popups when the local player is null and the user is trying to set a profile picture or user icon. Do not translate it the same as you would translate user to avoid confusion.\n\n```\n\nThis string is inappropriate as a UI message for average users and should be rephrased. This violates good practices in many ways when composing UI messages for good UX.\n\nIn general, well-composed UI messages\n\n1. Give users a solution\n\n2. Get rid of technical terms\n\n3. Avoid (snip) exclamation marks in the message\n\n(citing from https://medium.com/thinking-design/how-to-write-design-user-friendly-error-messages-87d0207bb902 )\n\nFor each point, I think:\n\n1. This string doesn't help the users at all with what they should do next when they are \"trying to set a profile picture or user icon.\"\n\n2. `Local player` and `null` are technical terms; the average user can't understand what the message means. A string that users cannot understand is entirely meaningless in UI.\n\n3. The exclamation mark expresses an unexpected condition for the programmer, not for users. Since the string is for the programmer, it is inappropriate as a UI message.\n\nI suggest, for example, \"Failed to change the image due to error. Try again later.\" to give users a solution.\n\nIf `Local player is null` has some value to investigate for the dev team, adding it at the end like \"(Detail: Local player is null)\" might work. You may also be able to leave that detail cause part out of the localization to minimize the translators' effort (by pushing out with the `{0}` placeholder).",
@@ -104,11 +101,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/668feda4170c69f2d63b9c79/973566292.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-07-16T14:30:41.241Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "35520 should be rephrased",
   "trendingScore": 2951.376413773148,
   "updatedBy": "5a983204a1528d415c5ced46",
@@ -128,7 +130,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -161,7 +163,7 @@
       "alias": "Chief Finch",
       "aliasID": "65ba04aeed6eefce4c43afb3",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/575350801cbed45c96fcc61a8ff3f45f.png",
+      "avatarURL": "https://canny-assets.io/images/5fa5de7c0bca31248d0dc1f8af3dff72.png",
       "companies": [],
       "name": "naqtn",
       "urlName": null,

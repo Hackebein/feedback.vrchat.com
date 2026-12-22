@@ -1,9 +1,5 @@
 {
   "_id": "697136a7b78e10749d2e71bf",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T16:05:21.783587Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Whisper pink Fish",
     "aliasID": "65c2c0bced6eefce4c74c766",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/88d75a666c6c6d829247848b84ea7c30.png",
+    "avatarURL": "https://canny-assets.io/images/e62b8cb1909bc902db397b03c6f3b22d.png",
     "created": "2022-07-25T23:51:34.230Z",
     "name": "RuneFox237",
     "serviceAccount": false,
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-01-21T20:27:19.999Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Bug Description:\n\nCamera Indicator for a user was incorrectly set to a static location while they were flying a drone around. This may have been caused by them being in the drone before I joined the instance. Have not had time to attempt to reproduce. \n\nExpected Behavior: \n\nCamera location indicator should correctly follow the drone.\n\nAttachments:\n\nIncluded screenshot shows highlighted drone does not have the camera indicator attached to it, instead you can see the camera indicator on the other side of the screenshot.",
@@ -54,11 +51,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/697136a7b78e10749d2e71bf/1560273913.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-01-21T20:27:19.999Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Camera Indicator Desync from Drone for Remote User",
   "trendingScore": 2951.2240091914764,
   "updatedBy": null,
@@ -78,7 +80,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -89,7 +91,7 @@
       "alias": "Whisper pink Fish",
       "aliasID": "65c2c0bced6eefce4c74c766",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/88d75a666c6c6d829247848b84ea7c30.png",
+      "avatarURL": "https://canny-assets.io/images/e62b8cb1909bc902db397b03c6f3b22d.png",
       "companies": [],
       "name": "RuneFox237",
       "urlName": null,

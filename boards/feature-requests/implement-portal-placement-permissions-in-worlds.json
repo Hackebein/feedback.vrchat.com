@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67838c783241cf1ef48c602f",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel",
-    "groups.roles"
-  ],
   "aiTaggedAt": "2026-06-13T16:46:13.063691Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-12T09:33:44.901Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "**# Description**\n\nI would like to request the implementation of a permission system for placing portals within worlds created for events. This feature would ensure that only users with instance owner privileges or those who have the necessary permissions within a group can place portals. The primary reason for this is to prevent non-event staff from placing portals, which can lead to misunderstandings, accidental entries, disrupt the smooth progression of the event, and potentially cause participants to be unable to rejoin.\n\n**# Benefits**\n\nEnhanced Event Management:\n\nEnsures that only authorized personnel can manage portal placements, maintaining the integrity of the event setup.\n\nReduced Confusion:\n\nPrevents unauthorized portals from causing misunderstandings or accidental entries by participants.\n\nSmooth Event Flow:\n\nMinimizes disruptions by restricting portal placement to designated staff, ensuring the event proceeds as planned.\n\nImproved Participant Experience:\n\nAvoids scenarios where participants cannot rejoin the event due to unauthorized portal placements.\n\nThank you for your consideration.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67838c783241cf1ef48c602f/220066643.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 47,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-01-12T09:33:44.901Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel",
+    "groups.roles"
+  ],
   "title": "Implement Portal Placement Permissions in Worlds",
   "trendingScore": 2951.3209304646184,
   "updatedBy": "5edbb04c74f96457af2c2e52",

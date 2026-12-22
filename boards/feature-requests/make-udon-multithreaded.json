@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64e039737b38c9096d9b3950",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T11:48:31.455789Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-19T03:39:31.999Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, Udon only functions on a single thread, which limits what users can create. Upgrading to a multithreaded version of Udon that evenly distributes functions over all available cores in a user's system can increase performance, and avoid bogging down a single core, leading to higher framerates, and faster processes in VRChat across all worlds and games. Some worlds use 100% of a single core, leaving the game running sluggish. If Udon utilized ALL threads, this problem would be much less extreme. Udon appears to run mainly on thread CPU 2, and if there's a lot of Udon functions in the world, such as in Murder 4, Prison Escape, or other Udon heavy games, the framerate tends to suffer as a result. Please consider making Udon utilize more, or all cores.",
@@ -50,14 +47,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64e039737b38c9096d9b3950/271830795.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64e039737b38c9096d9b3950/362192073.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-19T03:39:31.999Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Make Udon Multithreaded",
   "trendingScore": 2951.4443916352516,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -88,7 +90,7 @@
       "alias": "Topaz Llama",
       "aliasID": "65c3d035ed6eefce4ca927d2",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1360f2302db3511c50295489444f2117.png",
+      "avatarURL": "https://canny-assets.io/images/dab96f9cdf9f4ac46cf472db7a8a722e.png",
       "companies": [],
       "name": "C0D3 M4513R",
       "urlName": null,

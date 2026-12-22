@@ -1,9 +1,5 @@
 {
   "_id": "68cbac678d3219f499ea81e1",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:38:11.781445Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Eggplant Swordfish",
     "aliasID": "65c27264ed6eefce4c180a06",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/72831d842128428cc1508b45b904ade7.png",
+    "avatarURL": "https://canny-assets.io/images/89498eb5f40ad100cc3d1598e4dc8ec6.png",
     "created": "2020-08-20T03:50:15.808Z",
     "name": "narazaka",
     "serviceAccount": false,
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-18T06:53:27.875Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When creating a new instance, the last used name is automatically pre-filled. This poses a potential personal information leakage risk.\n\nIn particular, when starting a Public or Friends+ instance, there is a possibility that specific friend information (e.g., from an Invite instance) or other personal information may be unintentionally exposed.\n\nTherefore, whether the last used name is auto-filled should at least be an optional setting rather than the default. (Personally, I would be fine if this feature didn’t exist at all.)\n\n日本語:\n\n自動入力されるインスタンス名による個人情報漏洩のリスク\n\n新しいインスタンスを立てる際に、最後に使用した名前が自動的に入力されます。これは個人情報漏洩のリスクとなり得ます。\n\n特にPublicやFriends+インスタンスを立てる際には、Inviteインスタンスなどから特定のフレンドの情報やその他の個人情報が意図せず公開される可能性があります。\n\nしたがって、最後に使った名前が自動入力されるかどうかは、少なくともデフォルトではなくオプション設定にすべきだと思います。（個人的には、この機能自体なくても構いません。）",
@@ -55,14 +52,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68cbac678d3219f499ea81e1/1352920434.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68cbac678d3219f499ea81e1/2110138554.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-09-18T06:53:27.875Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings"
+  ],
   "title": "[1708] Risk of Personal Information Leakage from Auto-Filled Instance Names",
   "trendingScore": 2951.2577444857807,
   "updatedBy": null,

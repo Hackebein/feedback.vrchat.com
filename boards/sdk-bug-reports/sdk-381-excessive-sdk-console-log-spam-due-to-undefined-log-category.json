@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "688b93c72d2ad8d511dcd964",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T09:13:28.811748Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Ink Antelope",
     "aliasID": "65c28a47ed6eefce4cd1cf77",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/510b3dff00d2ae92b543a05142054f6a.png",
+    "avatarURL": "https://canny-assets.io/images/50088eeedf50cd510f94e66ff0f8824e.png",
     "created": "2018-10-17T21:29:52.827Z",
     "name": "Varneon",
     "serviceAccount": false,
@@ -83,7 +79,7 @@
         "alias": "Huge Cat",
         "aliasID": "65ba012ced6eefce4cea0f7d",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/d507f53db80e7351083467a447bf5959.png",
+        "avatarURL": "https://canny-assets.io/images/da72c3b122f8b39ad9508eb5bda8c162.png",
         "created": "2017-03-13T16:41:51.683Z",
         "name": "owlboy",
         "serviceAccount": false,
@@ -157,6 +153,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-31T16:03:19.739Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In VRCSDK 3.8.1 and later several log invokations (`VRC.Core.Logger.Log()`) in internal SDK assemblies (e.g. `VRCSDKBase-Editor.dll` and `VRCCore-Editor.dll`) as well as `VRC.SDKBase.Editor.EnvConfig.cs` do not define the log category anymore, resulting in excessive console logging with no real added value to the end user.\n\nIn 3.7.5 and earlier SDKs with old logger, `DebugLevel.All` enum was passed as a parameter every time these messages would be logged, resulting in nothing being visible to the end user.\n\nFrom 3.7.6 up to 3.8.0 after SDK logger rewrite, \"All\" string was passed as a parameter due to the `DebugLevel` enum getting replaced by a generic category string parameter, still resulting in all messages being hidden.\n\nIn previous versions of the SDK not a single log entry would appear in the editor's console unless something important was actually happening and the end user should be informed about it.\n\nIn 3.8.1 many of the category parameters were mysteriously removed, resulting in 14 entries appearing in the console on every assembly reload (see attachments).\n\nThe increased logging takes up third of the console window's footprint on every assembly reload and makes it very difficult to spot actually important log entries.\n\nBelow I have listed the different messages originating from DLLs in the SDK with their stack traces. (The rest are primarily from `VRC.Editor.EnvConfig:ConfigurePlayerSettings()` located in the `VRC.SDKBase.Editor` assembly)\n\n```\n\nReloading Assemblies\n\nUnityEngine.Debug:Log (object,UnityEngine.Object)\n\nVRC.Core.Logger:Log (string,string,UnityEngine.Object)\n\nVRC.SDK3.Editor.EditorAssemblies:OnCompileScripts ()\n\n```\n\n```\n\nNo local config found at 'C:/Users/[REDACTED]/AppData/LocalLow/[REDACTED]/[REDACTED]\\config.json'\n\nUnityEngine.Debug:Log (object,UnityEngine.Object)\n\nVRC.Core.Logger:Log (string,string,UnityEngine.Object)\n\nVRC.Core.LocalConfig:FetchConfig (System.Action,System.Action)\n\nVRC.Core.LocalConfig:.ctor (string,bool,bool)\n\nVRC.Core.ConfigManager:.cctor ()\n\nVRC.Editor.EnvConfig:ConfigureSettings () (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/EnvConfig.cs:125)\n\nVRC.Editor.EnvConfig:EditorUpdate () (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/EnvConfig.cs:91)\n\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n\n```\n\n```\n\nNo local config found at 'C:/Users/[REDACTED]/AppData/LocalLow/[REDACTED]/[REDACTED]\\null'\n\nUnityEngine.Debug:Log (object,UnityEngine.Object)\n\nVRC.Core.Logger:Log (string,string,UnityEngine.Object)\n\nVRC.Core.LocalConfig:FetchConfig (System.Action,System.Action)\n\nVRC.Core.LocalConfig:.ctor (string,bool,bool)\n\nVRC.Core.ConfigManager:.cctor ()\n\nVRC.Editor.EnvConfig:ConfigureSettings () (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/EnvConfig.cs:125)\n\nVRC.Editor.EnvConfig:EditorUpdate () (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/EnvConfig.cs:91)\n\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n\n```\n\n```\n\nFetchConfig\n\nUnityEngine.Debug:Log (object,UnityEngine.Object)\n\nVRC.Core.Logger:Log (string,string,UnityEngine.Object)\n\nVRC.Core.RemoteConfig:FetchConfig (System.Action,System.Action)\n\nVRC.Core.BaseConfig:Init (System.Action,System.Action,bool)\n\nVRC.Editor.EnvConfig:ConfigureSettings () (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/EnvConfig.cs:128)\n\nVRC.Editor.EnvConfig:EditorUpdate () (at ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/EnvConfig.cs:91)\n\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n\n```\n\n```\n\nfinshed fetching and set config\n\nUnityEngine.Debug:Log (object,UnityEngine.Object)\n\nVRC.Core.Logger:Log (string,string,UnityEngine.Object)\n\nVRC.Core.RemoteConfig/<>c__DisplayClass1_0:<FetchConfig>b__0 (VRC.Core.ApiContainer)\n\nVRC.Core.APIResponseHandler/<HandleResponse>d__5:MoveNext ()\n\nCysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoid`1<VRC.Core.APIResponseHandler/<HandleResponse>d__5>:Run () (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/CompilerServices/StateMachineRunner.cs:104)\n\nCysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore () (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/Internal/ContinuationQueue.cs:194)\n\nCysharp.Threading.Tasks.Internal.ContinuationQueue:Update () (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/Internal/ContinuationQueue.cs:159)\n\nCysharp.Threading.Tasks.Internal.ContinuationQueue:Run () (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/Internal/ContinuationQueue.cs:118)\n\n```",
@@ -175,14 +172,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/688b93c72d2ad8d511dcd964/580352534.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/688b93c72d2ad8d511dcd964/1769617174.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-09-12T09:05:56.259Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK 3.8.1+] Excessive SDK console log spam due to undefined log category",
   "trendingScore": 2951.259097499951,
   "updatedBy": "5bc7a9d0d651c8301543a7f2",

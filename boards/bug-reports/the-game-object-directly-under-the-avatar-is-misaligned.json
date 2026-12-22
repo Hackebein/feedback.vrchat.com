@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6129d02940fd4a080414ed7b",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-13T02:02:17.036938Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Lava Hawk",
     "aliasID": "65c2a20bed6eefce4c60b982",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/8d17920c4f71c06310c9d3e9b79ae5c5.png",
+    "avatarURL": "https://canny-assets.io/images/8e2baa5370ea28d94ec567fb728b0fca.png",
     "created": "2019-03-28T11:49:11.789Z",
     "name": "noriro_08",
     "serviceAccount": false,
@@ -167,7 +162,7 @@
         "alias": "Fern Tyrannosaurus",
         "aliasID": "65c2cff5ed6eefce4c44df50",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/7da30873bf1bd1cce0fd0a15effd5c37.png",
+        "avatarURL": "https://canny-assets.io/images/f05970d5778cf16de3b1e36f1e1106b1.png",
         "created": "2020-08-10T18:16:57.688Z",
         "name": "Lhun",
         "serviceAccount": false,
@@ -262,6 +257,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-28T05:56:57.262Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The position of the game object placed directly under the avatar will gradually shift as you walk around the world.  In particular, it is easy to shift if you take a walk while looking in the direction directly above or below.  This has happened since the update around June this year.  You can take measures by using Constraint, but before, the position did not shift even without Constraint, so the difference is worrisome.",
   "error": null,
@@ -280,11 +276,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6129d02940fd4a080414ed7b/1949277714.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 92,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-02-23T20:22:59.549Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "avatars.fbt"
+  ],
   "title": "The game object directly under the avatar is misaligned",
   "trendingScore": 2951.2148401984127,
   "urlName": "the-game-object-directly-under-the-avatar-is-misaligned",

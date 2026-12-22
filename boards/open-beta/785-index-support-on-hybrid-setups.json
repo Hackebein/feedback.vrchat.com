@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "5cf2f2d18bd5424f3f0059d7",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.tracking",
-    "client.settings",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-15T10:16:37.075639Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -15,9 +8,9 @@
     "alias": "Temporary Armadillo",
     "aliasID": "65c332a3ed6eefce4c002f6c",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/1d134fa8cf5ba57fc21ccb9fb84f93be.png",
+    "avatarURL": "https://canny-assets.io/images/1e2fc004bd9839a918f83913f6d973ef.png",
     "created": "2018-06-22T01:19:49.498Z",
-    "name": "bote",
+    "name": "eclairine",
     "serviceAccount": false,
     "urlName": null
   },
@@ -84,7 +77,7 @@
         "alias": "Driftwood Pelican",
         "aliasID": "65c27aabed6eefce4c6e029a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/3987ff6a2519679f20f7a799713a2224.png",
+        "avatarURL": "https://canny-assets.io/images/20ee49276a77e3622a53e8e16062869a.png",
         "created": "2018-07-18T03:39:21.629Z",
         "name": "Adeon Writer",
         "serviceAccount": false,
@@ -164,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-01T21:49:05.141Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This issue has already been reported, but I figured it'd be best to post here too for others. \n\nCurrently in the beta branch, using Index/Knuckles controllers on a hybrid setup(Oculus + Lighthouse) does not allow the user to take advantage of the new finger tracking system. It does, however, seem to work with Windows Mixed Reality + Lighthouse hybrid setups, so that's great! While I understand that hybrid setups are not an officially supported setup within VRChat, a number of users do currently use it for full body tracking on non-lighthouse headsets.  \n\nFor Rift hybrids in particular, being able to use Index controllers in VRChat ontop of FBT is advantageous, as the Rift Touch controllers cause IR interference with any device tracking with lighthouse technology, even 2.0 devices(Rift users in FBT have much more frequent hip flyoff than other FBT users due to this). Because of this, I'd expect many hybrid-setup users to pick up Index controllers for that benefit, as well as being able to track their fingers. \n\nHopefully there's an easy fix for this, even if it's not technically a bug!\n\nEdit for the sake of more information: As Index controllers currently are on Rift-hybrid setups, they are treated as Touch controllers within VRChat.",
   "error": null,
@@ -182,11 +176,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cf2f2d18bd5424f3f0059d7/654525830.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-06-05T02:12:16.859Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.tracking",
+    "client.settings",
+    "open-beta"
+  ],
   "title": "[785] - Index Support on Hybrid Setups",
   "trendingScore": 2951.6999309424605,
   "urlName": "785-index-support-on-hybrid-setups",

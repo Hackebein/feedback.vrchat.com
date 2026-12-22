@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "687201406b6b069d9351d388",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T16:07:44.332465Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-12T06:31:28.367Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "VRC Animator Play Audios are great, but I think they're missing a huge feature: being able to decide how far into an audio clip you start, and how much of it to play.\n\nThe intent is to be able to play an audio source starting at a certain point within the clip.\n\nAn example: A music track. If I wanted to skip a portion of the music track, I currently have to cut up the track in an external program and create a complicated system with exact exit times on each transition or blend them together with transitions, all-in-all using quite a few audio sources to keep it sounding clean. Coupled with the 3 active avatar audio source limit, this essentially leaves me with only one audio source to play with due to blending between tracks.\n\nI propose adding an extra box to the VRC Animator Play Audio behaviour, similarly to the \"Play On Enter Delay In Seconds\" box, but it being a \"Play Time Into Track In Seconds\" box. 0 would tell it to start at the beginning of the track, 1 would start the audio clip 1 second into the track, so on and so forth.\n\nI also propose another setting box, \"Amount Of Track To Play In Seconds\" essentially telling the VRC Animator Play Audio to only play X amount of seconds of the track. This would allow a single audio clip to play a variety of different sounds, or loop the same section of the clip.\n\n(Either all that or increasing the active audio limit slightly to 5 or even just 4 up from the current 3)",
@@ -99,11 +96,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/687201406b6b069d9351d388/278642574.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-07-12T06:31:28.367Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars"
+  ],
   "title": "A way to control Audio Source time for avatars.",
   "trendingScore": 2951.273976233758,
   "updatedBy": null,
@@ -123,7 +125,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

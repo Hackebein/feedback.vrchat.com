@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "635b13323f2d764eb44ffce9",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T15:49:38.314995Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Likely Yak",
     "aliasID": "65c28070ed6eefce4c542d22",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/ff48cf2cbcaf49bf4a11d9a23934f7d0.png",
+    "avatarURL": "https://canny-assets.io/images/f99f93bb55541e875986b924283e650c.png",
     "created": "2020-06-13T11:53:30.473Z",
     "name": "-WildCat-",
     "serviceAccount": false,
@@ -169,7 +165,7 @@
         "alias": "Lotus pink Warbler",
         "aliasID": "65c2a286ed6eefce4c72d39e",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/1759d3760f26c2dbabffadc3700c0260.png",
+        "avatarURL": "https://canny-assets.io/images/fc4df6e414bab5cdd7e402400ba1873b.png",
         "created": "2017-10-07T10:25:40.382Z",
         "name": "migero",
         "serviceAccount": false,
@@ -372,6 +368,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-27T23:24:34.982Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, when hand tracking is lost for a given hand, it seems to play an animation where the hand goes from straight in front of you down to your sides. This leads to a sudden janky-looking jump of the hand position.\nMy suggestion is take the last known position of the hand and interpolate between that position and the position where the hand is at your side. I think it should even take into account the last known posture of the fingers and interpolate each bone angle towards a relaxed posture once it finishes the motion.\nI think it would further improve the appearance of the transition if the velocity of the motion was modulated using an \"Ease in\" curve rather than linearly interpolating. This is to minimize an immediate significant change in motion when tracking is briefly lost.\nLastly, I also think that the final posture of the hands when tracking is lost should be changed to match how the hands look on PC when using mouse and keyboard (i.e. a relaxed posture).\nPlease see my video for a demonstration and fuller explanation: \nhttps://youtu.be/1AYfRXPkQ38",
   "error": null,
@@ -390,11 +387,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/635b13323f2d764eb44ffce9/304560205.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 33,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-10-31T18:06:48.886Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "[1255] Lost Hand Tracking Suggestions",
   "trendingScore": 2951.478681878307,
   "updatedBy": null,

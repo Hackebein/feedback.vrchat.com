@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e80c2c802784d5df9a0ff52",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T23:36:59.730163Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -131,7 +127,7 @@
         "alias": "Electric violet Swallow",
         "aliasID": "65c2b464ed6eefce4cd86b08",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/677b1b3d835b8dc1f6b862bf31144a24.png",
+        "avatarURL": "https://canny-assets.io/images/8740adf242b6d4739c21697d67111903.png",
         "created": "2019-02-24T00:49:43.416Z",
         "name": "orels1",
         "serviceAccount": false,
@@ -253,6 +249,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-03-29T15:46:16.402Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As Udon catches on and more people start using it, people will want to be able to localize their worlds, this includes such things as printing dates differently, offering a language select, or even getting the primary language of the user.\nAs it is currently, operations as simple as printing out the date, or a schedule for an event are difficult to do with no way to specify a region format to stick with, since the exposed ToString() method will only print out in the system language unless presented with an alternate locale, which we do not have the available methods to retrieve, as dates printed in an American format with swedish words for the month and day of the week will be quite awkward.\nhttps://docs.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo?view=netframework-4.8\nThis request is for all the functions and properties required to at least look up a locale if not to get the system locale so any Udon world can be localized.  They are listed below:\nProperties:\nDateTimeFormat\nEnglishName\nNativeName\nName\nNumberFormat\nFunctions:\nGetCultureInfo\nGetFormat\nOptional Properties:\nCurrentCulture\nCurrentUICulture\nInstalledUICulture\nUseUserOverride",
   "error": null,
@@ -270,11 +267,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 35,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-01-21T02:24:22.689Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "System.Globalization.CultureInfo",
   "trendingScore": 2951.638626459987,
   "urlName": "systemglobalizationcultureinfo",

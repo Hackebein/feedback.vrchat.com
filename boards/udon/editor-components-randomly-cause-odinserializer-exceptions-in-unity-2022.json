@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "665f56cd8085609aaf62c973",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-11T02:22:36.042716Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -396,6 +391,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-04T18:02:53.546Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Components sometimes \"break\" in Unity 2022. They are collapsed, and expanding them reveals nothing. It affects different types of components, i.e. UdonBehaviours or MeshRenderers.\n\nIt can be fixed by selecting a different game GameObject.\n\nIn my world projects, it's caused by the following error:\n\n```\n\nArgumentNullException: Value cannot be null.\n\nParameter name: unityObject\n\nVRC.Udon.Serialization.OdinSerializer.UnitySerializationUtility.SerializeUnityObject (UnityEngine.Object unityObject, VRC.Udon.Serialization.OdinSerializer.SerializationData& data, System.Boolean serializeUnityFields, VRC.Udon.Serialization.OdinSerializer.SerializationContext context) (at ./Packages/com.vrchat.worlds/Runtime/Udon/Serialization/OdinSerializer/Unity Integration/UnitySerializationUtility.cs:1031)\n\nUdonSharp.UdonSharpBehaviour.UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize () (at ./Packages/com.vrchat.worlds/Integrations/UdonSharp/Runtime/UdonSharpBehaviour.cs:272)\n\nUnityEditor.EditorApplication:Internal_CallGlobalEventHandler()\n\n```",
@@ -412,14 +408,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/665f56cd8085609aaf62c973/1142499989.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/665f56cd8085609aaf62c973/1414093847.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 26,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-06T23:10:30.404Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "sdk.vrcsdk"
+  ],
   "title": "Editor components randomly cause OdinSerializer exceptions in Unity 2022",
   "trendingScore": 2951.1897726995144,
   "updatedBy": null,

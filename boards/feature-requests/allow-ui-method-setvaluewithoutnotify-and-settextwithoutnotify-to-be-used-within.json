@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "613e7fd330100460067d65cd",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T20:34:18.883050Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,7 +36,7 @@
         "alias": "Evergreen Alligator",
         "aliasID": "65c2b808ed6eefce4c511106",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/b5e3a87e49958fa7416f34e58ec03858.png",
+        "avatarURL": "https://canny-assets.io/images/f3844ab8abddf0dd9abfed757ab93bdf.png",
         "created": "2018-09-27T16:19:24.379Z",
         "name": "Vowgan",
         "serviceAccount": false,
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-09-12T22:31:47.322Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "We are currently only allowed to set the value via the various UI components `value` and `text`. \nBut applying values this way will trigger the UI event actions, which isn't always ideal.\nSo it would be good if we could get the all the UI methods for `SetValueWithoutNotify` and `SetTextWithoutNotify` to be permitted within the UI event actions. So that we can update the UI without triggering their actions.",
   "error": null,
@@ -97,11 +94,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-09-12T22:31:47.322Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Allow UI method \"SetValueWithoutNotify\" and \"SetTextWithoutNotify\" to be used within UI Events",
   "trendingScore": 2951.6070991137567,
   "urlName": "allow-ui-method-setvaluewithoutnotify-and-settextwithoutnotify-to-be-used-within",

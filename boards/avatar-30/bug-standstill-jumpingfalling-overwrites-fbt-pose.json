@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f2eaf6a0fcb481d60aed3f4",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T13:52:12.530089Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Pale Swan",
     "aliasID": "65c2ee76ed6eefce4cd4d99b",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/c1a8f859a58522586fec80ab647bb3c7.png",
+    "avatarURL": "https://canny-assets.io/images/6b78dab18f5c50e50c948a0ec4e2b7b1.png",
     "created": "2020-08-08T00:18:21.831Z",
     "name": "Gireison",
     "serviceAccount": false,
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-08T13:58:02.374Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Jumping causes the FBT pose to be overwritten by an animation. Even when having copied your example locomotion and having either removed the fall&jump logic or added impossible conditions towards the execution of it, it still forces some kind of default stance onto the avatar hips down. It also seems to cause problems in maps where is some sort of swimming mechanic, because the avatar gets stuck in falling animation (default locomotion and the one with removed jumping/falling logic).\nPerfect would be behavior like 2.0 avatars, only jumping animation while running/walking. near standstill jumps/falling should not trigger an animation during fbt.\nBesides: turning off 6 point locomotion helps for jump and fall, but for some reason \"landing\" still sometimes triggers an animation.\nEdit:\nMaybe an option like \"disable VelocityY conditions for 6 point tracking\" in  would be a desired result. It could be an additional condition for the controllers to check, so one could decide for each avatar to use jumping/falling animations or not rather easily.",
   "error": null,
@@ -98,11 +95,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-08T13:58:02.374Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "[BUG] standstill jumping/falling overwrites FBT pose",
   "trendingScore": 2951.6531443601193,
   "urlName": "bug-standstill-jumpingfalling-overwrites-fbt-pose",

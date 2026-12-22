@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5dfca582db0b002b9d4c1251",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:33.689658Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Frozen Emu",
     "aliasID": "65c29c85ed6eefce4c8ccad4",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/02280587074a5f85ba0e7046d47d8008.png",
+    "avatarURL": "https://canny-assets.io/images/7160e8de58d81278f64ea5f230cba6d4.png",
     "created": "2018-08-21T16:09:13.064Z",
     "name": "Lyuma",
     "serviceAccount": false,
@@ -86,7 +82,7 @@
         "alias": "Frozen Emu",
         "aliasID": "65c29c85ed6eefce4c8ccad4",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/02280587074a5f85ba0e7046d47d8008.png",
+        "avatarURL": "https://canny-assets.io/images/7160e8de58d81278f64ea5f230cba6d4.png",
         "created": "2018-08-21T16:09:13.064Z",
         "name": "Lyuma",
         "serviceAccount": false,
@@ -306,6 +302,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-20T10:42:10.008Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I imagine the first time the object is enabled, it goes through Unity's \"Awake\" / \"Start\" flow, so something there might be interfering with OnEnable.\nSample program: just OnEnable->Debug.LogWarning:\nALWRzYrbMBCAX8Wds2Rk+VeBnDY5LC3dwnZTSglGksfBrSMV29o2ZPNkPewj9RUqx9ktm1yWQtFFw0gz33zz+9fjHu5l6xBmX/ZQu7Z9L7c+gCtr+qG83fUDbm+HrjEbIOCayqeQa8mlUlRzxmgSMU6VqgXNopQLoaI6Fegff7d9MzTWwGwPP2FGRRYyAjt/y1kRsgMBYyu8u170vjfAmkDd2h+neD1lVyNaf2Rzphl2N+or6mE1Ae+h8YzSaLxewGws2B9BT2mY4MOJngTbXtuubRQJVtj1HmyehGw8JLhy7eA6nBt0QydbEnxwqm30W9x9tN/QzFWey1SnWSTiBFkhHj5bF6CRqsUq2OIbOKwP5IW+u5F2aTaNwQUqtwnL8p3dfJKd8Szlyes0zVO0st7uk+NYyKrIVELrlCU0YQmngmlOGUqZyxxFzfSlYx79dZxdOn7N4h6YL/sflgGjoH/5dm52eY9mKG/M8qj/WZiKsZDKj5VHPKZJrApa5FFFs6KoqjiOtcqrS2HsWZfg57peOnjdRs5NrT3+Hw==",
   "error": null,
@@ -321,14 +318,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5dfca582db0b002b9d4c1251/2072920187.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5dfca582db0b002b9d4c1251/2011196721.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 38,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-09-20T19:27:20.061Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[523] OnEnable only fires the second time an object is enabled",
   "trendingScore": 2951.520562819114,
   "urlName": "523-onenable-only-fires-the-second-time-an-object-is-enabled",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6726d4c66a64b289f5f92d8d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:33.825965Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Chief Finch",
     "aliasID": "65ba04aeed6eefce4c43afb3",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/575350801cbed45c96fcc61a8ff3f45f.png",
+    "avatarURL": "https://canny-assets.io/images/5fa5de7c0bca31248d0dc1f8af3dff72.png",
     "created": "2018-03-01T17:01:56.340Z",
     "name": "naqtn",
     "serviceAccount": false,
@@ -85,6 +81,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-03T01:41:26.142Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After a successful build, adding a network-related component to a GameObject with another network-related component causes an error relating to network IDs when the next build.\n\n# Repro steps\n\n1. Create a new scene and put the `VRCSceneDescriptor`\n\n2. Add a network-related component to a GameObject\n\n3. Build the world\n\n4. Add another network-related component to the GameObject in step 2\n\n5. Build the world\n\nYou'll see the dialog (see the 1st attached image)\n\n```\n\nPreprocess Callback Failed\n\nThe VRCSDK build was aborted because the IVRCSDKPreprocessSceneCallback 'AssignSceneNetworkIDs' reported a failure.\n\n```\n\n- The network-related components here are `VRCObjectSync`, `VRCPickup`, `UdonBehavior` etc. That needs a network ID.\n\n- `VRCPlayerObject` of the ongoing Persistence open beta also causes this issue.\n\n# Note 1\n\nThe console shows the errors after closing the dialog (2nd attached image)\n\n```\n\nFailed to assign network IDs, 1 errors encountered!\n\nTry using the Network ID Utility to resolve them.\n\n```\n\n# Note 2\n\nIf you press the \"Build & Reload\" button on step 5, you'll see the \"Build Succeeded!\" message in the SDK tab. But the build has not succeeded. `NetworkIDs` in `VRCSceneDescriptor` has not been appropriately updated (in particular, the `Serialized Type Names` of the GameObject). This (showing false \"succeeded\") seems to be another defect.\n\n# Note 3\n\nIf you press \"Build and Upload\", you'll see the \"This file was already uploaded\" error popup. And the SDK also shows \"This file was already uploaded\" as details. This message is incorrect since the building file is incomplete. This also seems to be another defect.\n\n# Version\n\nWorlds 3.7.2",
@@ -104,14 +101,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6726d4c66a64b289f5f92d8d/25271360.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6726d4c66a64b289f5f92d8d/806636948.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 26,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-11-04T17:03:24.695Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Adding another network-related component causes an assign network IDs error",
   "trendingScore": 2952.164198932857,
   "updatedBy": "5a983204a1528d415c5ced46",

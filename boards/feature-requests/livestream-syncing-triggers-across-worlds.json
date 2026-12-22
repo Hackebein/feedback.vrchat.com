@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5ec2bbefca736b435bd1e02d",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-15T05:57:35.904434Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-18T16:46:39.831Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I know OSC is slated to come out but is/will it be possible to grab a set of colors from a livestream/video feed in udon in the near future to toggle a local trigger?\nSay if I devote a corner of the video stream to a trigger by putting a logo or color deprived tiny image into it..  then trigger a colore square (in the livestream) to trigger a world event for everyone locally...  that would be a great means of synchronizing a world show element for people across multiple instances.\n\nThat way on top of the main world it's instances can locally  trigger a pre-uploaded show (build into the world) in sync for every single person (to the designed audio)  so  people  can  enjoy a pre-made  show  in instanced groups to spread out the user load over instances.\n\nMultiple color triggers can also make up for people who crash mid show or join a session a bit later then the start of such a show run.\n\nIn the industry we use something called timecode that is panned on a side of an audio track which contains continous timing information but that means people watching the regular livestream would hear a very loud/obnoxious beeping sound.\n\nSummerized technically: I want a color range to be readable from a specific part of the UV from a video stream and plug it into a Udon node. (thanks roll). \n\nThis is also safe because there isn't much tampering you can do.. put the trigger capability on a heavy cooldown.",
   "error": null,
@@ -49,13 +45,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ec2bbefca736b435bd1e02d/1507295747.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-18T16:46:39.831Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc",
+    "worlds.video"
+  ],
   "title": "Livestream  syncing  triggers  across  worlds",
   "trendingScore": 2951.67066729332,
   "urlName": "livestream-syncing-triggers-across-worlds",
@@ -74,7 +77,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -129,7 +132,7 @@
       "alias": "Courageous Salamander",
       "aliasID": "65c2b402ed6eefce4ccb3649",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/beb54c95a9554b8e08c1b9e0f726e8bb.png",
+      "avatarURL": "https://canny-assets.io/images/c7ac8d133574df19d49d3c4728e4323e.png",
       "companies": [],
       "name": "CRUSADER（J）",
       "urlName": null,

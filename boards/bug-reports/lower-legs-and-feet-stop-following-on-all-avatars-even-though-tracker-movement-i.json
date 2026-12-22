@@ -1,10 +1,5 @@
 {
   "_id": "69e1a65f952a1c296acd0129",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-12T23:22:16.386980Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +118,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-17T03:17:51.613Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Platform:\n\nPCVR (Steam, stable branch)\n\nAffected setup:\n\nOpsens+ IMU full-body tracking\n\nIssue summary:\n\nAfter the update released on April 14, 2026 (JST), all avatars suddenly stopped moving correctly below the knees.\n\nThe lower legs and feet no longer follow properly after calibration.\n\nWhat is happening:\n\nDuring full-body calibration in VRChat, the calibration spheres respond correctly to my foot / lower-leg movement.\n\nThis suggests that the tracking data is reaching VRChat during calibration.\n\nHowever, after calibration is completed, the avatar’s lower legs / feet stop following properly in actual movement.\n\nImportant details:\n\n- This happens on all avatars, not just one avatar.\n\n- The problem started suddenly after the April 14, 2026 JST update.\n\n- It was working normally until late at night / early morning before that.\n\n- I did not intentionally change my VRChat settings before this started happening.\n\n- My height is set correctly.\n\n- Hip Lock was already enabled.\n\n- Locomotion animations were already disabled.\n\n- Legacy calibration also did not fix the issue.\n\n- This does not appear to be an avatar-specific issue.\n\nWhat I already tested:\n\n- Tried multiple avatars\n\n- Restarted VRChat\n\n- Restarted SteamVR\n\n- Tried legacy calibration\n\n- Rechecked height settings\n\n- Rechecked my tracking setup\n\n- Recalibrated my Opsens+ IMU setup\n\n- Reset related tracking-side settings\n\nTracking side status:\n\nMy Opsens+ IMU setup appears to be working correctly.\n\nI already confirmed this multiple times.\n\nThe tracking data is visibly reaching VRChat during calibration, because the calibration spheres respond correctly.\n\nThe problem seems to happen after that stage, when the avatar should actually apply lower-leg / foot movement.\n\nAdditional note:\n\nI cannot currently provide output logs or a video recording.\n\nI only speak Japanese, so it may take me some time to read and reply in English. Thank you for your patience.",
@@ -139,14 +135,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69e1a65f952a1c296acd0129/1815922750.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69e1a65f952a1c296acd0129/1131356822.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-04-17T03:17:51.613Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "Lower legs and feet stop following on all avatars even though tracker movement is detected during FBT calibration",
   "trendingScore": 2951.209118018526,
   "updatedBy": null,
@@ -166,7 +168,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

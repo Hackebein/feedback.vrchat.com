@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e95ef64187f2871cc28be0c",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:56:33.772108Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Verdigris Nightingale",
     "aliasID": "65c281e7ed6eefce4c8ec0f2",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/560c034d594a92682a048ad9405b002e.png",
+    "avatarURL": "https://canny-assets.io/images/85d31928201b704c9e85e84c3fb4e407.png",
     "created": "2018-09-10T07:42:14.630Z",
     "name": "kurotori",
     "serviceAccount": false,
@@ -45,7 +41,7 @@
         "alias": "Verdigris Nightingale",
         "aliasID": "65c281e7ed6eefce4c8ec0f2",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/560c034d594a92682a048ad9405b002e.png",
+        "avatarURL": "https://canny-assets.io/images/85d31928201b704c9e85e84c3fb4e407.png",
         "created": "2018-09-10T07:42:14.630Z",
         "name": "kurotori",
         "serviceAccount": false,
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-14T17:14:12.826Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRCSDK3 2020.04.08.18.51\nI created a car handle with a pickup object in VRCSDK3, but when I hold the pickup object while riding on the VRC_Station, it vibrates when I move.\nIf the speed of movement increases, the pickup object will jump out of range and become uncontrollable. See video.\nhttps://youtu.be/yr7gBS8fr7A\nI selected the \"Immobilize for Vehicle\" option for the moving VRC_Station, but it reverts to \"Immobilize\" at build time.\nworld: https://www.vrchat.com/home/world/wrld_4c412f59-dc47-4953-b647-1be876706807",
   "error": null,
@@ -101,11 +98,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e95ef64187f2871cc28be0c/1830674318.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 66,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-14T17:14:12.826Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "When riding on a moving VRC_Station, the pickup object vibrates and loses control.",
   "trendingScore": 2951.674894404762,
   "urlName": "when-riding-on-a-moving-vrcstation-the-pickup-object-vibrates-and-loses-control",

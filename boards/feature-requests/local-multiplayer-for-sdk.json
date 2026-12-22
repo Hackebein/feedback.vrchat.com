@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b1f7c8858f4cb4697d84da5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim"
-  ],
   "aiTaggedAt": "2026-06-14T15:01:33.505798Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-06-12T07:55:52.594Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I tried to look if it was already suggested but I didn't find anything, so I try to do it myself.\n\nIt would be very useful in my opinion for those who create worlds the possibility of having a sort of local multiplayer to be able to test the various functions. A short time ago I posted a bug in which the Local doesn't work well, so in trying to find a solution as soon as possible, so I'm doing various experiments with the Trigger, the problem is, to see if what I'm doing works I have to upload every time the world (and considering that my internet is very slow it takes even more than 2 hours) and then ask someone if he can enter my world just to see if the Trigger acts as it should.\n\nOne thing that I thought was to take advantage of the \"Number of clients\" option, essentially instead of being separate instances they all go in the same instance. Then I guess there is the problem that there can't be the same player for all instances, so I thought of a sort of \"visitor\" account with a default avatar, essentially in the first instance of the game there will be the account of the map creator, while the other instances will have this visitor account. \nForgive me if I have not explained myself very well, I don't speak English very well",
   "error": null,
@@ -92,11 +89,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-03-09T15:24:15.275Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim"
+  ],
   "title": "Local multiplayer for SDK",
   "trendingScore": 2951.478037337963,
   "urlName": "local-multiplayer-for-sdk",
@@ -115,7 +117,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66c79233e9dffc7702d7d81d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:24:52.901534Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-22T19:32:03.176Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Problem\n\n------------------------\n\nFrom my perspective, the current networking options in Udon have been designed in an oversimplified manner. I perceive the intention was making to make things easier for beginners, which is nice, but has come at a cost to advanced programmers.\n\n[UdonSynced], Ownership semantics, and SendNetworkEvent; All of them work great for their intended simple usages, but are virtually useless building blocks for building sophisticated networked systems. I understand part of the design constraints is that no world-code will run on the server which leads to the inception of such ideas.\n\nSuggestion\n\n-------------------------\n\nFor the existing primitives to work, of course, VRChat sends data from one client to another over some form of socket/connection. As an advanced programmer, all I want is access to the foundation, the communication line between players. It is greatly preferable to just have a primitive which I can write bytes into, and get bytes back out.\n\nThe usage in udon# could be as simple as these two non-blocking functions:\n\n// Write bytes to remote player.\n\nNetworking.Write( remote_player_id, channel_id, ref buffer, buffer_length );\n\n// Read bytes coming from remote player. \n\nint length = Networking.Read( remote_player_id, channel_id, ref buffer, buffer_length );\n\nDesign thoughts\n\n-----------------------\n\nFor a gaming networking API, I think ValveNetworkingSockets has the best paradigm for their sockets:\n\n\"Connection-oriented API (like TCP)\n\n... but message-oriented (like UDP), not stream-oriented.\n\nSupports both reliable and unreliable message type\"\n\nIt would make sense in the simplest implementation to just have a reliable message protocol, but having the option of both would be ideal.\n\nA simple consideration for network traffic is to just have a limit of the number of bytes you can send per second, similar to how the limits are specified for [UdonSynced].\n\nIf there is something I'm missing from a security perspective, I would be interested to hear.",
@@ -59,11 +56,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-08-22T19:32:03.176Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "(udon) Please reconsider networking primitives; Sockets preferred to abstraction.",
   "trendingScore": 2951.3613557390872,
   "updatedBy": null,
@@ -83,7 +85,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

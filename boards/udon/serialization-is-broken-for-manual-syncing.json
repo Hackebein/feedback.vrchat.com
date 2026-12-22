@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6291229b52b0321ee7415ded",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T09:10:09.990988Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-27T19:12:27.746Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, it appears that manual syncing has been broken.  In at least my world (https://vrchat.com/home/launch?worldId=wrld_54123524-3329-4091-bdb1-1c43e86451d9), I am being spammed with this in the console:\n2022.05.27 08:52:56 Error      -  [Network Transport] Received serialization data for id 109, but we have no serializers for that object.\n2022.05.27 08:52:57 Error      -  [Network Transport] Received serialization data for id 102, but we have no serializers for that object.\n2022.05.27 08:52:57 Error      -  [Network Transport] Received serialization data for id 109, but we have no serializers for that object.\n2022.05.27 08:52:57 Error      -  [Network Transport] Received serialization data for id 101, but we have no serializers for that object.\n2022.05.27 08:52:57 Error      -  [Network Transport] Received serialization data for id 110, but we have no serializers for that object.\n2022.05.27 08:52:57 Error      -  [Network Transport] Received serialization data for id 109, but we have no serializers for that object.\n...etc\nAnd the objects which deal with manual syncing are not behaving properly on clients who are not the owner, and initially try to sync their position to (0,0,0)",
   "error": null,
@@ -58,11 +55,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6291229b52b0321ee7415ded/1037807656.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-27T19:12:27.746Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Serialization is broken for manual syncing",
   "trendingScore": 2959.092233745528,
   "urlName": "serialization-is-broken-for-manual-syncing",
@@ -92,7 +94,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

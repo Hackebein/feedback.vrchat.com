@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64f67f524028f409453d2a3f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T20:07:52.604265Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Steady Catshark",
     "aliasID": "65c4e532ed6eefce4c8ac935",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/b7ecbcbfaf08cb35ef66d0a3f2482b03.png",
+    "avatarURL": "https://canny-assets.io/images/6b1f449a941138cf361ddc5acef2dd5c.png",
     "created": "2020-10-02T23:13:30.718Z",
     "name": "Jay․Jay․",
     "serviceAccount": false,
@@ -40,7 +36,7 @@
         "alias": "Steady Catshark",
         "aliasID": "65c4e532ed6eefce4c8ac935",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/b7ecbcbfaf08cb35ef66d0a3f2482b03.png",
+        "avatarURL": "https://canny-assets.io/images/6b1f449a941138cf361ddc5acef2dd5c.png",
         "created": "2020-10-02T23:13:30.718Z",
         "name": "Jay․Jay․",
         "serviceAccount": false,
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-05T01:07:30.690Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It would be handy for avatar systems if we had a bool representing when the main trigger button has been pressed. \n\nCurrently, we can detect trigger presses on index controllers using the GestureLeft/RightWeight parameters. However, those parameters are mapped to the grip gesture on other controllers. \n\nWe currently don't have a simple/reliable method to simply detect if the user has clicked their primary trigger button.",
@@ -137,11 +134,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-09-05T01:07:30.690Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.tracking"
+  ],
   "title": "Add \"PrimaryTriggerPressed\" bool avatar animator parameter",
   "trendingScore": 2951.43734744709,
   "updatedBy": null,

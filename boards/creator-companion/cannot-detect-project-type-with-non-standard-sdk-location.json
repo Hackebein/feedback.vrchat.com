@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62842a270b9b8a0b7f6264f4",
-  "aiCategories": [
-    "loc.creator-companion",
-    "sdk.vpm"
-  ],
   "aiTaggedAt": "2026-06-10T15:29:42.671518Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-17T23:05:11.925Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When attempting to add a project to Creator Companion that stores SDK3, CyanEmu, & Udon# in a subdirectory the import fails with the following error:\n```\n2022-05-17 23:59:23.630 +01:00 [WRN] Project at D:\\VRChat Worlds\\<Redacted>\\VRChat World - <Redacted> looks like the type Unknown, which cannot be added.\n```\nThe packages are stored in a 3rd-party subdirectory.\nIf the packages are moved to the root of the assets folder migration completes successfully.",
   "error": null,
@@ -178,11 +175,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-08-15T16:56:17.222Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.creator-companion",
+    "sdk.vpm"
+  ],
   "title": "Cannot detect project type with non-standard SDK location.",
   "trendingScore": 2951.5400390343916,
   "urlName": "cannot-detect-project-type-with-non-standard-sdk-location",
@@ -201,7 +203,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -234,7 +236,7 @@
       "alias": "Venetian red Lark",
       "aliasID": "65c2756eed6eefce4c9639cf",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/38c9f572a053ff572e5a973ed716ca4d.png",
+      "avatarURL": "https://canny-assets.io/images/fcb65b0fbfb180b52de1beaab07627c2.png",
       "companies": [],
       "name": "StephenVR",
       "urlName": null,

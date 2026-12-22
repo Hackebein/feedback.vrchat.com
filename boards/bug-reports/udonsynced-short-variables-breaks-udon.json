@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f315bb0c5987a557d951b32",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T02:18:42.925589Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-10T14:37:36.660Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Attached is an image that recreated the bug. To test, recreate the instance with the following setup and create an instance that has two players in it. The non-master player will see the cube freeze at scale (3, 3, 3), meaning that the next line of code was not executed. If you change syncRegistry to an int, it works correctly in this script.",
   "error": null,
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-10T14:37:36.660Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "UdonSynced Short Variables Breaks Udon",
   "trendingScore": 2951.6567854679233,
   "urlName": "udonsynced-short-variables-breaks-udon",
@@ -117,7 +119,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

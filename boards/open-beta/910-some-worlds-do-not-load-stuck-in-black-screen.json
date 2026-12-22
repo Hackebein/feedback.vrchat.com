@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e842a1564e9da4497862867",
-  "aiCategories": [
-    "loc.loading-screen",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-14T01:53:37.420719Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -160,6 +156,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-01T05:43:49.056Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When loading into some worlds, you will stay in black screen. In the log, there is a null reference exception after the loaded asset bundle message.\nKnown black screening worlds:\nWhat a Legend - wrld_2975477a-ce90-47b7-9828-c1ee5f28c362\nPrefabs Lounge - wrld_87b40783-9efc-4e28-b9bb-251fa6c1496d\nVRHat - wrld_3fae8b92-0cdc-4e76-8a6d-f0daf09a5ff4\n2020.03.31 22:30:42 Log        -  Loaded asset bundle: Final Scene Public\n2020.03.31 22:30:42 Exception  -  NullReferenceException: Object reference not set to an instance of an object.\nǅǄǄǅǅǄǄǅǅǅǄǄǄǅǅǅǅǅǅǅǄǅǄǄǅǄǅǄǄǅǄǅǅǅǅǅǄǄǅǅǅǅǅǄǅǄǄ.ǄǄǅǅǄǄǅǅǄǄǅǅǄǄǅǅǄǅǄǅǅǄǄǄǄǄǄǄǄǄǅǅǄǅǅǄǅǅǅǅǅǄǅǅǄǅǄ (VRC.SDKBase.VRC_SceneDescriptor ǄǅǅǅǄǄǅǅǅǄǄǅǅǅǄǄǅǄǄǅǄǅǅǅǄǄǄǄǅǅǄǄǅǄǄǅǄǅǅǅǄǅǅǅǄǅǄ) (at <00000000000000000000000000000000>:0)\nǅǄǄǅǅǄǄǅǅǅǄǄǄǅǅǅǅǅǅǅǄǅǄǄǅǄǅǄǄǅǄǅǅǅǅǅǄǄǅǅǅǅǅǄǅǄǄ.ǅǄǅǄǄǄǅǅǅǄǄǅǅǄǄǄǄǅǅǄǅǄǅǅǅǄǄǄǄǄǅǄǄǄǄǄǄǄǅǅǅǄǄǄǅǅǄ () (at <00000000000000000000000000000000>:0)\nǅǄǄǅǅǄǄǅǅǅǄǄǄǅǅǅǅǅǅǅǄǅǄǄǅǄǅǄǄǅǄǅǅǅǅǅǄǄǅǅǅǅǅǄǅǄǄ+ǅǅǅǅǅǄǄǅǅǄǅǅǅǄǄǅǅǄǅǅǄǅǄǅǄǄǅǄǅǅǄǅǅǄǄǅǄǅǅǅǄǄǅǅǅǄǄ.MoveNext () (at <00000000000000000000000000000000>:0)\nUnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <00000000000000000000000000000000>:0)",
   "error": null,
@@ -178,11 +175,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e842a1564e9da4497862867/1619614244.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-04-01T19:33:25.273Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "worlds.travel"
+  ],
   "title": "[910] Some worlds do not load. Stuck in black screen",
   "trendingScore": 2951.6784349751983,
   "urlName": "910-some-worlds-do-not-load-stuck-in-black-screen",

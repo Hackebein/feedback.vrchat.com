@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "635bb4c1d2de2644faedc02a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:32:51.115302Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Probable Porcupine",
     "aliasID": "65c2c10ced6eefce4c7ea9ef",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/f50622766dd0c2c01c3879cd654af0e1.png",
+    "avatarURL": "https://canny-assets.io/images/ce04083e44afdd09ae8df89ec3b17755.png",
     "created": "2018-12-08T07:05:35.059Z",
     "name": "Xan",
     "serviceAccount": false,
@@ -86,7 +82,7 @@
         "alias": "Unlikely Emu",
         "aliasID": "65c282bbed6eefce4caf92a4",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/89711696e2b573a62aea01cebfa51e8a.png",
+        "avatarURL": "https://canny-assets.io/images/8527eb8bb480eec96e83dfb680229380.png",
         "created": "2020-12-06T23:21:09.190Z",
         "name": "Smash-ter",
         "serviceAccount": false,
@@ -137,6 +133,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-28T10:53:53.057Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As a shader author, writing shaders that require use of the depth buffer is not a clean task. It requires taking unnecessary steps to do and is quite bad for avatar performance.\n**Why is this important?**\nA number of shaders I write make use of the depth buffer for one reason or another. Two current examples is that I have a shader that draws a surface when the skybox is behind it, and a shader that creates a fog-like effect based on distance to the viewer.\nCurrently, it is possible to activate the depth buffer, but this requires appending a directional light to the avatar which has some serious drawbacks. The takeaway is that to access the depth buffer, I must make the experience worse for every player around me. As such, this is a *terrible* solution and I honestly feel terrible for using it.\n\n**Why this alternative? What is it?**\nThe solution I propose should be relatively simple: I propose a boolean named something like `VRCNeedsDepth`, allowing me to declare that in the shader's tags block (alongside other game-specific tags like `VRCFallback`). Any shader that loads with this enabled will append the depth texture flag to the main camera.\nI think this solution is appealing because as it stands now, enabling the depth texture is possible with the directional light trick. Effectively, this solution allows authors to not use a rather negative workaround to access the depth buffer, ensuring that their avatar stats actually reflect upon the avatar itself (players shouldn't need to turn Lights on in their safety to see some of my shaders, they should *just* turn on Shaders) while narrowing the performance footprint of their avatar in the process. It boasts only benefits, even in the worst case scenario where the shader in question is in a forward pass (from which the depth buffer needs to be computed as its own additional render pass. You are still trimming out the need to render lighting alongside doing that).",
   "error": null,
@@ -152,14 +149,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/635bb4c1d2de2644faedc02a/1900009212.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/635bb4c1d2de2644faedc02a/1350727760.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 68,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-28T10:53:53.057Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Allow shaders to declare that they need the depth buffer",
   "trendingScore": 2957.8657388827305,
   "urlName": "allow-shaders-to-declare-that-they-need-the-depth-buffer",

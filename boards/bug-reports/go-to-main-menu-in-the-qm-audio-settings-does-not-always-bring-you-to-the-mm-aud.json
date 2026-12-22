@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "642cdae88deafd2603bb9771",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.main-menu",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-11T09:45:31.196109Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,9 +8,9 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
-    "name": "DrBlackRat",
+    "name": "Rozenix",
     "serviceAccount": false,
     "urlName": null
   },
@@ -41,7 +36,7 @@
         "alias": "Secondary Swordtail",
         "aliasID": "65c27264ed6eefce4c18098a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/f2a77477c50b7d0c5b5565a635434fd9.png",
+        "avatarURL": "https://canny-assets.io/images/159244c70ee5ff00fcd9940e9f9b22f2.png",
         "created": "2021-09-16T03:40:01.951Z",
         "name": "Sayamame",
         "serviceAccount": false,
@@ -236,6 +231,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-05T02:20:24.454Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "# Issue:\n\nIn the Audio Tab of the Quick Menu there is a button at the top right which is supposed to bring you to the Main Menu Settings for more options. This currently only brings you to the last Settings Category you had open in it and not directly to the Audio Category.\n\n# Expected Behavior:\n\nThe button should always bring you to the Main Menu Audio Settings.\n\n# Attachments:\n\nHere is a video showcasing the issue: https://files.catbox.moe/9bu39e.mp4",
   "error": null,
@@ -251,14 +247,20 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/642cdae88deafd2603bb9771/1866043356.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/642cdae88deafd2603bb9771/1449120592.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-22T19:12:43.059Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.main-menu",
+    "audio.voice"
+  ],
   "title": "\"Go To Main Menu\" in the QM Audio Settings does not always bring you to the MM Audio Settings",
   "trendingScore": 2951.362005267857,
   "updatedBy": null,

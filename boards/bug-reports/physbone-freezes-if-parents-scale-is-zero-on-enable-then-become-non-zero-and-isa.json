@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "681780ff74a8d0f7fb0d9c83",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T00:30:54.782615Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Wild strawberry Canidae",
     "aliasID": "65c26ed9ed6eefce4c854f57",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/032f03ba3dc3b6cd930c4d97ab158ee5.png",
+    "avatarURL": "https://canny-assets.io/images/438b91631076fbf2110e3c0d3ddf3089.png",
     "created": "2020-02-19T02:48:52.222Z",
     "name": "anatawa12",
     "serviceAccount": false,
@@ -121,7 +117,7 @@
           "alias": "Wild strawberry Canidae",
           "aliasID": "65c26ed9ed6eefce4c854f57",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/032f03ba3dc3b6cd930c4d97ab158ee5.png",
+          "avatarURL": "https://canny-assets.io/images/438b91631076fbf2110e3c0d3ddf3089.png",
           "created": "2020-02-19T02:48:52.222Z",
           "name": "anatawa12",
           "serviceAccount": false,
@@ -183,6 +179,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-04T15:00:15.969Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# PhysBone freezes if parents scale is zero on enable then become non-zero, and isAnimated is set to false.\n\n**Summary**\n\nA PhysBone will become frozen (does not sway and unable to grab) if the all of the following conditions are met:\n\n- The parent of the PhysBone has a scale of zero when the PhysBone become enabled, and then scale is set to non-zero.\n\n- The `Is Animated` option is set to false.\n\n**Details**\n\nFirst of all, The documentation of PhysBone does not mention that PhysBone will freeze in some cases.\n\nTherefore, freezing is not expected behavior (for us).\n\nSecondly, the documentation of `Is Animated` option says:\n\n> Allows bone transforms to be animated. Each frame bone rest position will be updated according to what was animated. This must be enabled in order for any bone in the PhysBone chain (Root bone included!) to respect animations applied to it.\n\nTherefore, there is no mention for parent scale or any other behavior related to `Is Animated` flag, and there is no mention for freezing.\n\nIf both or either of the behaviors are expected, please update the documentation to mention that.\n\n**Steps to reproduce**\n\n[this gist](https://gist.github.com/anatawa12/b979ef124e3bb6d128e902a94d1fed24) is a minimal assets to reproduce the issue.\n\nDownload the zip and unzip it to anywhere in Assets, then open the `Test Scene.unity`.\n\nYou'll see single Avatar with a PhysBone with Is Animated set to false under \"Parent\" GameObject, and an \"Indicator\" that shows the \"Angle\" Animator Parameter of the PhysBone.\n\n1. Set the \"Is Animated\" of the PhysBone to false.\n\n2. Select the \"Parent\" GameObject and set the scale to (0, 0, 0), and make it inactive (uncheck the checkbox).\n\n3. Enter Play Mode.\n\n4. Activate the \"Parent\" GameObject. (This will also make the PhysBone enable)\n\n5. Set the scale of \"Parent\" to (1, 1, 1).\n\n6. Problem 1: The \"Angle\" parameter of the PhysBone become 0.5 and will not change.\n\n7. Problem 2: When you try to grab the PhysBone on the scene view, it will not able to grab.\n\nWhen you set the \"Is Animated\" to true, both problem will not happen.\n\nWhen you enabled the PhysBone after setting scale to 1,1,1 (swapping step 4 and 5), both problem will not happen.",
@@ -199,14 +196,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/681780ff74a8d0f7fb0d9c83/253383207.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/681780ff74a8d0f7fb0d9c83/1022906619.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 35,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-06-24T15:41:06.423Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "PhysBone freezes if parents scale is zero on enable then become non-zero, and isAnimated is set to false.",
   "trendingScore": 2951.2782260251324,
   "updatedBy": null,

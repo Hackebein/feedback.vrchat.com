@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "608c959722fecc6799bc80f4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-10T20:28:07.746485Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -165,7 +161,7 @@
         "alias": "Equivalent Dingo",
         "aliasID": "65ba01f2ed6eefce4cfefbf8",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/dd2c6772eae2f2cbd7f5332daa880ee6.png",
+        "avatarURL": "https://canny-assets.io/images/0c9fa821ec550bc930964fa240dc1f4a.png",
         "created": "2018-01-10T11:02:28.973Z",
         "name": "Jordo",
         "serviceAccount": false,
@@ -204,6 +200,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-30T23:41:11.318Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently VRChat does not support custom NavMesh areas.  There are only Walkable, Nonwalkable, and Jump areas.  It is possible to set the costs of these layers at runtime to use one or more of them as a very basic differentiated mesh, but if you want any other sort of complex AI navigation, the custom areas are not supported.  \nExample: you have terrain with large stones.  The AI needs to be able to get up on the stones in some cases, but it looks very odd for the AI to run directly up and over them in regular pathfinding.  If you can set the stones to a custom layer with a higher cost, the pathfinding will prefer to route around these obstacles.  \nhttps://docs.unity3d.com/460/Documentation/Manual/NavLayersAndCosts.html",
   "error": null,
@@ -224,11 +221,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/608c959722fecc6799bc80f4/1648646767.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-03-15T02:02:59.605Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Allow for custom NavMesh areas, and other full navmesh features",
   "trendingScore": 2951.403255218254,
   "urlName": "allow-for-custom-navmesh-areas-and-other-full-navmesh-features",

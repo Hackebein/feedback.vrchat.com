@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5feb000bbadf412960e05eeb",
-  "aiCategories": [
-    "loc.website",
-    "web.docs",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-15T17:45:13.191447Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +156,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-12-29T10:08:11.931Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I am trying to find information about the blend shapes / shape keys / pose morph / etc. necessary for avatar animation in VRC and I wasn't able to find anything in the official documentation about\nvrc.blink_left\nvrc.blink_right\nvrc.lowerlid_left\nvrc.lowerlid_right\nFrom what I have gathered searching online, I found that the order of these blend shapes is crucial (in this order and these must be the first 4 in the list) regardless of the names given to those blend shapes. This is in reference to VRCSDK 2, and I'm aware that some of this has changed in VRCSDK 3 (i.e. the number and order might be different), but it has been difficult to find official documentation about how to program the non-viseme (e.g. eye \"tracking\" or blinking) blend shapes for VRC at any rate.\nI had to ask around and search a lot before I was able to find the information I needed about this specific behavior, and I would like to see documentation added for this because I think that it could prevent some confusion.",
   "error": null,
@@ -178,11 +174,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-04-27T09:46:35.924Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.docs",
+    "avatars.tracking"
+  ],
   "title": "Missing documentation about eye tracking / non-viseme blendshapes",
   "trendingScore": 2951.5766062400794,
   "urlName": "missing-documentation-about-eye-tracking-non-viseme-blendshapes",
@@ -201,7 +203,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

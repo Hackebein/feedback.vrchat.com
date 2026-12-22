@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66ef486531e33a29e8e21bdd",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-13T01:46:14.648638Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-21T22:27:49.011Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This is an issue that only started happening with the big controls overhaul update.\n\nIn-game keyboard unresponsive in VR. Most notably the left hand seems to not register keyboard button presses 99% of the time after using the right-hand controller to press a key. You have to press a key twice before it registers (if it doesn't detect the key the first time it will always go through on the second press). I suspect this may be related to the haptic feedback issue that I reported a few moments ago, as both issued started happening at the same time. This makes typing unbearable and some game worlds (like draw detective) completely unplayable in VR because you take 10x longer to type anything due to half your key presses not going through.",
@@ -55,11 +50,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66ef486531e33a29e8e21bdd/1974617546.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-21T22:27:49.011Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls",
+    "client.chatbox"
+  ],
   "title": "SteamVR Input 2.0 - In-game keyboard is completely broken on Vive Wands (1.0)",
   "trendingScore": 2951.350985186839,
   "updatedBy": null,
@@ -79,7 +81,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -90,7 +92,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,

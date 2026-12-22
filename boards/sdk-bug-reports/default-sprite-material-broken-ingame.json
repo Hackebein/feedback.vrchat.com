@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d13cbd56ede7576182263c2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:06:23.900382Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -135,7 +131,7 @@
         "alias": "Chief Finch",
         "aliasID": "65ba04aeed6eefce4c43afb3",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/575350801cbed45c96fcc61a8ff3f45f.png",
+        "avatarURL": "https://canny-assets.io/images/5fa5de7c0bca31248d0dc1f8af3dff72.png",
         "created": "2018-03-01T17:01:56.340Z",
         "name": "naqtn",
         "serviceAccount": false,
@@ -264,7 +260,7 @@
         "alias": "Evergreen Alligator",
         "aliasID": "65c2b808ed6eefce4c511106",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/b5e3a87e49958fa7416f34e58ec03858.png",
+        "avatarURL": "https://canny-assets.io/images/f3844ab8abddf0dd9abfed757ab93bdf.png",
         "created": "2018-09-27T16:19:24.379Z",
         "name": "Vowgan",
         "serviceAccount": false,
@@ -356,6 +352,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-26T19:47:33.027Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Any sprite using the default unity sprite material in the 2D sprite renderer will appear broken when it should have transparency.\n\nIn the screenshot attached, the 2 sprites on the left are using 2 different custom sprite shaders. \nThe one on the right is using the default shader.\n\nThe last time I uploaded a world with sprites was on Saturday. So something went wrong with vrchat inbetween then and now.\n\nI've also tested 2 different sdks with blank projects and the results were the same.\nSDKs tested on:\nVRCSDK-2019.06.19.20.14_Public\nVRCSDK-2019.06.04.14.12_Public\n\nAlso this only happens to new uploads/updated worlds.\n\nI've also linked to the world with all 3 sprites shown in the screenshot if it makes it easier to test:\n\nhttps://vrchat.com/home/launch?worldId=wrld_a4fadea3-4dd0-4cba-a2c0-6c15cd768219&instanceId=62962~private(undefined)~nonce(77a3ff5b-e5ca-40a2-ad98-c6f31dd145ad)",
   "error": null,
@@ -376,11 +373,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d13cbd56ede7576182263c2/567229352.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-08-06T20:45:38.835Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Default Sprite Material broken ingame",
   "trendingScore": 2951.611217609127,
   "urlName": "default-sprite-material-broken-ingame",

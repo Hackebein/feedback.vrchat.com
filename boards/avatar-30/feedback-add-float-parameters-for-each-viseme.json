@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63868b2558de515b3108c261",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:57:27.831549Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-29T22:43:49.858Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "To my knowledge, the Oculus Lipsync SDK provides each talking viseme with its own float parameter so that one syllable could seamlessly flow into the next one. So I don't see why we can't have that system available to us as avatar parameters, correct me if I'm wrong though.\n\nI basically want to replicate the viseme system with an avatar animator so that I can then modify it in-game (particularly useful for face-tracking). However, the closest I've gotten with the animator parameters (voice float to drive the blendshape amount with a transition time between syllables) didn't reach the same fidelity as the default system. It ended up suffering a transition delay if I spoke too fast or looked stuttery when I spoke slowly.",
   "error": null,
@@ -58,11 +55,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63868b2558de515b3108c261/197113560.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-11-29T22:43:49.858Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.expressions"
+  ],
   "title": "[FEEDBACK] Add float parameters for each viseme",
   "trendingScore": 2951.4995676140875,
   "urlName": "feedback-add-float-parameters-for-each-viseme",
@@ -81,7 +83,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -103,7 +105,7 @@
       "alias": "Unlikely Emu",
       "aliasID": "65c282bbed6eefce4caf92a4",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/89711696e2b573a62aea01cebfa51e8a.png",
+      "avatarURL": "https://canny-assets.io/images/8527eb8bb480eec96e83dfb680229380.png",
       "companies": [],
       "name": "Smash-ter",
       "urlName": null,
@@ -114,7 +116,7 @@
       "alias": "Attractive Newt",
       "aliasID": "65c28ff3ed6eefce4cb36752",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/27cc69f694cb656f75c0a081300a658d.png",
+      "avatarURL": "https://canny-assets.io/images/7e45130f20c240b29c03ba84342207c3.png",
       "companies": [],
       "name": "14anthony7095",
       "urlName": null,

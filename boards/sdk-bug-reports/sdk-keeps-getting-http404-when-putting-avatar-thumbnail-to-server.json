@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66b9f4f34a6cba7eb1b9327b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T03:12:17.417496Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -228,6 +223,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-12T11:41:39.543Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "VRChat SDK Version: Avatar 3.6.1\n\nUnity Version: 2022.3.22f1\n\nDescription of the bug:\n\nEvery time I'm trying to upload my avatar (either new or published), it fails halfway.\n\nAfter examining full API logs and codes, I found that the SDK could upload the avatar bundle (.vrca) without an error, but after it acquires upload URL (like https://vrchat.com/api/1/file/image/code/{id}) and trys to \"PUT\" the thumbnail to the URL, it gets 404 and fails.\n\nSteps to reproduce (how did you encounter the bug?):\n\nJust fill in the form and click \"Build & Publish\" button.\n\nAdditionaly, I'm a Chinese user and I've tried uploading without VPN or through VPN to another region but failed.\n\nAny extra files? (output logs, screenshots):\n\nYes, I've attached log output from one single uploading phase.",
@@ -253,14 +249,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66b9f4f34a6cba7eb1b9327b/1406879067.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66b9f4f34a6cba7eb1b9327b/686366073.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-21T13:39:48.641Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "SDK keeps getting HTTP404 when PUTting avatar thumbnail to server",
   "trendingScore": 2951.363142954696,
   "updatedBy": null,
@@ -280,7 +282,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

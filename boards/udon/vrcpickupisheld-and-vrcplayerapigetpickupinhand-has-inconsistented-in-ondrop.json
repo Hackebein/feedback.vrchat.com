@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ff3ccd447a68e043c6e49ae",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:55:32.794518Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Mandarin Kite",
     "aliasID": "65c27aabed6eefce4c6e0246",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/e59a59b4211baabe0186d02ad5843311.png",
+    "avatarURL": "https://canny-assets.io/images/a42f85e7502b7186af40aaae15eb7a9e.png",
     "created": "2020-08-19T09:56:06.909Z",
     "name": "Yodokoro",
     "serviceAccount": false,
@@ -45,7 +41,7 @@
         "alias": "Mandarin Kite",
         "aliasID": "65c27aabed6eefce4c6e0246",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/e59a59b4211baabe0186d02ad5843311.png",
+        "avatarURL": "https://canny-assets.io/images/a42f85e7502b7186af40aaae15eb7a9e.png",
         "created": "2020-08-19T09:56:06.909Z",
         "name": "Yodokoro",
         "serviceAccount": false,
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-05T02:20:04.802Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "On the condition, I attached VRC_PickUp and UdonBehaviour to a single GameObject.\nI want to detect a moment when I drop this pickup object using its Udon.\nSo I checked those 2 values in OnDrop(), but:\n- VRC_PickUp.IsHeld always returns false. Even when I just swapped the pickup to another hand.\n- VRCPlayerApi.GetPickupInHand with an argument which the hand I held the pickup returns an instance what I dropped.\nI think it depends on the VRChat specification whether IsHeld returns false even though I have the pickup, or whether the instance is returned even though I don't have the pickup, which is the correct interpretation, but in any case I feel there is a inconsistency here.\nWhat is the correct interpretation of OnDrop? And I would like these 2 values to be consistent.",
   "error": null,
@@ -99,11 +96,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ff3ccd447a68e043c6e49ae/2134944767.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-01-05T02:20:04.802Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRC_PickUp.IsHeld and VRCPlayerApi.GetPickupInHand has inconsistented in OnDrop()",
   "trendingScore": 2951.640441622024,
   "urlName": "vrcpickupisheld-and-vrcplayerapigetpickupinhand-has-inconsistented-in-ondrop",

@@ -1,9 +1,6 @@
 {
   "__v": 0,
   "_id": "63122dd458cc4144b2570b7b",
-  "aiCategories": [
-    "vrchat-meta"
-  ],
   "aiTaggedAt": "2026-06-16T11:54:55.641505Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-02T16:22:44.870Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Am using an index with gesture locking. and to make it intuitive to grab objects like swords or items off of the body. i use a contact and the gesture 1 (fist) on the index controllers to grab that object. but ive been having some glitches where it automatically grabs the object near the contact, with gestures still locked down to off and not on gesture 1 (fist). \nmy proposed fix that might help with that. is give people the ability to access the \"gesture lock\" as a bool in the animator. So there is an extra measure to stop those kinds of things. Since it isnt listed on the website at this current moment.\ni haven't found out if its something to do with the network that for 1 frame forgets its locked, or something else is at play. If i find it ill also post that here.",
   "error": null,
@@ -50,11 +48,15 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-02T16:22:44.871Z",
   "subCategoryID": null,
+  "tags": [
+    "vrchat-meta"
+  ],
   "title": "Guesture Lock Animator Parameter.",
   "trendingScore": 2951.5320367724867,
   "urlName": "guesture-lock-animator-parameter",
@@ -73,7 +75,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

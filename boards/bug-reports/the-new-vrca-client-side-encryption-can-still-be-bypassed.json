@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6836021ffedc6b3f78b21c11",
-  "aiCategories": [
-    "loc.pc-client",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T02:04:43.025131Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-27T18:19:11.614Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Current process:\n\n- VRCA files are unecrypted server sided\n\n- They are downloaded by the VRChat client\n\n- The VRChat client encrypts them, which stops malicious software like Asset Ripper\n\nThis has been since the last month\n\nIt's really good that at least they're encrypted client side, and it stops most of malicious users\n\nBut avatar ripping is still a thing, for example\n\n- Some users found a way to download the VRCA directly\n\n- Some users found out that using a third-party VRChat client, will download the VRCA files without encrypting them\n\nIdeally it would be nice if avatars were encrypted server side, rather than client side",
@@ -50,14 +47,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6836021ffedc6b3f78b21c11/900909283.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6836021ffedc6b3f78b21c11/1053053455.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-05-27T18:19:11.614Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "avatars.upload-performance"
+  ],
   "title": "The new VRCA client side encryption can still be bypassed",
   "trendingScore": 2951.3009064023095,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

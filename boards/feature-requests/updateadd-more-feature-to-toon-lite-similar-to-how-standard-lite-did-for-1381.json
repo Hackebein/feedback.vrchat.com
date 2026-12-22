@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6554142e4c7f92a4c658025b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-13T12:36:05.291023Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,7 +37,7 @@
         "alias": "Heliotrope purple Jellyfish",
         "aliasID": "65ba016fed6eefce4cf18b1b",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/ca3e5240d3953ed5b15fb4e011fb258e.png",
+        "avatarURL": "https://canny-assets.io/images/2f293755eac892c1b656557532f56da1.png",
         "created": "2017-09-14T05:16:54.572Z",
         "name": "Rainwolf plush",
         "serviceAccount": false,
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-15T00:43:26.831Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Both lite toon shaders lack support of better toon shading ramp control and settings. Many things were added to standard lite that could provide useful things for the other quest shaders.\n\nUpdated Standard Lite, which now retroactively supports reflection probes, ambient occlusion, and detail maps. Any Quest avatar using Standard Lite that relied on metallics should now look more like what you would expect.\n\nThanks to Rainwolf on discord for showing this video as an example of what could be achieved.\n\nhttps://www.youtube.com/watch?v=mnxs6CR6Zrk",
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-11-15T00:43:26.831Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars"
+  ],
   "title": "Update/Add more feature to Toon Lite similar to how Standard Lite did for 1381",
   "trendingScore": 2951.4256763343255,
   "updatedBy": null,

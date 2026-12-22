@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67defd46505328ca85d67c4e",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-12T21:29:04.758123Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-22T18:11:18.829Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "**Core Problem:**\n\nThe player's first-person camera **position** (specifically when the character is moving/walking) is not synchronized with the game's actual frame rate (FPS). Instead, its update frequency appears to lock to the monitor's refresh rate detected *at the moment VRChat is launched*. **Camera rotation (looking around with the mouse/cursor) is NOT affected and remains smooth.**\n\n**Impact:**\n\nThis desynchronization causes noticeable stuttering or jitter in the player's view *when moving*. This is most noticeable in these situations:\n\n1.  When FPS drops below the initial refresh rate.\n\n2.  When using Variable Refresh Rate (VRR / GSync / FreeSync), as the monitor's refresh rate constantly changes but the camera's positional update rate remains fixed.\n\n3.  With VSync off there's screen tearing AND stutter *in camera movement* because of the desynchronization issue.\n\n4.  With VSync on, if frame times fluctuate slightly, it causes stutter *in camera movement*.\n\nSpecifically, this stuttering *only* affects the player's POV camera's **position when moving**. Camera rotation (mouse look), other moving objects within the game world, and the UI menus remain smooth, indicating the issue is specific to the camera's *positional* update logic, not its rotation or general game performance.\n\n**Easy Reproduction Steps:**\n\n1.  Set your desktop monitor's refresh rate to a low value (e.g., 24 Hz).\n\n2.  Launch VRChat and enter a world.\n\n3.  While the game is running, change your desktop monitor's refresh rate to a high value (e.g., 120 Hz).\n\n4.  Observe: While the game renders at the higher FPS (objects in the world will look smooth), and **rotating the camera with your mouse remains smooth**, the player's camera **position (when walking forwards, backwards, or strafing)** will remain jerky, updating visually at the original 24 Hz rate.\n\n**Expected Behavior:**\n\nThe player's camera's positional movement (when walking) should be smooth and visually synchronized with the game's current rendering frame rate, just like camera rotation is.\n\n**Actual Behavior:**\n\nThe player's camera's positional movement (when walking) feels stuttery and desynchronized from the game's performance, tied instead to the refresh rate present when the application started. Camera rotation (looking around with the mouse) remains smooth and correctly synchronized.\n\n**Supporting Evidence:**\n\nVideos were provided demonstrating the difference in camera *positional* smoothness (when the player character is moving) when launching at 120 Hz vs. launching at 24 Hz (and then changing refresh rate). Crucially, in these videos, background elements like a pendulum remained consistently smooth, and **camera rotation via mouse input also remained smooth** in both scenarios, highlighting the issue's specificity to positional updates.",
@@ -112,14 +109,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67defd46505328ca85d67c4e/204217521.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67defd46505328ca85d67c4e/1823311709.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-03-22T18:11:18.829Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.camera"
+  ],
   "title": "Camera positional movement stutters when walking; update rate is not tied to FPS (Noticeable with VRR/VSync Off)",
   "trendingScore": 2965.1470093733296,
   "updatedBy": null,
@@ -150,7 +152,7 @@
       "alias": "Gradual Aardvark",
       "aliasID": "67a7a794afacf378f1ae500b",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/ad0951d3cda7e26d8abd82b6885b59d4.png",
+      "avatarURL": "https://canny-assets.io/images/4da0b4f4af1486f898b542d1ef4978b4.png",
       "companies": [],
       "name": "BruceKnight",
       "urlName": null,
@@ -161,7 +163,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

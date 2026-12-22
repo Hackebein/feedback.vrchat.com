@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f42582c96344d0789e582ac",
-  "aiCategories": [
-    "loc.in-world",
-    "moderation.safety-system",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T05:54:36.470966Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-23T11:51:08.075Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The issue is, if some avatar is annoying, currently we have to hide every single person that puts on that avatar.\nMy suggestion would be making two separate hiding options:\n1. Hide avatar. This would hide that avatar whenever anyone puts it on (using the id of the avatar).\n2. Hide user. This would hide any avatar the user selected puts on, basically the current \"hide avatar\" (In case someone puts annoying avatars in general).\nThis could save so much people from crashing due to a crasher avatar since they only would have to hide it once, and would avoid getting annoyed by toxic avatars in general.",
   "error": null,
@@ -95,11 +91,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-23T11:51:08.075Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "moderation.safety-system",
+    "avatars.upload-performance"
+  ],
   "title": "Hiding avatar VS hiding user",
   "trendingScore": 2951.6544717113097,
   "urlName": "hiding-avatar-vs-hiding-user",

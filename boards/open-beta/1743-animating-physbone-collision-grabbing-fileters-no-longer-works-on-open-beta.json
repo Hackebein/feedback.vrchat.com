@@ -1,10 +1,5 @@
 {
   "_id": "68f5772cc99c0f03e880ac81",
-  "aiCategories": [
-    "loc.pc-client",
-    "open-beta",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-07-09T22:58:08.847051Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +7,7 @@
     "alias": "Eggshell Raven",
     "aliasID": "65c26da3ed6eefce4c4d0999",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/d4481e34ba3259de2aef1391af5527fa.png",
+    "avatarURL": "https://canny-assets.io/images/5a67876af39e72698af723491f4982af.png",
     "created": "2020-09-28T13:13:56.767Z",
     "name": "knah",
     "serviceAccount": false,
@@ -166,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-19T23:41:32.245Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Title says it all. Previously, animating `grabFilter.allowSelf` and friends on physbones (with the setting pre-set to \"Other\") changed bone behavior appropriately. This no longer happens on open beta. I can confirm that collision filter is also broken, and people on live have it working correctly. Seems to happen on multiple avatars by different authors too.\n\nSimilar older issue: https://feedback.vrchat.com/bug-reports/p/physbones-regression-allow-grabbing-no-longer-updates-via-animator\n\n(I'm technically on steam audio beta, if that matters)",
@@ -185,11 +181,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68f5772cc99c0f03e880ac81/391865990.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:57:24.864Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "open-beta",
+    "avatars.dynamics"
+  ],
   "title": "[1743] Animating physbone collision/grabbing fileters no longer works on open beta",
   "trendingScore": 2951.166064763558,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631e7f4ffd155144b67ea46f",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T23:18:40.327657Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-12T00:37:35.785Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Yes, I'm reporting it as a bug, because it is one. \nLogs should be accessible for longer than just the last 24 hours, in case support responses are slow or something else comes up.\nI wanted to report an Udon script bug to a world creator, they asked me for logs and now I can't supply them, because they're gone!",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-12T00:37:35.785Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.settings"
+  ],
   "title": "Logs older than a day are automatically removed",
   "trendingScore": 2951.523946393849,
   "urlName": "logs-older-than-a-day-are-automatically-removed",

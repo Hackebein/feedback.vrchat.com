@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "61654f203f075b655eebe39c",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T20:06:07.007410Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -221,7 +216,7 @@
         "alias": "Civil Piranha",
         "aliasID": "65c29c3ced6eefce4c822f61",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/b2deac446333d411f17e30e0d03edc28.png",
+        "avatarURL": "https://canny-assets.io/images/7bf0eff142f3e860358f37a6f78c9c88.png",
         "created": "2022-07-25T19:25:57.733Z",
         "name": "Yoyobuae",
         "serviceAccount": false,
@@ -305,6 +300,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-12T09:02:24.783Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When running VRChat on Proton(Linux), AVPro is disabled from VRChat 2020.3.1 to ensure stable operation\nhttps://docs.vrchat.com/docs/vrchat-202031#changes\nThis is because the WMF(Windows Media Foundation) emulation was not properly implemented in Proton at the time,\nbut Wine 6.0 supports WMF and Proton 6.3 merges this update.\nhttps://www.winehq.org/announce/6.0\nhttps://github.com/ValveSoftware/Proton/releases/tag/proton-6.3-1\nAs mentioned above, AVPro may work on the current Proton.\nBut we can't test it and we're not sure if it works.\nSo, please add an option to enable AV Pro on Proton.\nThis allows us to test AVPro on Proton and has no effect on the current behavior.\nThere are several ways to implement the options, but a command line option would be great because it is easy to test.",
   "error": null,
@@ -323,11 +319,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/61654f203f075b655eebe39c/1933986763.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 86,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-04-30T16:52:43.837Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "Add option to enable AVPro on Proton(Linux)",
   "trendingScore": 2951.2952251587303,
   "urlName": "add-option-to-enable-avpro-on-protonlinux",

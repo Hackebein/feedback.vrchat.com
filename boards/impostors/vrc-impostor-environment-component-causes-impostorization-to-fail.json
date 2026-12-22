@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65f72fe487de8b2e0142ea3f",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:50:13.944431Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,9 +8,9 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
-    "name": "DrBlackRat",
+    "name": "Rozenix",
     "serviceAccount": false,
     "urlName": null
   },
@@ -127,9 +123,9 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/719b7fa82bfdf1aa43e0809608929735.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
-        "name": "DrBlackRat",
+        "name": "Rozenix",
         "serviceAccount": false,
         "urlName": null
       },
@@ -176,6 +172,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-17T18:01:08.980Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nHaving the (relatively) newly added \"VRC Impostor Environment\" component on your Avatar when trying to generate an Impostor will result in the Impostor Generation to fail.\n\n# Expected Behaviour:\n\nThe Impostor Generation should not fail when the VRC Impostor Environment\" component  is added to an Avatar. It instead should change the skybox colours that are being used while generating the impostor.\n\n# Attachments:\n\nThe first picture shows the component added to my Avatar and the second picture shows the Impostorization failed:",
@@ -195,14 +192,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f72fe487de8b2e0142ea3f/1208866413.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f72fe487de8b2e0142ea3f/992855743.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-03-19T14:21:15.865Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "VRC Impostor Environment component causes Impostorization to fail",
   "trendingScore": 2951.3987081663363,
   "updatedBy": null,

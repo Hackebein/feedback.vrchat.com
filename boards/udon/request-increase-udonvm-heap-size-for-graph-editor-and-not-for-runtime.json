@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65e2425168f60199ac2ff2c3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T23:00:48.260409Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-01T21:02:09.195Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've ran into an issue where my heap size is above 512 but I am unable to undo/make the compiled graph smaller because the graph editor will no longer load the graph nodes. Is there a possibility to add an increased heap size for just in Editor, with a Warning/Error in the SDK before upload that the heap size is too big, or something. I made a huge script and now I cannot undo my changes inside the script to lower its memory usage.",
@@ -59,11 +56,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65e2425168f60199ac2ff2c3/1620970033.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-03-01T21:02:09.195Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Request: Increase UdonVM heap size for graph editor and not for runtime.",
   "trendingScore": 2951.405212010582,
   "updatedBy": null,
@@ -83,7 +85,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

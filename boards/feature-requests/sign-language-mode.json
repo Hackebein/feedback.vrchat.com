@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5a5d66760c8f72447a01beef",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.in-world",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-14T12:40:45.582772Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -353,6 +348,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-01-16T02:41:58.219Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A dedicated and toggleable mode for sign language users that allows them to have more hand gestures available to them for more accurate signing. \n\n* When toggling the mode on in the Escape menu, pressing the push-to-talk button on their controllers would bring up a UI that lets them see every gesture available and quickly pick them for faster signing. \n* When the push-to-talk (or in this case push-to-sign) button is held, there's also a hand symbol instead of a speaker symbol next to their nametag to let everyone know they're trying to communicate.\n* Additionally, if there were a way to develop a system that recognized signing and displayed words in front of or above the avatar to allow non-ASL users to understand them, that'd be a great feature to bridge some communication barriers.",
   "error": null,
@@ -369,11 +365,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-01-16T02:41:58.219Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.in-world",
+    "client.chatbox"
+  ],
   "title": "Sign Language Mode",
   "trendingScore": 2951.07623082672,
   "urlName": "sign-language-mode",

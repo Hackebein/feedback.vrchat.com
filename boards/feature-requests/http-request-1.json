@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64df81307dc71c0a0f79be81",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T11:47:05.227972Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-18T14:33:20.400Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Creating a system that allows developers to make HTTP REST requests I know full well that one would have to deal with possible abuse by malicious parties.\n\nThat said, in my opinion, it would be enough to implement similar mechanics:\n\n- Warn the user that the world is making requests to unknown servers, possibly allowing them to enable or disable such requests.\n\n- Give information regarding what is being requested from an external server: then the world developer would have to explain why it needs such requests and especially what happens/what data it sends during such a request.\n\n- one could create a system of preauthorization of domains, going to create a system that would egg a check and in case ban such domains.\n\nIt sounds like a lot, but for a game that has been up for so many years, it shouldn't be much of a problem, plus the community world system where worlds are put in before they are officially approved would naturally dispose of worlds that cause crashes or the like.\n\nOf course some other considerations would have to be made perhaps, and I would be open to discussing that with the developers.\n\nHaving said that, this feature is really important and would allow authors to give more leeway to their creativity",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-18T14:33:20.400Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Http Request",
   "trendingScore": 2951.4536364929454,
   "updatedBy": null,
@@ -76,7 +78,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

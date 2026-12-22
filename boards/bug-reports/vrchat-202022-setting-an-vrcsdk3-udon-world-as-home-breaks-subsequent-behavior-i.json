@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ed68cc8f660827fb9b5a093",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-14T03:37:59.692784Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-02T17:30:48.467Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Version: 2020.2.2\n\n\nDescription of the bug:\nWhen some VRCSDK3 worlds are set as home, VRCSDK2 worlds have some malfunctionalities like:\n* Transforms of GameObjects get desynced. Avatars are still synchronized properly\n* VRC_Triggers and SoundSources on spawned objects disappear. Triggers on static object seem to be still functional\n\nNothing happen in \"VRCSDK3 worlds from VRCSDK2 home\".\n\n\nSteps to reproduce:\n1. Find a world built with VRCSDK3 and make it home\n2. Restart VRChat\n3. Go to a world built with VRCSDK2 and has some interactions (like racing ones)\n4. Intended interactions and synchronization don't work\n5. Make itself home and restart VRChat (you can try another VRCSDK2 world)\n6. Check that broken behavior are brought back.\n\n\nExtra files:\n(I noticed this problem in some racing worlds. I couldn't drive any spawned car and saw other avatars hover in sitting pose.)\nFirst: View from opponent player. In the car.\nSecond: View from me. She is hovering in sitting pose.",
   "error": null,
@@ -136,14 +133,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ed68cc8f660827fb9b5a093/1938176048.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ed68cc8f660827fb9b5a093/1298900612.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 53,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-06-02T17:30:48.467Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "[VRChat 2020.2.2] Setting an VRCSDK3 (Udon) world as home breaks subsequent behavior in VRCSDK2 worlds",
   "trendingScore": 2951.666089186508,
   "urlName": "vrchat-202022-setting-an-vrcsdk3-udon-world-as-home-breaks-subsequent-behavior-i",

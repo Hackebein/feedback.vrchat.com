@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "618cb3cd3c201706b9bd5ebc",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:09:16.205063Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -66,7 +62,9 @@
       "postDeleted": false,
       "postID": "618cb3cd3c201706b9bd5ebc",
       "private": false,
-      "reactions": null,
+      "reactions": {
+        "like": 1
+      },
       "sourceFeatureExtractionItemID": null,
       "sourceLink": null,
       "spam": false,
@@ -78,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-11T06:10:21.589Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "So there are many times when testing stuff that i need to test things both locally and remote (aka my and another perspective)\nThis is doable with the Profile launch command already. \nBut the issue is that VRChat syncs settings across all profiles\nMeaning that if i change my audio settings on one it changes for the other.\nthis makes things difficult when your hearing everything twitch in a map\nWould be nice to have the profile selection also dictate settings \nSo having different ones per profile \nCould be done by using the profile selection in a  econd set of registry values.\nor by storing the game settings in another location.",
   "error": null,
@@ -89,20 +88,25 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 3,
+  "maxScore": 4,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/618cb3cd3c201706b9bd5ebc/442619749.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 3,
+  "portalFields": [],
+  "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-11-11T06:10:21.590Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.settings"
+  ],
   "title": "Add secondary profile settings for running multiple games at once",
-  "trendingScore": 2951.3449273164683,
+  "trendingScore": 2972.323998132388,
   "urlName": "add-secondary-profile-settings-for-running-multiple-games-at-once",
   "viewerIsAuthor": false,
   "viewerVote": 0,
@@ -115,11 +119,22 @@
   },
   "voters": [
     {
+      "_id": "5ba749f34dca6b351d658330",
+      "alias": "Flame Swan",
+      "aliasID": "65c2913aed6eefce4ce43005",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
+      "companies": [],
+      "name": "100の人",
+      "urlName": null,
+      "voteID": "6b26237287d4f29171867364"
+    },
+    {
       "_id": "6a5f9e9bd4058d953b392a6f",
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

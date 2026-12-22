@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65686d22a2089ea5b39e39d3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T19:37:38.853979Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Peacock blue Parakeet",
     "aliasID": "65c2a213ed6eefce4c61ed86",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/f4707523fdb1f73c1fd0a636ea61db11.png",
+    "avatarURL": "https://canny-assets.io/images/168ed5dce8568c86fa8ce4ef30c0c919.png",
     "created": "2020-08-07T23:58:05.046Z",
     "name": "GotoFinal",
     "serviceAccount": false,
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-30T11:08:18.697Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently the SDK display errors like: \"Avatar exceeds the maximum limit 256 of this component type.  Reduce the number of VRCPhysBone components on this avatar.\" before the avatar is build, with tools like Modual Avatar, vrcfury etc doing this check before a build is just incorrect.\n\nMy avatar for example before build reports 255 VRCPhysBones, but after a build its just 23 or similar depending which variant of the avatar I will build.\n\nAny checks like that should be just a warning, and only cause a fail if conditions are not met at the end of the build.",
@@ -55,11 +51,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-11-30T11:08:18.698Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.dynamics"
+  ],
   "title": "Limit for components like PhysBones should be applied after/at the end of the build",
   "trendingScore": 2951.422985755622,
   "updatedBy": null,

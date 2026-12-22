@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60fd018eacdfc3413290382e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T15:55:18.766385Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -168,6 +163,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-25T06:15:42.674Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the latest Open Beta there is currently an issue where the Blend Weight count in VRLow has been set to 2 bones, compared to the old settings with 4.\nWith this, most avatars in the game will partially break due to bones not being able to be used for their intended purpose, especially on models that use rigging techniques such as twist bones and facial rigs.",
   "error": null,
@@ -185,11 +181,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 46,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-07-28T17:48:33.171Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "open-beta"
+  ],
   "title": "[1118] VRLow Blend Weight Issues",
   "trendingScore": 2951.6135382754633,
   "urlName": "1118-vrlow-blend-weight-issues",

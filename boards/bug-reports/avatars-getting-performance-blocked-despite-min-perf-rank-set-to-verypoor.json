@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f4c8031150efe267cab9661",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:38:56.350400Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Remarkable Grasshopper",
     "aliasID": "65c4ab08ed6eefce4c1d7d7b",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/bc2f9f6d7202a7992d3e3ad7f6bfdf27.png",
+    "avatarURL": "https://canny-assets.io/images/39cd2c21f8fbfd31a223946101b44b55.png",
     "created": "2020-08-07T15:19:41.359Z",
     "name": "Fusl",
     "serviceAccount": false,
@@ -40,7 +35,7 @@
         "alias": "Remarkable Grasshopper",
         "aliasID": "65c4ab08ed6eefce4c1d7d7b",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/bc2f9f6d7202a7992d3e3ad7f6bfdf27.png",
+        "avatarURL": "https://canny-assets.io/images/39cd2c21f8fbfd31a223946101b44b55.png",
         "created": "2020-08-07T15:19:41.359Z",
         "name": "Fusl",
         "serviceAccount": false,
@@ -197,6 +192,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-31T04:44:33.270Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "One of the recent updates caused avatars to get randomly perf blocked despite all (but visitor) safety settings set to show avatar and min perf rank set to VeryPoor. This also happens for friends with default avatar visibility.\nSafety settings are set to:\nVisitors: Voice\nNew User: Voice, Avatar\nUser: Voice, Avatar\nKnown User: Voice, Avatar\nTrusted User: Voice, Avatar\nFriends: Voice, Avatar\nMin Perf Rank: VeryPoor\nMax DL Size: No Limit\nLimit Dyn Bone: No\nWhen loading into a world and avatars are perf blocked, toggling Voice for Visitors off is enough to trigger a reload of all avatars which causes those avatars to actually load, re-enabling Voice for Visitors reloads the avatars again but leaves the previously perf blocked avatars loaded now.\nDemonstration video showing this behavior: https://youtu.be/mH9chzo4imo",
   "error": null,
@@ -215,11 +211,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f4c8031150efe267cab9661/1030561904.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-10-16T16:32:15.885Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "client.settings"
+  ],
   "title": "Avatars getting performance-blocked despite min perf rank set to VeryPoor",
   "trendingScore": 2951.3434351736114,
   "urlName": "avatars-getting-performance-blocked-despite-min-perf-rank-set-to-verypoor",

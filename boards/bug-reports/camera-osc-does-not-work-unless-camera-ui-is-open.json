@@ -1,10 +1,5 @@
 {
   "_id": "69ec3b6027e5a761ac7b4ec6",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T16:05:50.320337Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-25T03:56:16.670Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Run the game and enable OSC in its settings.\n\n2. Open the camera UI (through the radial Tools menu or the mini pause screen).\n\n3. Switch to stream mode and enable Spout output.\n\n    --The Spout stream should be visible in other apps (e.g. OBS).\n\n4. Send a '/usercamera' OSC command (Pose, Capture, etc.) - this will work and change camera state.\n\n5. Close the camera UI.\n\n    --The Spout stream will still be visible in other apps even though it is not visible in-game.\n\n6. Send the same '/usercamera' OSC command - this will NOT work.\n\n    --I can still see my camera feed while it is in Spout stream mode, but I cannot control it.\n\nI run cameras for a small virtual event, capturing both my first-person perspective and a camera feed, but despite being able to build a camera control app outside the game now, the need to have the camera UI open to control it makes this *very* difficult (especially as a desktop user) and effectively limits me to only using it for \"extra pins\".\n\nI do not consider the feature functional in its current state.",
@@ -50,14 +46,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69ec3b6027e5a761ac7b4ec6/1210286635.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69ec3b6027e5a761ac7b4ec6/251743617.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-04-25T03:56:16.670Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc",
+    "client.camera"
+  ],
   "title": "Camera OSC does not work unless Camera UI is open.",
   "trendingScore": 2959.2555437530546,
   "updatedBy": null,
@@ -88,7 +90,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -99,7 +101,7 @@
       "alias": "Acid green Otter",
       "aliasID": "69fad50c4a48bed1894ec245",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/68ee046f7b90f8ad16092f2795d85987.png",
+      "avatarURL": "https://canny-assets.io/images/e0ad27baf6a59a21c0b5b5fef9fb2870.png",
       "companies": [],
       "name": "はとぽ_",
       "urlName": null,

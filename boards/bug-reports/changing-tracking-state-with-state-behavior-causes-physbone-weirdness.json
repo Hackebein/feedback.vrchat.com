@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6421aebdcc707845f2dd1d60",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-12T21:33:43.174904Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-27T14:57:01.066Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "**Example avatars with the issue:**\n\navtr_4eb89e8c-d454-4721-ad2b-6450d681c979\n\navtr_ec8ebab2-337e-4c87-a91e-9147772f6fdc\n\n**Description:**\n\nThere is a behavior setup on those avatars changing the tracking state depending on the upright value. This is causing a bug where the physbones on the left foot are not being affected by gravity nor colliding with the floor.\n\n**Repro steps:**\n\n- Load into the specific avatar with locomotion animations enabled.\n\n- Stand up above .9 upright and look at left foot, it should be behaving normally.\n\n- Crouch down below .9 upright and look at left foot, now it is not being affected by gravity nor the floor plane collider.\n\nDisabling locomotion animations fixes the issue.\n\n**Video with the Issue:**\n\nhttps://files.catbox.moe/1crfev.mp4",
   "error": null,
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-03-27T17:31:13.976Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Changing tracking state with state behavior causes physbone weirdness",
   "trendingScore": 2951.4742278108465,
   "updatedBy": null,
@@ -118,7 +120,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67ee95c92ce61b0348fd5837",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T13:44:45.455271Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -86,6 +82,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-03T14:06:01.589Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I am not sure if this behaviour is a recently introduced feature to improve performance.\n\nWhen my avatar is outside of another player's field of view (bounds not intersecting), the animations I have configured in my animator controller either:\n\n1. Not play if the animation was not active the moment my avatar went out of the field of view\n\n2. Play endlessly if the animation was playing the moment my avatar went out of the field of view\n\nCan the animator be updated even outside of field vision if it is near to the other player?\n\nOtherwise can a new parameter be introduced when the animator goes out of the other player's field of view so that I can turn off the animation and not be a nuisance?",
@@ -105,11 +102,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ee95c92ce61b0348fd5837/940747748.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-12-04T18:06:16.064Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Animation does not play when player is not within field of view",
   "trendingScore": 2951.237054141865,
   "updatedBy": null,
@@ -129,7 +131,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

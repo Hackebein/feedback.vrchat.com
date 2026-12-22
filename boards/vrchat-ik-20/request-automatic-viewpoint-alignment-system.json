@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62a959888aa5da0bab389377",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:24:30.855063Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Yellowwood Ostrich",
     "aliasID": "65c279a6ed6eefce4c459017",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/41e37cdf9d2f677a624b1902b05db94e.png",
+    "avatarURL": "https://canny-assets.io/images/cca9710877244f405be9a4a327b4c7bd.png",
     "created": "2020-08-07T02:20:06.853Z",
     "name": "Wunder Wulfe",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-15T04:01:12.794Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This request is for there to be some sort of automatic viewpoint alignment in-game when calibrating and switching avatars. The idea is that when you calibrate, or when the avatar is calibrating, it will take the positions of your head, hands (if found), and feet (if found) and attempt to align them as close as possible to the bones on the avatar (preferring hands first). This would not do any scaling, but would shift/offset the viewpoint position in the Z (forward/backward). In turn, this should make it infinitely easier to calibrate and not have to worry about any issues when switching avatars if the viewpoint of the avatar does not properly align the spine and arms. When switching avatars, it should use the pose stored when calibrating to figure out how to adjust the avatar, then restore calibration like normal on the aligned avatar. Should be optional as it requires users to pose somewhat properly such that their hands/feet position can be used to align, in the Z axis, the avatar.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-15T04:01:12.794Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "[Request] Automatic Viewpoint Alignment System",
   "trendingScore": 2951.5661782010584,
   "urlName": "request-automatic-viewpoint-alignment-system",

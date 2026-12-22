@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "62f955f74b46a659b540c7f2",
-  "aiCategories": [
-    "loc.in-world",
-    "client.chatbox",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-12T23:57:08.542639Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Chief Finch",
     "aliasID": "65ba04aeed6eefce4c43afb3",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/575350801cbed45c96fcc61a8ff3f45f.png",
+    "avatarURL": "https://canny-assets.io/images/5fa5de7c0bca31248d0dc1f8af3dff72.png",
     "created": "2018-03-01T17:01:56.340Z",
     "name": "naqtn",
     "serviceAccount": false,
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-14T20:07:19.750Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The text input UI doesn't show clauses indications while inputting Japanese text with IME.\n\nThis movie https://twitter.com/naqtn/status/1558893604067999744 shows typical appearance of Japanese IME (Input Method Editor https://en.wikipedia.org/wiki/Input_method). Underlines denote how IME currently divides characters into words (\"clauses\") and which part (showing with thick one) is under selecting characters phase. By seeing this, you can choose correct characters (in Kanji notation etc.) For example, see http://nihonshock.com/2010/04/12-japanese-ime-tips/ \"Tip 10: Shift the parsing range\" section.\n\nHowever, The text input UI of VRChat client doesn't show this indications. https://twitter.com/naqtn/status/1558893593657769984 As a result it's harder to input Japanese text properly.\n\nIf I recall correctly, it is a long existing \"bug\". But I think it will be more troublesome on new Chatbox feature.\n\nTested with 2022.2.2p3 build 1222\n\nNote: I used \"clauses indications\" but I don't know what the proper terminology is.\n\n# Short description for Japanese users\nテキスト入力で日本語変換中に文節を示す表示が無いので、正しくするのが困難になっている。おそらく古くからある“バグ”なのだけど、新しい Chatbox 機能においてより問題になりそうだ。",
   "error": null,
@@ -53,11 +49,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62f955f74b46a659b540c7f2/906783887.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-14T20:07:19.750Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.chatbox",
+    "localization"
+  ],
   "title": "No clauses indications on Japanese IME text",
   "trendingScore": 2951.624445602054,
   "urlName": "no-clauses-indications-on-japanese-ime-text",

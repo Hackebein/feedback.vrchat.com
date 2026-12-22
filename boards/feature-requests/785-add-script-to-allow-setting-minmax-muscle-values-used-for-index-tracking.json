@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cf62a5a80a4b97f4c75c533",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T16:01:42.712261Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -346,7 +342,7 @@
         "alias": "Driftwood Pelican",
         "aliasID": "65c27aabed6eefce4c6e029a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/3987ff6a2519679f20f7a799713a2224.png",
+        "avatarURL": "https://canny-assets.io/images/20ee49276a77e3622a53e8e16062869a.png",
         "created": "2018-07-18T03:39:21.629Z",
         "name": "Adeon Writer",
         "serviceAccount": false,
@@ -436,6 +432,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-04T08:22:50.449Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "We need a way to control on a per avatar basis the hand-tracking for the knuckles. A lot of avatars just don't work well with the default mechanim muscle values the tracking system is using to pose the hand. We should not be forced to mutilate our skeletons and re-do our weight-painting to get this to work (no, moving the root of the thumb's metacarpal from the wrist to the middle of the hand is not a valid fix, its straight up anatomically incorrect).\n\nWhat I propose is a component we can add to an avatar that tells it the min/max stretch for each finger joint as well as a min/max spread for the thumb and the default spread for each finger. Since the knuckles only give us curl information for each finger, just interpolate between the min/max stretch value for all the joints in each finger as the curl goes from 0 to 1 (or whatever range it takes).  This should give us a way to get the finger tracking working without having to mangle our avatar's skeleton.\n\nYes, I know this solution will probably cause the avatars' fingers to no longer line up as well with the player's real finger positions, but honestly I don't think it will be that immersion breaking.",
   "error": null,
@@ -451,14 +448,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cf62a5a80a4b97f4c75c533/1357973784.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cf62a5a80a4b97f4c75c533/897978772.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 150,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-07-20T00:26:56.283Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.tracking"
+  ],
   "title": "[785] Add script to allow setting min/max muscle values used for index tracking.",
   "trendingScore": 2951.6148432473547,
   "urlName": "785-add-script-to-allow-setting-minmax-muscle-values-used-for-index-tracking",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60217c116b726153704ee564",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:31.171453Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -127,6 +123,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-02-08T17:59:45.354Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Given that the soft cap of a world is a variable set independent of Udon and the hard cap is set by VRChat based on the whims of the dev team, being able to query for these two values would mean creators could write dynamic prefabs, especially for object pools, that could handle a greater number of people in-world than originally anticipated.",
   "error": null,
@@ -145,11 +142,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60217c116b726153704ee564/7741078.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-09-09T16:49:22.412Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose soft and hard world cap values to Udon",
   "trendingScore": 2951.3547587268517,
   "urlName": "expose-soft-and-hard-world-cap-values-to-udon",

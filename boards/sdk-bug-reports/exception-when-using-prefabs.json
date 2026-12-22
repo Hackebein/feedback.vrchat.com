@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6706d07f8eda127361cd5fc1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:50.969186Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-09T18:50:39.466Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When using prefabs with an avatar descriptor, if you interact with the editor such as previewing a blink blendshape and leave the prefab mode, the avatar will stay in the preview and will throw an exception.\n\nI've found the lip sync form to be glitchy with prefabs too.\n\nMissingReferenceException: The object of type 'SkinnedMeshRenderer' has been destroyed but you are still trying to access it.\n\nYour script should either check if it is null or you should not destroy the object.\n\nAvatarDescriptorEditor3+<>c__DisplayClass71_0.<RecordBlendShape>b__0 () (at ./Packages/com.vrchat.avatars/Editor/VRCSDK/SDK3A/Components3/VRCAvatarDescriptorEditor3EyeLook.cs:619)",
@@ -97,11 +93,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6706d07f8eda127361cd5fc1/893017667.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-12-17T20:14:24.190Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor",
+    "sdk.vrcsdk"
+  ],
   "title": "Exception when using prefabs",
   "trendingScore": 2951.325926023479,
   "updatedBy": null,
@@ -121,7 +123,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

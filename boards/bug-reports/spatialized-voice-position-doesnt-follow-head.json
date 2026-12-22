@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cf89a4fa9757f35b8487c46",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T01:38:53.175678Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -287,6 +283,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-06T04:45:03.613Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In build 791, the apparent position of a user's voice when speaking fails to track their head position, instead it seems to come from a point a little beneath their nametag. I only experienced this bug from a user using FBT (and me also using FBT, they experienced the same bug with my voice). it may still work using 3-point tracking. Voice still follows in the XZ plane, just not vertically.\n\nSteps to reproduce:\n1. Find somebody using FBT.\n2. Ask them to crouch or lay down, or use playspace mover to move vertically up or down.\n\nExpected:\nTheir voice sounds like it comes from their avatar's head position.\n\nActual:\nTheir voice comes from their head position as if they were standing upright regardless of where their avatar's head is.",
   "error": null,
@@ -302,14 +299,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cf89a4fa9757f35b8487c46/1786664141.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cf89a4fa9757f35b8487c46/461819681.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 54,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-08-06T20:27:50.301Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "Spatialized voice position doesn't follow head",
   "trendingScore": 2951.6117228125,
   "urlName": "spatialized-voice-position-doesnt-follow-head",

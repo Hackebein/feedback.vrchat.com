@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62bd8c22a33fcb1606aede19",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T14:54:26.332733Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-30T11:42:26.890Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you for example build & publish on android, then switch over to windows and publish the last build, the android version of the build will get uploaded but labeled as the windows version. This results in people on PC being sent to their home world as soon as they join your world.\nA fix for this would be to simply add -quest or -PC at the filename end of the temporary stored builds, so it knows how to distinguish between them",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-30T11:42:26.890Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Publishing last build on a platform after building for a different platfrom will get the other platform's version uploaded and labaled incorrectly",
   "trendingScore": 2951.5643947685185,
   "urlName": "publishing-last-build-on-a-platform-after-building-for-a-different-platfrom-will",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -85,7 +87,7 @@
       "alias": "Pink Antelope",
       "aliasID": "65c36f1bed6eefce4c8570ff",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/acee657819291a2e791c9d2181dad897.png",
+      "avatarURL": "https://canny-assets.io/images/de57d6dad889292753f32aeb8d4eebc8.png",
       "companies": [],
       "name": "DeltaNeverUsed",
       "urlName": null,

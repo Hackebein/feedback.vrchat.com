@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a834b0feed16a48f5f482d9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-13T01:38:55.980361Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-02-13T20:31:11.985Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Hey everyone~\n\nI've been working on a physics playground level, and this is one of the more frustrating bugs I've encountered alongside the other spawner related bug I posted here. \n\nFor whatever reason, even though the prefab I'm spawning is set to have gravity unchecked, occasionally on an upload I will notice that the spawner will spawn that prefab with gravity. \n\nThis results in me having to delete the spawner entirely, recreate it, and then upload it in order for the spawner to spawn the prefab with no gravity as it should. \n\nThanks in advance for looking into it!\n\n- With Love, TheArchitect",
   "error": null,
@@ -93,11 +90,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a834b0feed16a48f5f482d9/1032702039.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-08-12T09:39:25.183Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Spawned prefabs occasionally revert to having gravity even when the source prefab has gravity unchecked.",
   "trendingScore": 2951.112883242394,
   "urlName": "spawned-prefabs-occasionally-revert-to-having-gravity-even-when-the-source-prefa",
@@ -116,7 +118,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

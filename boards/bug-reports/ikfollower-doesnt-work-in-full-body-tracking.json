@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5aef165dfe96af48189b53f0",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-12T22:42:15.183479Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -242,6 +237,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-06T14:51:09.203Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Heyo, just started messing around with world space particles and decided to use the IK_follower script. I got it all set up and working by assigning the IK_follower script to a empty game object then assign that object to a bone then assign the particle to it. It works just fine without full body on but the minute I turn it on it appears to follow the wrong bone location. Spoke with a few other peeps that seem to be having this issue. If I'm correct Full body tracking has a different IK so I'm assuming that the IK_Follower isn't configured for that as of yet. If we could get set up that would be epic.\n\nThank ya!",
   "error": null,
@@ -259,11 +255,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5aef165dfe96af48189b53f0/270230574.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T21:09:45.197Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt",
+    "sdk.world-building"
+  ],
   "title": "IK_follower doesn't work in full body tracking",
   "trendingScore": 2951.5097812698414,
   "urlName": "ikfollower-doesnt-work-in-full-body-tracking",

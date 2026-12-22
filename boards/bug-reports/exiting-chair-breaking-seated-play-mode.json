@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b8871753c842505504f18d4",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.cross-platform",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:36:27.604327Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-30T22:36:37.067Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Description: Exiting Chair in Standing Mode while avatar is not on full height will swap Seated Play Mode's.\n\nRepro Steps: Change \"Seated Play Mode\" into \"Standing Mode\".\nCrouch to any lower height.\nSit and Exit the Chair.\nNow you are in \"Seated Mode\" despite the icon showing Standing Mode and you Crouching.\nIf you switch back into \"Seated Mode\", the game will treat it as \"Standing Mode\" and make avatar crouch at your current position.\n\nThe only way to fix it is switch to broken \"Seated Mode\" and sit&exit Chair again.",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-18T19:42:03.304Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.cross-platform",
+    "client.settings"
+  ],
   "title": "Exiting Chair breaking Seated play mode",
   "trendingScore": 2951.456098874008,
   "urlName": "exiting-chair-breaking-seated-play-mode",

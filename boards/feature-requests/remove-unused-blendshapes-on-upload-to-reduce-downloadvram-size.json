@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "632defc0b063b361f23f1c29",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-07-31T20:39:38.443603Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,7 +77,7 @@
         "alias": "Lengthy Hedgehog",
         "aliasID": "65c2835fed6eefce4cc890a2",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/2884a6504dfe169f83de77b3397ad3e6.png",
+        "avatarURL": "https://canny-assets.io/images/9fe6ec2dc16a9a19cc7d369f2730ace5.png",
         "created": "2022-03-27T06:50:38.889Z",
         "name": "Zеkk",
         "serviceAccount": false,
@@ -418,7 +414,7 @@
         "alias": "Extraordinary Peacock",
         "aliasID": "68098a468ccc1d8b3bb09eda",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/51ee6f4a7d9bdf3030ed2d4e13438654.png",
+        "avatarURL": "https://canny-assets.io/images/6b53d4e19d48732ad3206f7609054558.png",
         "created": "2025-04-24T00:48:06.176Z",
         "name": "WubTheCaptain",
         "serviceAccount": false,
@@ -457,6 +453,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-23T17:41:20.990Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "With new VR headsets over the horizon rumored to include eye and face tracking, more and more avatars will release with the required blendshapes already created, whether for SRanipal, ARKit, or future systems. This is great for expressivity, but all of those extra blendshapes will start to have an impact on the download size of avatars, but most importantly VRAM, since meshes live in VRAM when they need to be rendered.\nI propose a system where the VRCSDK could scan an avatar's animations on upload and note all of the blendshapes used in any animation (this would also include the ones in the avatar descriptor). Then, it would create copies of the skinned meshes found on the avatar, swap them for the duplicates, and remove every unused blendshape. Because those blendshapes are not being animated in any way, and there is no way to drive blendshapes besides animations, it doesn't make sense for them to exist on the avatar in game, so this should not affect functionality. \nThis system should be opt-out and not opt-in, since people would not use it unless they know about it. This would also give the option to turn it off if there is a specific reason to do so.",
   "error": null,
@@ -475,11 +472,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/632defc0b063b361f23f1c29/2124388815.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 119,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-23T17:41:20.990Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Remove unused blendshapes on upload to reduce download/VRAM size",
   "trendingScore": 2952.4484069249133,
   "urlName": "remove-unused-blendshapes-on-upload-to-reduce-downloadvram-size",

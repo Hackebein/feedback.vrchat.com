@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f1185b221655c534a30defd",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:10:18.654541Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -174,7 +170,7 @@
         "alias": "Keppel green Pelican",
         "aliasID": "65c29c85ed6eefce4c8cc5da",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/038064a57c2adb03c6fd174db71c24ee.png",
+        "avatarURL": "https://canny-assets.io/images/df519cf1a99606cfceca8edcfde8e294.png",
         "created": "2020-05-06T21:07:31.913Z",
         "name": "LuminaryPie",
         "serviceAccount": false,
@@ -254,6 +250,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-17T11:04:18.795Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Unity Version: 2018.4.20f1\nSDK3: (latest version - VRCSDK3-UDON-2020.07.16.10.33_Public)\nI have tried to remove lighting / rebake. \nI have also attempted to upload an older version of the world, (which was working) and it shows the same error.\nThe editor log: is shown below.\nApiFile file_4faae868-abcd-470f-900b-9c01b7ad21ef: Error: Failed to create file version record.\nThat file is much too big\nThe world builds locally fine and I can play and test it locally. (The size comes in at 139mb - so it is not a stupidly large size.)  When attempting to do an build and publish the editor errors on an excessively large upload size. (previous uploads have been fine) \n[<color=orange>Always</color>] Starting upload\nUnityEngine.DebugLogHandler:Internal_Log(LogType, String, Object)\nUnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])\nUnityEngine.Logger:Log(LogType, Object, Object)\nUnityEngine.Debug:Log(Object, Object)\nVRC.Core.Logger:Log(String, DebugLevel, Object)\nVRCSDK2.<UploadNew>d__42:MoveNext() (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\RuntimeWorldCreation.cs:427)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at C:\\buildslave\\unity\\build\\Runtime\\Export\\Coroutines.cs:17)\nUnityEngine.MonoBehaviour:StartCoroutineManaged2(IEnumerator)\nUnityEngine.MonoBehaviour:StartCoroutine(IEnumerator) (at C:\\buildslave\\unity\\build\\Runtime\\Export\\MonoBehaviour.bindings.cs:91)\nVRCSDK2.RuntimeWorldCreation:SetupUpload() (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\RuntimeWorldCreation.cs:406)\nUnityEngine.Events.InvokableCall:Invoke() (at C:\\buildslave\\unity\\build\\Runtime\\Export\\UnityEvent.cs:166)\nUnityEngine.Events.UnityEvent:Invoke() (at C:\\buildslave\\unity\\build\\Runtime\\Export\\UnityEvent_0.cs:58)\nUnityEngine.UI.Button:Press() (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\UI\\Core\\Button.cs:66)\nUnityEngine.UI.Button:OnPointerClick(PointerEventData) (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\UI\\Core\\Button.cs:108)\nUnityEngine.EventSystems.ExecuteEvents:Execute(IPointerClickHandler, BaseEventData) (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\EventSystem\\ExecuteEvents.cs:50)\nUnityEngine.EventSystems.ExecuteEvents:Execute(GameObject, BaseEventData, EventFunction`1) (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\EventSystem\\ExecuteEvents.cs:261)\nUnityEngine.EventSystems.StandaloneInputModule:ProcessMousePress(MouseButtonEventData) (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\EventSystem\\InputModules\\StandaloneInputModule.cs:613)\nUnityEngine.EventSystems.StandaloneInputModule:ProcessMouseEvent(Int32) (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\EventSystem\\InputModules\\StandaloneInputModule.cs:510)\nUnityEngine.EventSystems.StandaloneInputModule:ProcessMouseEvent() (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\EventSystem\\InputModules\\StandaloneInputModule.cs:490)\nUnityEngine.EventSystems.StandaloneInputModule:Process() (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\EventSystem\\InputModules\\StandaloneInputModule.cs:254)\nUnityEngine.EventSystems.EventSystem:Update() (at C:\\buildslave\\unity\\build\\Extensions\\guisystem\\UnityEngine.UI\\EventSystem\\EventSystem.cs:377)\n \n(Filename: Assets/VRCSDK/Dependencies/VRChat/Scripts/RuntimeWorldCreation.cs Line: 427)\nApiFile file_4faae868-abcd-470f-900b-9c01b7ad21ef: Error: Failed to create file version record.\nThat file is much too big\nUnityEngine.DebugLogHandler:Internal_Log(LogType, String, Object)\nUnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])\nUnityEngine.Logger:Log(LogType, Object)\nUnityEngine.Debug:LogError(Object)\nVRC.Core.ApiFileHelper:Error(OnFileOpError, ApiFile, String, String) (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\ApiFileHelper.cs:1430)\nVRC.Core.<UploadFile>d__22:MoveNext() (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\ApiFileHelper.cs:789)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at C:\\buildslave\\unity\\build\\Runtime\\Export\\Coroutines.cs:17)\n \n(Filename: Assets/VRCSDK/Dependencies/VRChat/Scripts/ApiFileHelper.cs Line: 1430)\n<color=yellow> wrote retry state: {\"C:/Users/Scotty/AppData/Local/Temp/DefaultCompany/VRChatHigashimon/wrld_e778dbc6-6c10-4805-ad00-6a3638dd4873_46_2018.4.20f1_4_standalonewindows_Release.unitypackage\":\"file_4faae868-abcd-470f-900b-9c01b7ad21ef\"}</color>\nUnityEngine.DebugLogHandler:Internal_Log(LogType, String, Object)\nUnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])\nUnityEngine.Logger:LogFormat(LogType, String, Object[])\nUnityEngine.Debug:LogFormat(String, Object[])\nVRCSDK2.RuntimeAPICreation:SaveUploadRetryState() (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\RuntimeAPICreation.cs:117)\nVRCSDK2.RuntimeAPICreation:SaveUploadRetryState(String, String) (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\RuntimeAPICreation.cs:106)\nVRCSDK2.<>c__DisplayClass37_0:<UploadFile>b__1(ApiFile, String) (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\RuntimeAPICreation.cs:275)\nVRC.Core.ApiFileHelper:Error(OnFileOpError, ApiFile, String, String) (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\ApiFileHelper.cs:1432)\nVRC.Core.<UploadFile>d__22:MoveNext() (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\ApiFileHelper.cs:789)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at C:\\buildslave\\unity\\build\\Runtime\\Export\\Coroutines.cs:17)\n \n(Filename: Assets/VRCSDK/Dependencies/VRChat/Scripts/RuntimeAPICreation.cs Line: 117)\nSaved upload retry state to: C:/Users/Scotty/AppData/Local/Temp/DefaultCompany/VRChatHigashimon\\4d1f62f26d373644abe430ad47d572bd\\upload_retry.dat\nUnityEngine.DebugLogHandler:Internal_Log(LogType, String, Object)\nUnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])\nUnityEngine.Logger:Log(LogType, Object)\nUnityEngine.Debug:Log(Object)\nVRCSDK2.RuntimeAPICreation:SaveUploadRetryState() (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\RuntimeAPICreation.cs:125)\nVRCSDK2.RuntimeAPICreation:SaveUploadRetryState(String, String) (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\RuntimeAPICreation.cs:106)\nVRCSDK2.<>c__DisplayClass37_0:<UploadFile>b__1(ApiFile, String) (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\RuntimeAPICreation.cs:275)\nVRC.Core.ApiFileHelper:Error(OnFileOpError, ApiFile, String, String) (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\ApiFileHelper.cs:1432)\nVRC.Core.<UploadFile>d__22:MoveNext() (at Assets\\VRCSDK\\Dependencies\\VRChat\\Scripts\\ApiFileHelper.cs:789)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at C:\\buildslave\\unity\\build\\Runtime\\Export\\Coroutines.cs:17)\n \n(Filename: Assets/VRCSDK/Dependencies/VRChat/Scripts/RuntimeAPICreation.cs Line: 125)",
   "error": null,
@@ -272,11 +269,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f1185b221655c534a30defd/689824056.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-04-22T13:01:15.293Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Upload of world fails with",
   "trendingScore": 2951.3952220089286,
   "urlName": "upload-of-world-fails-with",
@@ -295,7 +297,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -372,7 +374,7 @@
       "alias": "Keppel green Pelican",
       "aliasID": "65c29c85ed6eefce4c8cc5da",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/038064a57c2adb03c6fd174db71c24ee.png",
+      "avatarURL": "https://canny-assets.io/images/df519cf1a99606cfceca8edcfde8e294.png",
       "companies": [],
       "name": "LuminaryPie",
       "urlName": null,

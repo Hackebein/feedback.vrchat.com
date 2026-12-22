@@ -1,11 +1,5 @@
 {
   "_id": "693ee202eaa8b6caa16ab80b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "sdk.udon",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T02:18:41.857584Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-14T16:12:50.310Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I discovered two avatar audio bugs in worlds from Udon that have a gimmick for changing the player's avatar audio.\n\nhttps://creators.vrchat.com/worlds/udon/players/player-audio/#avatar\n\nExecuting SetAvatarAudioCustomCurve(false) makes the avatar audio for 3D settings for the local player extremely quiet.\n\n3D settings mean that Enable Spatialization is checked for VRCSpatialAudioSource. This occurs regardless of the state of Use Audio Source Volume Curve.\n\nExecuting SetAvatarAudioCustomCurve(false) for a remote player does not seem to affect the volume.\n\nExecuting SetAvatarAudioCustomCurve(true) did not affect the volume for the local player, either.\n\nExecuting SetAvatarAudioForceSpatial(true) makes 2D avatar audio noisy, regardless of whether the player is local or remote.\n\n2D settings mean that Enable Spatialization of VRCSpatialAudioSource is unchecked and Spatial Blend of AudioSource is set to 0 (2D side).",
@@ -99,14 +94,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/693ee202eaa8b6caa16ab80b/1515429640.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/693ee202eaa8b6caa16ab80b/658590756.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 51,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-01-20T16:28:57.530Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "sdk.udon",
+    "audio.voice"
+  ],
   "title": "Udon's avatar audio override method is broken",
   "trendingScore": 2961.9380536841672,
   "updatedBy": null,

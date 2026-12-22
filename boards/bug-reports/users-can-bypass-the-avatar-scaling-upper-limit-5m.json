@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64df4b7564c7e0095801f966",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T02:38:48.332121Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Periwinkle Bovid",
     "aliasID": "65c2edb4ed6eefce4cc0fa87",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/a9fa7e15e03afea4999c777129f6565b.png",
+    "avatarURL": "https://canny-assets.io/images/f912d070fae910981b80c5f1eeedc2a1.png",
     "created": "2019-03-19T18:36:26.654Z",
     "name": "えー",
     "serviceAccount": false,
@@ -80,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-18T10:44:05.454Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It seems that proper validation is not done when reading from Avatar parameter storage.\n\nUsers can set any value for Avatar Height up to the hard limit without Udon.\n\nreproduction steps\n\n1. Select an avatar that is not cached in the currently running VRChat as the target for scale change.\n\n2. Enter a large value in the \"eyeHeight\" key that exists in the JSON with the same name as the avatar ID.\n\n3. When I change to the target avatar, I can see that the stored value is used as the avatar's height.\n\n4. The avatar appears to others to be over 5 meters tall.",
@@ -101,11 +97,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64df4b7564c7e0095801f966/166401420.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-19T15:05:20.673Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars",
+    "client.settings"
+  ],
   "title": "Users can bypass the avatar scaling upper limit (5m)",
   "trendingScore": 2951.437351954365,
   "updatedBy": null,

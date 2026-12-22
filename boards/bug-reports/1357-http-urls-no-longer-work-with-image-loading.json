@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "652abc2f0e7f45ccc71b601a",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-12T21:02:24.759415Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Wenge Crayfish",
     "aliasID": "65c28d7ced6eefce4c4f363b",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/be024f368eb1a6c70a1d51e5384f7788.png",
+    "avatarURL": "https://canny-assets.io/images/1f8d41b8896d8fb423cb82e601cd9926.png",
     "created": "2022-10-10T05:31:36.766Z",
     "name": "ひつぶ（Hitsub）",
     "serviceAccount": false,
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-14T16:05:03.546Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Use ImageLoading on any HTTP URL (not HTTPS)\n\n2. Neither OnImageLoadSuccess nor OnImageLoadError is called and image loading never completes\n\nThe log is here.\n\nhttps://gist.github.com/hitsub/1984c94e5137fe707e64afad35158b78\n\nSimilar bugs in StringLoading have been reported, but not in ImageLoading, which is why I posted this.\n\nSince ImageLoading and StringLoading do not allow redirects, \n\nthe world contains the gimmick of using ImageLoading will remain broken until  is updated with an HTTPS URL.\n\nPlease allow HTTP URLs so that updating to Unity2022 does not break some worlds.",
@@ -95,14 +92,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/652abc2f0e7f45ccc71b601a/1693145645.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/652abc2f0e7f45ccc71b601a/680119207.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 33,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-16T15:27:12.755Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.content-gating"
+  ],
   "title": "[1357] HTTP URLs no longer work with Image Loading.",
   "trendingScore": 2951.4312479150135,
   "updatedBy": null,

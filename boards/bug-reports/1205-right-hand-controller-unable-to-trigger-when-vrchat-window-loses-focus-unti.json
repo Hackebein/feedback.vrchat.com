@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "62c04b955e9dc10ba2ec346f",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "client.controls",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-12T20:54:21.797071Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -42,7 +36,7 @@
         "alias": "Serious Gull",
         "aliasID": "65c2a213ed6eefce4c61e29c",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/57a25ef81f62555075f3ceb44769b2c8.png",
+        "avatarURL": "https://canny-assets.io/images/90da7669f28653505107eb387b32fce4.png",
         "created": "2020-08-04T13:28:20.487Z",
         "name": "ville672",
         "serviceAccount": false,
@@ -87,7 +81,7 @@
         "alias": "Driftwood Pelican",
         "aliasID": "65c27aabed6eefce4c6e029a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/3987ff6a2519679f20f7a799713a2224.png",
+        "avatarURL": "https://canny-assets.io/images/20ee49276a77e3622a53e8e16062869a.png",
         "created": "2018-07-18T03:39:21.629Z",
         "name": "Adeon Writer",
         "serviceAccount": false,
@@ -333,6 +327,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-02T13:43:49.659Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Right-hand controller unable to trigger when VRChat window loses focus until the Quick Menu is opened again\nSteps to reproduce:\n- Video: https://vrcdn.video/hai/57a08ac476234bdaf9d6ac5281467392.mp4\n- Press the right controller trigger on an interact: The interact functions\n- Open the SteamVR desktop view, or open XSOverlay, or open OVR Toolkit\n- On the desktop view, click on any other window that is not VRChat (do NOT minimize the VRChat window)\n- Close the desktop view\n- Press the right controller trigger on an interact\nObserved (independently):\n- Pressing the right-hand controller trigger on an interact does NOT trigger\n- Pressing the left-hand controller trigger on an interact does trigger correctly\nAdditional notes:\n- Opening the Desktop view, focusing the VRChat window, and closing the Desktop view, then pressing the right-hand controller trigger on an interact does trigger\n- Opening the quick menu, closing it, then pressing the right-hand controller trigger on an interact does trigger\n- Opening the right-hand Action Menu Wheel, then opening the left-hand quick menu, then closing the left-hand quick menu with the left-hand quick menu button, then pressing the right-hand controller trigger on an interact does NOT trigger\nExpected:\n- The interact should function\n-----\nNote: This report is different from \"https://feedback.vrchat.com/bug-reports/p/ui-interactionpickups-cant-be-interacted-with-if-vrchat-window-not-focused\" because in my case, the right controller trigger continues to function even when the VRChat window is minimized out of focus.",
   "error": null,
@@ -351,11 +346,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62c04b955e9dc10ba2ec346f/188880382.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 88,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-10-27T01:35:09.446Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "client.controls",
+    "platforms.pc.steam"
+  ],
   "title": "[1205] Right-hand controller unable to trigger when VRChat window loses focus until Quick Menu is opened again",
   "trendingScore": 2951.5062928174602,
   "urlName": "1205-right-hand-controller-unable-to-trigger-when-vrchat-window-loses-focus-unti",

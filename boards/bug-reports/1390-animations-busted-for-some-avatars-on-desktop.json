@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "657b96347ca9d1cb02ac12bf",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T14:49:06.873386Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -277,6 +271,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-14T23:56:36.306Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Heyo. This seems like a version-specific bug on desktop for 1390.\n\nAnimations for some avatars are bugged. When walking, running, jumping, or doing custom animations, they seem to freeze up after a certain frame. I made sure each avatar didn't have a custom animation toggled. This even happens after the avatar is reset. Hand gestures cannot be switched on desktop in this state, even if gestures are toggled on.\n\nAvatars tested [not mine]:\n\nVRC Default Robot (working) \n\nBorder Collie (not working): avtr_9d3745f2-a0b0-4b07-b470-5bb32c6e5542\n\nAvatars tested [mine]:\n\nX\n\nX\n\nX [Fallback]\n\nVideo embed: https://discord.com/channels/189511567539306508/449386885299830794/1185007336507584540\n\nVideo file: https://cdn.discordapp.com/attachments/449386885299830794/1185007336033636403/2023-12-14_17-45-03.mp4?ex=658e0b15&is=657b9615&hm=683271a38be9edd8ddefaf345dc191d78804ac591da4be2168a9b1c6863f5b71&",
@@ -295,11 +290,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-01-19T15:08:24.223Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "avatars.expressions"
+  ],
   "title": "[1390] Animations busted for some avatars on desktop",
   "trendingScore": 2951.4141526339286,
   "updatedBy": null,
@@ -319,7 +321,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -341,7 +343,7 @@
       "alias": "Probable Elk",
       "aliasID": "65c2756eed6eefce4c9639c6",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d648d8f5b1bb88f28673005cf286483f.png",
+      "avatarURL": "https://canny-assets.io/images/8e8a3bdd72bf930f265701a8de54f047.png",
       "companies": [],
       "name": "Tony_Lewis",
       "urlName": null,

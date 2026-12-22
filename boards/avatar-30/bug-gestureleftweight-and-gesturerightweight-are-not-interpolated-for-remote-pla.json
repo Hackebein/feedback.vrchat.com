@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60fa01af2c29af5ec1a12807",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:49:42.206852Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -134,7 +130,7 @@
         "alias": "Unlikely Emu",
         "aliasID": "65c282bbed6eefce4caf92a4",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/89711696e2b573a62aea01cebfa51e8a.png",
+        "avatarURL": "https://canny-assets.io/images/8527eb8bb480eec96e83dfb680229380.png",
         "created": "2020-12-06T23:21:09.190Z",
         "name": "Smash-ter",
         "serviceAccount": false,
@@ -246,6 +242,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-22T23:39:27.343Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The value of GestureLeftWeight and GestureRightWeight are not interpolated for remote players.\nFor example, if the GestureLeftWeight value is used as the Normalized Time parameter to change a face expression from eyes open when GestureLeftWeight is equal to 0.0 to eyes closed when GestureLeftWeight is equal to 1.0, then when slowly squeezing the trigger while doing a fist:\nWe observe that:\n- Locally, the eyes will smoothly close\n- Remotely, the eyes will suddenly jump through several positions without interpolation while closing\nWe expect that:\n- Locally, the eyes will smoothly close\n- Remotely, the eyes should smoothly close",
   "error": null,
@@ -261,14 +258,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60fa01af2c29af5ec1a12807/1081959462.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60fa01af2c29af5ec1a12807/1030620550.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 325,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-08-28T19:32:47.657Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "[BUG] GestureLeftWeight and GestureRightWeight are not interpolated for remote players",
   "trendingScore": 2951.262471836971,
   "urlName": "bug-gestureleftweight-and-gesturerightweight-are-not-interpolated-for-remote-pla",

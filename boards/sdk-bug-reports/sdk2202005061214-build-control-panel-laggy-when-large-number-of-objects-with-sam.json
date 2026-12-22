@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f8e7d55da3b20621f98a7d7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:09:00.821491Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,7 +35,7 @@
         "alias": "Steep Dragon",
         "aliasID": "65c2a31fed6eefce4c8947a1",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/b334324d269418a6f0038303729d2280.png",
+        "avatarURL": "https://canny-assets.io/images/28998930bd93ea43494f6fb38ce2a086.png",
         "created": "2018-08-07T01:54:54.285Z",
         "name": "ElfMom",
         "serviceAccount": false,
@@ -205,6 +201,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-10-20T06:01:57.844Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When you have a large number of objects all under the same parent, the Build Control panel becomes extremely laggy. \nIn my scene, I have 2048 objects, each with a vrc_trigger. Switching to the build control panel takes 80 seconds and allocates over 2gb. Attached screenshot is a deep profile of the editor. \nSort of related, but disabling the parent of these objects \"fixes\" the lag. I assume this means that any checks the sdk tries to do ignores disabled objects.",
   "error": null,
@@ -222,14 +219,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f8e7d55da3b20621f98a7d7/883574674.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f8e7d55da3b20621f98a7d7/1607371326.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-08-06T19:12:24.800Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK2][2020.05.06.12.14] Build control panel laggy when large number of objects with same parent",
   "trendingScore": 2951.6117250925927,
   "urlName": "sdk2202005061214-build-control-panel-laggy-when-large-number-of-objects-with-sam",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "605c79bbb493c31833d3fbde",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-14T11:51:39.283332Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-25T11:53:31.667Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "While the joysticks do their job (Move the player around), They do not do their other job which is interacting with Mini games and Udon.\nThere are worlds that rely on the Joystick for interactions with objects such as vehicles, this world is an example: https://vrchat.com/home/launch?worldId=wrld_0679be89-ab9d-46c3-b5f5-b7ed05a78022\nThe problem comes from the fact that in the SteamVR bindings for WMR, the Joystick is completely replaced with emulating the Trackpad for movement. As far as VRChat is concerned, moving the Joystick moves the trackpad, which is not Ideal. That means there are overall less inputs to work with.\nFortunately, the solution is DEAD EASY! \nIn the \"Set Up Legacy Actions\" tab there are 2 actions named \"Left Second Trackpad/Thumbstick Value\" and \"Right Second Trackpad/Thumbstick Value\" which are unbound that can be used. I have posted images showing how they should be used to solve this issue.\n\nNote: The issue is also present in the HP Reverb G2 controllers.",
   "error": null,
@@ -97,11 +93,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-03-25T19:28:47.029Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "WMR Joystick is broken due to bad binding (with solution)",
   "trendingScore": 2951.6299063161377,
   "urlName": "wmr-joystick-is-broken-due-to-bad-binding-with-solution",
@@ -120,7 +122,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

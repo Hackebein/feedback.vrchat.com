@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "669be88bce699fd81d5f85fa",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T23:53:11.771815Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,7 +37,7 @@
         "alias": "Amaranth Llama",
         "aliasID": "65c26da3ed6eefce4c4d09df",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/da79c9ef4e711ba67accc007a2c81ca6.png",
+        "avatarURL": "https://canny-assets.io/images/408e52575a63939d07fbfe97ceabdd8b.png",
         "created": "2020-09-20T16:55:45.186Z",
         "name": "Patroll",
         "serviceAccount": false,
@@ -86,7 +82,7 @@
         "alias": "Solar Coral",
         "aliasID": "65c26df1ed6eefce4c5aac21",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/df565cf1c9a2c01ed720e23c7c2e9d9b.png",
+        "avatarURL": "https://canny-assets.io/images/0501b1e78d4cc2e90a9ab0258bae10a1.png",
         "created": "2021-08-06T15:21:49.596Z",
         "name": "Deantwo",
         "serviceAccount": false,
@@ -125,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-20T16:40:43.824Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Networking.GetServerTimeInMilliseconds returns a possitive value for about half the players in the world, and the rest of the players get a negative value counting towards zero. When servertime is used for syncing events players dont all sync up. If you get a possitive number it will be possitive through out your stay in that world, and if you get a negative value it will stay negative. If you rejoin the world you will get a possitive or negative number by chance. Rejoining the world 5 times you will have experienced both. Lately I most get possitive values but negative ones still occurs frequently enough.",
@@ -144,11 +141,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/669be88bce699fd81d5f85fa/1614041459.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-07-20T16:40:43.824Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Networking.GetServerTimeInMilliseconds odd behavior",
   "trendingScore": 2951.3322110697754,
   "updatedBy": null,
@@ -168,7 +170,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

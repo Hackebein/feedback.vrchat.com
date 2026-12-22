@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63585ec157a6c4452d9b4c2c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T22:33:31.747190Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -87,7 +83,7 @@
         "alias": "Mixed Eagle",
         "aliasID": "65c2b4a2ed6eefce4ce0c4b0",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/80480c363e1777d5c6b17d2351c72914.png",
+        "avatarURL": "https://canny-assets.io/images/9333020e162c815a1cf4dcc5e6547eb8.png",
         "created": "2019-06-19T08:34:25.884Z",
         "name": "yoshio_will",
         "serviceAccount": false,
@@ -126,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-25T22:10:09.169Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The SDK3 Worlds SDK does not have access to the Animator State Behaviours that are accessible to SDK3 Avatars SDK. \nThis prevents World Creators from being able to properly apply VRC_Station Animator Overrides to avatars without having them break. \nThe only way to get them to work is to break the SDK by mixing the 2 versions. Now with VCC preventing mixing the 2 SDKs, creators are unable to use this workaround.\nSo please add these scripts to SDK3 Worlds so that creators can use them.",
   "error": null,
@@ -141,13 +138,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63585ec157a6c4452d9b4c2c/293299696.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-25T22:10:09.170Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add Avatar Animator State Behavior scripts to SDK3 Worlds",
   "trendingScore": 2951.5991568606987,
   "urlName": "add-avatar-animator-state-behavior-scripts-to-sdk3-worlds",

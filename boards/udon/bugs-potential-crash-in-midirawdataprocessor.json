@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63fa810d2ccd254515e20745",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T22:33:44.980939Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Fiscal Marsupial",
     "aliasID": "65c2b40bed6eefce4ccc5135",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/58b6458e7459f07c5d7f33d8507f9c71.png",
+    "avatarURL": "https://canny-assets.io/images/0a27f363ea1c998c32475c51c4c1d4cb.png",
     "created": "2022-09-07T03:15:38.469Z",
     "name": "TapGhoul",
     "serviceAccount": false,
@@ -46,7 +42,7 @@
         "alias": "Fiscal Marsupial",
         "aliasID": "65c2b40bed6eefce4ccc5135",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/58b6458e7459f07c5d7f33d8507f9c71.png",
+        "avatarURL": "https://canny-assets.io/images/0a27f363ea1c998c32475c51c4c1d4cb.png",
         "created": "2022-09-07T03:15:38.469Z",
         "name": "TapGhoul",
         "serviceAccount": false,
@@ -82,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-25T21:43:41.085Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is from some reading of the SDK DLLs, it is not validated, but you may wanna double check:\n\nReading through `MidiRawDataProcessor()`, there are a couple bugs in parsing out blocks here in the Midi on/off block processing:\n\nFirst, the noteTime dictionary is being accessed without a check if an item exists within the `MidiOff` processing - so if a `MidiOff` event appears when no `MidiOn` event has yet appeared, the processor will crash. There is a check, however it occurs after this access, which includes a member access of the start time and start velocity. This check does throw an exception, but it's a much more useful one - `note off event - could not find matching on event`.\n\nThis also occurs in the case of an `[On, Off, Off]` sequence.\n\nSecondly, in the case of an equal but overlapping amount, say `[On, On, Off, Off]`, the result will be that the first On is ignored and will instead create 2 blocks which start at the second On but at the given Off currently being processed. The exact way you want to handle this is undefined I believe, but imo you should not be disposing of the first On event here regardless. See the last part for a potential fix.\n\nLastly, you've got an unused `this.allBlocks` member variable - why I bring this up is this actually has some (but not all) of the logic to do the above correctly - though it seems like you tried to update Velocity and StartTimeMs to the old event, which would fix #2 - except you've already overwritten that data, so the operation is redundant aside from the Count - 1. See the last part for a potential fix.\n\nIn general, the solution I see here is to keep a list of `NoteOn` events to feed to `NoteOff` events in your dictionary's value (or however you decide to structure it) to use as a queue (FIFO vs LIFO doesn't matter, this is unspecified in the MIDI standard afaik) instead of just keeping the latest value, and move the proper checks for this above the construction of `midiBlock` in processing your `NoteOff` event to avoid an NPE/null ref member access.",
   "error": null,
@@ -100,11 +97,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63fa810d2ccd254515e20745/1201531990.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-25T21:43:41.085Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Bugs + potential crash in MidiRawDataProcessor",
   "trendingScore": 2951.4803273131615,
   "urlName": "bugs-potential-crash-in-midirawdataprocessor",

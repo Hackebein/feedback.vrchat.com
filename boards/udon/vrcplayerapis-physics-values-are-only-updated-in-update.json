@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "644657ee247c94094cb16233",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:37:59.652947Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-24T10:20:30.493Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'd like a way to access the player's physics position in FixedUpdate(). Currently Networking.LocalPlayer.GetPosition() returns the position of the player from the last Update().\n\nThis makes running physics using the player's position inconsistant and broken.\n\nThe creation of things like grappling hooks, ropes, etc may rely on being able to run physics on the player properly.\n\nNetworking.LocalPlayer.GetVelocity() is also not up to date in FixedUpdate().\n\nIt may also be useful to support getting bone positions as moved in FixedUpdate()s, but this can be worked around if GetPosition() works.\n\nNote: This issue doesn't exist in ClientSim.",
   "error": null,
@@ -102,11 +99,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/644657ee247c94094cb16233/1935104390.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-01-30T23:59:01.223Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRCPlayerAPI's physics values are only updated in Update()",
   "trendingScore": 2951.41213119213,
   "urlName": "vrcplayerapis-physics-values-are-only-updated-in-update",

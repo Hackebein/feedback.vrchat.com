@@ -9,7 +9,7 @@ export const REFINEMENT_LIST_ATTRS: readonly RouteAttr[] = [
   { urlKey: "board.name", attr: "board_name" },
   { urlKey: "status", attr: "status" },
   { urlKey: "category.name", attr: "category_name" },
-  { urlKey: "aiCategories", attr: "aiCategories" },
+  { urlKey: "tags", attr: "tags" },
   { urlKey: "author.name", attr: POST_AUTHOR_FACET },
   { urlKey: "voters.name", attr: "voter_name" },
   { urlKey: "comments.author.name", attr: "comment_author_name" },

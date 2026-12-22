@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60ba756a03e17358154c2a07",
-  "aiCategories": [
-    "loc.website",
-    "web.home"
-  ],
   "aiTaggedAt": "2026-06-12T20:48:04.375860Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -121,6 +117,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-04T18:48:10.677Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When visiting the website on Chrome with a responsive layout, there is a \"Icons\" link that leads to the home page.\nHow to reproduce:\n- Log into VRChat website on Google Chrome\n- Change the width of the window to something smaller so that the website switch to a one-column layout\n- Open the dropdown menu by clicking the profile first icon on the top right\n- Click the 8th item in the list called \"Icons\"\nObserved:\n- The home page opens (same as the 1st item in the list)\nExpected:\n- The Gallery page should open",
   "error": null,
@@ -140,11 +137,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-06-14T23:17:47.912Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.home"
+  ],
   "title": "[BUG] Responsive layout has \"Icons\" link that leads to home page instead of Gallery page",
   "trendingScore": 2951.6184443584657,
   "urlName": "bug-responsive-layout-has-icons-link-that-leads-to-home-page-instead-of-gallery",
@@ -163,7 +165,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "647d7a088b7c538b3e5d6bb7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-13T10:21:52.355976Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Eldest Impala",
     "aliasID": "65c29be2ed6eefce4c75a3a5",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/c57ef86ccb3def66b5a348de6e25d2d7.png",
+    "avatarURL": "https://canny-assets.io/images/b6e593451deb677157e36809b8b3b0b7.png",
     "created": "2020-06-01T11:32:32.782Z",
     "name": "sh0ou",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-05T06:00:40.800Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have confirmed information that we are preparing to migrate to 2021 (or 2022) LTS. 2022LTS will officially support \"Unity Physics\" by Unity. Could you please support this if possible?\n\n- Why?\n\nUnity Physics\" is faster and easier to deploy than \"PhysX\", Unity's built-in physics engine (just install the package and add \"Convert To Entit\" components!) ).\n\nThis engine supports Box, Capsule, Sphere, Cylinder, Plane, Convex, and Mesh colliders as well as the built-in one.\n\nIn the VRChat world, there are playthings such as \"chairs\" and \"balls\", most of which are controlled by \"Rigidbody\". A few of them are fine, but installing a large number of them will have a significant impact on performance. This is especially true for game worlds.\n\nComparing 6000 box objects, \"PhysX\" is stable at 15 FPS and \"Unity Physics\" is stable at 30-35 FPS.\n\nUnity Physics\" was in preview stage as of 2019.3.0f1, but moved to the official version at 2022LTS. It is a good time to introduce it.\n\nImplementing these features may require a major overhaul of the SDK, so it would be nice if you could just think about whether to include it in the roadmap or not.",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-06-05T06:00:40.800Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Migration from PhysX(Builtin Phys Engine) to Unity Physics",
   "trendingScore": 2951.4637335697753,
   "updatedBy": null,

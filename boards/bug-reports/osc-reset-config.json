@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64b347cb2f7554094df514a2",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc"
-  ],
   "aiTaggedAt": "2026-06-13T00:18:57.465887Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-16T01:28:43.430Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "osc reset config Doesn't work.\n\nWhenever I add more parameters to the avatar even after using reset config, it doesn't actually regenerate the osc config file for the avatar.\n\nHow to reproduce\n\n* Load into an avatar on vrchat\n\n* go to AppData\\LocalLow\\VRChat\\VRChat\\OSC\n\n* delete everything in the folder or delete the contents of the config file for that avatar\n\n* in game click on reset config\n\n* nothing happens...",
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-07-16T01:28:43.430Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc"
+  ],
   "title": "osc reset config",
   "trendingScore": 2951.456560191799,
   "updatedBy": null,
@@ -118,7 +120,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -129,7 +131,7 @@
       "alias": "Verdigris Gazelle",
       "aliasID": "65c2bfd4ed6eefce4c5aa70f",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/0eb6e40fab05533b4c5089379bdc4113.png",
+      "avatarURL": "https://canny-assets.io/images/d3088195482f67ddc375b71e98380921.png",
       "companies": [],
       "name": "Reava_レイ",
       "urlName": null,

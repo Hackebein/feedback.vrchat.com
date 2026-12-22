@@ -1,10 +1,5 @@
 {
   "_id": "69eb662301d554fd0ca0722a",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-11T09:33:54.109332Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -184,7 +179,7 @@
         "alias": "Lavender Anteater",
         "aliasID": "69ed43a44a48bed189b71586",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/7c041f158f5bb642e7b61cc11fc00ef1.png",
+        "avatarURL": "https://canny-assets.io/images/205f6b8ee2e366954330023af018191c.png",
         "created": "2022-07-25T18:48:44.970Z",
         "name": "supahfox",
         "serviceAccount": false,
@@ -366,7 +361,7 @@
         "alias": "Proposed Crayfish",
         "aliasID": "65c291beed6eefce4cf7f963",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/f9cb8f6d6a3e3c1edc162cd2c5056ca4.png",
+        "avatarURL": "https://canny-assets.io/images/3073c94e73a0fcb7fb42551b4361c4e7.png",
         "created": "2021-11-13T11:51:40.718Z",
         "name": "Chirping_Cat",
         "serviceAccount": false,
@@ -499,6 +494,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-24T12:46:27.209Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Custom avatar scalers like the Jackal Scaling System or Mags Scale Adjuster have been broken by the latest beta update. Before the update you could use these to select a custom size multiplier and then reload your avatar to be set to that scale. Usually this would be done by toggling OSC off and on, but just switching out and back into the avatar would usually also work. I have provided a public avatar with the Jackal Scaling System for testing.\n\nhttps://vrchat.com/home/avatar/avtr_6aafb369-0d4c-4854-8007-42c6a596f237\n\nSteps to reproduce:\n\n1. Use avatar with custom scaler.\n\n2. Select any custom size (for example 5x)\n\n3. Reload avatar (either toggle OSC off and back on, or switch away and back to the avatar)\n\n4. Notice how in the beta your eye height did not change but your body has. Whereas on live the scaler is working fully as intended.\n\nThis seems to be caused by a change in how the TPose animator is loaded or handled in the latest beta update.",
@@ -515,7 +511,7 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69eb662301d554fd0ca0722a/567487846.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69eb662301d554fd0ca0722a/315613074.jpeg",
   "opportunities": [],
   "pinnedComment": {
     "_id": "69ebd108ab7a359cc0981e22",
@@ -562,11 +558,17 @@
     "viewerReactions": null,
     "voteID": null
   },
+  "portalFields": [],
   "score": 304,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-04-24T20:22:32.168Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "open-beta"
+  ],
   "title": "[1833] Custom Avatar Scalers Broken",
   "trendingScore": 2951.2113298951826,
   "updatedBy": null,

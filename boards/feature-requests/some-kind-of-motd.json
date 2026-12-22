@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bd1c7b611be746c6947f697",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-11T03:38:15.892752Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-10-25T13:40:06.508Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The good old CS1.6 had a feature called MOTD(message of the day) that loaded a text file(or html) and did show it to any new player in the map. It would be nice to have such a feature on the VRC_World prefab. I have a new input field in mind where you drop the text file asset in, the player would then see it after spawn and could click it away with a button or we can set a timer from 5 to 60 seconds to force the player to look at it. Would be nice for rules and/or information about the maps activities.\n\nedit: I think a web resource woud enable us to update it without the need to upload the entire world again. ;-)",
   "error": null,
@@ -49,11 +46,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-10-25T13:40:06.509Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Some kind of MOTD",
   "trendingScore": 2951.718527518188,
   "urlName": "some-kind-of-motd",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "682ab9ac69b09d496509973c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:44.258122Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Aegean Llama",
     "aliasID": "65c2756eed6eefce4c9617c7",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/1c41927d2ba4dcf40bf1256cbb065426.png",
+    "avatarURL": "https://canny-assets.io/images/f0e47e1defffb0b599c8dc8eeaaa6330.png",
     "created": "2020-04-05T12:35:14.620Z",
     "name": "Whaddageek",
     "serviceAccount": false,
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-19T04:55:08.004Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Any script on a pickup that attempts to address ObjectSync will crash with the following error;\n\n  An exception occurred during EXTERN to 'VRCSDK3ComponentsVRCObjectSync.__SetKinematic__SystemBoolean__SystemVoid'.\n\n      Parameter Addresses: 0x00000030, 0x0000002B\n\n  \n\n  Object reference not set to an instance of an object\n\nIf you want to replicate;  Make a pickup.  Give it a script that will do something to ObjectSync on pickupusedown  (Eg;  Set Kinematic).  In ClientSim, it will crash becxause it can't find the Objectsync/rigidbody.  \n\nIn-game, however, it will work fine.",
@@ -96,11 +93,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/682ab9ac69b09d496509973c/1692086312.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-27T17:47:44.490Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim"
+  ],
   "title": "ClientSim cannot locate pickup's Rigidbody via VRCObjectSync.",
   "trendingScore": 2951.2868070271165,
   "updatedBy": null,
@@ -120,7 +122,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/e0a8d6ac0c03d99e34581025b8a17195.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -131,7 +133,7 @@
       "alias": "Aegean Llama",
       "aliasID": "65c2756eed6eefce4c9617c7",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1c41927d2ba4dcf40bf1256cbb065426.png",
+      "avatarURL": "https://canny-assets.io/images/f0e47e1defffb0b599c8dc8eeaaa6330.png",
       "companies": [],
       "name": "Whaddageek",
       "urlName": null,

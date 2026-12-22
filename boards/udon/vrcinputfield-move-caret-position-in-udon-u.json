@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62dc68339072f444bab631ee",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T14:55:48.951060Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-23T21:29:23.105Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This seems like a fairly low security risk feature to add and I don't know why it's not already available.\nSo this problem probably goes for other text inputs as well but I specifically am having an issue where I want a VRCInputField to prepend text in front of whatever a user is going to input into a video player, but by default the caret position starts at the front of the prepended text. This causes an issue where they either need to double click and set the caret position at the end of the prepended text or they need to type a bunch of randomness until the caret position is at the end of the prepended text to then begin typing in the link they want. \nThe only reason why I see this as an issue is because I want the prepended text to be done behind the scenes, meaning I'm using a second text field so that they only see what they type in the input field and don't see the prepended text. That means they would have no idea that they have to click in front of the prepended text or type a bunch of randomness to get the caret position right before adding the link they want",
   "error": null,
@@ -57,11 +54,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-07-23T21:29:23.106Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRCInputField move Caret Position in Udon / U#",
   "trendingScore": 2951.562391643519,
   "urlName": "vrcinputfield-move-caret-position-in-udon-u",
@@ -80,7 +82,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -91,7 +93,7 @@
       "alias": "Ube Gayal",
       "aliasID": "65c290c9ed6eefce4cd4008e",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/10060095e5f7d663aba8a2065d9785cd.png",
+      "avatarURL": "https://canny-assets.io/images/082f6ab94b9838beb2a2b7abda4708d1.png",
       "companies": [],
       "name": "Genesis",
       "urlName": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5bdcd6b5d08c08421b1485ba",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "worlds.video",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T00:07:04.735600Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-11-02T22:59:01.312Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRC_SyncVideoPlayer works fine until the master leaves the instance. The new master gets errors trying to play videos via any means.\n\nThis one is trying to call PlayIndex:\n\n2018.11.02 22:03:08 Error      -  User code has thrown an exception, when calling PlayIndex on Video player: Object reference not set to an instance of an object\n  at SyncVideoPlayer.SetPlaylistIndex (Int32 BBJINBCJHIM) [0x00000] in <filename unknown>:0 \n  at SyncVideoPlayer.PlayIndex (Int32 BBJINBCJHIM) [0x00000] in <filename unknown>:0 \n  at VrcSdk2Interface.NGJNOIGANHD (VRCSDK2.VRC_SyncVideoPlayer IJKLCABBNDF, Int32 BBJINBCJHIM) [0x00000] in <filename unknown>:0 \n  at VRCSDK2.VRC_SyncVideoPlayer.PlayIndex (Int32 index) [0x00000] in <filename unknown>:0 \n  at (wrapper managed-to-native) System.Reflection.MonoMethod:InternalInvoke (object,object[],System.Exception&)\n  at System.Reflection.MonoMethod.Invoke (System.Object obj, BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00000] in <filename unknown>:0",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-18T21:00:07.029Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "worlds.video",
+    "sdk.vrcsdk"
+  ],
   "title": "NullReferenceException trying to play videos after original master leaves instance",
   "trendingScore": 2951.455418045635,
   "urlName": "nullreferenceexception-trying-to-play-videos-after-original-master-leaves-instan",
@@ -116,7 +118,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

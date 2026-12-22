@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e3b33918282701581fd437e",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T07:55:11.424214Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -240,6 +235,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-05T21:28:49.134Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently as of typing the \"limits\" on Quest are 10,000 Polygons, 2 Skinned Meshes, 2 Meshes, 4 Materials, 200 Particles, \n(Note Bounds Size is not listed bound size has no effect on anything)\nWe have done a lot of tests to see the quests real limits, so far we found that it can handle 500,000 polygons just fine with 20 users in the same model thus total of 10 million  but VR 2x the polygons due to rendering it per eye so 20 million polygons was being rendered per quest user and only 3-4 fps was lost and 6-8 fps was lost with a mirror reflecting all 20 making 40 million, so really the Quest can handle the same polygons that the pc can handle so it should be the exact limit the current pc polygon limit is set to. we also tested the materials they are able to handle 100 materials on an avatar with 3-9 fps lost so really the current limit is way lower then what the quest can handle, the new limit should be the same as the PC limit is for quest can handle way more then what is currently set.",
   "error": null,
@@ -258,11 +254,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e3b33918282701581fd437e/739069613.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 27,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-02-05T21:28:49.134Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.upload-performance"
+  ],
   "title": "Upgrade Quest Performance Rank Limits",
   "trendingScore": 2951.681303258929,
   "urlName": "upgrade-quest-performance-rank-limits",

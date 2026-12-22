@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d420c3f7356491b2ec234e6",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-13T01:28:45.017027Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -224,6 +219,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-07-31T21:46:39.249Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I use the sil blendshape to close the mouth of my models. With the recent VRChat update this functionality is removed. \n\nUnfortunately I sell my models on gumroad so now all of my users (~120) also have this problem.\n\nThe silence blendshape is very important to any workflow that involves baking normals, since you typically want the mouth open during baking. Leaving the mouth open in the basis shape is nice just in case I spot something that needs to be re-baked, it prevents me from having to re-open the mouth.\n\nThere should be no assumption that the basis shape is the same as the silence shape. I think the most straightforward thinking is that the silence blendshape would be active during silence!",
   "error": null,
@@ -241,11 +237,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-07-31T22:48:51.301Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions",
+    "avatars.tracking"
+  ],
   "title": "Silence blendshape not active during silence.",
   "trendingScore": 2951.6948873925267,
   "urlName": "silence-blendshape-not-active-during-silence",
@@ -264,7 +266,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,
@@ -286,7 +288,7 @@
       "alias": "Arctic lime Zebra",
       "aliasID": "65c279aded6eefce4c46a77a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/938abe7718cafd35c7a4ba08125bae2b.png",
+      "avatarURL": "https://canny-assets.io/images/ae5b53330d53775856f8f55ba0f0f1d6.png",
       "companies": [],
       "name": "Fizzytaco",
       "urlName": null,

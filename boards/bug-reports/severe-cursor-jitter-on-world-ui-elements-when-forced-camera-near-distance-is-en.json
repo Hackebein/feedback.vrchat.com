@@ -1,9 +1,5 @@
 {
   "_id": "68e3c0de5b7882d87bf5d4ca",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T01:26:06.919771Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Domestic Orangutan",
     "aliasID": "65c6d48bed6eefce4cccef6e",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/82478c1d7d05f6c6ddb7991d2ff4e930.png",
+    "avatarURL": "https://canny-assets.io/images/a875b2edd37153a943dfcc7d2b61284d.png",
     "created": "2020-09-01T18:14:13.664Z",
     "name": "GHOST_OP",
     "serviceAccount": false,
@@ -84,7 +80,7 @@
         "alias": "Daily Bear",
         "aliasID": "65c29c85ed6eefce4c8cc730",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/60410845c685fa7c91977330c41df5fd.png",
+        "avatarURL": "https://canny-assets.io/images/e944c181edac24bf322d7a0eb6bf081f.png",
         "created": "2023-09-06T21:02:11.010Z",
         "name": "hdorriker",
         "serviceAccount": false,
@@ -160,6 +156,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-06T13:15:10.279Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Affected Versions: Live and Open Beta (All Worlds)\n\nPlatforms: Occurs in both Desktop and VR modes\n\nSummary:\n\nCursor movement becomes unstable and jittery when interacting with UI elements in worlds located far from the Unity world origin (0,0,0), specifically when “Forced Camera Near Distance” is set to either *Dynamic* or *Forced*. The issue persists even after a full VRChat reinstallation and clearing of all local data.\n\nDescription:\n\nWhen “Forced Camera Near Distance” is active, UI interaction (via raycast) experiences significant jitter proportional to the player's distance from the world origin. At approximately 500m from (0,0,0), the jitter becomes noticeable, and by 1000m+ it becomes severe enough to make UI interaction nearly impossible.\n\nAdditionally, mild cursor snapping occurs on some VRChat system menu interfaces (less critical, but possibly related).\n\nSteps to Reproduce:\n\n1. Load or create a world containing a UI canvas (using vrc_ui_shape) positioned at least 800m from the (0,0,0) coordinate.\n\n2. Teleport the player to the UI location.\n\n3. In the VRChat settings, set \"Forced Camera Near Distance\" to either \"Dynamic\" or \"Forced\".\n\n4. Attempt to interact with the UI — observe severe cursor jitter on new raycast/movement.\n\nObserved Behavior:\n\n- Cursor jitters heavily on UI elements.\n\n- The effect intensifies with increased distance from the world origin.\n\n- Example: At position (0,0,2000), jitter is extremely pronounced (see attached video).\n\nExpected Behavior:\n\nCursor should remain stable and accurately track raycast movement regardless of distance from the world origin or camera near-distance settings.\n\nWorkaround:\n\nSetting \"Forced Camera Near Distance\" to \"None\" eliminates the jitter almost entirely.",
@@ -185,14 +182,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68e3c0de5b7882d87bf5d4ca/1297922348.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68e3c0de5b7882d87bf5d4ca/1633073320.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-10-27T19:06:05.253Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "Severe Cursor Jitter on World UI Elements When \"Forced Camera Near Distance\" Is Enabled at Long Distances from World Origin",
   "trendingScore": 2963.5498332579427,
   "updatedBy": null,

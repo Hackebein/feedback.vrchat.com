@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f4f2375ffa4cb08239b0436",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T22:06:28.779979Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-02T04:45:41.612Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "One of my avatars has a toggle-able gun which defaults off and is activated via the expression menu.  When I uploaded it I didn't disable the game object in Unity, so when I spawned in it was attached to the T-pose until calibrated and then the animators kicked in and disabled it.  However it was only disabled locally, so everyone else could still see it, even after hopping to a different world.  Yes this was my fault for not setting my game object properly which has been fixed on the model but the sync issue should be looked into.",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-09-02T04:45:41.612Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt",
+    "avatars.upload-performance"
+  ],
   "title": "FBT - T-pose interferes with disabling games objects with the animator",
   "trendingScore": 2951.6541452910055,
   "urlName": "fbt-t-pose-interferes-with-disabling-games-objects-with-the-animator",
@@ -74,7 +76,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

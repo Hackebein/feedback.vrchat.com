@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "688ab50b8b866163e4dcfced",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T20:35:10.468457Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-31T00:12:59.179Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The Animator Temporary Pose Space behavior does not function for users in FBT. I am working on several avatar systems that would require this feature to work properly and currently can only function if I disable FBT while using the feature. Additionally, I cannot find any instances in the documentation of this behavior being disabled for FBT users. I would like to be able to use this feature regardless of FBT state, as systems that require Non-FBT tracking have additional ways of checking for FBT before activating the temporary pose space script.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/688ab50b8b866163e4dcfced/641317301.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-07-31T00:12:59.179Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.fbt"
+  ],
   "title": "Allow usage of Temporary Pose Space for FBT users",
   "trendingScore": 2951.270384829696,
   "updatedBy": null,
@@ -77,7 +79,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

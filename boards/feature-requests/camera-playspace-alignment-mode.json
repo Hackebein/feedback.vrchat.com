@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61abe279d286bb739eece1e7",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-15T19:24:53.265091Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-12-04T21:49:45.757Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I often find myself respawning or moving my camera because I lose track of it or have it drift far away. This is mainly because of OVR Advanced Setting's space-drag feature, but moving around in my room causes it too. I'll be very surprised if this isn't a universal bother for most users.\nI suggest a camera alignment which follows the players avatar or playspace movement. In order for it to follow the player naturally as they sit, it should probably use the players head bone position as a reference point.\nIt would be hard to impliment in a button of binary states, but I'd also like a toggle for the camera to rotate together with the head bone (like a HUD element)\nIn short:\nProblem: Having to constantly re-adjust ones camera due to moving around.\nSolution: Have the camera be part of the movement.",
   "error": null,
@@ -52,11 +49,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/61abe279d286bb739eece1e7/199042788.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-12-04T21:49:45.757Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Camera playspace alignment mode",
   "trendingScore": 2951.59287859623,
   "urlName": "camera-playspace-alignment-mode",
@@ -75,7 +77,7 @@
       "alias": "Intimate Otter",
       "aliasID": "6a5f9e9bd4058d953b392a73",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2d757c646effb9ca3104c3c9a2b357e2.png",
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
       "companies": [],
       "name": "HackebeinsBot",
       "urlName": null,

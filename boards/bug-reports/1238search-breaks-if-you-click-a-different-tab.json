@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "631e860736fbc744c3702638",
-  "aiCategories": [
-    "loc.main-menu",
-    "social.friends",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T14:33:54.123819Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,7 +36,7 @@
         "alias": "Secondary Swordtail",
         "aliasID": "65c27264ed6eefce4c18098a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/f2a77477c50b7d0c5b5565a635434fd9.png",
+        "avatarURL": "https://canny-assets.io/images/159244c70ee5ff00fcd9940e9f9b22f2.png",
         "created": "2021-09-16T03:40:01.951Z",
         "name": "Sayamame",
         "serviceAccount": false,
@@ -108,7 +103,7 @@
           "alias": "Secondary Swordtail",
           "aliasID": "65c27264ed6eefce4c18098a",
           "anonymized": false,
-          "avatarURL": "https://canny-assets.io/images/f2a77477c50b7d0c5b5565a635434fd9.png",
+          "avatarURL": "https://canny-assets.io/images/159244c70ee5ff00fcd9940e9f9b22f2.png",
           "created": "2021-09-16T03:40:01.951Z",
           "name": "Sayamame",
           "serviceAccount": false,
@@ -293,6 +288,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-12T01:06:15.312Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Reproduce: open user search from Social menu.  Type in a name and wait for results.  Click Social tab. Click on the magnifying glass icon.\nWindow is now cleared of results, but search term remains above.  If you click the search term and try to enter again, it will not return results. It will not return results even if you backspace and retype, as long as the string is the same as the previously searched term.  \nTyping a different term, or going to the social tab and clicking user search from there will start a new search however.",
   "error": null,
@@ -311,11 +307,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631e860736fbc744c3702638/1549534722.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-08T18:29:37.819Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "social.friends",
+    "worlds.travel"
+  ],
   "title": "[1238]Search breaks if you click a different tab",
   "trendingScore": 2951.370290775463,
   "updatedBy": null,
