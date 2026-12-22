@@ -455,6 +455,7 @@ export function mountBridgeControl(
     }
     if (root?.parentElement === toolbar) return;
 
+    const firstMount = !root;
     root ??= createControlRoot(
       storage,
       initial,
@@ -467,7 +468,9 @@ export function mountBridgeControl(
     const searchGroup = Array.from(toolbar.children).find((child) => child.contains(searchInput));
     if (searchGroup) searchGroup.after(root);
     else toolbar.append(root);
-    if (readActiveSearchQuery(target)) {
+    // Closing an inline draft remounts this toolbar over a cached board list.
+    // Facet restoration handles that transition without invalidating the list.
+    if (firstMount && readActiveSearchQuery(target)) {
       target.setTimeout(() => onSearchRefresh(), 100);
     }
   };

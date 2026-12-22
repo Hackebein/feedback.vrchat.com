@@ -98,6 +98,26 @@ export function readActiveSearchQuery(
   return readSearchParam(url.searchParams.get("search"));
 }
 
+const POST_TITLE = '.createPostFormV2 [aria-label="Post Title"]';
+const POST_DETAILS = '.createPostFormV2 [aria-label="Details"]';
+export const INLINE_DRAFT_FIELDS = `${POST_TITLE}, ${POST_DETAILS}`;
+
+/** Canny keeps the board search in the URL while Similar feedback is open.
+ * A slow search can commit after a field was cleared. Drop cleared fields
+ * without sending new keystrokes before Canny commits them. */
+export function readFacetQuery(target: Window & typeof globalThis): string {
+  const form = target.history.state?.usr?.createForm;
+  const field = (value: unknown, selector: string): string => {
+    if (typeof value !== "string" || !value) return "";
+    const input = target.document.querySelector<HTMLInputElement | HTMLTextAreaElement>(selector);
+    return input?.value === "" ? "" : value;
+  };
+  const title = field(form?.title, POST_TITLE);
+  const details = field(form?.details, POST_DETAILS);
+  if (title || details) return `${title} ${details}`.trim();
+  return readSearchParam(new URL(target.location.href).searchParams.get("search"));
+}
+
 export function readBoardSlugFromPage(
   target: Window & typeof globalThis,
 ): string | null {

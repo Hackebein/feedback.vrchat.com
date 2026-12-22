@@ -1,7 +1,9 @@
 import {
   buildCannySearchBody,
   buildPostQueryParams,
+  INLINE_DRAFT_FIELDS,
   readActiveSearchQuery,
+  readFacetQuery,
   syncSearchInputValue,
   triggerSearchViaHistory,
 } from "./canny-query";
@@ -11,9 +13,9 @@ import {
   getCannyReduxStore,
   invalidateCannyPostQueries,
 } from "./canny-store";
-import { onRouteChange } from "./coverage";
+import { currentSlug, isLocationCovered, onRouteChange } from "./coverage";
 import { needsListRefresh } from "./filter-state";
-import { handleCannySearch } from "./search-handler";
+import { handleCannySearch, invalidatePendingFacets, needsFacetRestore } from "./search-handler";
 import { stripSearchPostQueries } from "./ssr-hook";
 import type { BridgeOptions } from "./types";
 
@@ -32,6 +34,42 @@ export { readActiveSearchQuery } from "./canny-query";
  */
 export function isSearchQueryCleared(previous: string, next: string): boolean {
   return previous.trim().length > 0 && next.trim().length === 0;
+}
+
+export function installFacetRestore(
+  options: BridgeOptions,
+  target: Window & typeof globalThis,
+): () => void {
+  const restore = (query: string): void => {
+    if (!currentSlug(target) || !isLocationCovered(target)) return;
+    if (!needsFacetRestore(options, query)) return;
+    void primeFacets(options, target, { textSearch: query });
+  };
+  // Canny can restore a cached list without going through the interceptor.
+  // This includes clearing just one field of a draft, or returning to the board.
+  const stopRoute = onRouteChange(target, () => {
+    restore(readFacetQuery(target));
+  });
+  // The old request can finish before Canny commits the cleared form.
+  // Its list still has to resolve, but its counts no longer apply.
+  const onDraftInput = (event: Event): void => {
+    const field = event.target as HTMLInputElement | HTMLTextAreaElement | null;
+    if (field?.value !== "" || !isLocationCovered(target)) return;
+    if (field.matches(INLINE_DRAFT_FIELDS)) {
+      invalidatePendingFacets(options);
+    }
+  };
+  target.document.addEventListener("input", onDraftInput, true);
+  // Clearing before the search finishes may leave the URL unchanged.
+  // Invalidating the list mid-input makes Canny put the old query back.
+  const stopInput = installSearchQueryWatch(target, (query, previous) => {
+    if (isSearchQueryCleared(previous, query)) restore("");
+  });
+  return () => {
+    target.document.removeEventListener("input", onDraftInput, true);
+    stopRoute();
+    stopInput();
+  };
 }
 
 export function installSearchQueryWatch(

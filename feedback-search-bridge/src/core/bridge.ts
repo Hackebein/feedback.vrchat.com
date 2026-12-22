@@ -25,8 +25,7 @@ import {
 import { installIndexWatch } from "./index-watch";
 import { startPrivateIndex } from "./private-index";
 import {
-  installSearchQueryWatch,
-  isSearchQueryCleared,
+  installFacetRestore,
   primeFacets,
   readActiveSearchQuery,
   scheduleInitialSearchRefresh,
@@ -126,12 +125,7 @@ export function installBridge(
       }
     });
 
-    installSearchQueryWatch(target, (query, previous) => {
-      if (!isSearchQueryCleared(previous, query)) return;
-      // Clearing search can restore the cached board list without requesting new facet counts.
-      void primeFacets(options, target, { textSearch: "" });
-      triggerRefresh();
-    });
+    installFacetRestore(options, target);
 
     installListAugment(target);
     installFilterSidebar(target, triggerRefresh, () => {
