@@ -8,7 +8,7 @@ Scrape horizon: **2026-12-02 04:30 UTC (20d ago)**.
 
 | Board | Posts |
 |-------|------:|
-| `age-verification` | 226 / 226 (100.0%) |
+| `age-verification` | 226 / 227 (99.6%) |
 | `android` | 362 / 362 (100.0%) |
 | `avatar-30` | 908 / 908 (100.0%) |
 | `avatar-accessories` | 12 / 12 (100.0%) |
@@ -33,7 +33,7 @@ Scrape horizon: **2026-12-02 04:30 UTC (20d ago)**.
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 139 / 139 (100.0%) |
 | `website` | 944 / 944 (100.0%) |
-| **Total** | **40,534** / **40,363** (99.98%) |
+| **Total** | **40,534** / **40,364** (99.98%) |
 
 ## OpenSearch
 
