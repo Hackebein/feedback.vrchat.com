@@ -494,6 +494,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-24T12:46:27.209Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Custom avatar scalers like the Jackal Scaling System or Mags Scale Adjuster have been broken by the latest beta update. Before the update you could use these to select a custom size multiplier and then reload your avatar to be set to that scale. Usually this would be done by toggling OSC off and on, but just switching out and back into the avatar would usually also work. I have provided a public avatar with the Jackal Scaling System for testing.\n\nhttps://vrchat.com/home/avatar/avtr_6aafb369-0d4c-4854-8007-42c6a596f237\n\nSteps to reproduce:\n\n1. Use avatar with custom scaler.\n\n2. Select any custom size (for example 5x)\n\n3. Reload avatar (either toggle OSC off and back on, or switch away and back to the avatar)\n\n4. Notice how in the beta your eye height did not change but your body has. Whereas on live the scaler is working fully as intended.\n\nThis seems to be caused by a change in how the TPose animator is loaded or handled in the latest beta update.",
@@ -557,6 +558,7 @@
     "viewerReactions": null,
     "voteID": null
   },
+  "portalFields": [],
   "score": 304,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
