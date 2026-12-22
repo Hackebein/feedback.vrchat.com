@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "647c979dca46d6094736a1cc",
-  "aiCategories": [
-    "loc.main-menu",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T15:27:45.399914Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -289,6 +285,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-04T13:54:37.871Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "**Steps to reproduce**\n\n1. Open avatar info of avtr_21c6417b-9c8b-4d77-b184-a00fd32380ea on the main menu.\n\n2. Avatar is invisible on the main menu. if I'm close to world origin, we may see avatar somewhere else.\n\nWe reproduced this error with both live 1305 and open beta 1306.\n\nHere is exception stacktrace of the exception when we opened avatar info on the main menu with build 1306.\n\nhttps://cdn.discordapp.com/attachments/1114195855017255104/1114196421571260426/message.txt",
@@ -305,14 +302,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/647c979dca46d6094736a1cc/1638215661.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/647c979dca46d6094736a1cc/1139532607.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-11-21T17:11:09.314Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "avatars.descriptor"
+  ],
   "title": "Avatar is invisible on the Main Menu with an exception thrown",
   "trendingScore": 2951.424111415344,
   "updatedBy": null,

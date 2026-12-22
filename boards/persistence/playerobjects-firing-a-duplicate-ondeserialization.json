@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67cf2a2478733b85372ddb29",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:06:09.064271Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-10T18:06:28.784Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Setup a scene with this player object hierarchy and the included script\n\n2. Launch a test build or live build with 2 clients, allow the master to settle first\n\n3. Join with the 2nd client and view their debug log, a warning will appear if you happen to see a duplicate packet (via a small histogram dictionary checking for ContainsKey)\n\nthis is unexpected and duplicate packets can result in duplicate calls to logic. In cases where sequence matters or you're doing something like instantiating objects by a net id, this is pretty bad.\n\nI think the duplicate packet is being queued to whatever is holding packets prior to player restore firing, potentially on the same frame as the restore and normal packets firing (I'd guess that this packet happens to fire on the restore frame as a normal packet, but is also added to some internal queue)",
@@ -109,14 +106,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67cf2a2478733b85372ddb29/5780549.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67cf2a2478733b85372ddb29/1456249703.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-03-12T14:31:29.047Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "PlayerObjects firing a duplicate OnDeserialization",
   "trendingScore": 2951.3084429285977,
   "updatedBy": null,
@@ -202,7 +204,7 @@
       "alias": "Comfortable Mouse",
       "aliasID": "660f6a23e5d26962aae6f11c",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/0c310f2b725ecf8457266b5f5afcf221.png",
+      "avatarURL": "https://canny-assets.io/images/97a53f00c616fc14350714246a18d5ce.png",
       "companies": [],
       "name": "Gawrr",
       "urlName": null,

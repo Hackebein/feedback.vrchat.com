@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66f6888e09244c8535cc9857",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T20:19:55.914710Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,7 +211,7 @@
         "alias": "Imaginative Sloth",
         "aliasID": "65c26df1ed6eefce4c5aac1a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+        "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
         "created": "2022-02-26T09:43:27.682Z",
         "name": "syncpulse",
         "serviceAccount": false,
@@ -283,6 +279,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-27T10:27:26.191Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Never done this before so bear with me.\n\n1. Create a Canvas, set it to world space.\n\n2. Add VRC UI Shape, and a box collider with 'Is Trigger' set to true.\n\n3. Change the layer to something players can collide with.\n\n4. In game, walk on it as if it were a platform. \n\nExample world here:\n\nhttps://vrchat.com/home/world/wrld_d173f962-1897-4ebd-a9d3-66230f57b211\n\nYou can walk on the eyes and collide with them on open beta, but not on live.\n\nThis also happens in my world Terrors of Nowhere where you collide with the game's UI.",
@@ -299,14 +296,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66f6888e09244c8535cc9857/677358735.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66f6888e09244c8535cc9857/979939229.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 92,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-09-28T01:53:24.024Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "[1514] Udon Canvas with 'Is Trigger' set to true on collision no longer allow you to pass through them.",
   "trendingScore": 2951.348245963955,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5eec8eb12a48d767f90898a4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:53:34.651346Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-19T10:08:49.147Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When UdonGraphWindow is opened from the menu (VRChat SDK > Udon Graph), \"Settings\" is shown.\nIf you press \"Welcome\" then \"Settings\" is hidden. so I guess you intend it is related graph asset.\nVersion: VRCSDK-UDON-2020.06.18.16.59_Closed_Community_Test\n--- NOTES\n* If you click this Settings, NullReferenceException occurs. Because _graphView is null and he function binded on _toolbarOptions accesses it.\n* BTW, you Add and Remove elements in ShowGraphTools. In this sort of cases, isn't it better to control USS styles ? https://forum.unity.com/threads/is-this-the-correct-approach-for-this-type-of-custom-editor-window.782438/#post-5211878",
   "error": null,
@@ -141,11 +138,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-06-23T00:22:07.962Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Toolbar menu Settings worngly shown when the window opened via menu",
   "trendingScore": 2951.6660916848546,
   "urlName": "toolbar-menu-settings-worngly-shown-when-the-window-opened-via-menu",

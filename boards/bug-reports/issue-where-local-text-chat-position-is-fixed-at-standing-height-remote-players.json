@@ -1,9 +1,5 @@
 {
   "_id": "69f338f0db1779723cab8013",
-  "aiCategories": [
-    "loc.in-world",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-12T22:55:59.758749Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-30T11:11:44.478Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There seems to be an unexpected behavior regarding the display position of the text chat.\n\nSpecifically, the situation is as follows:\n\n- Text chat from other users (remote) is displayed in the correct position.\n\n- However, text chat from myself (local) is displayed at the position as if my avatar is in a \"standing state\".\n\n- Therefore, even if I change my posture, such as crouching or lying prone, the height does not change from the \"standing position\".\n\nIf possible, I would appreciate it if this behavior could be investigated.\n\nThank you very much.\n\n*Note: The attached video is from a local multiplayer test, but this phenomenon is not limited to local multiplayer tests.*",
@@ -109,11 +106,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f338f0db1779723cab8013/1788227768.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-04-30T15:20:09.175Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.chatbox"
+  ],
   "title": "Issue where local text chat position is fixed at standing height (remote players are normal)",
   "trendingScore": 2951.1940390345258,
   "updatedBy": null,

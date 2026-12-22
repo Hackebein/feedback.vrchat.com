@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f71fa1513c6ab2fb58b2004",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T13:47:07.823440Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -165,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-28T14:58:29.632Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This bug has been present since Avatars 3.0 was introduced.\nThis only affects Avatars 3.0 avatars.\nThe world in question: Silent hill 2 by TheSlinker \nhttps://www.vrchat.com/home/world/wrld_72bd0810-125e-4dd3-93b5-18319af132f4\n\nThis does not happen if you start the game directly to that world. You must switch to that world from another world.\nOn entering the world, only the first frame of locomotion animations plays. Crouch / Prone animations do not work at all, you just slide around standing up. Any animations you have set up as emotes in your round menu do not play.\nAfter the ~45 seconds are up, any animations you tried to run all try to go at once and the avatar functions as normal again.\nIf you switch worlds before the ~45 seconds are up, this effect carries over to the next world but does not affect the timing. It still only lasts for ~45 seconds after entering the Silent hill 2 world.",
   "error": null,
@@ -182,11 +179,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-09-28T14:58:29.632Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "[BUG] Animations don't play for around 45 seconds after entering specific world",
   "trendingScore": 2951.603977921627,
   "urlName": "bug-animations-dont-play-for-around-45-seconds-after-entering-specific-world",

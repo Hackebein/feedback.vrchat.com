@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65dfa104ea85770c0f138dc6",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.clientsim"
-  ],
   "aiTaggedAt": "2026-06-13T22:35:06.842923Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -129,6 +125,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-02-28T21:09:24.609Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Tested this in a fresh project with a blank (and non-blank) UdonBehaviour attached to a GameObject (or a child of it).\n\n    public override void OnPlayerJoined(VRCPlayerApi player)\n\n    {\n\n        Instantiate(TestObject);\n\n    }\n\nThe error is:\n\n```\n\nInvalidOperationException: Collection was modified; enumeration operation may not execute.\n\nSystem.Collections.Generic.Dictionary`2+ValueCollection+Enumerator[TKey,TValue].MoveNext () (at <eef08f56e2e042f1b3027eca477293d9>:0)\n\nVRC.Udon.UdonManager.RunEvent (System.String eventName, System.ValueTuple`2[System.String,System.Object][] eventParameters) (at ./Packages/com.vrchat.worlds/Runtime/Udon/UdonManager.cs:896)\n\nVRC.SDK3.ClientSim.ClientSimUdonManagerEventSender.RunEvent (System.String eventName, System.ValueTuple`2[System.String,System.Object][] programVariables) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/System/ClientSimUdonManagerEventSender.cs:16)\n\nVRC.SDK3.ClientSim.ClientSimUdonManager.OnPlayerJoined (VRC.SDK3.ClientSim.ClientSimOnPlayerJoinedEvent joinEvent) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/System/ClientSimUdonManager.cs:106)\n\nVRC.SDK3.ClientSim.ClientSimEventDispatcher.SendEvent[T] (T clientSimEvent) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/Events/ClientSimEventDispatcher.cs:62)\n\nVRC.SDK3.ClientSim.ClientSimPlayerManager.DispatchPlayerJoinedEvent (VRC.SDKBase.VRCPlayerApi player) (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/System/ClientSimPlayerManager.cs:117)\n\nVRC.SDK3.ClientSim.ClientSimPlayerManager.OnClientSimReady () (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/System/ClientSimPlayerManager.cs:109)\n\nVRC.SDK3.ClientSim.ClientSimMain+<InitializeClientSim>d__40.MoveNext () (at ./Packages/com.vrchat.worlds/Integrations/ClientSim/Runtime/System/ClientSimMain.cs:354)\n\nUnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <b41119cc6741409ea29f63c7f98de938>:0)\n\n```",
@@ -148,11 +145,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65dfa104ea85770c0f138dc6/253661641.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-02-28T21:09:24.609Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.clientsim"
+  ],
   "title": "Instantiating a GameObject with an UdonBehaviour attached to it or a child, in OnPlayerJoined, will result in an exception (in Play mode)",
   "trendingScore": 2951.3854592476855,
   "updatedBy": null,

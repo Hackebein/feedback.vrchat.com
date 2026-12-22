@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67d21d9854af842b7d229388",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-10T14:54:22.112670Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -485,6 +481,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-12T23:49:44.526Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Go to a world with either SaccFlight or Chikuwa Vehicle System 2.\n\n2. Have a drone out and floating in a place where a vehicle can drive/fly into it\n\n3. Move vehicle into drone and watch as vehicle is stopped by drone.\n\nThis happens to not only the player controlling the drone, but also the drones of other users. This also seems to happen even if the drone safety setting is turned off by the driver of the vehicle.\n\nI noticed that there's an option in the new instance settings to turn off the ability to use drones so that helps mitigate the problem at events in worlds with these systems. But that deprives said events of the use of said drones for recording purposes.\n\nAs far as I know these systems use custom layers for collision of the vehicles so there's probably not much that VRChat can do on their end. Really all I want to ask here is to know what layer the drone is on so that system/world creators can plan around it in the future.\n\nI guess another option might be to disable the collider for the drone on non-local clients if the drone's position is already synced, especially if the drone is hidden in safety settings.",
@@ -501,14 +498,19 @@
   "mergeCount": 2,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d21d9854af842b7d229388/371596038.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d21d9854af842b7d229388/726939226.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-03-13T16:18:41.492Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers"
+  ],
   "title": "[1601] Drone Camera collides with Vehicles in the two main Vehicle Systems in VRChat",
   "trendingScore": 2951.3051972652115,
   "updatedBy": null,

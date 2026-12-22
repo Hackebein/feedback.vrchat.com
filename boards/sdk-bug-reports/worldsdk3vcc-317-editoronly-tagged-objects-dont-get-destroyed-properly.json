@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6329ecfbcdd89344a347f6f3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T14:54:34.680567Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-20T16:40:27.348Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "**Problem description:**\nThe EditorOnly tagged objects get removed from the hierarchy when building. ✅\nThe related assets to these GOs get included in the build. ❌\n**Personal scenario & replication steps:**\nI use multiple copies of my VRC avatar mesh *(no VRC Avatar scripts attached)* to test player lightning in my editor. They're all tagged EditorOnly and they get removed in the hierarchy during built. However all the textures, shaders, etc do get included in the build, thus bloating the world size, making the use of the EditorOnly tag semi-useless.\n**Possible solution:**\nSimply deactivating the Game Objects in the hierarchy before build fixes this issue.\nI tried creating a `IPreprocessBuildWithReport` script that runs before build to do just that, but I think the VRCSDK stops it from doing its thing as it suddenly loses all its references to `UnityEditor.Build` & `UnityEditor.Build.Reporting` when I press Build & Test.\n**Current workaround:**\nManually deactivating EditorOnly tagged GOs in hierarchy before build.\n\n\n**TL;DR**\nWhen all GameObjects with the EditorOnly tag get destroyed, their assets should not be included in the build.",
   "error": null,
@@ -100,11 +96,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6329ecfbcdd89344a347f6f3/1974628140.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-20T16:40:27.348Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.travel"
+  ],
   "title": "[WorldSDK3][VCC 3.1.7] EditorOnly tagged objects don't get destroyed properly",
   "trendingScore": 2951.5204143081983,
   "urlName": "worldsdk3vcc-317-editoronly-tagged-objects-dont-get-destroyed-properly",

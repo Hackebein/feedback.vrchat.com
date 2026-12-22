@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "633f0b6df3cb1916a2f33e3b",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-10T20:36:29.484309Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-06T17:07:57.783Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "First of all whenever I open the Settings tab it's always scrolled to the bottom.\nThe \"UI Elements\" section behaves correctly. It collapses and expands correctly.\nThe \"Avatar Interactions\" tab collapses correctly but when I expand it the entire Settings tab scrolls to the bottom.\nThe \"Tracking and IK\" section doesn't collapse at all. When clicking the button again (to what would expand if it collapsed in the first place) then it scrolls the Settings tab to the bottom.\n\"Accessibility\" and \"Safety\" sections are broken just like the \"Avatar Interactions\" section.\nThe \"Chatbox\" section seems to work fine just like the \"UI Elements\" section.",
   "error": null,
@@ -54,11 +50,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-06T17:07:57.783Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings",
+    "platforms.cross-platform"
+  ],
   "title": "Expanding / Collapsing sections on the settings tab is buggy",
   "trendingScore": 2951.5161261259923,
   "urlName": "expanding-collapsing-sections-on-the-settings-tab-is-buggy",

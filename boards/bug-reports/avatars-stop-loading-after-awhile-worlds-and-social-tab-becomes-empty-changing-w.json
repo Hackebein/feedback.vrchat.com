@@ -1,14 +1,6 @@
 {
   "__v": 0,
   "_id": "619be753579f036eebade4cd",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "loc.main-menu",
-    "avatars.upload-performance",
-    "worlds.travel",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T15:40:43.363862Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -186,6 +178,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-22T18:54:11.199Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've had this recurring bug lately where everything seems peachy for about 20 minutes. Then, at some point, new people joining the world (or people changing into an uncached avatar) will only produce the blue diamond avatar and be stuck loading at 0%. When this happens, the world- and social-tab will not load any results and be empty. If I try to go to my home, the screen will fade to black and hang there unable to go any further/load.\nIt seems like, after some time, I loose connection to some particular VRChat-servers/services (those responsible for avatars, worlds and have assets fetched from them) while I don't loose connection to the services responsible for streaming movement and audio.\nI've tried clearing the cache, and turning down/up all the graphics/safety-settings, but it doesn't seem to make a difference.\nI'll admit I'm running this through Proton on Linux (Arch Linux on AMD Ryzen 5900x, Radeon 6800XT), but it seems like a lot of Windows-users are experiencing the same kind of bug, so perhaps my logs can shed some light on it from a different perspective.\nZip contains a bunch of logs gathered friday 19/11 where I experienced the problem a bunch of times: https://drive.google.com/file/d/1OCRU9lGpx_angLN2kmmmF3_L1cKVQOYP/view?usp=sharing",
   "error": null,
@@ -203,11 +196,20 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-11-22T18:54:11.199Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "loc.main-menu",
+    "avatars.upload-performance",
+    "worlds.travel",
+    "platforms.pc.steam"
+  ],
   "title": "Avatars stop loading after awhile, worlds and social-tab becomes empty, changing world gets you stuck on loading-screen",
   "trendingScore": 2951.59535010086,
   "urlName": "avatars-stop-loading-after-awhile-worlds-and-social-tab-becomes-empty-changing-w",

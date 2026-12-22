@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631ee5ab36fbc744c3b03d72",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T01:08:29.669347Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-12T07:54:19.346Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "https://vrchat.com/home/world/wrld_31051ff2-eb63-4e78-850b-93a82d25d7c5\nRepro in this world:  a player can drop a portal that appears to be valid, but if a remote player has a spawn transform at that location, the portal will disappear.  The three cubes in this world are spawn transforms, but the pickups are not synced.  If one player places a cube on the green circle, and other players remove all cubes, the other players can drop a portal at this location but it will immediately disappear.\nDiscussion:\nUdon allows spawn transforms to be moved.  It makes some sense that remote players should not be allowed to drop portals onto your local spawn, however, it is confusing in-game as to why what seems to have been a valid portal suddently disappears.\nThis behavior also invalidates methods of preventing portals to be dropped by some users but not others by locally moving spawn transforms, as may be desired by event hosts.\nPrevious versions of this method were valid as a spawn transform set to a player location acted the same remotely, as being too close to a player.   Now, in order to prevent a given player from dropping a portal, a large area needs to be covered, and effectively means you cannot control which players can drop portals any longer.  This means that functionality available on live will not be available once the open beta is in place.\nNow that portals have an option to confirm, perhaps revisting placement might be useful as well.\nPossible suggestions:\n- Somehow factor into account remote spawn transforms when allowing portal drops? (probably not easy to do performantly)\n- Notify the player that dropped a portal that it was too close to another player's spawn if it is killed after placement\n- Allow local portals to stay regardless of remote spawn locations\nRelated to this: https://feedback.vrchat.com/feature-requests/p/expose-allow-portals-to-udon",
   "error": null,
@@ -92,14 +89,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631ee5ab36fbc744c3b03d72/1479314001.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631ee5ab36fbc744c3b03d72/1945403901.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-07-18T15:01:00.414Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Remote players kill dropped portals with unsynced spawn transforms",
   "trendingScore": 2951.456395811839,
   "urlName": "remote-players-kill-dropped-portals-with-unsynced-spawn-transforms",

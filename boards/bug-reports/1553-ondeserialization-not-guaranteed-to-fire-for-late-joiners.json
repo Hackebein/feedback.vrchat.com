@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67594b8c4ab897490f8e19ed",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T21:03:42.280999Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -423,6 +419,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-11T08:21:32.464Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I created a texture synchronization system, but faced a situation where OnDeserialization was not running randomly.\n\nThis was a random event where the result could change each time the same person rejoins, but it could tend to happen if the number of people who have joined or currently exist in the instance is large, or if there is a lot of data to be synchronized. However, this can also happen in instances where there are only two people, or instances with a small number of data (although a larger number than usual, since two or three 512x512x2bytes of data are synchronized).\n\nThe following code was used for testing. (It is a bit complicated because it is the code of an actual application.)\n\n[1] https://github.com/Narazaka/SyncTexture/blob/b0a209acfbcf334fb04ef861312bb6c6f341271c/SyncTextureData.cs\n\nIn the normal flow, when OnDeserialized is called, `ApplyReceiveData()` is called, and the `[SyncTexture] ... ApplyReceiveColorsPartial() [ReceiveEnabled=True]` is logged.\n\nThis is indicated by the following data restore and apply logs that follow after join and before OnPlayerJoined in normal.txt.\n\n[2]\n\n```\n\n2024.12.11 01:46:07 Log        -  [Behaviour] All 8 bunches for SyncTextureData0 collected, now restoring.\n\n2024.12.11 01:46:07 Log        -  [SyncTexture] ApplyReceiveColorsPartial() [ReceiveEnabled=True]\n\n2024.12.11 01:46:07 Log        -  [SyncTextureShaderDXT] SyncTextureShaderDXTCamera.OnReceiveApplied\n\n2024.12.11 01:46:07 Log        -  [Behaviour] All 8 bunches for SyncTextureData1 collected, now restoring.\n\n2024.12.11 01:46:07 Log        -  [SyncTexture] ApplyReceiveColorsPartial() [ReceiveEnabled=True]\n\n```\n\nHowever, in the abnormal case, OnDeserialized is not called after data restoration. To solve this, the callback `TryApplyReceiveDataFromStart()`, which is called 3 seconds after Start(), calls the same process if data is found and writes logs like `[SyncTexture] ... Trying to get data and found non null data!`\n\n[3] https://github.com/Narazaka/SyncTexture/blob/b0a209acfbcf334fb04ef861312bb6c6f341271c/SyncTextureData.cs#L64\n\nThe not-fired.txt is the log when this situation occurred, and the following data restore log is flowing before OnPlayerJoined, but `[SyncTexture] ... ApplyReceiveColorsPartial() [ReceiveEnabled=True]` that should flow when OnDeserialized is called is not flowing.\n\n[4]\n\n```\n\n2024.12.11 03:09:07 Log        -  [Behaviour] All 8 bunches for SyncTextureData2 collected, now restoring.\n\n2024.12.11 03:09:07 Log        -  [Behaviour] All 8 bunches for SyncTextureData3 collected, now restoring.\n\n2024.12.11 03:09:07 Log        -  [Behaviour] All 8 bunches for SyncTextureData4 collected, now restoring.\n\n```\n\nAfter OnPlayerJoined, there is a log that flows during the countermeasure callback, and the data application log is also flowing.\n\n[5]\n\n```\n\n2024.12.11 03:09:10 Log        -  [SyncTextureData] (SyncTextureData36) Trying to get data but not received.\n\n2024.12.11 03:09:10 Warning    -  [SyncTextureData] (SyncTextureData52) Trying to get data and found non null data!\n\n2024.12.11 03:09:10 Log        -  [SyncTexture] (-1210292) ApplyReceiveColorsPartial() [ReceiveEnabled=True]\n\n2024.12.11 03:09:10 Log        -  [SyncTextureShaderDXT] SyncTextureShaderDXTCamera.OnReceiveApplied\n\n2024.12.11 03:09:10 Warning    -  [SyncTextureData] (SyncTextureData25) Trying to get data and found non null data!\n\n2024.12.11 03:09:10 Log        -  [SyncTexture] (-892658) ApplyReceiveColorsPartial() [ReceiveEnabled=True]\n\n```\n\nFrom this it can be said that there are cases where OnDeserialized is not called even when data is restored.\n\nThis problem has happened in the past and VRChat is aware that it has been resolved, but it still seems to be happening.\n\n[6] https://feedback.vrchat.com/bug-reports/p/1537-ondeserialization-fires-without-any-networked-data-changes-for-late-joiners\n\n--------------------\n\n私はテクスチャ同期システムを作りましたが、OnDeserializationがランダムに実行されない状況に直面しました。\n\nこれは同じ人でもrejoinの度に結果が変わりうるランダムな事象でしたが、インスタンスにこれまでjoinした人数、または現在存在する人数が多いか、あるいは同期されるデータが多いと起こりやすくなる傾向がある可能性があります。しかしたった2人だけしかいないインスタンスや、データ数のすくない（とはいっても512x512x2byteのデータが2、3個同期されているので通常よりは大量ですが）インスタンスでも起こりえます。\n\nテストに使ったのは以下のコードです。（実際のアプリケーションのコードなので少し煩雑ですが）\n\n[1]\n\n通常のフローではOnDeserializedが呼ばれると`ApplyReceiveData()`が呼ばれ、この先でデータを描画する時に出る`[SyncTexture] ... ApplyReceiveColorsPartial() [ReceiveEnabled=True]`というログが流れます。\n\nこれはnormal.txtでjoin後OnPlayerJoinedより前に以下のようにデータリストアと適用のログが続いていることに示されています。\n\n[2]\n\nしかし異常ケースだとOnDeserializedがデータリストア後に呼ばれません。この対策のためStart()のあと3秒後に呼ばれるコールバック`TryApplyReceiveDataFromStart()`が、もしデータが見付かった場合同様の処理を呼び、`[SyncTexture] ... Trying to get data and found non null data!`といったログを書くようにしました。\n\n[3]\n\nnot-fired.txtはこの状況になった時のログで、OnPlayerJoinedの前に以下のデータリストアのログが流れていますがOnDeserializedが呼ばれると流れるはずの`[SyncTexture] ... ApplyReceiveColorsPartial() [ReceiveEnabled=True]`が流れていません。\n\n[4]\n\nOnPlayerJoinedの後になってから対策コールバック時に流れるログが出て、データの適用ログも流れています。\n\n[5]\n\nこのことから、データがリストアされてもOnDeserializedが呼ばれないケースが存在することが言えます。\n\nこの問題は過去にもあって、VRChatは解決済みと認識していますが、相変わらず起きているようです。\n\n[6]]",
@@ -458,11 +455,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67594b8c4ab897490f8e19ed/645908496.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 89,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-12-11T14:58:58.830Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[1553] OnDeserialization not guaranteed to fire for late joiners",
   "trendingScore": 2953.5833619617047,
   "updatedBy": null,

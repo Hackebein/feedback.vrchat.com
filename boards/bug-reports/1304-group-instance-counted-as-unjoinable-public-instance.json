@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6453e3dd24ca2f095f41f81c",
-  "aiCategories": [
-    "loc.quick-menu",
-    "groups.instances"
-  ],
   "aiTaggedAt": "2026-06-10T14:44:19.826423Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -163,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-05-04T16:57:01.059Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "At the moment, all type (Open/Request to Join/Invite-Only) of Group counted as public instance.\n\nThis is confusing people that server has issue than group instance.\n\nExpected behaviour be\n\nGroup Open: Show instance with name of group and shown public instance\n\nGroup Request: Show group name and count as private instance until join to group\n\nGroup Invite: Not show at all and count as private instance\n\nIf behaviour not change at this stage yet, just count as private instance be much nicer.\n\nIt is kind of sad cannot join to public instance for chill or gaming really.",
   "error": null,
@@ -183,11 +180,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6453e3dd24ca2f095f41f81c/1136341810.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-07-12T14:56:45.994Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "groups.instances"
+  ],
   "title": "[1304] Group instance counted as unjoinable public instance",
   "trendingScore": 2951.3769097552913,
   "updatedBy": null,

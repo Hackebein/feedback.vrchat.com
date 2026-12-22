@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65291b44b3ea67245981d2f3",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T14:47:41.747480Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-13T10:26:12.147Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Even if I move the window, close it, and then re-launch it, it will still start in the upper left corner.\n\nI am confused because apparently there is also Canny (https://feedback.vrchat.com/open-beta/p/1342-game-window-launch-position-is-stored) which is the opposite of this.\n\nLaunch options may affect. My option is `--enable-debug-gui -screen-width 192 -screen-height 108 -screen-fullscreen 0 -monitor 1 +vr_fidelity_level_auto 0 +vr_fidelity_level 3 --midi=loopMIDI`",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65291b44b3ea67245981d2f3/447223760.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-13T10:26:12.147Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "[1357] VRChat Window is always launched at the upper left corner of the monitor",
   "trendingScore": 2951.431886995701,
   "updatedBy": null,

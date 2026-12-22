@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63facc34840208452363ac57",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-12-08T07:33:22.914776Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -247,6 +243,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-26T03:04:20.740Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "With the Remote string loading and image loading, we should be able to dynamically construct endpoint url's to cater to different scenarios and offer more flexibility.\n\nI know other posts about this do exist, but I feel like VRChat won't really pay attention without there being more volume and input from the end users. Please upvote relevant requests and share your thoughts. I'm using this post to potentially share my feedback and idea, and offer a starting point for us to discuss on. I want to be able to kickoff my project in VRChat and the string loading with dynamic URL's will play a major role in making it a reality.\n\nI am assuming this was not possible because of \"security\" concerns, but let's face it that we offer users to block untrusted URL's as is and give them warnings.\n\nVRChat is not only a social platform, but a sandbox for creators in terms of avatar, world, and scripting content.\n\nI've developed essential tools on Garry's Mod and other sandbox games, and they had no problem letting scripts make API calls, despite the community having a dangerous and toxic userbase. This allowed me to let my clients configure \"roles\" and preferences from an external web portal.\n\nAre you afraid of data exfiltration? There are ways to do that already.\n\nMalicious URL calls? Anything on the internet can be malicious as is. We can't keep having this \"Carebear\" security mindset and keep it locked tight that severely limits our creativity, but look for accountability and flexibility. The security concern is admired, but now its necessary to send dynamic URL's for search queries when we deal with remote strings or images, otherwise we have no choice but to dump the entire dataset.\n\nI will just have to create hundreds of VRCURL's and just do a bunch of if/else's and download the entire \"database\" instead of feeding search queries to get specific datasets to save bandwidth and filter through the data set on the server side.\n\nMaybe to meet in the middle, we can be transparent of the requests to be made. Add a prompt to the end user stating that \"This World is requesting permission to let your game send/receive content to and from http://xyz.com\" and it would be whitelisted to that user individually. Any new URL's not on the list will prompt another permission request. It would **Only** apply to the domain name, and Subdomain only. Maybe prevent changing the domain/subdomain of the URL entirely. This can also allow the user to feel more confidence knowing that their \"Untrusted URLs\" is no longer a wildcard, but can consult a list to see which untrusted URL's they're permitting on their client.\n\nWith your upcoming \"Udon\" menu implementation, it could be considered to have VRChat built-in user preferences specific to the worlds, and include the whitelist there of URLs the World has requested to communicate with.",
   "error": null,
@@ -262,14 +259,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63facc34840208452363ac57/1401926138.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63facc34840208452363ac57/935836238.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 88,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-26T03:04:20.741Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Allow VRCURL URL / Dynamic URLs At Runtime, It's Time for a Change",
   "trendingScore": 2967.0853735104583,
   "urlName": "allow-vrcurl-url-dynamic-urls-at-runtime-its-time-for-a-change",
@@ -541,7 +543,7 @@
       "alias": "Obedient Hare",
       "aliasID": "65c2ff59ed6eefce4cabf780",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/5ae5e538cdae5208abb68308d135e826.png",
+      "avatarURL": "https://canny-assets.io/images/eee4135b7aad1b615a8fe78a52ffce33.png",
       "companies": [],
       "name": "Piano Walrus",
       "urlName": null,
@@ -640,7 +642,7 @@
       "alias": "Topaz Llama",
       "aliasID": "65c3d035ed6eefce4ca927d2",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/48422c298b6aee94a42070b002076bcc.png",
+      "avatarURL": "https://canny-assets.io/images/dab96f9cdf9f4ac46cf472db7a8a722e.png",
       "companies": [],
       "name": "C0D3 M4513R",
       "urlName": null,

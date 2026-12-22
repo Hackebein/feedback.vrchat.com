@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6265524bbd3fce529d7cb636",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T09:09:50.332939Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -268,6 +264,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-24T13:36:11.429Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When importing the latest SDK2, multiple errors are shown in the console relating to VRC.Dynamics. These errors will show up on every unity restart and after building worlds. While they do not block uploading worlds, they cause a bad experience giving the impression that the SDK upgrade failed as there are errors you can't remove.\nPlease fix these errors to not confuse users trying to update content.",
   "error": null,
@@ -288,11 +285,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6265524bbd3fce529d7cb636/1841781381.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-24T13:36:11.429Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK2][2022.04.20.16.27] VRC.Dynamics.dll fails to load and throws errors",
   "trendingScore": 2951.4788476405424,
   "urlName": "sdk2202204201627-vrcdynamicsdll-fails-to-load-and-throws-errors",

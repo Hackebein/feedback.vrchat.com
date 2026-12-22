@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "636a47e8674fe83eb80b757d",
-  "aiCategories": [
-    "loc.main-menu",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-10T14:54:03.310483Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-08T12:13:28.772Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Worlds tab gets stuck in the background with clickable buttons. It is whatever list was open in the world tab last.\nI can reproduce by opening the menu. Double clicking the here tab to go to the worlds and then to any other tab. Then click wherever you hear the sound where a world should be in the world tab.\nVideo showing the problem.\nhttps://youtu.be/qgVrR91S56U",
   "error": null,
@@ -136,11 +133,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-03-13T19:36:44.114Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client"
+  ],
   "title": "[1559] Worlds tab stuck in the background",
   "trendingScore": 2951.476510132275,
   "urlName": "1559-worlds-tab-stuck-in-the-background",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "652c31236dd775fce675b215",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T20:42:39.093168Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-15T18:36:19.847Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Clone a copy of the FinalIK Robot test avatar I curated. Avatar ID: avtr_9b4a9788-2423-4b49-8ca6-ef075230a3ca\n\n2. Have a second VRChat client watch the avatar remotely.\n\n3. Toggle Arm IK under avatar expressions menu.\n\nLinked is a video demonstrating the LimbIK component properly following the hand as expected on the remote client, but not for the local client. Instead, the local client sees the IK tracking to where the target would be in its resting pose.\n\nhttps://youtu.be/iWUGzNZz3zw",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-15T18:36:19.847Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "FinalIK components do not track local IK",
   "trendingScore": 2951.4312637020503,
   "updatedBy": null,
@@ -87,7 +89,7 @@
       "alias": "Coral Caterpillar",
       "aliasID": "65c44c08ed6eefce4c08e42c",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/3d00d6562c02bdd8a196a4b30eff2d56.png",
+      "avatarURL": "https://canny-assets.io/images/8e1266719341df5ba28c963f3799d78e.png",
       "companies": [],
       "name": "ElnullaIX",
       "urlName": null,

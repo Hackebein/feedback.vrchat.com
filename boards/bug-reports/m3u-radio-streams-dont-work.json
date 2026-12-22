@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cc90332a885da0ce0740996",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-12T23:22:20.694530Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -128,6 +124,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-01T02:23:46.552Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Receiving:\n\n2019.04.30 21:16:23 Error - WARNING: Could not send HEAD request to (m3u stream here): HTTP Error 400: Bad Request\n\nWhenever I try to make a world with a stream player pointed at an Icecast m3u. Spoke with Owlboy and he said he thought it may have to do with YouTubeDL.",
   "error": null,
@@ -145,11 +142,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-05-01T02:23:46.552Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video"
+  ],
   "title": ".m3u radio streams don’t work.",
   "trendingScore": 2951.7030854613095,
   "urlName": "m3u-radio-streams-dont-work",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c072dabeb169f01f41cb347",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T13:06:51.181943Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-05T01:45:15.585Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Whenever I try and upload anything, I go into the Build Control Panel, get some important messages but nothing that'd prevent me from uploading an avatar, and press the upload button. However, just a second or two later, I get a generic error sound and the process of uploading the avatar doesn't even begin. This is the error I'm getting in Unity's console: https://pastebin.com/imQJPiK9. As a side note, this also prevents me from entering play mode after I try and upload an avatar.\n\nMy version of Unity is 5.6.3p1 Windows 64 bit, and my SDK is up to date.\n\nTo try and fix the issue, I've updated my SDK, uninstalled my SDK, reinstalled my SDK, turned off future proofing, uninstalled/reinstalled Unity, deleted the \"Library, Projectsettings, and Temp\" folders in my Unity project, signed in and out of the VRChat SDK, signed in and out of Unity, and probably other things I'm forgetting at the moment.\n\nNothing thus far has worked, or even gotten close to working.",
   "error": null,
@@ -50,11 +46,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-12-05T01:45:15.586Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance",
+    "sdk.vrcsdk"
+  ],
   "title": "Avatars not Uploading",
   "trendingScore": 2951.715363113426,
   "urlName": "avatars-not-uploading",

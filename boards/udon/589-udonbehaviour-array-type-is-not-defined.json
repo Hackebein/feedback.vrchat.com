@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e45de0b8f6e8c7996df3a2a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:35.639666Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -303,6 +299,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-13T23:38:51.430Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you attempt to create an array of UdonBehaviours by naming the type VRCUdonUdonBehaviourArray, it does not get recognized as a valid Udon type and fails to assemble. \nThe alternate special case type \"VRCUdonCommonInterfacesIUdonEventReceiver\" that's used in other places that takes the place of UdonBehavior doesn't have an array type of \"VRCUdonCommonInterfacesIUdonEventReceiverArray\" defined either. So at the moment we need to use arrays of Component to represent arrays of UdonBehaviours.\nThis issue is probably related and seems like a workaround on the graph side or a bug that's hiding the issue: https://vrchat.canny.io/vrchat-udon-closed-alpha-bugs/p/udonbehaviour-variable-compiles-into-unityengineobjectarray-which-is-an-object",
   "error": null,
@@ -321,11 +318,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e45de0b8f6e8c7996df3a2a/1155230141.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 78,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2020-04-07T23:01:03.982Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[589] UdonBehaviour array type is not defined",
   "trendingScore": 2960.1170178134744,
   "urlName": "589-udonbehaviour-array-type-is-not-defined",

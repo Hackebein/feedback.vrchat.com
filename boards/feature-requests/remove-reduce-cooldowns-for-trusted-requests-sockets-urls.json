@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "680957f41de620ed359778ec",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-13T18:30:20.139806Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-23T21:13:24.157Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "For example, if you were to need to make a world that can connect via websocket to the Jackbox.tv server, 1. it'd need to be allowed, and 2. it might send a lot more requests than allowed currently by vrc. To allow for worlds to do a lot more in many situations, could the funtionality be added sometime to allow for such connections if they are requested + very trustworthy?\n\nAdding in the ability to connect to jackbox.tv specifically would make streaming jackbox to a player in the world, then playing with friends more fun, since quest could (maybe) join too, and you don't need to go to a steam dashboard to type answers and such.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680957f41de620ed359778ec/262009883.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-23T21:13:24.157Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.content-gating"
+  ],
   "title": "Remove/Reduce cooldowns for trusted requests/sockets urls.",
   "trendingScore": 2951.2969400214947,
   "updatedBy": "66e90ae6db6cbcf799c323e2",

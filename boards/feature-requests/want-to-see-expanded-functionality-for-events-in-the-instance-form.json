@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6789b68c462fb1ed8dbe9617",
-  "aiCategories": [
-    "loc.in-world",
-    "social.instances",
-    "groups.instances"
-  ],
   "aiTaggedAt": "2026-06-13T19:33:39.123002Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-17T01:46:52.366Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There are a lot of events among Japanese users, and a lot of events are held on VRChat every day, there is a limit to how much human processing can be done,\n\nso we would like to see the system expand the functionality for events to be able to handle them.\n\nCurrently, there are 2 mainstream participation formats.\n\n■First-come-first-served\n\nThe instance will be set up in the Friend+ format prior to the opening time of the event, and all owners and staff will gather with the status of Ask Me in advance.\n\nThen, at the opening time, the instance owner will change the status to Online or Join Me, and those who wish to participate will join the instance owner.\n\n👎️Problems with this format\n\n・The instance fills up in just a few seconds at times, but..,\n\n　some users (e.g., users with many friends?) are sometimes slow to reflect or do not reflect well the status changes of other users,\n\n　making it difficult for such users to participate in this form of event.\n\n・Also, if someone is in Online or Join Me status when the staff gathers in advance, non-staff users can enter the instance.\n\n■Pseudo lottery style\n\nThe instance will be set up in the Invite format prior to the opening time of the event, and owners and staff will gather in advance.\n\nThen, at the opening time, those who wish to participate send a Request Invite to the instance owner, the instance owner selects participants at random and sends an Invite.\n\n👎️Problems with this format\n\n・Dozens or hundreds of Request Invites may be sent to the instance owner all at once,\n\n　but all Request Invites sent in large numbers are not retained, and the oldest ones seem to disappear after a few dozen,\n\n　and users whose Request Invites disappear are lose their right to participate in the lottery.\n\n・Also, the instance owner manually handles the countless number of Request Invites that are sent,\n\n　this is a heavy burden for the instance owner, who has to manually handle the countless Request Invites sent to him or her and be careful not to send more Invites than the number of people who are eligible to participate.\n\n★Functions we would like to propose (example)\n\n■Implement Instance Open functionality for Instance Close.\n\n・I want you to be able to re-open an instance that has been closed once.\n\n・Even in the Closed state, we would like you to implement a state that accepts Invite and participation from URLs.\n\n・In the case of Group instances, if they are in Closed state, they can be lined up in Join Queue even if the instance is not full.\n\n・If possible, I would like you to implement a function to automatically open and close at preset times.\n\n👍️Benefits of these implementations\n\n・When a Friend+ instance is built with the status of Closed in advance and the staff gathers together, when a Friend+ instance is built in advance and the staff gathers,\n\n　even if someone is in Online or Join Me status, users other than the staff will not be able to enter the instance.\n\n・If the instance status is set to “Closed” after all participants have entered,\n\n　the original participants can return to the instance without new participants entering the vacant slots in the event that a staff member or participant has an equipment failure or other problem.\n\n・In a Group instance, even if all users in the instance have “Ask Me” status, if they have joined the Group, they will be displayed in the Group Activity and any user in the Group can join the instance,\n\n　However, by creating an instance with the status of Closed in advance, only the staff can gather at the instance first, making it possible to utilize the Group instance more effectively.\n\n・Also, since instance owners do not need to change their status,\n\n　it may be easier for users whose status changes are not reflected well or are reflected slowly by other users to participate in first-come, first-served format events.\n\n■Implemented a feature in Join Queue that allows users to be randomly selected from the Queue to join an instance, rather than on a first-come, first-served basis.\n\n・(In conjunction with the above “In Group instances, the ability to line up in Join Queue even if the instance is not full if it is in the Closed state”)\n\n　Please implement a function that allows users to enter the “lottery participation” queue of a closed Group instance,\n\n　and when the instance is subsequently opened, users in the lottery participation queue are randomly selected from among those in the lottery participation queue, rather than on a first-come, first-served basis.\n\n・Also, it would be very nice to have the ability to set up a winning quota for a pre-determined number of people at a pre-determined time!\n\n👍️Benefits of these implementations\n\n・The need for instance leaders to manually process Request Invites is eliminated, significantly lowering the cost of event management.\n\n・This will ensure that all participants are equally entered into the drawing,\n\n　since there will be no more users who lose their right to participate in the drawing due to the disappearance of a Request Invite they sent.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6789b68c462fb1ed8dbe9617/1660803322.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 86,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-01-17T01:46:52.366Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.instances",
+    "groups.instances"
+  ],
   "title": "Want to see expanded functionality for events in the instance form",
   "trendingScore": 2951.3201150239015,
   "updatedBy": null,

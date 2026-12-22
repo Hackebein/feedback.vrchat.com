@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66dafbd85a9cee119a69c32f",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-07-06T21:23:37.230993Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -178,6 +172,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-06T12:55:52.741Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In VRChat, the “Full Body Tracking Movement Animation” can be set in the settings, but even when this item is turned off, the movement animation is still played.\n\nWe have also observed that the avatar's body moves in an unnatural manner when the movement and jump animations are played back.\n\nWe would like you to correct this problem so that the setting can be switched on and off correctly.\n\nProcedure for occurrence of the bug\n\n1. Launch VRChat in SteamVR mode.\n\n2. Enter full body tracking.\n\n3. Open the menu and go to Settings > Tracking and IK > “Full Body Tracking Movement Animation” and turn it OFF.\n\n4. Use the controller to move and jump.\n\n5. Check that the avatar's body moves in an unnatural way.\n\nRemarks\n\nThe avatars used are Shinra and RadDoll V2.\n\nWe have confirmed that the movement animation settings do not work on the Shinra, Mafuyu and Alfis sample avatars.\n\nTranslated with DeepL.com (free version)",
@@ -197,11 +192,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66dafbd85a9cee119a69c32f/1813355896.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-07-06T18:47:24.960Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt",
+    "client.settings"
+  ],
   "title": "I cannot toggle the “full body tracking movement animation” setting.",
   "trendingScore": 2951.1702272156085,
   "updatedBy": null,

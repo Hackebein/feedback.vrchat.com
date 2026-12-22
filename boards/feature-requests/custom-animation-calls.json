@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b6480a92e9d5835f410ce92",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-14T14:53:23.728292Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -235,6 +230,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-03T16:19:53.718Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The idea is that players can add more animations to their character, and be named as they please...\n\nHowever the feature added would be the ability for a world script to call upon any animation an avatar might have if they have an animation of that name, if the conditions are met\n\nAvatars could set up their own animations and could setup a naming convention themselves.\nAnimation names for starters:\n\"hit\" or \"hurt\"\n\"death\"\n\"victory\"\n\nThis could open up ideas for more advanced features, without enforcing a set amount of custom animations, as we currently have.  This could also open the door for more custom emotes and expression not available before.",
   "error": null,
@@ -251,11 +247,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-08-03T16:19:53.718Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions",
+    "worlds"
+  ],
   "title": "Custom animation calls",
   "trendingScore": 2951.724381046627,
   "urlName": "custom-animation-calls",

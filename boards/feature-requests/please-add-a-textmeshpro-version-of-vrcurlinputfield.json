@@ -1,9 +1,5 @@
 {
   "_id": "68f470db43eba1d24b2666f9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T17:45:51.327709Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-19T05:02:19.228Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Thank you for your continued work on the development and operation of VRChat.\n\nThe current VRCUrlInputField is based on the Legacy UI InputField, and the entered text is assigned to a LegacyText component.\n\nAs a result, when using VRCUrlInputField in a UI that relies on TextMeshPro, it is necessary to manually configure an OnValueChanged event to assign the input string to TMP_Text.text.\n\nThis manual setup must be repeated each time, which becomes cumbersome—especially in UIs that contain multiple input fields.\n\nIf a TextMeshPro-compatible version of VRCUrlInputField were available, this extra setup would no longer be required, making UI creation much smoother and more consistent.\n\nI would greatly appreciate your consideration of this improvement. Thank you very much.",
@@ -52,11 +49,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68f470db43eba1d24b2666f9/2124754537.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-10-19T05:02:19.228Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Please add a TextMeshPro version of VRCUrlInputField.",
   "trendingScore": 2952.9653054165187,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6293901095016b0b833698cf",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:49:26.979091Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -135,6 +131,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-29T15:24:00.310Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Short: \nFloat-Values are different locally and remotely, when synced via Expression Parameters.\nWhat I did:\nI used the VRC Parameter Driver and I add 0.1 or any other Float\n(See Screenshot).\nThen I sync up the value by putting it into the expression parameters.\nLocally the Value is 0.1, \nbut on remote systems it is not the same value.\nI tested it multiple times, \nwhen the value should be 0.2 (it was for me), it was around 0.19685 for a friend of mine and so on. And smaller numbers ar even worse, which is understandable, if using a smol amount of bits.\nSo it might be a floating point precision issue, where the value gets screwed over networking. \nOr it is something else I cannot think of right now.\nThanks in Advance.",
   "error": null,
@@ -155,11 +152,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6293901095016b0b833698cf/1049736545.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-29T15:24:00.310Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "[BUG] Float Parameter Syncing",
   "trendingScore": 2951.568455059524,
   "urlName": "bug-float-parameter-syncing",

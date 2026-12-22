@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "633daace4f113444b1efc958",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T14:35:59.677012Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -209,6 +204,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-05T16:03:26.247Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If someone goes into a portal with portal prompting set to off while having an active collider (actual collider, not physbone collider) on their avatar, the portal's user count increases by more than 1. \nThe more colliders the avatar has, the more intense the effect, leading to situations where a single person can kill a portal.\nVideo below showing the bug after 0:31:\nhttps://youtu.be/SLLII_WdRMM?t=31",
   "error": null,
@@ -224,14 +220,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/633daace4f113444b1efc958/73338164.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/633daace4f113444b1efc958/929752968.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 35,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-08T18:30:30.557Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel",
+    "avatars.dynamics"
+  ],
   "title": "[1244] Going into a portal with portal prompts off and a flight collider can cause the portal to instantly die",
   "trendingScore": 2951.370136698082,
   "updatedBy": null,

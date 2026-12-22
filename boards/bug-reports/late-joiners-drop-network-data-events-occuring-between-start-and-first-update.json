@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "670979935bbdd4bec6746859",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T23:06:11.895307Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-11T19:16:35.918Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Create a scene with a button, with a counter, using a script similar to the one below.\n\n2. Have 2 players in the instance\n\n3. Have one rejoin, start sending events. Press the button to increment while other player is in loading screen, after you've seen the `START` event in the log (as per the script below)\n\nWhen the player joins, you will see the data (or at least world state) is stale.\n\nThis can sometimes break game worlds, if a game starts/ends while on a loading screen.\n\nThis is harder to trigger on a simpler world during the loading screen due to how short it is, but larger/heavier worlds this becomes more common.\n\nThis affects manual sync scripts with OnDeserialization, I have not tested with Continuous sync.\n\nNote, there may also be a similar issue in the persistence system, which can cause similarly stale data to appear, but this is as of now untested.\n\n```\n\nusing TMPro;\n\nusing UdonSharp;\n\nusing UnityEngine;\n\nusing VRC.Udon.Common;\n\n[UdonBehaviourSyncMode(BehaviourSyncMode.Manual)]\n\npublic class Script2 : UdonSharpBehaviour\n\n{\n\n    public TextMeshPro tmp;\n\n    [UdonSynced] public int counter;\n\n    void Start() => _Upd(\"START\");\n\n    public override void OnDeserialization(DeserializationResult result) => _Upd(\"DESER\");\n\n    public override void OnPostSerialization(SerializationResult result) => _Upd(\"POSTSER\");\n\n    public override void Interact()\n\n    {\n\n        counter++;\n\n        RequestSerialization();\n\n    }\n\n    private void _Upd(string msg)\n\n    {\n\n        tmp.text = $\"Value: {counter}\";\n\n        Debug.Log($\"[TEST2] {msg} {counter}\");\n\n    }\n\n}\n\n```\n\nWorth a note: this bug has existed since automatic restore of synced data was introduced, if not longer. I just forgot to report it, oops.",
@@ -146,11 +142,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/670979935bbdd4bec6746859/726461442.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-10-15T15:24:11.788Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "sdk.udon"
+  ],
   "title": "Late joiners drop network data events occuring between Start() and first update",
   "trendingScore": 2951.3439561276455,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "682abd345c726b5ff7fbb055",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-16T05:55:05.397428Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -193,6 +189,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-19T05:10:12.848Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It would be great if there is transparent variant of Toon Standard shader for fallback and in-SDK shader.\n\nThere are many usage of transparent in avatars like:\n\n - facial expressions like blushing, heart eyes, shocked face\n\n - sun glasses\n\n - Manga iconography\n\n - fake shadow of hair on the face\n\n - Clothings with thin fabric \n\n - Hairs, especially bangs transparent/translucent eyes and eyebrows\n\n - VRoid Avatars\n\nIt would be great if we can express such situations with fallback shaders, and if there are such variants, we can make avatars with exactly same looking as fallback and non-fallback shaders.\n\nIn addition it would be perfect if we can change render queue for transparent materials (including fallbacked ones).\n\nImages are provided by ku10by. Thanks a lot.\n\nImage 1: Manga iconography and bangs transparent/translucent eyes and eyebrows (Maya)\n\nImage 2&3: facial expressions, heart eyes, and transparent/translucent eyes and eyebrows (Moe)\n\nImage 4: fake shadow (Sephira)\n\nImage 5: vinyl / transparent skirt (Sapphy)\n\nRelated Canny: Request for toon transparent fallback shaders from era of toonlit https://feedback.vrchat.com/feature-requests/p/add-the-transparent-toon-shader-to-the-fallback-system",
@@ -218,11 +215,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/682abd345c726b5ff7fbb055/984844406.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 88,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-05-19T05:10:12.848Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[3.8.1-beta.4] PC-only Transparent variant of Toon Standard Shader for a PC Fallback Shader and in-SDK Shader",
   "trendingScore": 2957.601093541542,
   "updatedBy": null,

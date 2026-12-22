@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bc97dc56544744336a5b8df",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T00:12:55.335320Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-10-19T06:46:29.382Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Anytime an OnDisable trigger is used in a scene it causes a NullReferenceException error in the build log.  The trigger seems to still operate as intended, but the error is thrown regardless.",
   "error": null,
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-18T20:25:29.868Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "OnDisable trigger causes NullReferenceException",
   "trendingScore": 2951.4555814583337,
   "urlName": "ondisable-trigger-causes-nullreferenceexception",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "676b1fac2a0b766cb0f9397b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:37:55.809522Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-24T20:55:08.585Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When declaring an UdonSharpBehaviour variable (in mainline, official UdonSharp), it usually doesn't work right out of the box and when saved, the Unity console explanation for why it cannot compile says: \"Cannot find UdonSharpBehaviour Are you missing a reference\". This is extremely misleading and also factually incorrect. It makes it look like you cannot have an UdonSharpBehavior as a variable (which you 100% can). This is actually a pretty serious issue because it can lead to users assuming that you simply cannot actually use the broader 'UdonSharpBehaviour' type as a variable at all, and may encourage extremely complex and low-performance antipatterns to circumvent needing to use it.\n\nThe issue is also inconsistent, since sometimes removing the Tooltip decorator after letting Unity see that indeed it can compile an UdonSharpBehaviour with an UdonSharpBehaviour variable in it, it will work just fine.",
@@ -96,11 +93,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/676b1fac2a0b766cb0f9397b/1509905465.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-01-10T16:34:17.161Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "UdonSharpBehaviour variable requires a preceding Tooltip temporarily to compile",
   "trendingScore": 2951.3212666286377,
   "updatedBy": "64f8e8d313b550392ac6b63b",

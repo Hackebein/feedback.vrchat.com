@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63f34f87643de044f8e5f9c4",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T14:42:39.004417Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -338,6 +333,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-20T10:46:31.883Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The new version of Thry's performance tool gives an overall texture memory value. This value was differing from the ingame stat on some avatars.\n\nThrough testing, I've discovered that if you use an animation to swap a material, the textures on that other material aren't counted in the ingame stat.\n\nTo reproduce the bug, you can upload the AD Tutorial Robot avatar included in the sdk. Thry and VRC will say it has 5.33mb of tex mem. \n\nThen create an 8k texture and add it to a new material. \n\nSet up an animator on the fx layer and add an animation to swap a material of the robot to the 8k material on load.\n\nThry will report 48mb of tex mem, but VRC will say it's still only 5.33mb. \n\nYou can see the screenshots of it below. And see the 8k avatar yourself in game with the avatar ID: avtr_95b5d5fd-0068-4513-89fc-fa1c6b6703f3\n\nI've relogged and uploaded it separately to verify. I also checked the asset bundle log and it is including the 8k texture on upload.\n\nThis is a big issue. Someone could easily make an avatar that has 1k textures by default that get swapped to 8k on load. The performance stats would claim the avatar is fine all while it's filling up vram.",
   "error": null,
@@ -359,11 +355,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63f34f87643de044f8e5f9c4/1126596201.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 106,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-08-08T11:10:59.853Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "[1281] Texture Memory stat doesn't include textures from matswaps and animations.",
   "trendingScore": 2951.2680810978836,
   "urlName": "1281-texture-memory-stat-doesnt-include-textures-from-matswaps-and-animations",

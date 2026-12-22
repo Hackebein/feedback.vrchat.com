@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60e09e3196b2585db25396b5",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T14:17:31.417341Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -245,6 +241,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-03T17:28:17.517Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Deep Blue Night will consistently trigger \"Unusual client behavior\" if a non-master player grabs onto the flying arrow at spawn.\nHow to reproduce:\n- Two VRChat accounts are required for this test. Desktop or VR does not matter\n- Have player A create an instance of Deep Blue Night ( https://vrchat.com/home/world/wrld_057ed75d-4915-455b-aee1-39a4f4e76ca3 ) and join it\n- Have player B join that instance of Deep Blue Night\n- When spawning, look 90 degrees to the left, you will see a \"Grab\" text, and approach it\n- As player A, grab the arrow and keep holding it until the journey ends. Player A (instance master) will succeed.\n- As player B, grab the arrow and try to keep holding it until the journey ends.\nObserved:\n- Player B will see a \"Unusual client behavior\" popup appear in the middle of the journey\nExpected:\n- The journey should succeed.\n- Worlds should not have the ability to trigger an \"Unusual client behavior\" error consistently.\nAdditional test:\n- Have player A create an instance of Deep Blue Night ( https://vrchat.com/home/world/wrld_057ed75d-4915-455b-aee1-39a4f4e76ca3 ) and join it\n- Have player B join that instance of Deep Blue Night\n- As player A, leave the instance.\n- As player A, rejoin the instance.\n- As player A, grab the arrow and try to keep holding it until the journey ends.\nObserved:\n- Player A will see a \"Unusual client behavior\" popup appear in the middle of the journey",
   "error": null,
@@ -262,14 +259,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60e09e3196b2585db25396b5/502076350.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60e09e3196b2585db25396b5/443938154.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-07-15T18:00:03.381Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[1110] Deep Blue Night will consistently trigger \"Unusual client behavior\" if a non-master player grabs onto the flying arrow at spawn",
   "trendingScore": 2951.6153487185848,
   "urlName": "1110-deep-blue-night-will-consistently-trigger-unusual-client-behavior-if-a-non",

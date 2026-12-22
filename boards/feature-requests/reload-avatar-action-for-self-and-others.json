@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b2160f317986c1e21cce085",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-11T03:18:07.045126Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-06-13T18:22:43.765Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "We should be able to force VRC to reload both your own avatar and the avatars of others.\n\nFor yourself, this would be useful for testing changes to avatars. For others, bugs occasionally happen where users will be stuck in the blue \"loading avatar\" mesh, for which the current solution is to have them change avatars or to go through a portal to the same instance.",
   "error": null,
@@ -134,11 +131,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-06-13T18:22:43.765Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Reload Avatar Action for Self and Others",
   "trendingScore": 2951.365013478836,
   "urlName": "reload-avatar-action-for-self-and-others",

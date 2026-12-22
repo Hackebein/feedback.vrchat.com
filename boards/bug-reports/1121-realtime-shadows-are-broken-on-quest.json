@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "610dae091da5c71f8c041404",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-10T14:18:22.204103Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -176,6 +170,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-06T21:47:53.237Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Ever since the Unity 2019 upgrade, objects no longer cast shadows behind realtime lights when using Unity standard shaders in a Quest world. This happens even after re-uploading with the new editor.",
   "error": null,
@@ -194,11 +189,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/610dae091da5c71f8c041404/1965074762.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-08-06T21:47:53.237Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "worlds.layers"
+  ],
   "title": "[1121] Realtime shadows are broken on Quest",
   "trendingScore": 2951.610564915675,
   "urlName": "1121-realtime-shadows-are-broken-on-quest",

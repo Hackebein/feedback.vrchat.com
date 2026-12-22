@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "656946759d48fea9765ca748",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T00:23:48.124080Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-01T02:35:33.712Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Since the beta was out last week a few avatars that use buffer particles have the \"child\" activate when loading in the mirror. The original fix for this behavior was to disable \"Play on Awake\" but it seems that doesn't work anymore. Unless the changes to the mirror copy affect the behavior of particles idk what's causing it. Here's a video of what I'm talking about https://twitter.com/Smash_ter/status/1730091883114660017",
@@ -98,11 +94,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-01T02:35:33.713Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera",
+    "avatars.dynamics"
+  ],
   "title": "Particles get Activated in the mirror copy when loading the model.",
   "trendingScore": 2951.4218705406747,
   "updatedBy": null,

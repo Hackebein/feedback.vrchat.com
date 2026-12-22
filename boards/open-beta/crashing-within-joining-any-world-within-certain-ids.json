@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5da8cd019793493d9df9f95b",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "worlds.travel",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-14T01:54:02.934730Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -413,6 +407,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-10-17T20:20:17.272Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "the only solid example we have of this is within the clover bar zero map ( https://www.vrchat.com/home/world/wrld_cd1cfd81-6101-4830-9884-056d1621a7ad ) where when exiting to any world at all we crash instantly not even hitting the load screen. i tried 5.6 worlds and several other worlds that i thought may contain the issue, i have had no luck with any kind of instance in several rooms to replicate the issue. all i know is that its perfectly repeatable in the clover bar. if it is there then that means it can be on other maps that use whatever asset got corrupted there causing this issue. here is the example that madvicius brought. he was the finder of the bug. https://youtu.be/YJfaN3maiMI?t=32 \nthanks for reading and i hope 2018 comes out great! im excited to see this beta develop!",
   "error": null,
@@ -431,11 +426,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5da8cd019793493d9df9f95b/1081238925.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-11-23T20:41:39.241Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "worlds.travel",
+    "open-beta"
+  ],
   "title": "Crashing within joining any world within certain id's",
   "trendingScore": 2951.680020133929,
   "urlName": "crashing-within-joining-any-world-within-certain-ids",

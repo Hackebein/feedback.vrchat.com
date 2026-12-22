@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "653d6ea95a498754dff972e7",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T15:24:13.779924Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-28T20:27:21.329Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open Vrchat 2. select the avatar shown. (can be found with an avatar search world) 3. go into expressions and place one gun on each body side (left and right, the bug does not occur when firing either 1 gun or 2 guns on the same side) 4. Fire the guns at the same time and the game will crash.",
@@ -54,11 +51,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-28T20:27:21.329Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "Avatar crashes game when firing laser guns on different sides ( was not an issue before october 26th)",
   "trendingScore": 2951.4286370238096,
   "updatedBy": null,

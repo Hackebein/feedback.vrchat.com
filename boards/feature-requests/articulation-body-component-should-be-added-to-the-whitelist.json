@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "662b186e341f999e76a2bb18",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-10T20:43:03.197148Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-26T02:58:54.111Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Articulation Body component should be added to the whitelist.\n\nThe Articulation Body component is new in Unity 2020.1.\n\nhttps://docs.unity3d.com/ja/2022.3/Manual/class-ArticulationBody.html\n\nThis component is suitable for creating articulated arms, etc., and allows for more precise and stable movement than the traditional RigidBody/Joint connection.\n\nWith this component, flexibility of mechanical movements such as robotic arms, which previously could be performed only by baking with animation or by somehow connecting RigidBodies, will be greatly increased.\n\nEspecially, RigidBodies were undesirable in terms of both functionality and performance, as their movements became very unstable when many RigidBodies were connected together.\n\nAlthough gimmicks such as sub-arms are popular in avatar gimmicks, they are currently confined to following the arm with Constraint or playing back baked animations, but with the implementation of Articulation Body, more complex movements are expected to become possible.\n\nIn addition, more accurate simulation of joints may enable manufacturing and other companies to demonstrate their products and manufacturing processes on VRChat.\n\nhttps://blog.unity.com/ja/industry/use-articulation-bodies-to-easily-prototype-industrial-designs-with-realistic-motion-and\n\nTranslated with DeepL.com (free version)\n\n------------------------------------------\n\nArticulation Body コンポーネントをホワイトリストに追加してください。\n\nUnity 2020.1から新たにArticulation Body コンポーネントが追加されました。\n\nhttps://docs.unity3d.com/ja/2022.3/Manual/class-ArticulationBody.html\n\nこれは多関節のアームなどを作るのに適したコンポーネントで、従来のRigidBodyとJointの連結よりもより正確で安定した動きを実現できます。\n\nこれが実装されることで、従来アニメーションでベイクするか、RigidBodyをどうにか連結して実現するしかなかったロボットアームなどの機械的な動きの自由度が遥かに上昇します。\n\n特にRigidBodyは多数連結すると動作が非常に不安定になるため、機能的にもパフォーマンス的にも好ましくありませんでした。\n\nアバターギミックでも、サブアームなどのギミックは人気ですが、Constraintで腕に追従させるかベイクしたアニメーションを再生するくらいが現状では関の山ですが、Articulation Bodyが実装されることで、より複雑な動きが可能になることが予想されます。\n\nまた、より正確なジョイントのシミュレーションによって、製造業などの企業が自社製品や製造過程などのデモをVRChat上で行うことも可能になるかもしれません。\n\nhttps://blog.unity.com/ja/industry/use-articulation-bodies-to-easily-prototype-industrial-designs-with-realistic-motion-and",
@@ -50,14 +47,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/662b186e341f999e76a2bb18/1690756476.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/662b186e341f999e76a2bb18/1086991792.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 97,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-26T02:58:54.111Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Articulation Body component should be added to the whitelist.",
   "trendingScore": 2951.391768442491,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65f3ac95bbfe3548a84c6ced",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-14T13:54:19.237970Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1440,6 +1436,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-15T02:04:05.190Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. The entire head is shown when the headchop component is added, which should be the opposite.\n\n2. Hiding the head weights hides everything else, overriding any other values set (e.g. showing ears, halo or nose)\n\nMy issue here is that headchop is meant to scale the head to 0, and then the user can add exceptions. This isn't working at all.",
@@ -1456,14 +1453,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f3ac95bbfe3548a84c6ced/230067743.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f3ac95bbfe3548a84c6ced/1823504821.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 39,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-04-25T20:46:13.232Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "VRCHeadChop is useless, is NOT CLEAR on how to use it properly.",
   "trendingScore": 2951.391918523479,
   "updatedBy": null,

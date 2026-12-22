@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61160a3a8e50cd46bbaaf434",
-  "aiCategories": [
-    "loc.website",
-    "web.auth"
-  ],
   "aiTaggedAt": "2026-06-16T21:08:08.815971Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -213,6 +209,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-13T05:59:22.912Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The update 2 days ago (08-11-2021) broke two core parts of the website, i know that they will be fixed eventually, but i still wanted to create one or more cannies to track their fix status.\nCurrent problem:\nSafari users cannot use the account frontend (login etc) anymore due to some messed up unsupported regex.\n\nhttps://caniuse.com/js-regexp-lookbehind",
   "error": null,
@@ -234,11 +231,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-08-16T20:27:19.210Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.auth"
+  ],
   "title": "Website broken on all Safari browsers",
   "trendingScore": 2951.6093953290347,
   "urlName": "website-broken-on-all-safari-browsers",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61732ff629b4aa6839ab0f0b",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T14:18:49.400189Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-22T21:41:10.806Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Expected / previous behavior: \nWorld portals would send any player that enters to the same instance until that instance was filled\nSteps to repro:\n1. Find a world that has a portal / is using the Portal Marker\n2. Have 'User 1' enter the portal (Instance number will appear)\n3. Wait ~30 seconds (Instance number will disappear - wait a few seconds after)\n4. Have 'User 2' enter the same portal\nThe two users will not end up in the same instance.\nBehavior happens on live and current open beta (1142)",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-10-22T21:41:10.806Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "[1134] World-set portals reset destination instance ~30 seconds after initial player goes through",
   "trendingScore": 2951.6008827298283,
   "urlName": "1134-world-set-portals-reset-destination-instance-30-seconds-after-initial-playe",

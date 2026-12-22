@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f51530f24429831aaf490bd",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-14T11:51:39.253834Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -170,6 +165,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-03T20:33:19.241Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I have set my bindings to the default WMR bindings for VRChat so I can take advantage of the Mute Toggle, however I have noticed that whenever I move backwards using the Joystick, I move forward just a tad.\nIf I slowly pull my Joystick down, I move forward.\nSeems like there is some overlap between Moving Back and Forth.\nI've fiddled with the deadzone and all that and have managed to reduce the intensity, but not completely remove it.\nAlso I have noticed that my Gestures on my right hand get stuck, it seems to happen if I use the joystick to turn my camera, cause if I go back to the touchpad to enable a gesture, not only does nothing happen, the Touchpad turns the camera even though I disabled that binding on the touchpad.",
   "error": null,
@@ -187,11 +183,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-09-03T20:33:19.241Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "WMR Jolt forward and RH Gesture Stuck",
   "trendingScore": 2951.65382239914,
   "urlName": "wmr-jolt-forward-and-rh-gesture-stuck",

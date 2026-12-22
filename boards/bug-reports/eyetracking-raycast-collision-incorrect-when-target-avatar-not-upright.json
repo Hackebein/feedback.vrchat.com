@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6586d5f17a692a96f9c3c347",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T20:38:20.606865Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +76,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-23T12:43:29.879Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. In VRC tracking settings, enable `Display Eyetracking Debug` as well as `Force Eyetracking Raycast`.\n\n2. Look at a friend while their humanoid avatar is standing upright. Looks correct.\n\n3. Now ask them to sit/crouch down using an animation or playspace mover.\n\n4. Collider is now above the head, around where the nameplate is. Looking at the person, there's no raycast collision and we're focusing on the wall behind them.\n\nThe same happens when they move up with the playspace mover, the head ends up above the ray collider.\n\nIf I were to guess, the raycast is done too early in the frame?",
@@ -99,11 +96,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6586d5f17a692a96f9c3c347/1689364467.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-01-03T15:57:48.275Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "Eyetracking raycast collision incorrect when target avatar not upright",
   "trendingScore": 2951.4179870408043,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ff39fd147a68e043c6d1b31",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:53:16.540718Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -122,6 +118,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-04T23:08:01.309Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Vive's analog input, aka \"Normalized Time\" of the parameters \"GestureLeftWeight\" and \"GestureRightWeight\", only seems to work with VRChat's built-in \"proxy_\" animations and not when a custom one is applied.\n1. Use the example HandLayer controller supplied by the SDK and put it in the gesture layer.\n2. Enter the controller and replace the proxy animation on a state with a custom one on the desired gesture.\n3. Upload avatar and see there is no analog input.\nNotes: The same issue occurs if you simply rename a proxy animation to a custom name, as it's no longer using the built-in proxy animation.",
   "error": null,
@@ -139,11 +136,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-01-04T23:08:01.309Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "[Bug] Vive Analog Gesture input doesn't function when a custom gesture is applied",
   "trendingScore": 2951.634344522156,
   "urlName": "bug-vive-analog-gesture-input-doesnt-function-when-a-custom-gesture-is-applied",

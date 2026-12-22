@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "607e36736a309433037f34be",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.website",
-    "social.friends"
-  ],
   "aiTaggedAt": "2026-06-11T00:05:05.479811Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -324,6 +319,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-20T02:03:31.339Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version: 2021.1.5p3, happened on previous version(s) too.\nDescription of the bug: There is an ongoing issue where friend requests appear as though they are sent and tell you that they are, when in reality the game completely fails to send them, and returns an error in the logs, never arriving at their destination.\nSteps to reproduce (how did you encounter the bug?): It happens just playing normally. Launch the game, and you will either be able to send requests, or you will not be able to. I am curious if this has to do with the fact that the moderations check failed and yet let me in anyway though.\nAny extra files? (output logs, screenshots): I have several screenshots showing it happening at different times, but due to personal information being shown I will submit an email to Support with the full log.",
   "error": null,
@@ -347,11 +343,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-04-20T02:03:31.339Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.website",
+    "social.friends"
+  ],
   "title": "Friend Request Consistent Failure",
   "trendingScore": 2951.625001352513,
   "urlName": "friend-request-consistent-failure",

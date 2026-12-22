@@ -1,9 +1,5 @@
 {
   "_id": "69e71d4ef789df8cdfb8ea71",
-  "aiCategories": [
-    "loc.website",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T22:28:15.940447Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -198,6 +194,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-21T06:46:38.576Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I uploaded an avatar with 16 VRC Raycast components to force it down to Very Poor rank. The website reports it as Excellent. It's Excellent on Windows otherwise.\n\nA sample avatar (private): [Robot （Very Poor raycasts）](https://vrchat.com/home/avatar/avtr_714e8215-60da-434e-8d81-5264345f0465) (`avtr_714e8215-60da-434e-8d81-5264345f0465`)\n\nSteps to reproduce: Check the private avatar linked above, or create the depicted avatar with 16 VRC Raycast components.\n\nExpected behavior: Very Poor in the SDK, in-app (live & test avatar builds) and on the website.\n\nActual behavior: The website reports the avatar as Excellent performance rank, but in reality it's Very Poor in-app (live & test) and in the avatar SDK prediction.",
@@ -223,11 +220,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69e71d4ef789df8cdfb8ea71/1282299869.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-04-29T07:50:51.511Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "avatars.upload-performance"
+  ],
   "title": "Avatar Performance Rating on VRChat Home website does not account VRC Raycast components",
   "trendingScore": 2951.1948947311325,
   "updatedBy": "68098a4626271974ef4d2775",

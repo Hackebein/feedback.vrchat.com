@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62d230e4339cfb44a8e00590",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T14:54:36.313841Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -86,6 +82,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-16T03:30:44.456Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'd like to have an event added where it would fire when the Object pool is about to return the object.\nI.e. \n// Cleanup the variables of my player behavior in the object to be returned.\nOnPreVRCObjectPoolReturn() {\n this.playerInventory = null;\n this.playerRank = null;\n SendCustomEvent(\"RecountPlayers\");\n}",
   "error": null,
@@ -103,11 +100,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-07-16T03:30:44.456Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add Event Method Before/On Return of an object from the VRCObjectPool",
   "trendingScore": 2951.2743088690477,
   "urlName": "add-event-method-before-on-return-of-an-object-from-the-vrcobjectpool",

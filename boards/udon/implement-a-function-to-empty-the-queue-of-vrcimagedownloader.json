@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "688df70596cd7b3b5534cd45",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T09:14:50.570577Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -177,6 +173,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-02T11:31:17.929Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In my case, I have an image gallery with 13 images that are regularly reloaded at random and then displayed for a certain time. When the time is up, 13 new images are loaded.\n\nThe gallery has different themes that can be selected in a menu. If a new theme is selected, the current loading process should be aborted and the queue with the remaining image downloads should be deleted.\n\nHowever, it is currently not possible to delete the queue and therefore it can happen that you have to wait 13 * 5 seconds (over a minute) until the images of the selected theme can be loaded.",
@@ -196,11 +193,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/688df70596cd7b3b5534cd45/1968078779.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-08-02T11:31:17.929Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Implement a function to empty the queue of VRCImageDownloader",
   "trendingScore": 2951.208418974868,
   "updatedBy": null,

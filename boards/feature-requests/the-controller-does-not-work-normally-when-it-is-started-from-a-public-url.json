@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f31c99e8b38ac71ff361d8f",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-15T10:09:39.836484Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-10T22:26:38.328Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I am currently using the PS4 controller (DS4) on steam as a mobile device. However, this feature is only available when launched from steam, and does not work properly when launched from any other method. So when I try to navigate to a VRChat world from an external public URL, for example, I run into a bug where the perspective keeps rotating when the DS4 is plugged in... It's possible I'm the only one trying to use the DS4 to do VRChat, but I'm hoping you can fix this phenomenon. It's helpful.\n原文：現在、スチーム上でPS4のコントローラー(DS4)を移動用デバイスとして利用しています。しかし、この機能はスチームから起動した場合のみ利用できるもので、その他の方法から起動した際には正常に動作しません。そのため、外部の公開URLからVRChatのワールドへと移動しようとした際などに、DS4を接続したままだと視点が回転し続けるバグに遭遇してしまいます。DS4を使ってVRChatをしようとしているのは私しかいない可能性もありますが、この現象を解決してもらえると助かります。",
   "error": null,
@@ -134,11 +130,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-10T22:26:38.328Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "The controller does not work normally when it is started from a public URL.",
   "trendingScore": 2951.6572862714947,
   "urlName": "the-controller-does-not-work-normally-when-it-is-started-from-a-public-url",

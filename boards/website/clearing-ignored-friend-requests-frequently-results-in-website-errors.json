@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60ee4e0e8af6103e5db2ab7a",
-  "aiCategories": [
-    "loc.website",
-    "web.social"
-  ],
   "aiTaggedAt": "2026-06-12T20:48:11.048807Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -158,6 +154,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-14T02:38:06.919Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When trying to clear my ignored friends requests, if I click the Xs too quickly, I get an error as shown here.\nThe error appears to be a:\n{error: {message: \"This delete failed somehow‚ what the heck?ǃ?\", status_code: 500}}\nAttempting to bulk-clear your ignored friend requests is quite difficult because of this. I assume this is an optimistic concurrency failure, but there's no indication of when the prior delete completes, so it's not possible to consistently pace yourself to the point where it can succeed without watching the network  debug panel.",
   "error": null,
@@ -178,11 +175,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60ee4e0e8af6103e5db2ab7a/834492514.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-04-28T03:49:56.524Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.social"
+  ],
   "title": "Clearing ignored friend requests frequently results in website errors",
   "trendingScore": 2951.5756315906087,
   "urlName": "clearing-ignored-friend-requests-frequently-results-in-website-errors",

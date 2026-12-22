@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "67a7dfdb9b7b43baf8cb5984",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-10T16:03:53.346688Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -127,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-08T22:51:07.074Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Steps to Reproduce\n\n1. Create a GameObject with VRC Player Object and VRC Enable Persistence\n\n2. Create an UdonSharp script that have 27 or more [UdonSynced] int fields (27 int is 108 byte)\n\n3. Attach it to the GameObject\n\n4. Build & Test the world\n\n5. Change field value and save by RequestSerialization\n\n6. Rejoin\n\n7. [UdonSynced] fields are not restored\n\nAdditional Information\n\n* Serialization succeeds with OnPostSerialization\n\n* It does not output any errors, so I am unsure if it is failing to save to the server or if it is failing when restoring\n\n* ClientSim does not have this issue\n\n* 14 or more double fields also leads the same issue\n\n* I attached UdonSharp script that reproduce the issue\n\nProposal\n\nThis limit is easily reached, and I would like to be able to handle more fields if possible.\n\nAlso, this limitation is not written in the documentation and should be added.",
@@ -155,11 +150,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67a7dfdb9b7b43baf8cb5984/156420051.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-02-10T16:01:05.949Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.persistence"
+  ],
   "title": "A single UdonSharpBehavior with VRC Enable Persistence cannot store more than 108 bytes of the same variable type",
   "trendingScore": 2967.9426329995645,
   "updatedBy": null,

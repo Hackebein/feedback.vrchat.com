@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e03c9913f07304dfc2f87f5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:34.729226Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -499,6 +495,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-25T20:41:53.664Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "(This is only an issue when ingame; In the editor, everything works as it should)\n\nWhen instantiating a prefab inside VRChat, udon behaviours are not placed into the world with the prefab itself. In this instance, the prefabs are selected from an array of gameobjects, and then spawned in. They reference prefabs in the project folder rather than inside the scene itself. \n\nhttps://streamable.com/9kz06",
   "error": null,
@@ -517,11 +514,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e03c9913f07304dfc2f87f5/520904997.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 82,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-07-16T20:58:46.520Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[587] Instantiated prefabs don't have Udon Behaviours when in VRC (Not editor)",
   "trendingScore": 2951.563054558532,
   "urlName": "587-instantiated-prefabs-dont-have-udon-behaviours-when-in-vrc-not-editor",

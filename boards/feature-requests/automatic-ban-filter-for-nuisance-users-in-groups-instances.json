@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "648c08b52164219628e0230a",
-  "aiCategories": [
-    "loc.in-world",
-    "groups.instances",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-13T09:05:44.353121Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-16T07:01:09.672Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Users with a Nuisance rank have access to any group public, or group plus instance that is created. However, for my groups, I would like to make sure that my group instances can automatically reject instance joins from users of this rank, as a pre-caution.",
@@ -97,11 +93,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-06-16T07:01:09.672Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "groups.instances",
+    "moderation.safety-system"
+  ],
   "title": "Automatic ban filter for Nuisance users in Groups instances.",
   "trendingScore": 2970.9812314996416,
   "updatedBy": null,

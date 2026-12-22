@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66dfba44c324f59aff1fa872",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.in-world",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T01:31:03.596611Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-10T03:17:24.475Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Position one hand so that another player's capsule will be highlighted when you open the small menu\n\n2. With the other hand, double press the menu button to open the big menu\n\n3. Move the big menu so that it overlaps with where the small menu would be if it were not hidden, if they were not already positioned that way\n\n4. Click on the big menu around where a small menu's button would be\n\nIt may take some clicking around to find a spot that clicks the small menu, but there are definitely places where the small menu gets selected despite being hidden. This only seems to happen when a user's capsule is highlighted when opening the big menu by double tapping the menu button. I've accidentally opened other tabs, calibrated FBT, or simply been unable to select users/worlds in the social tab because of this.",
@@ -54,11 +50,17 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-10T03:17:24.475Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.in-world",
+    "client.controls"
+  ],
   "title": "Small menu still present but invisible after double tapping to open big menu",
   "trendingScore": 2951.3545974834656,
   "updatedBy": null,

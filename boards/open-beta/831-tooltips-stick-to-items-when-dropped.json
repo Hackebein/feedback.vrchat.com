@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d4d2d646103b43fc0dbccca",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-14T01:50:52.956750Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-09T08:23:00.474Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Observed in desktop mode, picking up objects will bring up the tooltips (m1 to hold, m2 to throw) as expected, but these tooltips do not disappear normally when an object is dropped. The tooltips disappear after a small period of time, or after the item is moused over again.",
   "error": null,
@@ -139,11 +135,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d4d2d646103b43fc0dbccca/161060764.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-08-17T01:39:27.580Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "[831] Tooltips stick to items when dropped",
   "trendingScore": 2951.693634219577,
   "urlName": "831-tooltips-stick-to-items-when-dropped",

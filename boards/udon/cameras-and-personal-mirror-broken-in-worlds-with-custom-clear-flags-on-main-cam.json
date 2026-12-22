@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "667f2caab14047f1f63542e4",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon",
-    "client.camera",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-14T03:13:56.703677Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -42,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-28T21:35:38.143Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "My world has a layered camera setup and requires for the reference (main) camera of the world to be set to render with *Clear Flags* set to *Depth only* and only render from players eyes up to 1000 meters in order to maximize performance.\n\nSecondary camera of the world is set to render only a low quality copy of the terrain and surrounding mountains in the horizon from 1000 meters all the way up to 4000 meters before the main camera of the world renders the scene.\n\nDespite the player's POV looking perfectly normal on desktop and in VR, the in-game camera, steadycam and personal mirror all break because they inherit all applicable properties of the reference camera and don't properly clear the render, resulting in unacceptable ghosting in the sky.\n\nI'm asking for the VRCSDK to include an option to set the camera properties of VRChat's in-game user cameras independently from the reference camera, e.g. fields for Clear Flags, Near Clip, Far Clip on the VRCSceneDescriptor so they can still keep functioning without the world author having to provide a completely custom camera solution from the ground up in order to mitigate this issue.\n\nIf exposing the properties in the SDK is too big of an ask, at least ensure that the in-game cameras do not have their Clear Flags set to Depth Only or Don't Clear.\n\nThank you.\n\nP.S. This issue could also be fixed by allowing the world to set the Clear Flags of the player's main camera during runtime with Udon, related post: https://feedback.vrchat.com/udon/p/give-us-an-interface-to-the-main-camera-via-the-vrcgraphics-class",
@@ -62,14 +57,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/667f2caab14047f1f63542e4/1672751278.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/667f2caab14047f1f63542e4/2056564006.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 120,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-06-28T21:35:38.143Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon",
+    "client.camera",
+    "worlds.layers"
+  ],
   "title": "Cameras and personal mirror broken in worlds with custom Clear Flags on main camera",
   "trendingScore": 2951.379405663029,
   "updatedBy": null,

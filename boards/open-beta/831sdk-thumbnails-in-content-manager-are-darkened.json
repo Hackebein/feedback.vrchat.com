@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d4d6df11ad8ea1fc152038a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-14T01:50:55.763047Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -252,6 +247,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-09T12:58:25.768Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Think it's an old bug in the SDK, but figured I'd post it because it persists with the redesign.\n\nUser thumbnails for worlds + avatars display differently in the SDK than everywhere else.\n\nI could approximate the change by applying [Unity's] sRGB > Linear LUT to one of my thumbnails in external software - so I'm leaning toward it being an issue with color space! Unity could be taking the fetched sRGB texture/image + doing a transform to Linear (or is just treating it as Linear).\n\nI'm not a programmer at all, but [this](https://docs.unity3d.com/2017.4/Documentation/ScriptReference/GL-sRGBWrite.html) seemed hyper-relevant.",
   "error": null,
@@ -273,11 +269,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d4d6df11ad8ea1fc152038a/2032197603.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-08-17T01:38:48.479Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "platforms.cross-platform"
+  ],
   "title": "[831][SDK] Thumbnails in Content Manager are darkened",
   "trendingScore": 2951.2036882787697,
   "urlName": "831sdk-thumbnails-in-content-manager-are-darkened",

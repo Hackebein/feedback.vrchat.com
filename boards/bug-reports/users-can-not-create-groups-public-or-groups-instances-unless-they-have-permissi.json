@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "648929ca288d010918ad82ad",
-  "aiCategories": [
-    "loc.in-world",
-    "groups.instances",
-    "groups.roles"
-  ],
   "aiTaggedAt": "2026-06-13T02:38:50.212723Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -164,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-14T02:45:30.489Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, the \"Create Group Public Instances\" and \"Create Group+ Instances\" group role permissions do not function in-game unless the \"Create Open Group Instances\" permission is also enabled.\n\nTo recreate this issue, simply create and assign a group role which has either the \"Create Group Public Instances\" or \"Create Group+ Instances\" permission, but not the \"Create Open Group Instances\" permission. The user with this role assigned will not be able to create any type of Group instances.\n\nThis is a problem for groups that want to allow exclusively Groups Public or Groups+ instances to maximize accessibility.",
@@ -183,11 +179,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/648929ca288d010918ad82ad/1888581025.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-22T19:18:01.658Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "groups.instances",
+    "groups.roles"
+  ],
   "title": "Users can not create \"Groups Public\" or \"Groups+\" instances unless they have permission to create regular \"Groups\" instances",
   "trendingScore": 2951.6175197705797,
   "updatedBy": null,

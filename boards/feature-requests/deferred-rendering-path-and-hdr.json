@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5a79a57a2c5cf877fdc1710b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-11-22T21:02:09.081435Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -433,6 +428,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-02-06T12:54:18.548Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It seems that currently the game only allows for Forward Rendering Path on the camera, this is a limitation to those who like to create artistic worlds. As someone with a graphic design and motion video & fx background, I find this extremely annoying and would love to see Deferred rendering path and HDR to be enabled/allowed on cameras in the SDK/game to really be able to bring the best out of the worlds I to add. \n\nDeferred Rendering Path allows for things such as Screen Space Reflection. HDR allows for better and more accurate control over color within the scene. These things add a lot more depth to the scene and really make it pop in the end result. You might be worried about the performance impact at this point, I can confirm that it takes little to no impact, within Unity the scene runs at 125 fps with Deferred Rendering Path and HDR enabled vs 130 fps with Forward Rendering Path and no HDR (as used currently in VRChat.) \n\nTo give an example of the difference between the 2 rendering paths and no HDR vs HDR. Here's a comparison:",
   "error": null,
@@ -450,14 +446,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a79a57a2c5cf877fdc1710b/1814619654.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a79a57a2c5cf877fdc1710b/683182258.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 40,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-02-06T12:54:18.548Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building",
+    "worlds.layers"
+  ],
   "title": "Deferred Rendering Path and HDR.",
   "trendingScore": 2952.4511060597774,
   "urlName": "deferred-rendering-path-and-hdr",

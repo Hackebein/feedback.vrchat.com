@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6502e3205d077109cd357533",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T19:36:28.710439Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-14T10:40:32.139Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I've been getting some feedback that Modular Avatar breaks with 3.3.0. Looking at the reports, it seems post-build avatar validation has been strengthened, and this is aborting builds due to too-large menu icons, missing parameter entries, etc. This is all well and good, but it's clear that end-users will not look at the console, and the VRCSDK does not expose these errors anywhere else.\n\nI looked into exposing these errors from MA's own error reporting UI. However, I couldn't because:\n\n1. CheckAvatarForValidationIssues is private and async\n\n2. Build hooks cannot run async tasks\n\n3. RegisterBuildContentProcessedCallback and RegisterBuildErrorCallback are also private.\n\nPlease either provide an API to obtain these errors that can be called from a build hook context, or make them more prominent to avoid end-user confusion.",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-09-14T10:40:32.139Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[FEATURE REQUEST] Please provide a better UI for post-build validation errors",
   "trendingScore": 2951.438168351521,
   "updatedBy": null,

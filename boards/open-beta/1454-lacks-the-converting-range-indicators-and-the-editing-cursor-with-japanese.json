@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6645b0ee7b264a52906cd2cc",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:38:26.751249Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -325,6 +321,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-16T07:08:30.239Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When inputting text with Japanese IME (Input Method Editor), the app lacks the converting range indicators and the editing cursor on being converted string.\n\nAlthough the build 1454 open beta fixed ESC/Enter key issue (https://feedback.vrchat.com/bug-reports/p/japanese-input-issue ), the app is still insufficient to input Japanese texts in usual operations.\n\nI don't know, but the UI widget might be too short in height, so the indicators are just hidden.\n\n# How the conversion process should be displayed\n\nPlease see the attached images taken with Windows Notepad. The converting range indicators and the editing cursor should be like this.\n\n1. After typing the pronunciation of the text I want to input. The wavy underline indicates that is not settled (not processed by IME).\n\n2. As I start the conversion, the estimated converted text is shown. Note that there are underlines. The thick one indicates the current conversion target range (or the fragment to select the converted word). Thin line(s) indicate other parts you input and are not settled yet.\n\n3. The thick part moves as I move the current target range.\n\n4. As I widened the range, the trailing underline became wavy. This indicates that it is a fragment where the estimated (or selected) characters are canceled.\n\n5. As I enter re-editing mode, the cursor appears at the editing point inside a fragment that has not yet been selected.",
@@ -350,11 +347,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6645b0ee7b264a52906cd2cc/869329014.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-02-03T21:30:02.407Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "[1454] Lacks the converting range indicators and the editing cursor with Japanese IME",
   "trendingScore": 2951.3167139583334,
   "updatedBy": null,

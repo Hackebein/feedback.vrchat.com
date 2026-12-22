@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "62e4fee95b260144ac17fe81",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "platforms.standalone-vr.quest",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T15:33:20.083903Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-30T09:50:33.820Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "For some reason in the newest beta (tested on Quest), holding any pickups with specifically my right hand drops my framerate by a lot. This includes the camera and portable mirror.\n\nThe framerate drop also happens when I open the quick menu and press the trigger on the same hand, so I think it might be related.",
   "error": null,
@@ -137,11 +132,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-18T20:50:58.330Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "platforms.standalone-vr.quest",
+    "open-beta"
+  ],
   "title": "[1216] Holding items with right hand drops framerate",
   "trendingScore": 2951.5367804530424,
   "urlName": "1216-holding-items-with-right-hand-drops-framerate",

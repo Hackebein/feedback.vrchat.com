@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64b73ac1c91d0f8db1b6c916",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T10:20:18.999832Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -137,6 +133,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-19T01:22:09.974Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently we can't set automatically the language in worlds for the player because VRCPlayerApi don't give that information, that will be better for players who don't speak english because that limit a lot what they can play in VRChat.",
@@ -155,11 +152,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-07-19T01:22:09.974Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Get Language of a player by VRCPlayerApi",
   "trendingScore": 2951.27879609623,
   "updatedBy": "63444bbb20d83944a0081686",

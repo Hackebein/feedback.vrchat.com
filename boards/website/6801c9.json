@@ -1,9 +1,5 @@
 {
   "_id": "690c7b93effdfe4a63051125",
-  "aiCategories": [
-    "loc.website",
-    "groups.calendar"
-  ],
   "aiTaggedAt": "2026-06-15T00:34:53.397788Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -180,6 +176,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-06T10:42:27.098Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "ウェブサイト上でのグループ->イベントタブにて\n\ndisplayをUpcomingにした場合、下記の条件のアカウントだと近日イベントが表示されるはずが表示されない\n\nVRChatアプリ上では表示される\n\n・ウェブサイトを開く際のアカウントで下記権限が付与されている事\n\n　Manage Group Calendar \n\n　Allows role to create, modify, and publish calendar entries.\n\n・グループで一定数以上のイベントが過去未来問わず登録されている事\n\n　具体的な登録数は不明(100前後？）\n\nwhen setting display to \"Upcoming\" in the Group -> Events tab on the website, upcoming events should appear, but they are not displayed.\n\nHowever, they do appear correctly in the VRChat application.\n\nConditions:\n\nThe account used to access the website must have the following permission:\n\nManage Group Calendar\n\nAllows the role to create, modify, and publish calendar entries.\n\nThe group must have at least a certain number of events registered, whether past or future.\n\n(The exact required number is unknown.)",
@@ -199,11 +196,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2025-12-09T19:13:11.165Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "groups.calendar"
+  ],
   "title": "ウェブサイト上でのグループ->イベントタブで イベント一覧が表示されない",
   "trendingScore": 2951.2352432820767,
   "updatedBy": null,

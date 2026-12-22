@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67a8ffa05f99c066f1ce188f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T00:23:43.256314Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -243,6 +239,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-09T19:18:56.153Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When I upload my model after the update, my particles appear without their texture under the Shapes tab inside the particle system. Instead of displaying the texture as they should, they appear as if no texture was ever applied.\n\nI noticed that when I uploaded using \"Build & Test Offline,\" the particles appeared correctly. However, when I uploaded normally to VRChat, the texture was removed, and the particles appeared without it.\n\nThis issue only started happening after the latest update (2025.1.1). It was not occurring in previous uploads before the update.\n\nI checked the patch notes for VRChat, but there was no mention of changes related to the particle system, the SDK, or the upload process.\n\nTo help illustrate the issue, I will provide images showing:\n\nWhat my particle system looks like in Unity before uploading.\n\nWhat it looks like after uploading.\n\nA comparison of the affected particle system property.\n\nAn example of how the particles appear in Unity when no texture is applied (which is how they look in-game).\n\nKeep in mind that everything was working fine before the 2025.1.1 update.",
@@ -264,14 +261,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67a8ffa05f99c066f1ce188f/592771118.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67a8ffa05f99c066f1ce188f/1963822718.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-03-24T19:46:17.037Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Particle system, shapes property the texture is being removed on upload,",
   "trendingScore": 2967.1808032244594,
   "updatedBy": null,

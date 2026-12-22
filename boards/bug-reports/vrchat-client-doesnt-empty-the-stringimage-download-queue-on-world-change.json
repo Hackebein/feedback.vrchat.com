@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63fb85744c209545110d7c6a",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-15T00:36:29.671161Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -109,6 +104,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-26T16:14:44.785Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As the title says Client will keep loading URLs from the Queue until the queue is empty even after the world change. This results in errors in the console and can be used to permanently make the user have near 0 FPS until restart if a malicious world creator uses this.\n\nVRChat Client should Empty the queue on world change and also probably shouldn't allow >1K Items in the queue",
   "error": null,
@@ -127,11 +123,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63fb85744c209545110d7c6a/693090053.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-02-27T19:26:54.253Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video",
+    "client.settings"
+  ],
   "title": "VRChat Client doesn't Empty the String/Image download queue on world change",
   "trendingScore": 2951.4801572007277,
   "urlName": "vrchat-client-doesnt-empty-the-stringimage-download-queue-on-world-change",

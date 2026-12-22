@@ -1,10 +1,5 @@
 {
   "_id": "692d9a289a373694e42a8ea7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T09:13:23.228773Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -205,6 +200,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-01T13:37:44.380Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I am currently unable to upload any avatar from my account, even when using a completely new Unity project with the latest VRCSDK3 (2.4.4) – Avatars package.\n\nI have tried the following steps:\n\n-Created a new Unity project from scratch.\n\n-Installed the latest VRCSDK3 – Avatars package.\n\n-Cleared Library and Temp folders.\n\n-Re-imported all assets and attempted to upload.\n\nDespite these efforts, every attempt results in the following error:\n\nUnityPackage: Model failed validation, returning anyway: Error writing the following fields: assetVersion, created_at, unitySortNumber UnityEngine.Debug:LogWarning (object) VRC.Core.API:CreateFromJson<VRC.Core.ApiAvatar/UnityPackage> (System.Collections.Generic.IReadOnlyDictionary2<string, BestHTTP.JSON.Json/Token>) System.Reflection.MethodBase:Invoke (object,object[]) VRC.Core.ApiModel:ParseModel (System.Type,System.Collections.Generic.IReadOnlyDictionary2<string, BestHTTP.JSON.Json/Token>,object&) VRC.Core.ApiModel:TryWriteConvert (System.Type,BestHTTP.JSON.Json/Token&,object&) VRC.Core.ApiModel:ParseList (System.Type,System.Collections.Generic.IReadOnlyList1<BestHTTP.JSON.Json/Token>,object&) VRC.Core.ApiModel:TryWriteConvert (System.Type,BestHTTP.JSON.Json/Token&,object&) VRC.Core.ApiModel:WriteField (string,BestHTTP.JSON.Json/Token) VRC.Core.ApiAvatar:WriteField (string,BestHTTP.JSON.Json/Token) VRC.Core.ApiModel:SetApiFieldsFromJson (System.Collections.Generic.IReadOnlyDictionary2<string, BestHTTP.JSON.Json/Token>,string&) VRC.Core.ApiAvatar:SetApiFieldsFromJson (System.Collections.Generic.IReadOnlyDictionary2<string, BestHTTP.JSON.Json/Token>,string&) VRC.Core.API:ConvertJsonListToModelList<VRC.Core.ApiAvatar> (System.Collections.Generic.IReadOnlyList1<object>,bool&) VRC.Core.ApiModelListContainer1<VRC.Core.ApiAvatar>:Validate (bool,System.Func1<byte[]>,System.Func1<string>) VRC.Core.ApiContainer:OnComplete (bool,int,string,System.Func1<byte[]>,System.Func1<string>,single) VRC.Core.APIResponseHandler/<HandleResponse>d__5:MoveNext () Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoid1<VRC.Core.APIResponseHandler/<HandleResponse>d__5>:Run () (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/CompilerServices/StateMachineRunner.cs:104) Cysharp.Threading.Tasks.SwitchToThreadPoolAwaitable/Awaiter:Callback (object) (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTask.Threading.cs:218) System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()\n\nThank you very much for your assistance.",
@@ -226,11 +222,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/692d9a289a373694e42a8ea7/1172302677.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2025-12-08T14:56:15.098Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "I am currently unable to upload any avatar from my account",
   "trendingScore": 2951.2274504879656,
   "updatedBy": null,

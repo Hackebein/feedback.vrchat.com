@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "68337460fdb1e27b48ecf4dc",
-  "aiCategories": [
-    "loc.website",
-    "web.groups",
-    "groups.instances",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-07-29T01:35:02.432775Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -131,6 +125,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-25T19:49:52.538Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Hello VRChat team,\n\nI’d like to report a critical inconsistency in how group bans are handled when issued through the VRChat website or third-party tools utilizing the API (e.g., VRCX).\n\n- Observed Behavior\n\nWhen a user is banned from a group via the website or an API-based tool, the ban does not take effect in real-time if the user is currently inside a group instance. Despite being technically banned, the user is:\n\nNot removed from the current instance\n\nStill able to interact with group members\n\nStill enjoying group-related privileges\n\nThe ban only fully takes effect after the user leaves and attempts to join a new instance, at which point access is correctly denied.\n\n- Why This Is a Problem\n\nThis delay has serious implications for moderation:\n\nIn urgent cases, moderators cannot remove problematic users in real-time.\n\nThere's currently no mechanism to trigger a forced update or kick based on a group ban alone.\n\nIt undermines group security, allowing banned users to linger and potentially cause further disruption.\n\nThis gap in enforcement stands in contrast to other website/API actions such as avatar changes which do propagate instantly in-game. This suggests real-time updates are technically possible, but simply not implemented for group bans.\n\n- Suggested Improvement\n\nTo ensure consistent and secure moderation:\n\nWhen a user is group-banned via the website or API, the system should immediately remove (kick) them from any group-owned instance they are currently in.\n\nImplementing this would close a loophole in group moderation tools and align the behavior of group bans with the expectations of real-time enforcement.\n\nThank you for your attention. Resolving this would greatly enhance group management capabilities and improve the overall safety of VRChat communities.",
@@ -150,11 +145,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68337460fdb1e27b48ecf4dc/1182905051.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 30,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-06-03T14:11:20.973Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.groups",
+    "groups.instances",
+    "moderation.safety-system"
+  ],
   "title": "Real-Time Enforcement Issue with Group Bans via Website/API",
   "trendingScore": 2952.8872142958953,
   "updatedBy": null,

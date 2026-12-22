@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c3fa2239ea30b54c0b8c623",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-12T23:32:27.030083Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-01-16T21:29:07.837Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Mic/\n\nStep 1:\nDownload Sonic Studio 3. \nSpecific version I'm using can be found here:\nhttps://www.asus.com/us/Motherboards/ROG-CROSSHAIR-VI-HERO/HelpDesk_Download/\nSelect Windows 10 64 bit, then select Audio, Show more \n\nDownload this \n\n\nVersion 6.0.1.8339 2018/02/27754.74 MBytes\n\nRealtek Audio Drive\nRealtek Audio Driver V6.0.1.8339\nUpdated Amplify Level behavior to prevent overwriting manual adjustments upon reboot or resume from sleep/hibernation\n\n\n\nThen in Sonic Studio, set Realtek as default audio.\n\nThen route VRChat to Vive headset.\n\nnow VRChat sound will come from Vive, but rest from speakers.\n\nIf you now go into game. The Vive will pick up mic sounds, but the mic wont get triggered. Leaving you muted. \n\nIf you go into Windows Sounds the mic is moving and activated, other software will still be able to use the Vive mic, but VRChat does not work with the mic.",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-19T19:27:43.598Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "audio.voice"
+  ],
   "title": "Mic input breaks when Sonico 3 Routing is used Studi",
   "trendingScore": 2951.453612733135,
   "urlName": "mic-input-breaks-when-sonico-3-routing-is-used-studi",

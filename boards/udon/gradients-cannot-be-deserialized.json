@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6025df91a9845d59344cadb1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:35.325716Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -126,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-02-12T01:53:21.661Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Gradients can't be deserialized in VRC, so you can't use them to set colour transitions in the inspector. Odin does not have the UnityEngine.GradientColorKey[] and UnityEngine.GradientAlphaKey[] types generated for its AOT serializers. \nIf you try to serialize a gradient you will get the following errors when loading the world in VRC:\n```\nCreating a serialization formatter for the type 'UnityEngine.GradientAlphaKey[]' failed due to missing AOT support. \n Please use Odin's AOT generation feature to generate an AOT dll before building, and MAKE SURE that all of the following types were automatically added to the supported types list after a scan (if they were not, please REPORT AN ISSUE with the details of which exact types the scan is missing and ADD THEM MANUALLY): \nUnityEngine.GradientAlphaKey[] (name string: 'UnityEngine.GradientAlphaKey[], UnityEngine.CoreModule')\nCreating a serialization formatter for the type 'UnityEngine.GradientColorKey[]' failed due to missing AOT support. \n Please use Odin's AOT generation feature to generate an AOT dll before building, and MAKE SURE that all of the following types were automatically added to the supported types list after a scan (if they were not, please REPORT AN ISSUE with the details of which exact types the scan is missing and ADD THEM MANUALLY): \nUnityEngine.GradientColorKey[] (name string: 'UnityEngine.GradientColorKey[], UnityEngine.CoreModule')\n```\nSample script (for U#): https://gist.github.com/s-ilent/3f304b3e98889ebae531ff3d4d4ef879",
   "error": null,
@@ -144,11 +141,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6025df91a9845d59344cadb1/1942601537.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-03-10T20:42:55.453Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Gradients cannot be deserialized",
   "trendingScore": 2951.631537382606,
   "urlName": "gradients-cannot-be-deserialized",

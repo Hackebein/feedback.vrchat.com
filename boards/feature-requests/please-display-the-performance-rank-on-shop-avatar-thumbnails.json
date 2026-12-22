@@ -1,10 +1,5 @@
 {
   "_id": "69885c0edaf6dc2602c1c0f8",
-  "aiCategories": [
-    "loc.website",
-    "avatars.marketplace",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T21:37:00.261713Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-08T09:49:02.978Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The performance rank is not displayed on avatar thumbnails in the shop avatar list.\n\nThe performance rank is an important factor when selecting an avatar. However, in the current design, it cannot be identified from the thumbnail view, requiring users to open each avatar’s detail page to check its performance specifications.\n\nAlthough sorting by performance rank is available, the lack of visible performance information in the list view reduces usability.\n\nPlease consider displaying the performance rank directly on avatar thumbnails in the shop avatar list screen.\n\nAdditionally, performance ranks are displayed in the avatar genre category view, which suggests an inconsistency in display behavior between screens.\n\nI previously posted a similar issue in a bug report, but I received a comment suggesting that I should post it as a feature request, so I am posting it again.\n\nショップに表示されているアバターのサムネイル一覧に、パフォーマンスランクが表示されていません。\n\nパフォーマンスランクはアバター選択において重要な判断基準であるにもかかわらず、\n\n現状ではサムネイル上から確認できないため、各アバターの詳細画面を開かなければスペックを把握できません。\n\nパフォーマンス順でのソート機能は存在していますが、一覧画面でランクが視認できないため、利便性に欠ける設計だと感じます。ショップのアバター一覧画面において、サムネイル上でパフォーマンスランクが確認できるよう改善をお願いします。\n\nなお、アバタージャンルの一覧画面ではパフォーマンスランクが表示されており、\n\n表示仕様が画面ごとに統一されていない点も気になりました。\n\n以前、同様の問題をバグレポートに投稿しましたが、機能リクエストとして投稿することを提案するコメントを受け取ったので、再度投稿しました。",
@@ -98,14 +94,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69885c0edaf6dc2602c1c0f8/1661012361.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69885c0edaf6dc2602c1c0f8/1450161973.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-02-08T09:49:02.979Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "avatars.marketplace",
+    "avatars.upload-performance"
+  ],
   "title": "Please display the performance rank on shop avatar thumbnails.",
   "trendingScore": 2951.2185027550267,
   "updatedBy": null,

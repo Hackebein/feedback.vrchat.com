@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "630041916764bc44a7621ff5",
-  "aiCategories": [
-    "loc.pc-client",
-    "avatars.upload-performance",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T15:39:22.553825Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-20T02:06:09.066Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As of build 1225 VRChat's Avatar Hider now only turns of the avatar's renderer when hiding avatars -- causing animators to still run.\nThis is to avoid state issues with animators using write defaults when the animator is turned on and off over and over again -- but can incur a decent CPU performance cost in some circumstances.\nWhile an in-game toggle to make avatar hider revert to the old behavior of turning everything, including the animator off, would likely come with too many caveats, for the time being, is it possible to add a launch  option flag to allow this behavior? (Something like `--avh-stop-animators`)\nAdding it as a flag would allow power users who'd like to squeeze every cycle of performance they can use the feature, while having it out of sight from most people who wouldn't quite understand the risks. Adding a logfile entry when the launch option is present should also help support point people in the right direction when it's on and the users are experiencing weirdness.",
   "error": null,
@@ -94,11 +90,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-20T02:06:09.066Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "avatars.upload-performance",
+    "client.controls"
+  ],
   "title": "[1225] Add launch option to let Avatar Hider disable animators",
   "trendingScore": 2951.478364502315,
   "updatedBy": null,

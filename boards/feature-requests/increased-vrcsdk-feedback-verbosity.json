@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5990c8649d752c755df0767b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T23:32:36.581301Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -155,6 +151,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-08-13T21:45:08.490Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently on both live and beta, the VRCSDK is rather cryptic with some of its feedback. It would be better if we had more verbose feedback from the SDK on what precisely is failing. \n\nOne notable example is when the 5.6 SDK complains about incorrect spine rigging. Is it because LowerChest isn't set? Is it because the hierarchy is incorrect? Right now, you get the same error for both. Having a more specific error message would greatly reduce new player questions/confusion and help with everyone as they transition to 5.6.",
   "error": null,
@@ -172,11 +169,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5990c8649d752c755df0767b/212770702.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T19:11:34.784Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Increased VRCSDK feedback verbosity",
   "trendingScore": 2950.8865909126985,
   "urlName": "increased-vrcsdk-feedback-verbosity",

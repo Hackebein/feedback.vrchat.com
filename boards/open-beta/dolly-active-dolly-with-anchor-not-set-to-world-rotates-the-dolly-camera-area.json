@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67c4eea07fa3b7530e9eb42d",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-14T22:28:32.790348Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -235,6 +231,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-02T23:49:52.285Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When creating dolly paths, and playing said path, if you have anchor not set to world it will rotate the dolly path/camera completely of it's base.\n\nSteps to get said effect:\n\n1. Create Dolly paths (I created mine to loop, so it was easier to test)\n\n2. Set camera anchor to default or local\n\n3. Start dolly sequence\n\n4. Rotate the player (turn left/right, as you spin around)\n\n5. Watch the camera/dolly path rotate off the path that was set up.\n\n6. Stop, and switch anchor to world\n\n7. Start dolly sequence and turn around again\n\n8. Dolly camera will stick with the path and not rotate around when the player rotates.\n\nVideo also shows what's happening: https://youtu.be/9ENoKDBI6fs",
@@ -254,11 +251,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67c4eea07fa3b7530e9eb42d/1467409246.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-03-03T15:24:44.324Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "[Dolly] Active Dolly with anchor not set to world rotates the dolly/camera area",
   "trendingScore": 2951.204162405302,
   "updatedBy": null,

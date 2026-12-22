@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cf819ce67e5d41a58b087a1",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-13T00:01:58.070824Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -374,6 +370,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-05T19:36:46.746Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This bug was reported in open beta, but was not fixed before the beta got pushed to live:\n\nhttps://vrchat.canny.io/open-beta/p/785-non-humanoid-keyframes-in-custom-movement-animations-not-synced\n\nAs of build 785, custom walking animations for humanoid avatars no longer work fully. Any keyframe that isn't moving a humanoid bone isn't synced. For example, I have an avatar that turns off and on a couple of game objects every time I start moving. Locally, it still appears to work, but no one else see the game objects change state.\n\nwhat other people see:\n\nhttps://www.youtube.com/watch?v=99p4t94TwIk\n\nwhat I see:\n\nhttps://cdn.discordapp.com/attachments/491433028288249888/584289354948542485/2019-06-01_01-53-42.mp4",
   "error": null,
@@ -392,11 +389,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cf819ce67e5d41a58b087a1/1828336500.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 100,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-29T01:32:14.862Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "Non-humanoid keyframes in custom movement animations not synced",
   "trendingScore": 2951.5059493171298,
   "urlName": "non-humanoid-keyframes-in-custom-movement-animations-not-synced",

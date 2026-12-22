@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62d3023a591e9c44badc00fd",
-  "aiCategories": [
-    "loc.website",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-11T11:33:32.066616Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-16T18:23:54.467Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Hi,\nTL;DR: The US flag is used to indicate the EN language. Please change it to the EN (not GB) flag. \nExplanation:\nEnglish is used by approximately 2 billion people, the majority of which live in neither the UK nor the US. Because of this and to remove ambiguity, the St George's Cross (aka the flag of the 'state' of England, not the country of the UK) is the internationally recognised flag denoting the English language. \nThe International Standards Organisation - which the US is party to - indicates in ISO 639-4:2010 that the least ambigious solution of using the St Georges Cross to denote the language of english *UNLESS* a culture parameter is inferred (EN vs en_us/en_gb). As no option exists for one to select their culture, EN should indicate English and be denoted using the flag of England.\nCurrently, in VR chat, the US flag is used to denote English language. This creates ambiguity as a culture symbol is being used to indicate a language, thereby implying that there IS a en_gb indicator available too (the GB flag), when there is not.\nIt is the equivalent of putting the flag of Mexico or Argentina for the \"Spanish\" language selection. It might make sense to a minority of users, but the rest are just confused.\nI am willing to accept the Judgement of Solomon solution of cutting the metaphorical baby in half, and have you use the Australian flag instead. \nThank you for your time,\nEN: Goodbye!\nen_gb: Cheers!\nen_us: Seeya!\nen_au: G'day mate!",
   "error": null,
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-11-01T07:56:22.333Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "localization"
+  ],
   "title": "Incorrect/Ambigious Language Flag Convention",
   "trendingScore": 2951.505451412037,
   "urlName": "incorrectambigious-language-flag-convention",

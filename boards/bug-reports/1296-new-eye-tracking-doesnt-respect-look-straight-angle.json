@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "643dfa20600c430915954289",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "avatars.tracking",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T14:43:58.953019Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -167,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-18T02:02:08.374Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The native eye tracking seems to use the bone's native rotation point as zero, rather than the center of \"look forward\" set in descriptor\n\nIt seems to happen when the eye bone isn't at 0 rotation on the skeleton. Transforming it to -11 and then using the Descriptor to have Look Forward at -11 seems to double it up, so it looks upward when it should be casting forward.\n\nSetting the eyelook forward at 0 seems to fix this for now, it looks ahead despite the preview in the Descriptor looking down. I'll try to report more on this once I figure out more.",
   "error": null,
@@ -187,11 +182,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-04-20T08:41:22.994Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "avatars.tracking",
+    "avatars.descriptor"
+  ],
   "title": "[1296] New Eye Tracking doesn't respect \"Look Straight\" angle",
   "trendingScore": 2951.469937741402,
   "updatedBy": null,

@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "6290db248467e90b655ec313",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.in-world",
-    "avatars.expressions",
-    "avatars.descriptor",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T09:08:36.998282Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -37,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-27T14:07:32.804Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This bug has been present for a while but I've been testing and gathering evidence.\nWhen you have an avatar with toggle-able Parameters that are controlled by Integers and Booleans, and you walk through a teleporter within a world, in your own camera the Integer and Boolean value will cycle to 0 and False respectively for a split second before it resets to its proper value.\nThis means that if you have an avatar with toggle states for clothes, and you walk through a teleporter, your clothes will disappear for a split second before they reappear. If there is an animated transition, it will go through whatever animation you've set for when the Integer/Boolean goes to 0/False and then back to its proper value.\nThis only happens in your own camera when looking at yourself. Your first person view shows no bug, and other users do not see the bug in their 1st person view nor their cameras.\nI've uploaded 2 recordings of this bug occurring. My avatars are set to play a transition animation when I toggle to and from Integers and Booleans 0 and False to other values and True respectively. The first link shows how it only happens in the camera view and not 1st person view, and the 2nd link shows it happening in a different world.\nhttps://youtu.be/D5Wblgi4fMc\nhttps://youtu.be/wWUi3MgY4CE\nNot recorded is my testing with a friend to see if they see my toggles cycling, but they reported that they didn't see anything happen while my camera was still showing my animations playing.\nTesting teleporters in older world that use older SDKs do not cause this bug. This bug is only replicate-able in worlds uploaded with newer World SDKs.",
   "error": null,
@@ -54,11 +48,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-27T14:07:32.805Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.in-world",
+    "avatars.expressions",
+    "avatars.descriptor",
+    "sdk.vrcsdk"
+  ],
   "title": "[BUG] Integer and Boolean values cycle to 0 and False in own camera's view when getting teleported in newer World SDKs",
   "trendingScore": 2951.569580744048,
   "urlName": "bug-integer-and-boolean-values-cycle-to-0-and-false-in-own-cameras-view-when-get",

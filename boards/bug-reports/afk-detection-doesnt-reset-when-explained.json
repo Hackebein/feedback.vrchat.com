@@ -1,14 +1,6 @@
 {
   "__v": 0,
   "_id": "64430a77ce3f4b096d9e5cb9",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.action-menu",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "platforms.pc.desktop",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:11:32.721832Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -38,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-21T22:13:11.260Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When I enabled AFK Detection on desktop client, I pressed the End key to go AFK. I realized I was going to be out longer than expected, so I logged out while in AFK state.\n\nLater, I logged in on SteamVR client, and my avatar was still in an AFK state with my headset on, and SteamVR dashboard closed.\n\nTurning off AFK Detection in the Action Menu fixed the issue, but I wanted to enable detection. When I turned it back on, my avatar went immediately into AFK state. \n\nRelaunching VRChat doesn't seem to fix the issue at all.",
   "error": null,
@@ -55,11 +48,20 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-21T22:13:11.260Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.action-menu",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "platforms.pc.desktop",
+    "client.settings"
+  ],
   "title": "AFK Detection doesn't reset when (explained)",
   "trendingScore": 2951.4696158713627,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d04932fdd70bc5d11718c7e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T16:01:54.593382Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -888,6 +884,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-15T06:41:51.185Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In some cases, it can be possible to disable specific components to force an avatar to a specific performance level. This has in fact already been implemented with the dynamic bones limiter, and could also be implemented on many other performance rank components. In fact, many of the actual blocking actions exist today as part of the safety system.\n\nI would suggest that when an avatar is to be blocked for poor performance, it should first be evaluated to see if blocking/removing one of the following components can bring the avatar within the performance limits:\n\n* Lights\n* Dynamic bone collision checks (remove all dynamic bone colliders)\n* Dynamic bone components (disable dynamic bones, as per the existing blocking system)\n* Animators (remove animators except for the root)\n* Particle stats (remove particle systems)\n* Trail/line renderers (Remove the implicated components)\n* Cloths, cloth vertices (Remove the cloth components)\n* Physics colliders/rigidbodies (remove the implicated components)\n* Audio sources (remove the audio sources)\n\nNote also that dynamic bone colliders should be removed from stats, as the collision checks stat more accurately captures the performance impact. However, if it is to remain, it could also be handled by removing just the collision checks.",
   "error": null,
@@ -903,14 +900,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d04932fdd70bc5d11718c7e/833634963.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d04932fdd70bc5d11718c7e/276868583.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 147,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-09-30T06:28:14.295Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "[798] Prefer graceful downgrading to avatar blocking",
   "trendingScore": 2951.6899984011243,
   "urlName": "798-prefer-graceful-downgrading-to-avatar-blocking",

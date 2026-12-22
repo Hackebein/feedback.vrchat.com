@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66946f2eb5bb4d7cf18863fe",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T20:04:09.831859Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -383,6 +379,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-15T00:37:02.641Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently unchecking any of the \"Freeze Rotation Axis\" checkboxes on an Aim constraint that is marked \"Solve In Local Space\" causes the constraint to behave incredibly strangely. It would be much more helpful if the \"Solve In Local Space\" checkbox would also make the constraint evaluate the axis in local space. Currently it just seems to flip around randomly along cardinal directions, or not move at all unless all axis are \"frozen\".\n\nAlternatively, I would accept a second checkbox added to \"Evaluate axis in local space\".",
@@ -402,11 +399,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66946f2eb5bb4d7cf18863fe/1637178273.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-08-12T10:22:40.144Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[1471] VRC Constraints \"Solve In Local Space\" should also affect \"Freeze Rotation Axis\"",
   "trendingScore": 2951.369133239087,
   "updatedBy": null,

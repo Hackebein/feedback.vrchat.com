@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b0bf697c4514f2ade84271d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T20:05:23.878809Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -155,6 +151,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-28T12:31:19.390Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "adding a OnParticleCollision to the vrc trigger component could be used to detect particle collision events. \"OnParticleCollision is called when a particle hits a Collider.\"  \"This message is sent to all scripts attached to the WorldParticleCollider and to the Collider that was hit.\" this could be used to make a very simple efficient gun or trigger sound vfx when hitting something. it should be easy to implement since its using the manobehaviour.onpariclecollision class ( https://docs.unity3d.com/560/Documentation/ScriptReference/MonoBehaviour.OnParticleCollision.html ).",
   "error": null,
@@ -171,11 +168,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-05-28T12:31:19.390Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "add OnParticleCollision trigger",
   "trendingScore": 2951.697989396495,
   "urlName": "add-onparticlecollision-trigger",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c81a11c13f83e6dabfbeca4",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "avatars.dynamic-bones"
-  ],
   "aiTaggedAt": "2026-06-11T15:17:03.261182Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -2498,6 +2493,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-07T22:54:20.969Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When the optimization guidelines for public avatars were first introduced, I was quite happy. Slowly, most of the lag-inducing avatars went away, and public instances were actually playable again without having to block all avatars.\n\nAvatar cloning was the first thing to start taking that away. Suddenly, the most unoptimized avatars imaginable were inhabiting public instances once more, and I found myself having to obsessively check the stats on every avatar just to keep a steady framerate and not get sick.\n\nBut now, Community Labs essentially allows any avatar to be public at any time. This is extremely bad for performance, as the optimization bot is apparently going to be phased out. This means that extremely poorly optimized avatars can once again hit the public, and avatar authors will have zero incentive to optimize anymore.\n\nPlease consider putting in some hard optimization limits somewhere. This situation is becoming unmanageable. I have a top-tier CPU that is still struggling to keep up with the vast amount of dynamic bones.\n\nThis change is completely undoing all that the game has done for performance in the last 6 months, and makes the game near unplayable for a lot of people unless they hide *all* non-friends avatars. Please consider putting some optimization limits in somewhere.",
   "error": null,
@@ -2516,11 +2512,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c81a11c13f83e6dabfbeca4/1013185786.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 67,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-03-07T22:54:20.970Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "avatars.dynamic-bones"
+  ],
   "title": "Impose public avatar optimization guidelines",
   "trendingScore": 2951.707134938823,
   "urlName": "impose-public-avatar-optimization-guidelines",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "678c03ee02a5d1b1375d951c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:10:23.579916Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-18T19:41:34.747Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "At current, there is no method to use LODs for avatars, which is one of the primary causes of poor performance in populated instances.\n\nVRChat has implemented several workarounds to this issue, but not addressed the issue directly; developing functions such as hide by distance. Whilst this is a great feature for lower to mid spec systems, this leaves a gap for users with higher end machines or who prefer visual fidelity and sense of presence over framerate.\n\nIt is common practice within game development to use LODs on assets such as characters to save on system resources by doing the following:\n\n1. Reducing material complexity, i.e. using simpler / less fancy materials.\n\n -> As a practical example, disabling a grab pass on LOD1 and beyond.\n\n2. Reducing armature complexity to reduce the amount of physbone transforms to compute per avatar & disabling collisions.\n\n-> Another practical example of this would be a mechanical avatar using VRC constraints and physbones in tandem to obtain a certain stylistic choice could be simplified within certain LOD group ranges to reduce the amount of processing the CPU has to do.\n\n3.  Reducing the resolution of textures to reduce VRAM usage.\n\n-> Whilst VRChat already has implemented mipmap streaming, this does not reduce the amount of memory being used. An implementation VRChat could use to handle proper texture management would be if an avatar has been in a specific LOD zone for too long, it unloads the streamed mipmap texture from memory and replaces it with a lower resolution texture. The correct high resolution texture could then be put back in its place upon entering a closer zone.\n\nThere are also multiple ways in which LOD handling could be done:\n\n1. Allowing users to select a faster performing version of their avatar they have uploaded.\n\n2. Allowing multiple LODs to be uploaded into the same avatar, with the client dynamically changing to the necessary avatar.\n\n3. Automatically falling back to imposters when beyond a user-defined limit.\n\n-> This option would replace the diamonds we see with distance hiding.\n\n->-> This should not replace the diamonds we see at current, rather being an intermediary step between the full avatar being shown and hiding the avatar entirely.\n\n->-> This would also reduce the requirement of the animator being permanently loaded even if the remote user is multiple hundred meters away.\n\n-> This option would more than likely be the simplest to implement.",
@@ -50,14 +47,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/678c03ee02a5d1b1375d951c/1644033246.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/678c03ee02a5d1b1375d951c/1196784690.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-01-18T19:41:34.747Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Add support for the Unity LOD Group component OR develop an efficient equivalent for avatars",
   "trendingScore": 2969.71051335521,
   "updatedBy": null,

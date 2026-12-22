@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6797f242336a6d14b042f42b",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.controls",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-07-06T22:00:04.096770Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -331,6 +326,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-27T20:53:22.317Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Semi-often to be problematic, VRChat often steals ALL cursor input from the system and does not restore it.\n\nIt cannot be restored by killing VRChat or restarting explorer.exe either.\n\nRestarting mouse service also does not restore systems inputs.\n\nThe *only* way to restore inputs is to do a system restart.\n\nThis most often happens with Unity open in the background and occurs when alt-tabbing from VRChat. Most often occurs on world change on alt-tab.\n\nI believe this bug is problematic enough to where release should be paused until solved.\n\nLog attached.",
@@ -356,14 +352,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6797f242336a6d14b042f42b/1547597995.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6797f242336a6d14b042f42b/559519831.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-07-06T16:56:09.834Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.controls",
+    "open-beta"
+  ],
   "title": "CRITICAL [1565] VRChat steals cursor input from the system and does not restore it",
   "trendingScore": 2951.171939186508,
   "updatedBy": null,

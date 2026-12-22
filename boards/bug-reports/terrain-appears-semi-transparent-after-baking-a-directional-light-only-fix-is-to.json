@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d4ca3780c241f169a76ce3f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-13T01:57:13.316590Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,7 +35,7 @@
         "alias": "Elaborate Swordtail",
         "aliasID": "65c26ed9ed6eefce4c854ff1",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/76d584a58bbb6a2eca29ddfc76815d46.png",
+        "avatarURL": "https://canny-assets.io/images/c8929b532f616bed826fd2187547dbbe.png",
         "created": "2019-04-12T19:25:24.024Z",
         "name": "Jasper Raine",
         "serviceAccount": false,
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-08T22:34:32.649Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Because of the black terrain bug, I have been trying to use the workaround of swapping the terrain material to a custom material from the Nature/Terrain folder so that I can have both baked lighting and terrain. However, this has resulted in semi-transparent terrain (see photo where you can see trees in the distance underground). The only way I and Super Coyote ! have found to make Baked Directional Lights + Unity terrain work is by turning shadows off on the baked directional light. ",
   "error": null,
@@ -136,11 +133,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-08-22T22:45:28.506Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Terrain appears semi-transparent after baking a directional light; only fix is to turn off shadows",
   "trendingScore": 2951.6929752265214,
   "urlName": "terrain-appears-semi-transparent-after-baking-a-directional-light-only-fix-is-to",

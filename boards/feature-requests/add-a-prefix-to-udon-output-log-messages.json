@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66dc6453a428bc74f77ed941",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:22:40.893699Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-07T14:33:55.234Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Udon output log messages are currently not assigned any prefix in the output log.\n\nThis makes it possible for a malicious Udon behavior to write messages in the format of VRChat log messages which can cause issues for applications that rely on the output log to gather information.\n\nTo prevent abuse in this form giving Udon log messages a prefix like the \"[UdonBehaviour]\" prefix which is already used for Udon exceptions would be appreciated.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66dc6453a428bc74f77ed941/207901993.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-07T14:33:55.234Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add a prefix to Udon output log messages",
   "trendingScore": 2951.355265646495,
   "updatedBy": null,

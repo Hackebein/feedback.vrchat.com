@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "685e185d3d77d73533f7c92e",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T23:34:10.052172Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-27T04:04:45.893Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Something is wrong with the material inspector for the new mobile toon standard shader. The properties seem to stick if updated by anything other than the user clicking. And although they actually update, the visuals in the inspector display the old state. \n\nRepro:\n\n1. Set up a material with Mobile Toon Standard and give it some textures, change properties, etc.\n\n2. Go to the top right three dots: Reset.\n\n3. Material in scene resets, but inspector still displays the old state, as if nothing changed.\n\nThis also affects other things that change the material properties, such as material variants. Properties will not update properly and the entire UI state gets very confusing.\n\nThis is also affects 3.8.0, this is not a regression, just an overall issue with the new shader's inspector.",
@@ -96,11 +93,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/685e185d3d77d73533f7c92e/316422088.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-07-16T20:31:54.374Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK 3.8.1] Mobile Toon Standard material inspector does not update properly",
   "trendingScore": 2952.863360907676,
   "updatedBy": "5f30ecee654cd4491456a82f",

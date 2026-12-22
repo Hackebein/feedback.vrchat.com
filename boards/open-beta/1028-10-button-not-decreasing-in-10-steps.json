@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5fd1eba26c19e834491e9917",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.quick-menu",
-    "platforms.pc.steam",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T15:51:29.050743Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -162,6 +156,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-12-10T09:34:26.485Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Using the -10% button to lower someone's volume doesn't decrease it in 10% steps but in a predefined pattern:\n150, 140, 130, 115, 100, 90, 75, 55, 40, 30, 20, 10, 5\nThe +10% button increases in 10% steps just fine (other than the first 5%):\n5, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150",
   "error": null,
@@ -179,11 +174,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-12-12T11:50:32.954Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.quick-menu",
+    "platforms.pc.steam",
+    "audio.voice"
+  ],
   "title": "[1028] -10% button not decreasing in 10% steps",
   "trendingScore": 2951.6429295585317,
   "urlName": "1028-10-button-not-decreasing-in-10-steps",

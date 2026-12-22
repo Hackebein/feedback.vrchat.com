@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5c6a54f8fc08ba4a59d57785",
-  "aiCategories": [
-    "loc.loading-screen",
-    "loc.in-world",
-    "avatars.upload-performance",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-13T00:45:50.648052Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-02-18T06:47:20.703Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When loading into a world other than my set home, the loading bar inches forward in increments of .1%. This also happens with avatars. The loading bar for those, however, randomly changes numbers, and will load fully after >10 minutes, only to then cycle through other avatars the player has worn. Regularly disconnected from worlds with no warning as well.\nOften, worlds will enter a state of \"limbo\". All players move in frames, voices often stop, but no lag otherwise. Leaving and joining back does not fix. Restarting usually fixes, but temporarily.",
   "error": null,
@@ -95,11 +90,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T16:18:32.769Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.loading-screen",
+    "loc.in-world",
+    "avatars.upload-performance",
+    "platforms.cross-platform"
+  ],
   "title": "Possible Memory issue? (Slow load, Disconnects, etc)",
   "trendingScore": 2951.4527867377647,
   "urlName": "possible-memory-issue-slow-load-disconnects-etc",

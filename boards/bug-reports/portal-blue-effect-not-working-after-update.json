@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d09f23ded5ccb5167936171",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T00:43:15.822991Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-19T08:28:45.410Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This has been a small little visual issue for some updates now but I have yet to see a fix for it, after Portals were renamed, the Portal Effect broke in the code I'm assuming, I am not sure if this is gonna be removed forever or not but that little blue portal effect was quite nice for a visual when someone went through a portal instead of it being nothing ^^\nReproduce: Have 2 people in a lobby, 1 drops a portal and goes through it, the other looks at the person and they will see no effect appearing.",
   "error": null,
@@ -93,11 +90,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T20:36:13.512Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Portal \"Blue\" Effect not working after update",
   "trendingScore": 2951.4508258399474,
   "urlName": "portal-blue-effect-not-working-after-update",

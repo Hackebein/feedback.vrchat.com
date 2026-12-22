@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6678651453ac2d020f6cfb03",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T15:49:27.992539Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-23T18:10:28.469Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "According to the OSC spec, OSC addresses cannot contain spaces. \n\nVRChat parameters can, but VRChat correctly substitutes any spaces with underscores in any related OSC addresses in the avatar's config file. (e.g. the address for a parameter named `cube toggle` would be `/avatar/parameters/cube_toggle`)\n\nHowever, although OSC addresses with spaces in them are out of spec, VRChat still receives/processes messages sent to these addresses like normal. \n\nBecause VRChat still supports this, but automatically remaps these parameter names to contain underscores instead of spaces, this can become a bit of a rabbit hole to debug: Users send the message, can verify it arrives fine in VRChat through VRChat's OSC Debug view, but are then left to wonder why their parameter doesn't change value. \n\nTo reduce some of the confusion I would suggest to:\n\n1. Block any OSC messages on addresses that do not meet the OSC spec.\n\n2. Document the behaviour of VRChat sanitizing the parameter name in the `/avatar/parameters/:parameter` OSC addresses.",
@@ -52,14 +49,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6678651453ac2d020f6cfb03/1362862641.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6678651453ac2d020f6cfb03/1152012253.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-06-23T18:10:28.469Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "Block messages to OSC addresses that do not match the OSC spec",
   "trendingScore": 2951.3802718750003,
   "updatedBy": null,

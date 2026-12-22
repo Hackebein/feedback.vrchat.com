@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "672fd86487286a405f03a1d8",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.third-person"
-  ],
   "aiTaggedAt": "2026-06-13T15:43:25.421667Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-09T21:47:16.278Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The Steadycam currently smooths out the rotation of all movements including teleports.\n\nThis can cause a dizzying effect to occur when a teleport rotates the player like when Respawning.\n\nCreate an option, or just as is, to have the Steadycam jump to the current view angle when a teleport occurs. It would be especially nice if it respected the Lerp On Remote flag for teleports. Where it only creates a discontinuity when a teleport with that flag disabled occurs.\n\nExample:\n\nIn Super VR Ball, the Steadycam should smooth out the rotation while on the ball since teleporting is using Lerp On Remote. However, when a new level starts or upon respawning the Steadycam should jump to the current rotation since that was a teleport with that flag disabled.",
@@ -62,11 +59,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672fd86487286a405f03a1d8/1102822390.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-11-09T21:47:16.278Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.third-person"
+  ],
   "title": "Option to have Steadycam respect Discontinuity Teleports",
   "trendingScore": 2951.3378438525133,
   "updatedBy": null,

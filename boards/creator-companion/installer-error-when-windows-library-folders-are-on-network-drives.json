@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "628445d57316fe0b7e3e3a19",
-  "aiCategories": [
-    "loc.creator-companion",
-    "sdk.vpm"
-  ],
   "aiTaggedAt": "2026-06-10T15:34:36.992847Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-18T01:03:17.829Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This error occurs when Windows Library folders are on Network Drives, or as was said:\nIf you've moved the standard Windows folders (for example to a network share) then the installer may crash with the error \"Failed to expand shell folder constant userdocs\".\"\nThere was a work around posted:\nhttp://www.winability.com/how-to-make-elevated-programs-recognize-network-drives/\nBut this is unacceptable as it opens the drives up to security vulnerabilities.",
   "error": null,
@@ -136,14 +133,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/628445d57316fe0b7e3e3a19/1419991292.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/628445d57316fe0b7e3e3a19/1886081192.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-05-18T18:58:29.745Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.creator-companion",
+    "sdk.vpm"
+  ],
   "title": "Installer error when Windows Library Folders are on Network Drives",
   "trendingScore": 2951.5717354232806,
   "urlName": "installer-error-when-windows-library-folders-are-on-network-drives",

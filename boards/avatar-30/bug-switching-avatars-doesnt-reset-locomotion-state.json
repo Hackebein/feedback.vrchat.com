@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f084ee99e01594ca186d9cc",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T13:52:25.269848Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -93,6 +89,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-10T11:20:09.880Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Toggling on an animation state that disables locomotion in avatars 3.0 and then switching to another avatar will not reset the locomotion state. If, for example, you switch to an old 2.0 avatar, you will be stuck unless you switch to an avatar that enables locomotion again.",
   "error": null,
@@ -110,11 +107,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-07-10T11:20:09.880Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "[BUG] Switching avatars doesn't reset locomotion state",
   "trendingScore": 2951.4333483035716,
   "urlName": "bug-switching-avatars-doesnt-reset-locomotion-state",

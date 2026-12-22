@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "685c969a21d6e863842ad7a7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-10T15:49:18.070424Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-26T00:38:50.439Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have some avatars that do not play well with the imposter system. They will generate an invisible imposter or one that looks completely destroyed looking.\n\nThis happens because they have very large meshes on them, however they are not active when the avatar is in a normal default state. This makes the actual avatar appear tiny in the avatar preview, and it seems to completely break imposter generation for it.\n\nIf the unity imposter component had an option to only include X meshes in generation, or exclude X meshes, this would be a viable fix for these niche situations. Especially now that the old fallback avatar system is getting phased out, something like this is needed. Thank you.",
@@ -56,14 +53,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/685c969a21d6e863842ad7a7/1885700677.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/685c969a21d6e863842ad7a7/670648177.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-06-26T00:38:50.439Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.impostors"
+  ],
   "title": "Please improve the VRC Imposter unity component so we can exclude meshes entirely",
   "trendingScore": 2971.098299831441,
   "updatedBy": null,

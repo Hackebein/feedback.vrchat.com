@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64aab15d45ef8409a2f20dc5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T22:33:40.907264Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -247,6 +243,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-09T13:08:45.194Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If you perform an overflow operation on a variable of type integer, an error occurs.\n\nIt is nonsense to use Mathf.Repeat every time to avoid it.\n\nTry chath and unchecked are both blocked, which is inconvenient.\n\nThe code and error message to be reproduced are as follows\n\n```\n\nbyte test = 255;\n\ntest += 1;\n\n```\n\n```\n\nValue was either too large or too small for an unsigned byte.\n\n```",
@@ -266,11 +263,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64aab15d45ef8409a2f20dc5/630592894.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-07-09T13:08:45.194Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Allow variable overflow",
   "trendingScore": 2951.456870024802,
   "updatedBy": "62cbec9fb806110baae1748f",
@@ -301,7 +303,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,

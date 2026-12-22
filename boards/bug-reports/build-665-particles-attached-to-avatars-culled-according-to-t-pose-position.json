@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c0a36142aa2c64a34786988",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T16:00:03.020583Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -182,6 +178,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-07T08:57:56.092Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I noticed that as of the engine update particle occlusion works differently. Say for example you've got some particles attached to your hand. If you hold your hand out in front of you, the particles will disappear. If you look towards where the particles are when your avatar is in T-Pose, the particles will re-appear. I'm guessing this has to do with the dynamic occlusion new to 2017. If at all possible please change the occlusion behavior of particle systems so the occlusion bounds are calculated after the IK moves them instead of before.",
   "error": null,
@@ -199,11 +196,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c0a36142aa2c64a34786988/1503076915.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 26,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2018-12-10T04:05:11.758Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "[build 665] Particles Attached to Avatars Culled According to T-Pose Position.",
   "trendingScore": 2952.5936568993257,
   "urlName": "build-665-particles-attached-to-avatars-culled-according-to-t-pose-position",

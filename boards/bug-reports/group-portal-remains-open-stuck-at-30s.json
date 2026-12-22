@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63a80b7ef6258344ffc9dde6",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-11T10:02:57.189607Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-25T08:36:14.615Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Relevant canny: https://feedback.vrchat.com/bug-reports/p/202222p2c-secure-portals-dont-count-down-when-instance-master-gets-transferred-t\n\nWhen a group portal gets dropped, and then instance master gets transferred to someone who doesn't have permission to see the portal (e.g., they're not in the group) the timer stays at 30s and the portal remains opens because their client cannot see the portal and thus doesn't have the responsibility of counting it down.",
   "error": null,
@@ -96,11 +93,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-01-17T18:41:07.483Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Group Portal remains open, stuck at 30s",
   "trendingScore": 2951.4877105621695,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6192e611bb61ca26b9df7dc4",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-15T19:29:58.580355Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-15T22:58:25.346Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The VRChat camera is quite dark by default, which can make them look a bit lame in comparison to real concert shots (see image 1). This has a significant negative impact on how the game is perceived by non-users, who don't know how different the experience is with a headset on.\n\nThis might seem like an unfair comparison, but fortunately most of this is just due to lack of exposure control! There is plenty of data in the darks that can be brought out simply by adjusting the curves (see image 2).\nAny method that doesn't simply add values to the brightness of all pixels linearly will be a big improvement! Modern photo editing apps use rather sophisticated proprietary methods behind their \"brightness\" and \"contrast\" sliders. A simple writeup on the math behind it can be found here: https://www.cambridgeincolour.com/tutorials/photoshop-curves.htm\n\nImplementing curves like this as a contrast slider is relatively simple and will make a big difference in how the game is presented to the general public! A simple brightness slider to adjust the gamma would give most users complete control over their photos without having to use a photo editing application.",
   "error": null,
@@ -236,11 +233,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6192e611bb61ca26b9df7dc4/579315236.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 123,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-11-15T22:58:25.346Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Implement Brightness/Contrast Controls in the VRC Camera (w/ example functions)",
   "trendingScore": 2951.595862278439,
   "urlName": "implement-brightnesscontrast-controls-in-the-vrc-camera-w-example-functions",

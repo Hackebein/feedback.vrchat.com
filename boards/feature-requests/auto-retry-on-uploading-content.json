@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "611d3eaf6634555e13a56980",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:45:58.214705Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-18T17:09:03.442Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When uploading through SDK, if it fails, it only logs on the Unity console, and the progress bar just stucks in place. I'd appreciate if I can select or automatically retry on upload failure, because uploading is sometimes unstable for me, I could spend an hour repeatingly building an avatar and try to pass the upload process.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-08-18T17:09:03.442Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Auto retry on uploading content",
   "trendingScore": 2951.6092367741403,
   "urlName": "auto-retry-on-uploading-content",

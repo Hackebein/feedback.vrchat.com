@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "651f66d12f75d098f6d97be4",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T01:26:07.317864Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-06T01:45:53.324Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open VRChat\n\n2. Go to a heavy world. By that I mean, for example, open-world worlds or worlds that would take a while to initialize. These worlds always took longer than usual to load, but they still worked perfectly fine after loading in in previous builds of VRChat.\n\n3. The world will try to initialize, but after a while there will be a black screen for a split second and you'll be sent to your home world with the message \"You were sent home because you ran out of memory\". If the black screen does not occur, you will instead get \"VRChat is not responding\", \"Cannot join instance\", or \"Your connection to VRChat timed out\" eventually.\n\nPS: I've seen many people mention having these issues in general, so it might not be isolated to heavy/large worlds.",
@@ -139,11 +135,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651f66d12f75d098f6d97be4/1296606398.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-06T01:45:53.324Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "client.settings"
+  ],
   "title": "Severe instability and memory usage issues when joining heavy/large worlds",
   "trendingScore": 2951.433015568783,
   "updatedBy": null,

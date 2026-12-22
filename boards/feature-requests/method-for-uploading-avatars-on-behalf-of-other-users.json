@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "618ab9360320c20df33c9b83",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.website",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T21:04:52.901373Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-09T18:08:54.394Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This will be useful for commissioned avatars.\nCurrently, the only way for an artist or avatar maker to upload an avatar to a customer is to either give them the full unity project, or ask for their VRChat credentials.  The latter is obviously risky and advised against by the VRChat team.\nAn \"upload to other User\" option would solve this nicely.  The creator would set the option, type in the username of the recipient, and it would then go into pending for said user.  The user can then either approve or deny the upload.\nFor security, this system would be set to auto-deny by default, and require turning on from the VRChat website.",
   "error": null,
@@ -96,11 +91,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/618ab9360320c20df33c9b83/43494790.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-11-09T18:08:54.394Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.website",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Method for uploading avatars on behalf of other users",
   "trendingScore": 2951.597498470569,
   "urlName": "method-for-uploading-avatars-on-behalf-of-other-users",

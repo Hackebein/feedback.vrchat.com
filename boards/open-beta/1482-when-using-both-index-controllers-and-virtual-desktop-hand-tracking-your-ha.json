@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66a9bba0ef492399e2e90818",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T20:07:46.618082Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -132,6 +127,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-31T04:20:48.605Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Repro steps:\n\n1. Use OpenVR-SpaceCalibrator to run both index controllers (lighthouse) drivers (with vive or tundra trackers) and Virtual Desktop/quest drivers at the same time.\n\n2. In VRChat, try to calibrate FBT with the index controllers turned on\n\nIf you do this, your hand tracking points will be recognized as trackers and bound to arbitrary points on your avatar (e.g. shoulders). As a workaround, turning off the index controllers before calibrating avoids the issue.\n\nAs an aside, I'm not sure how well supported this dual-controller setup is. That being said, this is the only major problem I've found with it so far - it's very convenient to be able to switch between hand tracking when I want expressiveness and index controllers when I want to use XSOverlay or manipulate menus. So it'd be nice to be able to do something about this one minor issue.",
@@ -151,11 +147,17 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-08-20T23:23:35.428Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "[1482] When using both index controllers and Virtual Desktop hand tracking, your hands are recognized as trackers during FBT calibration",
   "trendingScore": 2951.363308338294,
   "updatedBy": null,

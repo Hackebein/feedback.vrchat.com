@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5a495f121c715f265bada9ac",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.loading-screen",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-13T01:41:13.282371Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -221,6 +216,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-12-31T22:05:06.260Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Unable to get past first loading screen, all firewalls disabled.  Log file below:\n\n[Log:12/31/2017 3:11:52 PM] VRChat 0.12.0p3:419:Release, Steam WindowsPlayer\n\n\n[Warning:12/31/2017 3:11:52 PM] DontDestroyOnLoad only work for root GameObjects or components on root GameObjects.\n\n\n\n[Log:12/31/2017 3:11:52 PM] SteamVR_GameView is deprecated in Unity 5.4 - REMOVING\n\n\n[Log:12/31/2017 3:11:52 PM] SteamVR_CameraFlip is deprecated in Unity 5.4 - REMOVING\n\n\n[Log:12/31/2017 3:11:52 PM] <color=yellow>ManageGameFlow waiting for UI Manager</color>\n\n\n[Log:12/31/2017 3:11:53 PM] Fetching fresh config\n\n\n[Warning:12/31/2017 3:11:54 PM] The referenced script on this Behaviour (Game Object 'BlueprintDetailsPopup') is missing!\n\n\n\n[Log:12/31/2017 3:11:54 PM] <color=yellow>ManageGameFlow get remote config and default blueprints</color>\n\n\n[Log:12/31/2017 3:11:54 PM] Fetching fresh config\n\n\n[Log:12/31/2017 3:11:54 PM] <color=yellow>ManageGameFlow connecting to online servers</color>\n\n\n[Log:12/31/2017 3:11:54 PM] <color=red>Connecting to Photon</color>\n\n\n[Warning:12/31/2017 3:11:54 PM] Using server url: Release_server_419\n\n\n[Log:12/31/2017 3:11:54 PM] <color=red>Attempting region us</color>\n\n\n[Log:12/31/2017 3:11:54 PM] Fetching fresh config\n\n\n[Log:12/31/2017 3:11:54 PM] VRCInputProcessorVive: using vive controllers = False\n\n\n[Log:12/31/2017 3:11:54 PM] VRCInputProcessorTouch: using touch controller = False\n\n\n[Log:12/31/2017 3:11:54 PM] Current Date and Time is: 12/31/2017 9:11:57 PM Utc, sync took 0.0957218s\n\n\n[Log:12/31/2017 3:11:57 PM] <color=grey>OnConnectedToPhoton</color>\n\n\n[Log:12/31/2017 3:11:57 PM] <color=grey>OnConnectedToMaster</color>\n\n\n[Log:12/31/2017 3:11:57 PM] Connect to master\n\n\n[Log:12/31/2017 3:12:01 PM] <color=yellow>ManageGameFlow waiting for remote config</color>\n\n\n[Log:12/31/2017 3:12:08 PM] [825] Request Finished with Error! The authentication or decryption has failed.\n  at Mono.Security.Protocol.Tls.SslStreamBase.AsyncHandshakeCallback (IAsyncResult asyncResult) [0x00000] in <filename unknown>:0 \n\n\n[Log:12/31/2017 3:12:08 PM] [825] Retrying request (1)\n\n\n[Log:12/31/2017 3:12:09 PM] [665] Request Finished with Error! The authentication or decryption has failed.\n  at Mono.Security.Protocol.Tls.SslStreamBase.AsyncHandshakeCallback (IAsyncResult asyncResult) [0x00000] in <filename unknown>:0 \n\n\n[Log:12/31/2017 3:12:09 PM] [665] Retrying request (1)\n\n\n[Log:12/31/2017 3:12:09 PM] [225] Request Finished with Error! The authentication or decryption has failed.\n  at Mono.Security.Protocol.Tls.SslStreamBase.AsyncHandshakeCallback (IAsyncResult asyncResult) [0x00000] in <filename unknown>:0 \n\n\n[Log:12/31/2017 3:12:09 PM] [225] Retrying request (1)\n\n\n[Log:12/31/2017 3:12:23 PM] [825] Request Finished with Error! The authentication or decryption has failed.\n  at Mono.Security.Protocol.Tls.SslStreamBase.AsyncHandshakeCallback (IAsyncResult asyncResult) [0x00000] in <filename unknown>:0 \n\n\n[Log:12/31/2017 3:12:23 PM] [825] Out of retries, reporting error\n\n\n[Log:12/31/2017 3:12:23 PM] Could not fetch fresh config file. Using cached if available.\n\n\n[Log:12/31/2017 3:12:24 PM] [665] Request Finished with Error! The authentication or decryption has failed.\n  at Mono.Security.Protocol.Tls.SslStreamBase.AsyncHandshakeCallback (IAsyncResult asyncResult) [0x00000] in <filename unknown>:0 \n\n\n[Log:12/31/2017 3:12:24 PM] [665] Out of retries, reporting error\n\n\n[Log:12/31/2017 3:12:24 PM] Could not fetch fresh config file. Using cached if available.\n\n\n[Log:12/31/2017 3:12:24 PM] Failed to get RemoteConfig!\n\n\n[Log:12/31/2017 3:12:24 PM] SetConnectErrorState True\n\n\n[Log:12/31/2017 3:12:24 PM] [225] Request Finished with Error! The authentication or decryption has failed.\n  at Mono.Security.Protocol.Tls.SslStreamBase.AsyncHandshakeCallback (IAsyncResult asyncResult) [0x00000] in <filename unknown>:0 \n\n\n[Log:12/31/2017 3:12:24 PM] [225] Out of retries, reporting error\n\n\n[Log:12/31/2017 3:12:24 PM] Could not fetch fresh config file. Using cached if available.\n\n\n[Error:12/31/2017 3:12:24 PM] Photon connection state ConnectedToMaster\n   at VRCFlowManager.CheckForConnectionRetry()\n   at VRCFlowManager+<WaitForOnlineData>c__Iterator5.MoveNext()\n   at UnityEngine.SetupCoroutine.InvokeMoveNext(IEnumerator enumerator, IntPtr returnValueAddress)\n\n\n[Log:12/31/2017 3:12:24 PM] CheckForConnectionRetry - resetting flow\n\n\n[Log:12/31/2017 3:12:24 PM] SetConnectErrorState False\n\n\n[Log:12/31/2017 3:12:24 PM] <color=red>Resetting game flow</color>\n\n\n[Log:12/31/2017 3:12:24 PM] <color=yellow>ManageGameFlow waiting for UI Manager</color>\n\n\n[Log:12/31/2017 3:12:24 PM] <color=yellow>ManageGameFlow get remote config and default blueprints</color>\n\n\n[Log:12/31/2017 3:12:24 PM] Fetching fresh config\n\n\n[Log:12/31/2017 3:12:24 PM] <color=yellow>ManageGameFlow connecting to online servers</color>\n\n\n[Log:12/31/2017 3:12:24 PM] <color=red>Connecting to Photon</color>\n\n\n[Log:12/31/2017 3:12:24 PM] Fetching fresh config\n\n\n[Log:12/31/2017 3:12:24 PM] <color=grey>OnDisconnectedFromPhoton</color>\n\n\n[Log:12/31/2017 3:12:24 PM] Disconnected from Photon\n\n\n[Log:12/31/2017 3:12:24 PM] Current Date and Time is: 12/31/2017 9:12:27 PM Utc, sync took 0.0705231s\n\n\n[Log:12/31/2017 3:12:25 PM] Fetching fresh config",
   "error": null,
@@ -238,11 +234,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a495f121c715f265bada9ac/472941872.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-08-12T09:04:03.301Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.loading-screen",
+    "platforms.pc.steam"
+  ],
   "title": "SSL error when launching game.",
   "trendingScore": 2951.015236474868,
   "urlName": "ssl-error-when-launching-game",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "665b39eaba4c38901b7d6d7a",
-  "aiCategories": [
-    "loc.in-world",
-    "social.instances",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-13T11:43:04.954148Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-01T15:10:34.229Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, votekicks have several issues or abilities to be expanded:\n\n1: In a large instance, if a votekick starts, it will rarely pass because most people do not know the reasoning for it. Allowing an advanced votekick system wherein you can submit a message/reason for starting a votekick with possibly pre-set reasons [I see it used as a simple attack for personal reasons very rarely, but it does happen] and also the ability to opt-in on being shown who is starting it to everyone, by the votekicker's request would benefit it as well.\n\n2: Votekicks still have an issue where they simply do not function as intended. Perhaps expanding instance moderator tools to anonymously track who voted yes, no, or abstained from the voting would be helpful in this case so if it fails, the moderator could step in. Heck, a Moderator separate tab/Hud would be amazing in general.\n\n3: Votekicks will not appear if you have the user blocked (ie if they're a malicious client user, wherein you'd vote yes), as far as I know these abstaining are automatically counted as a no, which isn't a good or intended solution. Users should still be able to decide on votekicks for people they have blocked, even if it's overwhelmingly going to be yes. \n\n4: Votekicks not appearing for people who freshly joined an instance will also interfere with votekicks and count as an abstain, which is arguably a no. If an event has an influx of griefers and there's only votekicks being relied on, this can quickly become an overwhelming problem because of how many forced no votes there end up being.\n\nI think a few of these would be handled by implementing a moderator hud for instance moderators/creators.",
@@ -98,11 +94,17 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-06-01T15:10:34.229Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.instances",
+    "moderation.safety-system"
+  ],
   "title": "Expanded votekick system",
   "trendingScore": 2951.384266649706,
   "updatedBy": null,

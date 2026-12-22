@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60bbb31e5583996f3d045e31",
-  "aiCategories": [
-    "loc.website",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T13:44:48.634410Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-05T17:23:42.573Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Open https://docs.vrchat.com/docs/animator-parameters#parameters\nIn the table, the description of \"Seated\" parameter is \"True if player in station\", and the description of \"InStation\" parameter is \"Returns true if the user is in a station, false if not\"\nObserved:\n- The description of both parameters are similar\nExpected:\n- The description of both parameters should have a clear indication of the difference in function between these two parameters",
   "error": null,
@@ -100,11 +97,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-06-05T17:23:42.573Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "avatars.descriptor"
+  ],
   "title": "Animator Parameter documentation does not indicate the difference between Seated and InStation",
   "trendingScore": 2951.4747045469576,
   "urlName": "animator-parameter-documentation-does-not-indicate-the-difference-between-seated",

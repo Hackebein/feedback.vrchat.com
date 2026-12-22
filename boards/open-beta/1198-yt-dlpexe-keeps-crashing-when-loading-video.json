@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62860af7db94850b7a81fc26",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-10T16:11:25.091144Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -254,6 +250,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-19T09:16:39.699Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Everytime I load a map where there's a video/streamer loader, the .exe which makes that connection keeps crashing. \nI have W7 x64, I used the map \"MOVIE & CHILL\" to test it.\nOutput log:  https://pastebin.com/K3fVEsig\n\nPS. It doesn't load YouTube videos too.\nPS2. If you try to run yt-dlp.exe through cmd it shows python library error.\nPD3. I downloaded the yt-dlp.exe from github and it runs on cmd. So the actual version crashes somehow.",
   "error": null,
@@ -274,11 +271,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-05-26T23:21:56.204Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video"
+  ],
   "title": "[1198] yt-dlp.exe keeps crashing when loading video",
   "trendingScore": 2951.569910383598,
   "urlName": "1198-yt-dlpexe-keeps-crashing-when-loading-video",

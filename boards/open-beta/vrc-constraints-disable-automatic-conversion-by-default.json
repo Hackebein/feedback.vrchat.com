@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66a22495560058ed501f8c86",
-  "aiCategories": [
-    "loc.pc-client",
-    "open-beta",
-    "avatars.dynamics",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T13:48:41.161485Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -621,6 +615,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-25T10:10:29.414Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In the ongoing open beta test, the automatic conversion from Unity Constraint to VRC Constraint is enabled by default.\n\nHowever, as you can see from the Open Beta Board, there are still many assets that break due to behavioral differences when converting automatically. (e.g., VirtualLens2 by me and Camera Path by DX.)\n\nAs an asset developer, I intend to provide updates that support VRC Constraint as soon as possible, but reflecting these updates will require users to re-upload their avatars. Therefore, it will take some time for the updated versions to become widespread.\n\nCould you please keep the automatic conversion disabled by default until sufficient compatibility can be ensured or until some time has passed?",
@@ -637,14 +632,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66a22495560058ed501f8c86/486830877.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66a22495560058ed501f8c86/638975049.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 58,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-08-07T21:26:21.694Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "open-beta",
+    "avatars.dynamics",
+    "sdk.vrcsdk"
+  ],
   "title": "[VRC Constraints] Disable automatic conversion by default",
   "trendingScore": 2951.3675099785055,
   "updatedBy": null,

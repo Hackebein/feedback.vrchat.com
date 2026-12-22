@@ -1,10 +1,5 @@
 {
   "_id": "68ef697fcd520f0fbdcdac2b",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-13T18:31:23.111379Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-15T09:29:35.302Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, avatar culling is performed based on the download size and uncompressed size, but even with a download size of around 50MB, avatars that would have a significant negative impact on the actual frame rate, such as\n\nmore than 1,000,000 polygons\n\nmore than 100 Physbone components\n\n500MB of texture memory\n\nwill not be culled.\n\nTherefore, I would like to see a feature added to cull based on polygon count, number of Physbone components, and texture memory size.\n\nAlso, when culling based on Physbone component count, I would like a setting that disables physics calculations only, rather than imposter display, like in the old days when DynamicBone was used.",
@@ -53,11 +49,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68ef697fcd520f0fbdcdac2b/1639926148.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-10-15T09:29:35.302Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "avatars.impostors"
+  ],
   "title": "Request for adding avatar culling features",
   "trendingScore": 2951.251982060268,
   "updatedBy": null,

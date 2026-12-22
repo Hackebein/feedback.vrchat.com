@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5fb4d1a7cbc50d6bb95d84cb",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-15T05:56:28.563549Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +118,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-18T07:47:51.458Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Colliders are currently copied to the mirror clone of your avatar, and they cause problems with animations that use physics. Please set a parameter for the FX controller that runs in the mirror, so animators can disable mirror colliders as needed.",
   "error": null,
@@ -141,11 +137,17 @@
   "ogImageURL": "https://canny.io/images/og/58c62e995865713647a7115d/posts/5fb4d1a7cbc50d6bb95d84cb/79365995.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 53,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-11-18T07:47:51.458Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics",
+    "avatars.expressions"
+  ],
   "title": "IsMirror parameter",
   "trendingScore": 2951.642959395912,
   "urlName": "ismirror-parameter",

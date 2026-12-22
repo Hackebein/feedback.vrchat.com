@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "675a64d083d004819251541a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T01:56:42.183887Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -87,6 +83,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-12T04:21:36.150Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Make an Avatar with 256 non-local contact receivers or senders add a local contact receiver build will fail \"Error saying too many contacts 257\" despite it local receivers not being added to \"performance rank\" in SDK and Client. I don't know if it's me or a hard limit or something overlooked. My perspective should be like non-synced local parameters where they shouldn't count to limits since its local only. If it's intentional then maybe this could be a good feature request.",
@@ -103,14 +100,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/675a64d083d004819251541a/1919476542.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/675a64d083d004819251541a/1050646294.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-12-17T10:36:19.997Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[Avatar SDK 3.7.5] Contact Limit Build Failure",
   "trendingScore": 2951.326450701058,
   "updatedBy": "64c676cecf63f90945dec76f",

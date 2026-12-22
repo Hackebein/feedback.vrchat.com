@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61577da121d95b0ef1d77540",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-08-13T22:09:45.893417Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-01T21:29:05.585Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently float and int parameters are hard-set as 8 bit parameters... This is fine for people who don't need a lot of parameters... but it uses more bit space than what is needed most of the time (as you will rarely see anyone use even close to 255 seperate values for every interger) and the radial float puppet does not allow going into the negatives despite it being synced. I think that allowing the user to use lower bit-rate floats or ints with the limiting factor being less precision, also for floats not allowing to go below 0, Example situation: Someone makes a radial float puppet that doesn't require a lot of precision, instead of using 8 bits with half of the range being unused due to a negative being involved, use only a 6 bit float that ranges from 0-1, which is still precise enough for most cases, and some cases can use only 4 bits if they need more room. (4 bits = 16 int limit, a single 0-1 float at 4 bits is a 0.0625 increment, this is still enough for most radial puppets)",
   "error": null,
@@ -233,11 +230,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/61577da121d95b0ef1d77540/94622977.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 68,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-10-01T21:29:05.585Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "[FEEDBACK] Allow user specified bitrates on float/int parameters",
   "trendingScore": 2963.0353832589103,
   "urlName": "feedback-allow-user-specified-bitrates-on-floatint-parameters",
@@ -322,7 +324,7 @@
       "alias": "Mauve Wallaby",
       "aliasID": "65c26da3ed6eefce4c4d0948",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/94a915c8334d43fdd87c6889ef7e60df.png",
+      "avatarURL": "https://canny-assets.io/images/6f68db0703307801a1fc60e7855edd78.png",
       "companies": [],
       "name": "ironicsoap",
       "urlName": null,
@@ -366,7 +368,7 @@
       "alias": "Binding Cricket",
       "aliasID": "65c28339ed6eefce4cc2dcf3",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1073f79e016fa25d4a0331ec2205102d.png",
+      "avatarURL": "https://canny-assets.io/images/d98f83fb10eb70ad3168cdc7d9ddbce7.png",
       "companies": [],
       "name": "Avislime",
       "urlName": null,
@@ -465,7 +467,7 @@
       "alias": "Quinacridone magenta Amphibian",
       "aliasID": "67114f750f7e723d6eff2aa8",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/8a070515b1e045d974de715952040cbf.png",
+      "avatarURL": "https://canny-assets.io/images/a7e1b6be3383ab7666a042f837a38b67.png",
       "companies": [],
       "name": "橘花【きつか】",
       "urlName": null,

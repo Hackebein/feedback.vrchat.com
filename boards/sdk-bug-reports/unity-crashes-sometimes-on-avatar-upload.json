@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e304ac5baf41a60d63685bf",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T22:10:15.521314Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-01-28T14:52:53.645Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Unity just crashes sometimes after pressing on \"Upload\" on the game page when i want to update my avatar. Some of my friends has the same anomaly too.\nUnity: 2017.4.28f1 Personal\nSDK: 2019.09.18 12.05\n\nEdit: Looks like its happening when start building, and i open/reopen/maximize some other window, like firefox, and when the build is done i go back to unity, but when i press on upload its crash. (happens at the Optimizing file step)\n\nEdit2: Also if i click on upload before the picture load unity is just freeze.\n\nEdit3: If you uncheck the Futureproof uploading in the sdk, it disappears.",
   "error": null,
@@ -52,11 +48,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e304ac5baf41a60d63685bf/210963478.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-01-28T14:52:53.645Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Unity crashes sometimes on avatar upload",
   "trendingScore": 2951.682615740741,
   "urlName": "unity-crashes-sometimes-on-avatar-upload",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63debcc3d0fbef5c7b7cc575",
-  "aiCategories": [
-    "loc.in-world",
-    "audio"
-  ],
   "aiTaggedAt": "2026-06-10T15:20:39.980897Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Lime Blackbird",
     "aliasID": "65c71266ed6eefce4c2cefb3",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/e766bca2eea3691d7b7bfe22d43b01cd.png",
+    "avatarURL": "https://canny-assets.io/images/a39a4e293fb5056a420cff1f14ceb94e.png",
     "created": "2022-07-30T02:01:40.262Z",
     "name": "Talos 0",
     "serviceAccount": false,
@@ -1215,6 +1211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-04T20:14:59.798Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I have measured the volume levels at different slider levels and they are showing clear linear rather then logarithmic behavior.\n\nMethodology: I am using a QSYS 110F, a professional audio processor with a USB sound card interface directly to my computer. The computer audio output was 'wired' to a RMS audio meter set to 1s averaging. Within the world I put a pink noise YouTube video with the player and all sliders and system volume set to %100. \n\nAt %100 I got a reading of -3dBFS\n\nAt %50 I got a reading of -9dBFS\n\nAt %25 I got a reading of -15dBFS\n\nat %10 I got a reading of -23dBFS\n\nThe world volume slider exhibits similar behavior.\n\nThis matches exactly with what would be expected with a linear scale and not a logarithmic one.\n\nThis is an interface problem for a few reasons. Firstly, this means that low levels are only a relatively small decrease in volume. -20dB is not a very significant reduction in preserved loudness despite being only 1/10 volume level. Secondly, this means that the perceived volume change per % will be different at different positions of the audio slider. For example, going from %50 to %100 and %5 to %10 are both a 6dB change. This will make the changes at the top of the scale seem very minor, while the bottom of the scale will sound significant.",
   "error": null,
@@ -1233,11 +1230,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63debcc3d0fbef5c7b7cc575/888321687.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 44,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-02-08T00:49:29.962Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio"
+  ],
   "title": "Audio sliders are behaving in a liniar rather then logarithmic way.",
   "trendingScore": 2951.4838721974206,
   "urlName": "audio-sliders-are-behaving-in-a-liniar-rather-then-logarithmic-way",

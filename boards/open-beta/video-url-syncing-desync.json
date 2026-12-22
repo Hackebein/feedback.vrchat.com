@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5f5bad9880ad947c5c57bb71",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "worlds.video",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T01:55:17.562900Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-11T17:02:16.606Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "this is most likely more of a networking issue. \nwhen switching users ownership a few of the ondeserialized events will have a old url being received instead of the new owners url.\n it feels like a few of the deserialized events that the user was receiving when taking ownership is being processed later after they loose ownership, instead of having then discarded.\nis reproducible here: https://vrchat.com/home/world/wrld_0c0b7b2c-b76e-4ae1-a2b3-7c2ae77784fc  \nhave the master put in a url(loads fine). have a second user load a new url(loads fine). then when the master loads a new url again, the second user will receive the first url for a second then start receiving the new url.\ndue to trying to load the url as it changes this will cause problems for alot of users. it will start to load the old url and as its loading the new url has arrived and tries to switch to it. but since the first url isnt done loading nothing will happen trying to load the new url.",
   "error": null,
@@ -95,11 +90,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-31T22:50:40.276Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "worlds.video",
+    "sdk.udon"
+  ],
   "title": "video url syncing desync.",
   "trendingScore": 2951.636479206349,
   "urlName": "video-url-syncing-desync",

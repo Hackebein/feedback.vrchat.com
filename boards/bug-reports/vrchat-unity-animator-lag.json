@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67a7dc67ff49d47d683476b1",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-11T21:43:45.697468Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -358,6 +354,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-08T22:36:23.240Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The number of animation layers heavily affects performance due to unnecessary inverse kinematic calculations. Even blank animation layers with zero weight in the FX layer can trigger this behavior.\n\nThe offender is seen in the profiler as Animators.IKAndTwistBoneJob. It runs as many times as the currently loaded animation controller with the largest number of layers. Although the individual run time is small, they very quickly add up. Slower CPUs seem to be more adversely affected by this. The time taken by these extraneous calculations quickly grows larger than all normal animator activity.\n\nThis behavior only happens on animators that have a unity avatar/armature. When that is removed, this behavior goes away and the number of layers ceases to be a significant cause of lag. Most FX layers do not have any interaction with the armature, so it is likely that this behavior can be fixed for almost all FX layers. However from debugging the unity editor in visual studio, it appears the this happens in a native unity function named Animator::UpdateAvatars.\n\nIt is likely that in most if not all cases, these calculations are completely wasted on FX layers and provide no benefit at all while consuming significant amounts of main thread time. Somehow these calculations need to be only run for layers that require them.\n\nAdditionally providing a way to get parameters in sub animators would allow logic to be moved out of the main animator completely sidestepping this problem. They would not have a unity avatar associated with them, so this problem would not occur. It would also allow completely disabling animators when not in use.\n\nPlease attempt to find a way to prevent this behavior or consider convincing your Unity contacts to implement a fix. This seems to be one of the largest contributors to animator lag.\n\nI have a full write-up with more profiler images and further explanations.\n\nhttps://docs.google.com/document/d/1SpG7O30O0Cb5tQCEgRro8BixO0lRkrlV2o9Cbq-rzJU",
@@ -377,14 +374,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67a7dc67ff49d47d683476b1/1454209571.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67a7dc67ff49d47d683476b1/864829687.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 134,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-06-03T15:28:09.001Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "VRChat Unity Animator Lag",
   "trendingScore": 2951.2048051740776,
   "updatedBy": null,

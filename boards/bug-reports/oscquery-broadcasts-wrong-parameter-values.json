@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "667331143a5df569b79c13dd",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-13T00:20:00.071519Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -223,6 +219,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-19T19:27:16.718Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I reported this issue here on GitHub: https://github.com/vrchat-community/vrc-oscquery-lib/issues/61\n\nBut I am making a Canny post about it as well, because it's a big issue.\n\nParameter values that do not change after avatar initialization, get broadcasted through OSCQuery with false / 0 values. This affect ALL parameter types.\n\nIn one of the attached images, it can be seen that I have 4 bool parameters on an avatar.\n\n1 is set to false, the rest are set to true.\n\nI made a new layer in the FX controller, where the starting state is an empty animation with no keyframes. This transitions to another state with an exit time of 1, so this means that it will get there after 1 second.\n\nOn that second state, I use a parameter driver to turn \"value1\" to \"True\"\n\nIf I select this avatar in the game, then only \"value1\" will appear as \"True\", when checked through OSCQuery.\n\nAll the other values will remain \"False\", despite them having a default value of \"True\".\n\nHere is the public avatar in question, where this issue can be seen: https://vrchat.com/home/avatar/avtr_d33cfc49-a608-4e93-9290-400c4e4976a1",
@@ -243,14 +240,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/667331143a5df569b79c13dd/1708867330.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/667331143a5df569b79c13dd/1099924818.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-07-11T16:46:30.893Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "OSCQuery broadcasts wrong parameter values",
   "trendingScore": 2951.3773994857806,
   "updatedBy": null,

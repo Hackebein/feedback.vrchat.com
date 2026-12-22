@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67b18b344539d5e7dd2bee68",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-07-09T22:55:43.384893Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -168,6 +164,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-16T06:52:36.657Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Some names of new tabs in some languages (esp Russian) made of two words.\n\nAnd those two-words tabs are shown in single line, leaving large padding on top and bottom, but pretty small on the sides.\n\n**Maybe it would be prettier to make it two-liner with small inter-line interval?**\n\nUnfortunately, we cannot just put \"new line\" character there on Crowdin, as those string shared across different places in UI, where \"\\n\" should not be used.\n\nSo, we need another, splitted instance of the string on Crowdin to implement this.\n\nIn French there is already two lines, but it has pretty large interval, overlapping with logo.",
@@ -190,11 +187,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67b18b344539d5e7dd2bee68/2070760381.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:59:28.001Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "[1583] Better implementation of two-line strings on new tabs",
   "trendingScore": 2951.1633693353174,
   "updatedBy": null,

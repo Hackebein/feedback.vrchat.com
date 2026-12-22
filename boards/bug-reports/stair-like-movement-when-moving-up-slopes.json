@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "618a55f04c30e8504850bf27",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T01:41:14.980602Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -211,6 +207,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-09T11:05:20.941Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat build: 1149\nWhen moving up slopes, the view does not smoothly move up, but instead moves up in discrete steps like when walking up a mesh collider shaped like a staircase. This is particularly noticeable in VR.\nTo reproduce:\n1. Go to the wall with the night/daytime options in the VRChat Home world and climb on top\n2. Move up the slope slowly (in desktop, use prone)\n3. Notice stair-like vertical movement\nThis only happens when moving up slopes, and not down. Some of the slopes in the VRChat Home (like the one near spawn) do not exhibit this behavior - maybe this only affects mesh colliders and not rotated box colliders.",
   "error": null,
@@ -231,11 +228,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-02T19:26:38.146Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "Stair-like movement when moving up slopes",
   "trendingScore": 2951.3909754646165,
   "urlName": "stair-like-movement-when-moving-up-slopes",

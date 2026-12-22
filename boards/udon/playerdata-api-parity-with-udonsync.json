@@ -1,10 +1,5 @@
 {
   "_id": "691aeb064f0e78f1529fcd41",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-14T23:36:48.384688Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-11-17T09:29:42.329Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "As the PlayerData API doesn't support any¹ array types most creators resort to storing all their array elements as individual keys in PlayerData. This means most of the already strict data limit gets consumed by unnecessary and avoidable header.\n\nPlease add *all* the UdonSync supported types to the PlayerData API.\n\nAnd for the love of all that is holy bitpack the bool array type before writing it to persistence.\n\n¹ The only array type PlayerData currently supports is `byte[]`. The fact that we at least have this is great for experienced creators! But it leaves everyone else (who can't write their own serializer) in the dust.\n\nIt's completely unreasonable to expect the average graph creator to \"just\" make their own serializer when they hit the currently claustrophobic persistence limits.",
@@ -94,14 +90,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691aeb064f0e78f1529fcd41/418327842.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/691aeb064f0e78f1529fcd41/166453070.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-11-20T16:07:35.907Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.persistence"
+  ],
   "title": "PlayerData API parity with UdonSync",
   "trendingScore": 2955.604563596723,
   "updatedBy": null,

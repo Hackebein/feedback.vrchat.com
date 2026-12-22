@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "619f2abe5008907a073455ee",
-  "aiCategories": [
-    "loc.main-menu",
-    "social.friends"
-  ],
   "aiTaggedAt": "2026-06-10T14:22:30.679242Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,7 +79,7 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
         "name": "Rozenix",
         "serviceAccount": false,
@@ -488,6 +484,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-25T06:18:38.961Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "So I repro'd the bug listed here (https://feedback.vrchat.com/open-beta/p/1154-double-pressinf-on-your-own-user-actions-will-show-your-own-user-actions) and tried friending myself, which surprisingly worked. Tried to unfriend myself and it still says I'm friends with myself. \n\nRepro steps: \n\n1.) Click on yourself in the here tab \n\n2.) expand and collapse 'User Actions' rapidly until options appear. \n\n3.) friend yourself, confirm you show up under online friends in the social menu. \n\n4.) unfriend yourself, but see as you are still shown under online friends afterward.",
   "error": null,
@@ -510,11 +507,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-02-15T18:24:10.016Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "social.friends"
+  ],
   "title": "[1154] Unable to unfriend yourself",
   "trendingScore": 2951.481975368717,
   "urlName": "1154-unable-to-unfriend-yourself",

@@ -1,9 +1,5 @@
 {
   "_id": "69a265c0ecb6211284f34095",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:30:48.744459Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -122,6 +118,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-28T03:49:20.247Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I'm not sure how this would best be implemented, but for small spaces with a lot of people like clubs, it would be nice to have a way to have nameplates only visible for people close by to you. Maybe something based on the earmuffs mode?\n\nI often want to see the name of the person I'm talking to if someone comes up to me and says hi, but in crowded areas, too many nameplates can be distracting and visually noisy, and not having to open the quick menu to see nameplates quickly would be nice (especially given they take a moment to appear).\n\nThis stands out especially for worlds that have gimmicks that mess with depth, which can break culling (such as okgold's newest world - https://vrchat.com/home/world/wrld_12613486-24b7-41da-b070-07e5ddc8a3d7), or when viewing crowds from above as per the screenshot attached (which has both issues)\n\nWorlds like this look better without nameplates, but when sitting on the sidelines I'd like to be able to see the nameplates of the people I'm talking to.\n\nMaking the nameplates smaller or less opaque does not help in this sort of case, there's too much going on.",
@@ -145,11 +142,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69a265c0ecb6211284f34095/445251361.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-02-28T03:49:20.247Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "Allow nameplates to show/hide by distance",
   "trendingScore": 2951.2128702422697,
   "updatedBy": null,

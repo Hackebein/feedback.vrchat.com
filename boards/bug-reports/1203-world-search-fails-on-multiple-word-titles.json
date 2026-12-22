@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "629474bdc3b9f80b7889b086",
-  "aiCategories": [
-    "loc.website",
-    "web.worlds"
-  ],
   "aiTaggedAt": "2026-06-10T14:24:19.485297Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-30T07:39:41.686Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Searching for a world by its title will not work if it consists of multiple words. Attached is a demonstration of searching for the world \"The Deep Dusk\" and its results yielding worlds that only contain single words from the title.\nExpected behaviour is maybe results that are prioritised on how many of the words in the title match.\nThis is a duplicate of this issue, that has been marked as completed (although the issue persists): https://feedback.vrchat.com/bug-reports/p/searching-for-maps-by-title-doesnt-actually-work\nAlso a potential duplicate of this feature request: https://feedback.vrchat.com/feature-requests/p/and-condition-for-world-search",
   "error": null,
@@ -54,11 +51,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-30T07:39:41.686Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.worlds"
+  ],
   "title": "[1203] World search fails on multiple-word titles",
   "trendingScore": 2951.568602266865,
   "urlName": "1203-world-search-fails-on-multiple-word-titles",

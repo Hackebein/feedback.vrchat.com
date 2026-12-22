@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5fbcb705eac81819d1ce5f68",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T15:50:29.769396Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -200,6 +196,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-24T07:32:21.684Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The latest beta seems to have broken stop action animation systems.\nTo explain what a stop action system is, consider the most simple version that triggers an audio clip on collision. This system consists of a particle system, an audio source under the particle system, and an always running animation that is setting the particle system on. The particle system is set to not loop, run only briefly, and emit only one particle that exists for a very long time. Its stop action setting is set to disable, meaning that once that one particle dies it will turn itself off. We also set the particle to die when it collides or enters a trigger. Then, on collision with an object, the particle system will turn itself and its child audio source off. The animation will immediately turn the particle system back on. This will cause the audio source to play its sound clip as it has \"play on awake\" checked.\nAs of the beta, the system still kind of works, but now something is trying to turn off the particle system every frame after its stop action has fired for the first time. This fights with the animator trying to turn it back on, and in my simple play audio on collision example it causes the audio to become garbled and repeat randomly. This does not happen in live or unity, so I am sure it is something caused by the changes made in the beta.",
   "error": null,
@@ -217,11 +214,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-01-19T23:45:58.903Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "[1019] \"Stop Action\" animation systems broken",
   "trendingScore": 2951.6388050892856,
   "urlName": "1019-stop-action-animation-systems-broken",

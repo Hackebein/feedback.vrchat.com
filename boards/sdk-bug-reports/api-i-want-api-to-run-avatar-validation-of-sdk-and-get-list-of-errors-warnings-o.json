@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6863d0fda1f7cf893d4000b5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T09:13:16.284807Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-01T12:13:49.208Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I want API to run avatar validation of SDK and get list of errors / warnings of specific Avatar/GameObject.\n\nIn the [NDMF](https://ndmf.nadena.dev/), a framework for non-destructive tools, there's feature to run non-destructive tools and see if tools raise errors (called test build).\n\nI think it's good to show errors from VRCSDK on the test build, but there's no API to run and get list of validation errors so its hard to show errors without sdk api.\n\nTherefore, I'm requesting for API.\n\nIt would be great if this API is provided as a static method of some class and does not require opening control panel since control panel might not be opened on test building avatar.",
@@ -60,11 +56,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6863d0fda1f7cf893d4000b5/353440414.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 46,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-07-01T12:13:49.208Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[API] I want API to run avatar validation of SDK and get list of errors / warnings of specific Avatar/GameObject.",
   "trendingScore": 2951.276342209398,
   "updatedBy": null,

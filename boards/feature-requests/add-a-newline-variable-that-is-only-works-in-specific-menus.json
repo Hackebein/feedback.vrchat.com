@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6619557010f5a9265e20edeb",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.quick-menu",
-    "loc.action-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T16:22:18.476387Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -350,6 +344,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-12T15:38:24.639Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "TextMeshPro has a system for making a new line to prevent overflows. but in Japanese, it makes a new line into an inappropriate place because there is no space for each segment. that's like a new line in the middle of \"Apple\".\n\nSo, I'd been inserting a new line ({ln}) in the string having a new line problem. but some of them have been used in multiple places such as MM, QM, and AM (Action Menu), I have come across cases where new lines are not necessary in MM, but are needed in QM.\n\nSo, I would like to be able to add a variable that adds new line when used in specific menus such as MM, QM, AM, etc.\n\nFor example, if `{mln}` is present in a string, it will break lines when used in MM, but not elsewhere.\n\nMy suggestions are as follows:\n\n- `{mln}` - Variables that are line-wrapped when strings are used in MM\n\n- `{qln}` - Variables that are line-wrapped when strings are used in QM\n\n- `{aln}` - Variables that are line-wrapped when strings are used in AM\n\nThe attached image shows how the string should preferably be displayed in both UIs.",
@@ -369,14 +364,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6619557010f5a9265e20edeb/1869536711.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6619557010f5a9265e20edeb/2051197939.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-12T15:38:24.639Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.quick-menu",
+    "loc.action-menu",
+    "localization"
+  ],
   "title": "Add a newline variable that is only works in specific menus",
   "trendingScore": 2951.3857851438493,
   "updatedBy": null,

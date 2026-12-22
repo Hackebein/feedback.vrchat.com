@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6708aa293910f27c4ec6b6c7",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-10T16:07:10.882496Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-11T04:31:37.934Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Create a PlayerObject with pickup + sync on it\n\n2. Join an instance with 2 clients\n\n3. Move the pickups\n\n4. Have a player rejoin\n\nYou will notice that when the sync is applied, once the saved data is loaded, the object lerps - this should ideally have discontinuity flagged on it when it is moved into position.",
@@ -98,11 +95,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6708aa293910f27c4ec6b6c7/584849323.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-10-11T14:35:48.988Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence"
+  ],
   "title": "VRCObjectSync lerps on restore via PlayerObject",
   "trendingScore": 2961.6630020591174,
   "updatedBy": null,
@@ -177,7 +179,7 @@
       "alias": "Khaki Reptile",
       "aliasID": "65c26df1ed6eefce4c5aabef",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/d4f3b12802ce3e1561c252a02cdc9089.png",
+      "avatarURL": "https://canny-assets.io/images/b27f378743ef4ee4283db50a851e5ef2.png",
       "companies": [],
       "name": "Happyrobot33",
       "urlName": null,

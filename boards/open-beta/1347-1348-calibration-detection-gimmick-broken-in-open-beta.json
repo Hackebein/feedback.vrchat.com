@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "650bc64a43611c7dd498e9ae",
-  "aiCategories": [
-    "loc.in-world",
-    "open-beta",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:29:14.858141Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-21T04:27:54.128Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Repro avatar: https://vrchat.com/home/avatar/avtr_d8267ef1-abd3-426e-89eb-e535f62bd30c\n\nExpected behavior: When you toggle the 'sphere' option in your action menu, a sphere should appear and disappear in front of you.\n\nActual behavior: Nothing happens locally.\n\nThis avatar contains a gimmick used to detect the T-pose calibration state of the avatar (this was to work around other bugs that were present in prior versions of vrchat; I haven't confirmed whether those are still present). This gimmick works by having the calibration layer enable an object with a secondary animator, which then changes the weight of a playable layer on the main FX animator.\n\nIn the released version, as well as open beta versions up through build 1346, this works reliably. In build 1347 and 1348 , this breaks - the calibration animator seems to be active even though the object containing it is not (the XDresser__Calibration Detector playable layer in the FX controller's weight toggles between 1 and 0 because of this).",
@@ -144,11 +140,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/650bc64a43611c7dd498e9ae/1999229750.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-22T15:03:06.291Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "open-beta",
+    "avatars.fbt"
+  ],
   "title": "[1347, 1348] Calibration detection gimmick broken in open beta",
   "trendingScore": 2951.436530363757,
   "updatedBy": null,

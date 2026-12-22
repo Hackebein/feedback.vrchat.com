@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5eb82e0a8a21cd76f3d9a65f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:15:53.230457Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-10T16:38:34.124Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "On player teleport (including respawn), the players' grips on pickup objects are broken until a new world is joined. They will jitter a lot and phase through walls/surfaces very easily. This can easily be replicated in any world with pickups (SDK2 or 3+udon) by respawning (with or without pickup in hand, doesnt matter) then grabbing any pickup and pushing it against a surface. If I had to guess the realm of possibility its something to do with the grip/hinge portion of the hands not syncing right with the rest of the body on teleport, causing everything to go whack.\nI have noticed this issue ever since the update to Udon a while back. This has occurred in all versions of SDK2 and SDK3+Udon since then.\n\nThe debug log also throws the message \"kinematic rigidbodies only support continuous speculative collision detection\" when other players hold pickups, this may be related to the recent changes surrounding Network IK.\n\nI have replicated the issue with a fresh project in the current supported version of unity with a fresh and current SDK3+Udon. The only objects I added to the scene was VRCWorld, a floor, a wall, and a cube with a collider,rigidbody, vrc pickup component set to default values, and an udon behavior set to sync position. Here is a short video showing the issue.\n\nhttps://youtu.be/vK5SqFBlV2Y",
   "error": null,
@@ -54,14 +51,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5eb82e0a8a21cd76f3d9a65f/123536085.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5eb82e0a8a21cd76f3d9a65f/465843799.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-10T16:38:34.124Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Pickups break on teleport",
   "trendingScore": 2951.671651177249,
   "urlName": "pickups-break-on-teleport",

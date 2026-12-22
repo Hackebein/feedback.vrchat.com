@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6690a1d2a002c085d05f052c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-08-01T21:40:53.428390Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -166,6 +162,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-12T03:24:02.524Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If you set a constraint target, activate, then deactivate (ie unchecking the Is Active) and set a new constraint target and activate again, it keeps the offsets already in the constraint instead of adjusting them, moving the object you just constrained relative to the world, instead of applying new offsets to keep it the same relative to world position. This is different behavior than default unity constraints.",
@@ -185,11 +182,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6690a1d2a002c085d05f052c/430835919.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-31T19:48:43.958Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[VRC Constraints] Re-activating in Unity doesn't generate new offsets",
   "trendingScore": 2951.375612665344,
   "updatedBy": "5dc7adbfd0fc550f062125e4",

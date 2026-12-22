@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f166e8424fe3945da487d92",
-  "aiCategories": [
-    "loc.quick-menu",
-    "social.friends"
-  ],
   "aiTaggedAt": "2026-06-15T05:54:55.596566Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -336,7 +332,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -466,6 +462,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-21T04:26:44.246Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "We don't know which state user is currently in when we send an invitation to a friend in another instance.\nThat makes sending req invite passive.\nEven the receiving part cannot deliver the message \"I can't invite you because I'm in the only room\" to the person who sent me the Invite when User was in Friends Only, or Invite Only.\nTherefore, I think it is necessary to disable the button so that people in Friends Only, or Invite Only Instance can't send req Invite, or, when I send Invite, to tell me which Instance the other person is currently in, along with a Decline message.\nI think this is a good way to keep users from having more communication problems in VRChat.",
   "error": null,
@@ -481,14 +478,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f166e8424fe3945da487d92/637094400.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f166e8424fe3945da487d92/1590226004.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 140,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-07-21T04:26:44.246Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "social.friends"
+  ],
   "title": "improve the req Invite problem",
   "trendingScore": 2951.7581493344455,
   "urlName": "improve-the-req-invite-problem",

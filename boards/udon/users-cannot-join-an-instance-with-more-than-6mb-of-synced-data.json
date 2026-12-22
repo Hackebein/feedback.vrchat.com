@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6833dccb5e235d7e91cd60e5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:24:58.566053Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -95,6 +91,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-26T03:15:23.632Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I am working on a world that uses manual sync to store large amounts of data, potentially up to 16mb. This data is spread across 4*16 Behaviours, each syncing a max of ~260kB of data. \n\nWhen a player joins an instance, they will receive any previously synced data on join, all at once.\n\nWhen the amount of data reaches a certain threshold, about 6mb or so, it becomes too much for either the server or the client to handle, and the player is unable to join:\n\nDebug      -  [Behaviour] Holding recovery payload until all bunches are received.\n\n---------- Repeats 4500 times ------\n\nError      -  Got DisconnectMessage. Code: -11 Msg: \"SendBufferFull\". Debug Info: {}\n\nDebug      -  [Behaviour] Holding recovery payload until all bunches are received.\n\n---------- Repeats 500 times ------\n\nDebug      -  [Behaviour] OnLeftRoom\n\nDebug      -  [Behaviour] Cleaning up held messages\n\nDebug      -  [Behaviour] OnPlayerLeft Roughy~ (usr_826b49cd-2e24-4a54-8435-3344dfe9512d)\n\nDebug      -  Removed player Roughy~\n\nDebug      -  [Behaviour] OnDisconnected: DisconnectByDisconnectMessage\n\nA full log of multiple join attempts is attached. \n\nThe same problem was experienced by multiple users.\n\nSeparating the data into smaller objects ( ~64kb per object instead of 260kb ) yields the same results.\n\nThe \"SendBufferFull\" error itself appears to originate in Photon, and as the name suggests it's just trying to send too much data too fast. Players already in the instance do not appear to be affected in any way.\n\nThis effectively means there's a limit of about 5mb of synced data. Is this an intentional limit or a bug?",
@@ -120,14 +117,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6833dccb5e235d7e91cd60e5/675533908.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6833dccb5e235d7e91cd60e5/1565860824.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-05-26T03:15:23.632Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Users cannot join an instance with more than 6mb of synced data",
   "trendingScore": 2951.2866320916005,
   "updatedBy": "5fa5bb8e87779d58b5caae3a",

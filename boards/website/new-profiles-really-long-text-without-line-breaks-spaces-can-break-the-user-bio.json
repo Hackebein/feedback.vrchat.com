@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65143e7a31d51d0a82633413",
-  "aiCategories": [
-    "loc.website",
-    "web.profiles"
-  ],
   "aiTaggedAt": "2026-06-13T23:05:09.687210Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -125,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-27T14:38:50.171Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nThe new profile UI can break if a bio contains a really long text without any spaces or line breaks in it.\n\nIt results in a horizontal scroll bar appearing. Due to this it also moves the Edit Note, Unfriend, Share and More button to the complete right of the end of the newly created scrollable area.\n\nHere is a link to my broken profile: https://vrchat.com/home/user/usr_41e9218b-1c8b-4de3-ad2c-cb6f08557922\n\n# Expected Behavior:\n\nThe text box should not be able to expand to the side and should add line breaks to text if necessary.\n\n# Attachments:\n\nThe first picture shows how broken it is and the second picture shows how this is handled in the Edit Profile UI:",
@@ -146,11 +143,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-10-03T15:56:43.352Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.profiles"
+  ],
   "title": "[New Profiles] really long text without line breaks / spaces can break the User Bio UI",
   "trendingScore": 2951.434166592262,
   "updatedBy": "5fca5df4d58780532024a52b",
@@ -203,7 +205,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

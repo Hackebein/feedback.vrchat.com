@@ -1,9 +1,5 @@
 {
   "_id": "68d93aff1cbcb81df1e31726",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T09:14:46.253079Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-28T13:41:19.993Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Recently, in video recording, we can now switch the Audio Listener's position between viewpoint-based and camera-based in both the camera's stream mode and the VRC Drone's FPV mode.\n\nPlease enable access to obtain the player's audio listener position from Udon. This will ensure that world audio sources, which were previously controlled solely based on the player's head position, will now be heard accurately even in stream mode.\n\nThis post has been reposted from the following post, which is more appropriately categorized here:\n\nhttps://feedback.vrchat.com/feature-requests/p/determine-whether-the-players-audio-listener-is-viewpoint-based-or-camera-based",
@@ -58,11 +55,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68d93aff1cbcb81df1e31726/1948395804.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-09-28T13:41:19.993Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Determine whether the player's Audio Listener is viewpoint-based or camera-based from Udon",
   "trendingScore": 2951.2555355803574,
   "updatedBy": "5e8487f1fd13be66cecc227b",

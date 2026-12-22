@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60abebcf5452bf521728b750",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:55:10.353229Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-24T18:09:19.885Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When a player leaves the instance or enters a station, OnPlayerTriggerExit does not fire for any trigger colliders that they were in. \nThis will break any system trying to count the players in an area.\nIt is known that Unity will not fire OnTriggerExit when either deleting the collider or disabling colliders, but you must move the collider out of the area. \nExample world:\nwrld_d3e81903-54d6-4562-a968-2223c368906e\nWorld has a blue trigger area and will display when a player enters or exits. There is also a chair in the area. \nTest case 1:\n- Have two or more players in the room. \n- Have one player enter the area \n- Have that player leave the instance. \n- Note that a player exit trigger message is never displayed.\n- Expected result would be that OnPlayerTriggerExit fires, which would then display the message\nTest case 2:\n- Have one player enter the blue area.\n- Have that player sit in the chair.\n- Notice that player exit area does not fire. \n- Have the player exit the chair.\n- Notice that player enter does fire and the count is now off by one. \n- Expected result would be that on entering a station (which disables the player collider), Player trigger exit fires.",
   "error": null,
@@ -235,11 +232,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60abebcf5452bf521728b750/1325315011.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 76,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-07-16T20:35:27.908Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1097] OnPlayerTriggerExit does not fire on player leave the instance or enter stations",
   "trendingScore": 2966.26624950885,
   "urlName": "1097-onplayertriggerexit-does-not-fire-on-player-leave-the-instance-or-enter-sta",
@@ -731,7 +733,7 @@
       "alias": "Aegean Llama",
       "aliasID": "65c2756eed6eefce4c9617c7",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1c41927d2ba4dcf40bf1256cbb065426.png",
+      "avatarURL": "https://canny-assets.io/images/f0e47e1defffb0b599c8dc8eeaaa6330.png",
       "companies": [],
       "name": "Whaddageek",
       "urlName": null,

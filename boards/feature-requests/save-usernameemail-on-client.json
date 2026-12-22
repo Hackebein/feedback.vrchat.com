@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5fce502f6b9eeb39043d9d71",
-  "aiCategories": [
-    "loc.login",
-    "account.auth",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-15T08:04:23.350813Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-12-07T15:54:23.483Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'm constantly being logged out of VRchat after a week or two of inactivity.\nWhen you type in your credentials, if you happen to misstyps the password (typing in VR is hard), it clears the username section.\nIs their a way to either Save credentials client side, or at least make it so the username field doesn't clear automatically. Its quite frustrating",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-12-07T15:54:23.483Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.login",
+    "account.auth",
+    "client.settings"
+  ],
   "title": "Save username/email on client",
   "trendingScore": 2951.643718918651,
   "urlName": "save-usernameemail-on-client",

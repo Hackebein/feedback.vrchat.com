@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "604b26f8ab087242111956a0",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T14:15:32.302078Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -282,6 +278,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-12T08:31:52.683Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "UI Transitions for 'Highlighted' break unless you have your UI on the UI layer.\n\nDid some experimenting before wanting to post this and this is what i've found:\nIf your UI is on the Default layer, the transition for 'Highlighted' will not work for sprite swap, Animation and Color tint.\nIf your UI is on the UI layer it works as expected as long as you have your menu open.\n\nWhile this is pretty minor it can inhibit the creation of accessibility tooltips for buttons and can potentially be a mechanical gate for desktop users on maps that decide to use the Animation on Highlight as a mechanic to progress through the map.\n\nExample of accessibility tooltips: https://drive.google.com/file/d/1mhL_sJ-gqPXnGP23LNWAaHZXlmu0X9S8/view?usp=sharing\n\nHere's a video of the bug itself: https://drive.google.com/file/d/1oNPUv9hlVnr56gp_3ah-wEYyQT9Pn-Me/view?usp=sharing\nThe Animation button shows how this can be used as a mechanical tool, I have a cube that permanently turns on when the animated cube turns on when you hover over the button.\nThe Sprite Swap button changes sprites on hover.\nColor tint is your usual UI button that tints it's color on hover.\n\nThis is the world I did the testing in, has UI buttons with all 3 types on both layers:\nhttps://vrchat.com/home/world/wrld_a1b7456a-859e-4cf0-bbe0-55cf91727000",
   "error": null,
@@ -297,14 +294,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/604b26f8ab087242111956a0/2048358356.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/604b26f8ab087242111956a0/800112344.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 54,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-03-12T08:31:52.683Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "[1061]Desktop mode breaks UI Transitions",
   "trendingScore": 2951.5890680505954,
   "urlName": "1061desktop-mode-breaks-ui-transitions",

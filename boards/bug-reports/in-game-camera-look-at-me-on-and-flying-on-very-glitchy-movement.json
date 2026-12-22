@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "652ecc834a1285953a36d594",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-12T01:51:46.210510Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -236,6 +232,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-17T18:03:47.913Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The camera started to get really glitchy and choppy after the last update, which you rolled back last week.  That fixed the issue, but now you reimplemented the patch yesterday, and the camera is no longer locked to the head and moves very jerkily.  \n\nThe settings for the camera are \"Behavior>Look at me [ON]\" and \"Flying [ON]\"  Then move the flying camera in various directions with the thumbstuck.  You can see its very glitchy and jerkily moving now.  It never used to be like that.  It gets worse the more people are in the instance or the more draw on your system.  \n\nIt stopped working when last patch implemented, and the rollback fixed it.  Now that the patch is reimplemented, its bugged again.  \n\nThis is pretty obscure, but I use the in-game camera for all of my content, specifically this setting.  Please put it back to the way it was.",
@@ -252,14 +249,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/652ecc834a1285953a36d594/1833178421.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/652ecc834a1285953a36d594/723415415.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-08-22T19:26:26.775Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "In-Game Camera \"Look at me [ON]\" and \"Flying [ON]\" Very glitchy movement",
   "trendingScore": 2951.3615128786378,
   "updatedBy": null,

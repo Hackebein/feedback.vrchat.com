@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66b75e56ac37e4185473a819",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:24:42.212902Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -256,6 +252,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-10T12:34:30.549Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Under certain conditions that I can't reproduce reliably, all network events stop working for a player. It looks like it always happens when the owner/master changes.\n\nThis causes big issues in high frequented instances where the master changes a lot. \n\nWorld where it happens to me: https://vrchat.com/home/world/wrld_3fb6208d-54d7-4a9f-9cf9-11341fa36037\n\nAll objects are active and never get deactivated. Serialization and Deserialization works fine for all players. The network is not clogged and is happy.\n\nThe network events stop working completely for the client that experiences this behavior regardless of the target (All, Owner) and they don't send or receive any events anymore. The behavior never recovers.\n\nIf another client tries to send a network event directly to that player (owner) the event gets blocked. \n\nI verified that the code works by executing the methods on the client with the bug by hand. (Thanks BobyStar)\n\nThe code sends maybe 3 events in 20 seconds on multiple UdonSharpBehaviours.\n\nI attached some code examples that don't get executed from the network event, but if I execute them by hand it works.\n\nThe error that's after the rpc call was captured on a non-owner client that tried to send a network event to the owner who was experiencing the behavior described above. This was after I pressed a button that executes the \"StartLobby\" method.\n\nIn the code example with the Debug logs I see the first log \"All players finished race!\" but I don't see the \"OnGame Done!\" on any client.",
@@ -279,11 +276,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66b75e56ac37e4185473a819/115235034.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2024-08-20T15:08:13.294Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "SendCustomNetworkEvent Stops Working",
   "trendingScore": 2951.3823532869114,
   "updatedBy": null,
@@ -336,7 +338,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,

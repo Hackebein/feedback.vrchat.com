@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c800360a4eb4e6bbc5de882",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T21:36:02.788582Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -169,6 +165,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-06T17:29:04.126Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It's on by default, but in reality it shouldn't exist.\n\nIt is common knowledge among many VRChat fan communities with creators that the future proofing feature is more of a detriment.\n\n- It uploads a full unity package of your avatar, which makes it then easier to steal by malicious users.\n- It makes your avatar uploading many times slower. I have a friend who makes worlds, and having it on turns a 2 minute world upload to a 30 minute world upload.\n- There is no usage case of this \"future proofing\" actually doing anything for us. Especially with the 2017 update, where literally nothing was future proof and some avatars had to be repaired or reuploaded.\n\nPeople should instead be vocally encouraged to save proper backups of their avatars and adopt a different workflow akin to what real developers do.\n\nIn my case, I backup all my projects via git to bitbucket, as it's nice to use commits as a quick way to keep an updated backup on my work.",
   "error": null,
@@ -186,11 +183,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-03-06T17:29:04.126Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Remove future-proofing.",
   "trendingScore": 2951.6947511507938,
   "urlName": "remove-future-proofing",

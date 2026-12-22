@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e3db55a994a6864fe1fceda",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:57:10.326154Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-07T19:07:06.732Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since the performance of Udon can vary so much between editor and in-game, it would be useful to have Stopwatch exposed so that we can profile how long our Udon programs take to run accurately in game.",
   "error": null,
@@ -141,11 +138,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-01-21T02:25:35.931Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose System.Diagnostics.Stopwatch class",
   "trendingScore": 2951.6384729232805,
   "urlName": "expose-systemdiagnosticsstopwatch-class",

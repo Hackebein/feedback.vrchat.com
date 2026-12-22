@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "59f9ffffe353594c7deaf8eb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T23:35:16.599297Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -432,6 +428,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-11-01T17:10:23.375Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The idea is to have a component in VRChat SDK that has same or similar settings as dynamic bone.\nInternally it will use Unity's physical joints, thus it will be affected by other colliders.\nEnd result is that you can pat and cuddle others' tails and ears and they will actually react to colliders in your hands.\nSuch \"bones\" would also properly react to environment and props.\nSuch behavior is currently not possible with dynamic bone.",
   "error": null,
@@ -449,11 +446,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/59f9ffffe353594c7deaf8eb/2000855990.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 52,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-08-12T07:22:43.990Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "Physics based dynamic bone out of the box in VRChat SDK",
   "trendingScore": 2950.974676965939,
   "urlName": "physics-based-dynamic-bone-out-of-the-box-in-vrchat-sdk",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6339cd3b9f13a0564f42b096",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.camera",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T16:09:55.920459Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -204,6 +199,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-02T17:41:15.478Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "**Problem:**\nRight now, the left eye is chosen by default on Unity as the desktop view passthrough, this means that gameplay will be shown on the desktop through the left eye's perspective.\nHowever, the majority of the population is right-eye dominant. This means that if they aim down sights they will use their right eye, as such, recordings will look wrong.\n**Request:**\nUsers should be able to change the eye that the desktop passthrough chooses. While making the right one the default one.\nIdeally, this would be an option in the new main menu, however, because of its niche use case (primarily for recording videos without affecting performance), it could be just a launch option.",
   "error": null,
@@ -221,11 +217,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-02T17:41:15.479Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.camera",
+    "client.settings"
+  ],
   "title": "Ability to choose different eye for passthrough",
   "trendingScore": 2951.5156193005955,
   "urlName": "ability-to-choose-different-eye-for-passthrough",

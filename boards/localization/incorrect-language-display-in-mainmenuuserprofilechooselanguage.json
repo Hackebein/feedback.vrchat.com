@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "657d97c03cdf343bf780e9ad",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:32:07.845878Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -127,6 +123,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-16T12:27:44.761Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Looks like Simplified Chinese and Traditional Chinese are sharing the same language categories. It's correct, but it should not be displayed as \"简体中文\". should be display as the website did, remove the first half and keep the secound half: \"中文\". \n\nIn academic terms, Simplified Chinese and Traditional Chinese are just two different written habits of the Chinese language, as they should be called \"中文\"(Chinese), relative to other international languages.",
@@ -149,11 +146,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/657d97c03cdf343bf780e9ad/1489118182.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-01-17T19:52:39.094Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "Incorrect language display in MainMenu/UserProfile/ChooseLanguage",
   "trendingScore": 2951.4148165228175,
   "updatedBy": null,

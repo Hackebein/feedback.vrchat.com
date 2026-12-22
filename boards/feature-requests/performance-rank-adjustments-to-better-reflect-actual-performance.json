@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62236b0d5cb08367f4643260",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T09:24:42.408711Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -177,6 +173,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-05T13:52:13.248Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Hi,\nwe all know it, the performance rank system which should be seen as a ranking system for an avatar performance. However I see some issues with actually making proper use of it in crowded lobbies, since the \"Very Poor\" ranking does get branded onto an avatar way too quickly in my opinion, making it very difficult to find the correct avatar to hide in such cases, since I have to manually look into each ones stats to figure out who is overdoing it.\nI am specifically talking about the polygon limit in this case. The \"70k eat or die very poor ranking\" does not reflect if the avatar is actually bad for you or not. I will attach two screenshots, where you see one medium ranked and one very poor ranked avatars of mine with their stats, where you can see that the \"very poor\" avatar is less demanding on the GPU.\nA possible solution for this topic for example could be, that you adjust the performance rating in a manner, where you do a \"Combined polygon\" count and a \" allowed blendshaped polygons\" one, since you already mention \"Blendshape separation\" in your optimization guides.\nWhile I cant name exact numbers of course and one has to look into what is actually reasonable, one could for example do something like this (abs* = allowed blend shaped), again, I just throw in numbers as an example:\nExcellent:\nPolys: 32k\nabs*: 32k\nGood:\nPolys: 70k\nabs*: 35k\nMedium:\nPolys: 100k\nabs*: 35k\nPoor:\nPolys: 200k\nabs*: 40k\nThis adjustment would make the polygon category of the performance rank tiered like every other category already is.\nSince this post ist already pretty long, I will write about another potential category as short as I can. Since avatar's texture qualities and sizes are increasing a ton, maybe adding a \"VRAM Usage\" category would be helpfull as well. The shown \"Very poor\" avatar is running at about 120MB with everything enabled, while I saw others with far more than 500MB. (Numbers again out of thrys evaluation tool)",
   "error": null,
@@ -198,11 +195,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62236b0d5cb08367f4643260/1940608291.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-03-05T13:52:13.248Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Performance Rank adjustments to better reflect actual performance",
   "trendingScore": 2951.2009175227727,
   "urlName": "performance-rank-adjustments-to-better-reflect-actual-performance",

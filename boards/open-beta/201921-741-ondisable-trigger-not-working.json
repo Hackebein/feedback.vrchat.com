@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ca73bc18f67270658da6c4b",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T10:16:30.367263Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -149,6 +145,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-04-05T11:28:01.306Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "OnDisable trigger not working at all in latest Open Beta.\nMade a test world with a button that toggles a sphere with OnDisable trigger attached. This trigger should toggle capsule but it not happening. Works as expected in live branch.\n\nTest world id: wrld_414a37ad-888c-4044-a15b-6e20d6bd0dde",
   "error": null,
@@ -167,11 +164,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ca73bc18f67270658da6c4b/197190557.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-04-06T05:08:18.917Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[2019.2.1] [741] OnDisable trigger not working",
   "trendingScore": 2951.7050323462304,
   "urlName": "201921-741-ondisable-trigger-not-working",

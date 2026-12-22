@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ee87accac6d0f7bccbd6d5e",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T01:53:39.477941Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +114,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-16T07:54:52.644Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Spawn object triggers will spawn one object per player in the instance. \nExample world:\nwrld_9a224f48-5982-45d5-89ac-f49f022925c6\nTwo buttons. One spawns a prefab, the other spawns an object from the scene. Join with multiple users. Have one click the button. Observe that a sphere will spawn per player. Expected result is one sphere spawns per click of the button.",
   "error": null,
@@ -136,11 +133,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ee87accac6d0f7bccbd6d5e/1122572364.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-06-16T23:11:03.632Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "[936] Spawn object will spawn an object per player",
   "trendingScore": 2951.667247900132,
   "urlName": "936-spawn-object-will-spawn-an-object-per-player",

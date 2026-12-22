@@ -1,4 +1,3 @@
-import Client from "@searchkit/instantsearch-client";
 import {
   Fragment,
   type ChangeEvent,
@@ -15,6 +14,7 @@ import {
   ClearRefinements,
   Configure,
   Highlight,
+  historyRouter,
   Hits,
   InstantSearch,
   Pagination,
@@ -28,11 +28,13 @@ import {
   useRefinementList,
   useSearchBox,
   useStats,
+  type Hit,
+  type SearchClient,
+  type SearchResponses,
+  type StateMapping,
+  type UiState,
 } from "react-instantsearch";
-import type { Hit, StateMapping, UiState } from "instantsearch.js/es/types";
-import type { RefinementListItem } from "instantsearch.js/es/connectors/refinement-list/connectRefinementList";
 import qs from "qs";
-import historyRouter from "instantsearch.js/es/lib/routers/history";
 import { NO_AUTHOR_VALUE, POST_AUTHOR_FACET, POST_AUTHOR_NAME_PREFIX, postAuthorFacetLabel } from "../../shared/post-author-facet";
 import { AttachmentTextView } from "./AttachmentTextView";
 import {
@@ -52,7 +54,8 @@ import {
   filterNestedBoardNodes,
   nestBoardFacetEntries,
 } from "./boardHierarchy";
-import { aiCategoryDescription, aiCategoryName } from "./featureTree";
+import { tagDescription, tagName } from "./featureTree";
+import { readPostTags } from "../../shared/post-tags";
 import { MarkdownText } from "./MarkdownText";
 import { Notifications } from "./Notifications";
 import { Analytics } from "./Analytics";
@@ -149,32 +152,20 @@ function nudgeEpochRangeBounds(
 }
 
 function EpochMsRangeInput({ attribute }: { attribute: string }) {
-  const { start, range, refine, canRefine } = useRange({
+  const { currentRefinement, range, refine, canRefine } = useRange({
     attribute,
     precision: 0,
   });
+  const { min: low, max: high } = currentRefinement;
   const rmin = range.min;
   const rmax = range.max;
   const [fromLocal, setFromLocal] = useState("");
   const [toLocal, setToLocal] = useState("");
 
   useEffect(() => {
-    const [low, high] = start;
-    const hasFrom =
-      typeof low === "number" &&
-      Number.isFinite(low) &&
-      low !== -Infinity &&
-      rmin !== undefined &&
-      low !== rmin;
-    const hasTo =
-      typeof high === "number" &&
-      Number.isFinite(high) &&
-      high !== Infinity &&
-      rmax !== undefined &&
-      high !== rmax;
-    setFromLocal(hasFrom ? msToDatetimeLocalValue(low) : "");
-    setToLocal(hasTo ? msToDatetimeLocalValue(high) : "");
-  }, [start, rmin, rmax]);
+    setFromLocal(low === undefined ? "" : msToDatetimeLocalValue(low));
+    setToLocal(high === undefined ? "" : msToDatetimeLocalValue(high));
+  }, [low, high]);
 
   function applyRange(nextFrom: string, nextTo: string): void {
     const trimmedFrom = nextFrom.trim();
@@ -195,7 +186,7 @@ function EpochMsRangeInput({ attribute }: { attribute: string }) {
       return;
     }
     const [lo, hi] = nudgeEpochRangeBounds(lowOk, highOk, rmin, rmax);
-    refine([lo, hi]);
+    refine({ min: lo, max: hi });
   }
 
   function attachEpochInputHandlers(which: "from" | "to") {
@@ -273,29 +264,15 @@ function parseNumericRangeBound(s: string): number | undefined {
 
 /** Same layout as EpochMsRangeInput; refines immediately on input change (no Apply/Go button). */
 function AutoNumericRangeInput({ attribute }: { attribute: string }) {
-  const { start, range, refine, canRefine } = useRange({ attribute });
-  const rmin = range.min;
-  const rmax = range.max;
+  const { currentRefinement, refine, canRefine } = useRange({ attribute });
+  const { min: low, max: high } = currentRefinement;
   const [minLocal, setMinLocal] = useState("");
   const [maxLocal, setMaxLocal] = useState("");
 
   useEffect(() => {
-    const [low, high] = start;
-    const hasMin =
-      typeof low === "number" &&
-      Number.isFinite(low) &&
-      low !== -Infinity &&
-      rmin !== undefined &&
-      low !== rmin;
-    const hasMax =
-      typeof high === "number" &&
-      Number.isFinite(high) &&
-      high !== Infinity &&
-      rmax !== undefined &&
-      high !== rmax;
-    setMinLocal(hasMin ? String(low) : "");
-    setMaxLocal(hasMax ? String(high) : "");
-  }, [start, rmin, rmax]);
+    setMinLocal(low === undefined ? "" : String(low));
+    setMaxLocal(high === undefined ? "" : String(high));
+  }, [low, high]);
 
   function applyRange(nextMin: string, nextMax: string): void {
     const lowOk = parseNumericRangeBound(nextMin);
@@ -307,7 +284,7 @@ function AutoNumericRangeInput({ attribute }: { attribute: string }) {
     ) {
       return;
     }
-    refine([lowOk, highOk]);
+    refine({ min: lowOk, max: highOk });
   }
 
   return (
@@ -362,12 +339,13 @@ function AutoNumericRangeInput({ attribute }: { attribute: string }) {
 const indexName = FEEDBACK_INDEX;
 
 type RouteState = Record<string, unknown>;
+type RefinementListItem = ReturnType<typeof useRefinementList>["items"][number];
 
 const ATTR_DISPLAY_LABEL: Record<string, string> = {
   board_name: "Board",
   status: "Status",
-  category_name: "Category",
-  aiCategories: "AI category",
+  category_name: "Board category",
+  tags: "Tag",
   [POST_AUTHOR_FACET]: "Author",
   voter_name: "Voted by",
   comment_author_name: "Comment author",
@@ -403,7 +381,7 @@ function ActiveRefinements() {
                 const missingAuthor = isPostAuthor && value === NO_AUTHOR_VALUE;
                 let text = refinement.label;
                 if (isPostAuthor) text = postAuthorFacetLabel(value);
-                if (item.attribute === "aiCategories") text = aiCategoryName(value);
+                if (item.attribute === "tags") text = tagName(value);
                 return (
                   <span className="current-refinements-category" key={`${refinement.type}/${refinement.operator}/${value}`}>
                     <span className="current-refinements-category-label">{missingAuthor ? <em>{text}</em> : text}</span>
@@ -491,44 +469,28 @@ function makeFeedbackStateMapping(
 /** Query params not controlled by InstantSearch routing; preserved on URL writes */
 const PRESERVED_URL_PARAMS = ["lucene"] as const;
 
-function makeSearchHistoryRouter(): ReturnType<typeof historyRouter> {
-  return historyRouter({
-    createURL({
-      qsModule,
-      routeState,
-      location,
-    }: {
-      qsModule: typeof qs;
-      routeState: Record<string, unknown>;
-      location: Location;
-    }) {
-      const existing = qsModule.parse(location.search.slice(1), {
+function makeSearchHistoryRouter() {
+  return historyRouter<RouteState>({
+    createURL({ routeState, currentURL }) {
+      const existing = qs.parse(currentURL.search.slice(1), {
         arrayLimit: 99,
-      }) as Record<string, unknown>;
+      });
       const preserved: Record<string, unknown> = {};
       for (const k of PRESERVED_URL_PARAMS) {
         if (existing[k] !== undefined) preserved[k] = existing[k];
       }
       const merged = { ...preserved, ...routeState };
-      const queryString = qsModule.stringify(merged, {
+      const queryString = qs.stringify(merged, {
         arrayFormat: "repeat",
         encodeValuesOnly: true,
       });
-      const { pathname, hash } = location;
-      return queryString
-        ? `${pathname}?${queryString}${hash}`
-        : `${pathname}${hash}`;
+      const { origin, pathname, hash } = currentURL;
+      return `${origin}${pathname}${queryString ? `?${queryString}` : ""}${hash}`;
     },
-    parseURL({
-      qsModule,
-      location,
-    }: {
-      qsModule: typeof qs;
-      location: Location;
-    }) {
-      const parsed = qsModule.parse(location.search.slice(1), {
+    parseURL({ currentURL }) {
+      const parsed = qs.parse(currentURL.search.slice(1), {
         arrayLimit: 99,
-      }) as Record<string, unknown>;
+      });
       for (const k of PRESERVED_URL_PARAMS) {
         delete parsed[k];
       }
@@ -565,8 +527,7 @@ function writeUrlLuceneMode(on: boolean): void {
 }
 
 /** POST /api/search; throws on HTTP error so InstantSearch exposes status `error`. */
-function createFeedbackSearchClient(apiUrl: string) {
-  const inner = Client({ url: apiUrl });
+function createFeedbackSearchClient(apiUrl: string): SearchClient {
   async function fetchSearchJson(body: unknown) {
     const response = await fetch(apiUrl, {
       method: "POST",
@@ -598,49 +559,38 @@ function createFeedbackSearchClient(apiUrl: string) {
     }
     return parsed;
   }
-  return Object.assign(inner, {
-    async search(requests: unknown) {
-      captureSearchParams(requests);
-      return fetchSearchJson(requests);
-    },
-  });
-}
+  return {
+    async search<T>(requests: Parameters<SearchClient["search"]>[0]): Promise<SearchResponses<T>> {
+      // Notification subscriptions use the post filters even after a facet lookup.
+      const main = requests.find((request) => request.type !== "facet");
+      if (main) setCurrentSearchParams({ ...main.params });
 
-/**
- * Capture the primary search request's params so notification subscriptions can
- * replay the exact filter the user is viewing. Facet-only sub-queries (which
- * carry `facetName`) are skipped in favor of the main search request.
- */
-function captureSearchParams(requests: unknown): void {
-  if (!Array.isArray(requests) || requests.length === 0) {
-    return;
-  }
-  const withParams = requests.filter(
-    (r): r is { params: Record<string, unknown> } =>
-      typeof r === "object" &&
-      r !== null &&
-      "params" in r &&
-      typeof (r as { params?: unknown }).params === "object",
-  );
-  const main =
-    withParams.find((r) => !("facetName" in r.params)) ?? withParams[0];
-  if (main) {
-    setCurrentSearchParams(main.params);
-  }
+      // InstantSearch v8 sends facet searches through search(). Searchkit reads the facet from params.
+      const payload = requests.map((request) =>
+        request.type === "facet"
+          ? {
+              indexName: request.indexName,
+              params: { ...request.params, facetName: request.facet, hitsPerPage: 0 },
+            }
+          : request,
+      );
+      return (await fetchSearchJson(payload)) as SearchResponses<T>;
+    },
+  };
 }
 
 type LuceneAttrRow = { field: string; kind: string; example: string };
 
 const LUCENE_ATTRIBUTE_ROWS: LuceneAttrRow[] = [
   {
-    field: "aiCategories",
+    field: "tags",
     kind: "text",
-    example: `aiCategories:groups`,
+    example: `tags:groups`,
   },
   {
-    field: "aiCategories.keyword",
+    field: "tags.keyword",
     kind: "keyword",
-    example: `aiCategories.keyword:"groups.calendar"`,
+    example: `tags.keyword:"groups.calendar"`,
   },
   {
     field: "aiTaggedAt",
@@ -1466,16 +1416,6 @@ function CommentsThread({
   );
 }
 
-function readAiCategories(hit: Record<string, unknown>): string[] {
-  const raw = hit.aiCategories;
-  if (!Array.isArray(raw)) return [];
-  const out: string[] = [];
-  for (const v of raw) {
-    if (typeof v === "string" && v.trim()) out.push(v.trim());
-  }
-  return out;
-}
-
 const BOARD_FACET_COLLAPSED_LIMIT = 20;
 
 type AuthorFacetEntry = { isRefined: boolean; count: number; name: string };
@@ -1550,7 +1490,7 @@ function BoardRefinement() {
     <div className="ais-RefinementList">
       <input
         type="search"
-        className="ai-category-search"
+        className="facet-search-input"
         placeholder="Filter boards…"
         value={q}
         onChange={(e) => setQ(e.target.value)}
@@ -1583,27 +1523,27 @@ function BoardRefinement() {
   );
 }
 
-function AiCategoryRefinement() {
+function TagRefinement() {
   const [q, setQ] = useState("");
   const needle = q.trim().toLowerCase();
   return (
     <>
       <input
         type="search"
-        className="ai-category-search"
-        placeholder="Filter AI categories…"
+        className="facet-search-input"
+        placeholder="Filter tags…"
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        aria-label="Filter AI categories"
+        aria-label="Filter tags"
       />
       <RefinementList
-        attribute="aiCategories"
+        attribute="tags"
         showMore={false}
         limit={200}
         transformItems={(items: RefinementListItem[]) => {
           const mapped = items.map((it) => ({
             ...it,
-            label: aiCategoryName(it.value),
+            label: tagName(it.value),
           }));
           if (!needle) return mapped;
           return mapped.filter(
@@ -1662,7 +1602,7 @@ function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
   const attachmentLabel = `${attachmentCount} ${attachmentCount === 1 ? "attachment" : "attachments"}`;
   const preview = previewPostDetails(details);
   const visibleComments = readVisibleComments(hit.comments);
-  const aiCategories = readAiCategories(hit);
+  const tags = readPostTags(hit);
   const boardLabel = boardName || boardSlug;
 
   const objectId =
@@ -1716,15 +1656,15 @@ function FeedbackHit({ hit }: { hit: Record<string, unknown> }) {
           )}
         </div>
       </header>
-      {aiCategories.length > 0 ? (
-        <ul className="ai-category-list" aria-label="AI categories">
-          {aiCategories.map((cid) => (
+      {tags.length > 0 ? (
+        <ul className="post-tags" aria-label="Tags">
+          {tags.map((id) => (
             <li
-              key={cid}
-              className="ai-category-chip"
-              title={aiCategoryDescription(cid) ?? cid}
+              key={id}
+              className="post-tag"
+              title={tagDescription(id) ?? id}
             >
-              {aiCategoryName(cid)}
+              {tagName(id)}
             </li>
           ))}
         </ul>
@@ -1844,7 +1784,6 @@ export function App() {
       indexName={indexName}
       stalledSearchDelay={0}
       routing={routing}
-      future={{ preserveSharedStateOnUnmount: true }}
     >
       <Configure hitsPerPage={50} maxValuesPerFacet={200} />
       <IndexLiveRefresh />
@@ -1940,19 +1879,19 @@ export function App() {
                     <RefinementList attribute="status" limit={50} />
                   </section>
                   <section className="facet-section">
-                    <h2 className="facet-heading">Category</h2>
+                    <h2 className="facet-heading">Board categories</h2>
                     <RefinementList
                       attribute="category_name"
                       searchable
-                      searchablePlaceholder="Filter categories…"
+                      searchablePlaceholder="Filter board categories…"
                       showMore
                       limit={10}
                       showMoreLimit={200}
                     />
                   </section>
                   <section className="facet-section">
-                    <h2 className="facet-heading">AI category</h2>
-                    <AiCategoryRefinement />
+                    <h2 className="facet-heading">Tags</h2>
+                    <TagRefinement />
                   </section>
                   <section className="facet-section">
                     <h2 className="facet-heading">Author</h2>

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d216b644ceb5b0e78ae200f",
-  "aiCategories": [
-    "loc.website",
-    "web.auth"
-  ],
   "aiTaggedAt": "2026-06-11T12:13:59.661081Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -200,6 +196,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-07-07T03:47:48.338Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If user doesn't logged in, opening protected page leads to login page. And after login, it goes to user's home page not requested page.\n\nSteps:\n\n1. Open https://vrchat.com/home/\n2. Ensure logout\n3. Open protected URL. For example https://vrchat.com/home/world/wrld_b51f016d-1073-4c75-930d-9f44222c7fc3\n4. Then redirect to https://vrchat.com/home/login for login\n5. Enter username and password and login\n6. Then redirect to https://vrchat.com/home It should redirect to the URL of step 3",
   "error": null,
@@ -218,11 +215,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d216b644ceb5b0e78ae200f/348187311.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-08-25T20:46:33.104Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.auth"
+  ],
   "title": "[FEATURE-REQUEST] Redirect to originally requested page from login page",
   "trendingScore": 2951.692491860119,
   "urlName": "feature-request-redirect-to-originally-requested-page-from-login-page",

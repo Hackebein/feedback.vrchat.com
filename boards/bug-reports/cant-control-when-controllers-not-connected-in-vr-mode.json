@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66bf3cb4c73fccf71e9e5bbc",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-07-30T05:47:49.767465Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -463,6 +458,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-16T11:49:08.674Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In previous versions of VRChat, we could control a UI with a cursor that using a mouse when it wasn't connected to any controllers.\n\nBut after build 1490, the cursor doesn't show up and we can't control anything.\n\nIf it's not connected to any controllers, we can't even click the Go button to go to the home world.\n\nSteps to reproduce\n\n1. Launch SteamVR\n\n2. Launch VRChat without connecting to any controllers\n\n3. Can't control anything.",
@@ -479,14 +475,20 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66bf3cb4c73fccf71e9e5bbc/125627724.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66bf3cb4c73fccf71e9e5bbc/423653728.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-19T15:14:19.942Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "Can't control when controllers not connected in VR mode.",
   "trendingScore": 2965.62610968395,
   "updatedBy": null,

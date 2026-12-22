@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5f360a2106dcf5146722bbbb",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.descriptor",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-12T23:07:28.179483Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-14T03:50:57.526Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "So basically my avatars laying down animations are broken, I fold in on myself whenever I start moving around while laying down and going from standing to seated play makes me float off the ground for a second or 2 and just puts me back into standing. Im on quest and this only started happening after the update, but it has been happening on a smaller scale since 2020.3.2. I went through all of my avatars and all of them have some sort of animation issue when in prone idle, and I also haven’t found a fix for the seated play bug.",
   "error": null,
@@ -52,11 +47,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-14T03:50:57.527Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.descriptor",
+    "avatars.dynamics"
+  ],
   "title": "Laying Down Animations and Seated play",
   "trendingScore": 2951.656627933201,
   "urlName": "laying-down-animations-and-seated-play",

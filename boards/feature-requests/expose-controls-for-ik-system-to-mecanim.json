@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a4bf4231eddd943b80adc44",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-14T03:39:32.421253Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-01-02T21:05:39.078Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Provide an optional VRC_IKController component that can be attached to avatars. This component would expose the IK weight sliders for the arms, legs, head, and torso in the FinalIK controller as well as a toggle for switching between a head-based pivot and a root-based pivot for the avatar.\n\nThis would allow Mecanim animations to decide if they want the IK controllers for these joints to be enabled, disabled, or interpolated. For example: emotes such as waving, pointing, and clapping would benefit from having head IK enabled, but other ones such as backflipping or dancing would be better with it disabled. Similarly, standard walking animations benefit from foot IK and head-based pivot, but if the avatar uses a levitation animation for movement, then it would be better off with foot IK disabled and using a root-based pivot.\n\n[AvatarOverhaul]",
   "error": null,
@@ -92,11 +89,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-08-12T08:22:18.506Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.fbt"
+  ],
   "title": "Expose Controls for IK System to Mecanim",
   "trendingScore": 2951.0226343832674,
   "urlName": "expose-controls-for-ik-system-to-mecanim",

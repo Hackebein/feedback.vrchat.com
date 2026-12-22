@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "664713dd6c5ce53a4a1daee7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T03:09:35.532808Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -820,6 +815,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-17T08:22:53.545Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In VRCSDK3 Avatars, if BlendShapeNormals in FBX is Calculate, the validation is displayed.\n\nIf I press AutoFix here, LegacyBlendShapeNormals will be enabled.\n\nBut I think LegacyBlendShapeNormals is an old method as it is named Legacy.\n\nSince relying on AutoFix in VRCSDK is not a way to get out of the old method, we would like to change it to use the new method.\n\nInstead of enabling LegacyBlendShapeNormals, I would like to change BlendShapeNormals to None.\n\nIncidentally, depending on the new Blender FBX export settings, LegacyBlendShapeNormals may break mesh normals.\n\nSo I am trying to find a way to avoid using LegacyBlendShapeNormals.\n\nI am using VRCSDK3Avatars 3.6.0.\n\nThanks.",
@@ -836,14 +832,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/664713dd6c5ce53a4a1daee7/1678051985.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/664713dd6c5ce53a4a1daee7/360962755.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 71,
   "sourceFeatureExtractionItem": null,
   "status": "interested",
   "statusChanged": "2024-05-21T14:57:37.303Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Don't use LegacyBlendShapeNormals when AutoFixing with BlendShapeNormals warning",
   "trendingScore": 2972.0315376228905,
   "updatedBy": null,
@@ -940,7 +942,7 @@
       "alias": "Elaborate Swordtail",
       "aliasID": "65c26ed9ed6eefce4c854ff1",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/76d584a58bbb6a2eca29ddfc76815d46.png",
+      "avatarURL": "https://canny-assets.io/images/c8929b532f616bed826fd2187547dbbe.png",
       "companies": [],
       "name": "Jasper Raine",
       "urlName": null,

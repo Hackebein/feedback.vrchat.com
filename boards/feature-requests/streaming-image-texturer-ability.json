@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e106daafc8aa15cb05a3532",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.accessories"
-  ],
   "aiTaggedAt": "2026-06-15T07:54:50.605817Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-01-04T10:49:14.257Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Implement texture data and API that accepts only one input from the outside and use it as a means of communication\nTreat the texture like the screen of SmatrPhone holding this texture in Avator's hand,\nIt is up to you to determine the size of the player's abilities and make it portable as an object.\nAs a rule, the resolution should be at most 512x512\nOnce entered, you will not be able to upload for 30 seconds or 1 minute.\nAnd, to prevent the catastrophic load of large groups uploading images at once,\nFor large groups, the instance master creates a whitelist for the instance (up to a maximum of 5 such as 10 or more, such as lectures and events).\nOr have another server for uploading images.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-01-04T10:49:14.257Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.accessories"
+  ],
   "title": "Streaming Image Texturer (Ability)",
   "trendingScore": 2951.683795391906,
   "urlName": "streaming-image-texturer-ability",

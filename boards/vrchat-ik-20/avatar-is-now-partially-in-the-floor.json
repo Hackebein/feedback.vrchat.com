@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "629a6e0833d0c00b6be1d9a5",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:16:11.194385Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-03T20:24:40.659Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The most recent update (VRChat 2022.2.1p4, build 1205) seems to have decreased the accuracy of heights, resulting in avatars appearing in the floor by an inch or two.\nPrior to this build, if I used my actual, real height (5'8\"), with the height measurement, my avatar would not be in the floor; my feet would be aligned perfectly with it.\nNow, however, my feet are in the floor by an inch or two; I have to set my height to 5'6\" to 5'7\" for it to be where it previously was.\nI'm  certain that 5'8\" is my real actual height. My placespace is also properly calibrated.\nAgain, this was a non-issue prior to the build that introduced walking animation toggling.",
   "error": null,
@@ -93,11 +90,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-03T20:24:40.659Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Avatar is Now Partially in the Floor",
   "trendingScore": 2951.5663439914024,
   "urlName": "avatar-is-now-partially-in-the-floor",

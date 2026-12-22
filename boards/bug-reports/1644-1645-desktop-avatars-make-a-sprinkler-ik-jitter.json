@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6837ef13e370b47a9d48dbf1",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T14:55:21.267244Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -204,6 +198,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-29T05:22:27.869Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Issue: Remote avatars in desktop mode have an IK jitter that looks like a 'sprinkler' motion. \n\nBranches: On the Open Beta and Internal (1645) branches and previously in 1644. I have not confirmed if this happens on Live.\n\nOther notes: \n\n-I am unsure if this can happen when viewing your own avatar on desktop mode, whether it's viewed at via Mirror, Camera, avatar preview, or other third-person tool.\n\n-The jitter will stop if the user turns or moves their avatar\n\nIn my drive folder, I have named these videos \"164XAvatarSprinkler\" and \"1645AvatarSprinkler\".",
@@ -223,11 +218,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6837ef13e370b47a9d48dbf1/1504410617.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-06-06T13:34:20.468Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "avatars.fbt"
+  ],
   "title": "[1644, 1645] Desktop avatars make a 'sprinkler' IK jitter",
   "trendingScore": 2951.283668883929,
   "updatedBy": null,

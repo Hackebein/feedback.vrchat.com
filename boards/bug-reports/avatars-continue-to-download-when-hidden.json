@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "636523fb14dd710b5a68771c",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-12T21:21:47.737185Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -162,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-04T14:38:51.984Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Issue:\nWhen hiding avatars manually or trough safety settings, they keep downloading until 100%.\n\nExpected Behavior:\nWhen hiding avatars, they should immediately stop downloading and hide.\n\nVIdeo:\nhttps://www.youtube.com/watch?v=vRG7Yyn33Gg",
   "error": null,
@@ -180,11 +176,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/636523fb14dd710b5a68771c/1371272887.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 47,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-11-07T18:22:06.845Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "moderation.safety-system"
+  ],
   "title": "Avatars continue to download when hidden",
   "trendingScore": 2951.480642055225,
   "urlName": "avatars-continue-to-download-when-hidden",

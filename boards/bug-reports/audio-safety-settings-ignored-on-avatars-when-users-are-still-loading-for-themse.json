@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5ef864895281400d9f13370f",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T15:20:33.218044Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-28T09:36:09.311Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Version 2020.2.3p1\nThere are some avatars that play audio when they spawn. (Like \"xyz entered the lobby\" or just generic music)\nWhen the user using those avatars is still loading for themselves after entering the world but finished loading for others it'll play the audio regardless for those, even when audio has been disabled by the safety settings, bypassing the safety settings.\nThe audio and custom animation option is turned off for all ranks besides friends and the users using those avatars were not friended.\nThe audio is not coming from their voice/microphone (the \"speaking\" indicator icon is not on and muting them doesn't mute the audio)\nThe audio stops when hiding the avatar and does not play again when showing it again.",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-06-28T09:36:09.311Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice",
+    "avatars.upload-performance"
+  ],
   "title": "Audio safety settings ignored on avatars when users are still loading for themselves.",
   "trendingScore": 2951.665571640212,
   "urlName": "audio-safety-settings-ignored-on-avatars-when-users-are-still-loading-for-themse",

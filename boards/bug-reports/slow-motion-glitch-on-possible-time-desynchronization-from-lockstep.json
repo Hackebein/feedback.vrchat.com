@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c85c26af5039311f6c83645",
-  "aiCategories": [
-    "loc.in-world",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-13T01:30:56.243046Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-11T02:05:30.535Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It seems like if your client lags behind a world for too long, you desynchronize from the timestep and end up seeing a slow motion version of all actions being done by all other players. \n\nThey still see and hear you in proximity, but all updates stop occurring in realtime on your client. You'll see a frame-by-frame update of their positions, as if time has slowed to 1/60th to 1/100th of actual time.\n\nWhile I've had this happen personally, I've also seen others have the same glitch, with one happening on stream. \n\nhttps://clips.twitch.tv/BeautifulAggressiveMacaroniCclamChamp",
   "error": null,
@@ -135,11 +132,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c85c26af5039311f6c83645/1873670810.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T16:25:08.050Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client"
+  ],
   "title": "Slow motion glitch on possible time desynchronization from lockstep",
   "trendingScore": 2951.4526291534394,
   "urlName": "slow-motion-glitch-on-possible-time-desynchronization-from-lockstep",

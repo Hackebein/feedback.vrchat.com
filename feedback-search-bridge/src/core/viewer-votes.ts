@@ -82,8 +82,7 @@ function idOf(hit: Record<string, unknown>): string {
   return "";
 }
 
-function inferredVote(target: Window & typeof globalThis, hit: Record<string, unknown>): number {
-  const id = viewerId(target);
+function inferredVote(id: string, hit: Record<string, unknown>): number {
   return id !== "" && voterIds(hit).has(id) ? 1 : 0;
 }
 
@@ -123,10 +122,7 @@ export async function hydrateViewerVotes(
 ): Promise<void> {
   voteStorage = storage;
   voteTarget = target;
-  const id = viewerId(target);
-  if (!id) {
-    return;
-  }
+  const id = viewerLoggedIn(target) ? viewerId(target) : "";
   if (hydratedViewer === id) {
     return;
   }
@@ -135,8 +131,9 @@ export async function hydrateViewerVotes(
     knownVotes.clear();
   }
   hydratedViewer = id;
+  if (!id) return;
   const record = await storage.get<Record<string, number>>(storageKey(id), {});
-  if (!record || typeof record !== "object" || Array.isArray(record)) {
+  if (hydratedViewer !== id || !record || typeof record !== "object" || Array.isArray(record)) {
     return;
   }
   for (const [postId, vote] of Object.entries(record)) {
@@ -176,7 +173,7 @@ export function hitVotedByViewer(
   if (overlayVote === 0 || overlayVote === 1) {
     return overlayVote === 1;
   }
-  return inferredVote(target, hit) === 1 || payloadVote(hit) === 1;
+  return inferredVote(viewerId(target), hit) === 1 || payloadVote(hit) === 1;
 }
 
 export function hitDisplayScore(hit: Record<string, unknown>): number {
@@ -185,13 +182,22 @@ export function hitDisplayScore(hit: Record<string, unknown>): number {
   return cannyScoreFromIndex(score) + (postId ? viewerScoreDelta(postId) : 0);
 }
 
-/**
- * postId -> vote (0 or 1) for hits whose voted state we know. Includes overlay
- * zeros so an unvote survives the next gateway list payload.
- */
+/** Only this per-viewer summary needs to cross from the worker before sorting. */
+export type VoteSource = { postId: string; inferred: number; fromPayload: number };
+
+export function voteSource(viewer: string, hit: Record<string, unknown>): VoteSource {
+  return {
+    postId: idOf(hit),
+    inferred: inferredVote(viewer, hit),
+    fromPayload: payloadVote(hit),
+  };
+}
+
+/** Include overlay zeros so an unvote survives the next gateway list payload. */
 export function buildViewerVoteMap(
   target: Window & typeof globalThis,
   hits: unknown,
+  local: VoteSource[] = [],
 ): Map<string, number> {
   const votes = new Map<string, number>();
   const id = viewerId(target);
@@ -200,14 +206,8 @@ export function buildViewerVoteMap(
   }
 
   let overlayDirty = false;
-  for (const raw of hits) {
-    const hit = (raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>;
-    const postId = idOf(hit);
-    if (!postId) {
-      continue;
-    }
-    const inferred = id ? inferredVote(target, hit) : 0;
-    const fromPayload = payloadVote(hit);
+  function record({ postId, inferred, fromPayload }: VoteSource): void {
+    if (!postId) return;
     const entry = overlay.get(postId);
     if (entry && entry.vote === inferred) {
       overlay.delete(postId);
@@ -219,6 +219,10 @@ export function buildViewerVoteMap(
       votes.set(postId, vote);
     }
   }
+  for (const hit of hits) {
+    if (hit && typeof hit === "object") record(voteSource(id, hit));
+  }
+  local.forEach(record);
   if (overlayDirty) {
     persistVotes();
   }
@@ -229,6 +233,7 @@ export function buildViewerVoteMap(
 export function applyViewerVoteState(
   post: Record<string, unknown>,
   viewerVotes?: Map<string, number>,
+  scoreDelta?: number,
 ): void {
   const id =
     (typeof post._id === "string" && post._id) ||
@@ -242,7 +247,7 @@ export function applyViewerVoteState(
   if (typeof vote === "number") {
     post.viewerVote = vote;
   }
-  const delta = viewerScoreDelta(id);
+  const delta = scoreDelta ?? viewerScoreDelta(id);
   if (delta !== 0 && typeof post.score === "number" && Number.isFinite(post.score)) {
     post.score = post.score + delta;
   }

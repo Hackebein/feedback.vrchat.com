@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "660130a0990606ee76766914",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.website",
-    "web.profiles",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T01:08:36.433038Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -114,6 +108,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-25T08:06:56.305Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "pre requirements:\n\n* World which doesn't exist anymore in your favorite list\n\n1. go on your profile in MM\n\n2. click the not available world\n\n3. confirm the popup to remove the world\n\n2 Issues:\n\n1) notification popup tells me it removed the entrance BUT from a different list (where i also have a not available world) - not sure if this is part of the requirements\n\n2) Entry doesn't get removed from list\n\nI can't reproduce this issue anymore because i deleted all my not available worlds with testing.",
@@ -133,11 +128,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/660130a0990606ee76766914/701430724.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-04-02T14:38:49.917Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.website",
+    "web.profiles",
+    "worlds.travel"
+  ],
   "title": "Remove World from Favorites on Profile",
   "trendingScore": 2951.3993636607142,
   "updatedBy": null,

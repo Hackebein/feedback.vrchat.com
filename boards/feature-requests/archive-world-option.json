@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "665fb20ca4dafb39999333e2",
-  "aiCategories": [
-    "loc.website",
-    "loc.unity-sdk",
-    "web.worlds",
-    "web.profiles"
-  ],
   "aiTaggedAt": "2026-06-10T20:42:37.318446Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-05T00:32:12.400Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "**Description**\n\nWould like for a option on worlds to be able to mark them as archived (with unarchive option too) making them Read-Only (preventing edits, or new uploads) and people would know that the world would no longer be getting updates, might be broken due to new VRChat updates, etc.\n\nThe client/web would have a clear indicator/message that the world is archived (with ofc a link to a info page that would help people understand what this means)\n\nThis would also add new filter options for the world listing to include archived, no archived, or only archived. On the user profile, archived worlds would be it's own folded section and not displayed with the currently public worlds.\n\nWorlds can be unarchived of course. Bit on the fence on if should be allowed back as a Public world or forced private so the author has to go through the publish procedure again.\n\n**Reason**\n\nThis would allow people to perserve worlds and not clutter up their user profile/SDK content list with unmaintained or broken worlds they no longer have interest/time for.\n\n**Suggested Solution**\n\n- A archived timestamp field, that would be used to display when the world was archived.\n\n- Use a icon (for those that are color blind) to show that it's an archived world\n\n**SDK**\n\nThe SDK should either exclude archived worlds from it's content listing, or have a filter for it.\n\n**Image**\n\nThe image included is an example of how Github displays archived repositories.",
@@ -98,14 +93,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/665fb20ca4dafb39999333e2/1670236448.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/665fb20ca4dafb39999333e2/1455389580.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-06-05T00:32:12.400Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "loc.unity-sdk",
+    "web.worlds",
+    "web.profiles"
+  ],
   "title": "Archive world option",
   "trendingScore": 2951.383450180225,
   "updatedBy": "5a7ac88bf5a5c52c08064fb9",

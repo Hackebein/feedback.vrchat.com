@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "606b877d36d9a56454045d82",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:56:35.170292Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -305,6 +301,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-05T21:56:13.358Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It would be useful if we could use `Vector2Int`and `Vector3Int`. These are like `Vector2` and `Vector3`, but for ints instead of floats.\nThey're very useful for Vector math that doesn't involve floats, or for arranging things in a 2D or 3D grid.",
   "error": null,
@@ -323,11 +320,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/606b877d36d9a56454045d82/474294462.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-05-11T00:16:03.916Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Whitelist Vector2Int and Vector3Int",
   "trendingScore": 2951.58319567791,
   "urlName": "whitelist-vector2int-and-vector3int",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ec912e97db77c27ee31aed5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:24.082571Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -116,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-23T12:11:21.212Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Build: 928\nSDK Version: VRCSDK2-2020.05.12.10.37_Public\nA recent SDK or client change appears to have broken the VRC Spatial Audio Source component: https://docs.vrchat.com/docs/vrc_spatialaudiosource\nAs an example, this setting used to give me 2D audio for 35 meters, which then faded to 3D and silent at 40 meters: https://cdn.discordapp.com/attachments/488466987849089044/713525800195850351/unknown.png\nI've gone through tons of options/checkbox iterations on the spatial audio source and none seem to fix it.  They actually all sound identical to my untrained ear no matter the settings.\nIf I press play in Unity and move my camera around in the scene, I'm definitely hearing the proper audio within the 35m range, then fading to 3D/silent after 40m.\nIn fact, if you remove the Spatial Audio Source, or add an ONSP audio source for testing, it seems like the client or SDK are forcing it to use the broken Spatial Audio Source component. \nI also tested with the '\"Proper\" 2D Audio Source' prefab posted in the prefabs database here and it is now broken as well: https://docs.google.com/spreadsheets/d/e/2PACX-1vTP-eIkYLZh7pDhpO-untxy1zbuoiqdzVP2z5-vg_9ijBW7k8ZC9VP6cVL-ct5yKrySPBPJ6V2ymlWS/pubhtml\nThe docs page has this to say about using 2D Audio: https://cdn.discordapp.com/attachments/488466987849089044/713526983346094161/unknown.png\nI have a background music source that is 100% 2D audio in the slider and that is still 2D, but it is also maximum volume everywhere in the world, which is undesirable. \nThe docs seem to imply that there's no real reason to use 2D audio, but there are a plethora of uses: \n  * Rain, ambience, etc all sound very silly when from a 2D source.  You dont' hear rain coming from a single point in the sky in real life.\n  * TV/Video rooms sound much better if you hear the proper 2D audio, but you might want that volume to fall off as you leave the room.\nOf note, akalink got it working in an SDK3 world with these settings, very similar to my own: https://cdn.discordapp.com/attachments/488466987849089044/713521991134609428/unknown.png",
   "error": null,
@@ -134,11 +131,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ec912e97db77c27ee31aed5/336181820.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-23T12:11:21.212Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "VRC_SpatialAudioSource forces audio wholly to 3D if curve is not entirely 2D.",
   "trendingScore": 2951.668523414352,
   "urlName": "vrcspatialaudiosource-forces-audio-wholly-to-3d-if-curve-is-not-entirely-2d",

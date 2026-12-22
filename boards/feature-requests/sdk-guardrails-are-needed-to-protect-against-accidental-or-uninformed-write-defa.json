@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62ed1c8ab7ca845ce0ad31f1",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-16T11:50:58.809863Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-05T13:35:06.951Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "With the latest dev blog, it’s clear that avatar animators with write defaults on will break even more in future updates. However, write defaults on is the Unity default; not only would you not know that it’s discouraged unless you go digging through the documentation, but even if you intend for it to be off it’s very easy to accidentally leave it enabled. The sdk should have guardrails to help protect against this, e.g.:\n* alter the editor default to the recommended off state\n* show an upload warning when it’s left on \n* add an auto fix to generate a layer with the default states to then FX layer and then disable all write defaults states",
   "error": null,
@@ -134,14 +131,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62ed1c8ab7ca845ce0ad31f1/1459165818.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62ed1c8ab7ca845ce0ad31f1/1814509006.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 137,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-05T13:35:06.951Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "SDK guardrails are needed to protect against accidental or uninformed write defaults",
   "trendingScore": 2951.5489500231483,
   "urlName": "sdk-guardrails-are-needed-to-protect-against-accidental-or-uninformed-write-defa",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66be62e53c21c651b1a926d5",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.android",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T13:34:02.036754Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -154,6 +149,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-15T20:19:49.115Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Physbones, Physbones Proximity, Contacts, and the Avatar Debug panel don't seem to render as expected on Android Mobile. Instead, a large pink capsule appears at the world origin.\n\nTurning on the Avatar debug panel severely impacts the framerate, but the panel itself isn't visible.",
@@ -173,11 +169,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66be62e53c21c651b1a926d5/183651157.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-23T19:15:16.575Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.android",
+    "avatars.dynamics"
+  ],
   "title": "Avatar debug overlays don't render properly on Android Mobile",
   "trendingScore": 2951.360860481151,
   "updatedBy": null,

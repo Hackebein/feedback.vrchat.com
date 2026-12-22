@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64a31ca10de7330942580bc9",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T11:41:38.973061Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -206,6 +202,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-03T19:08:17.467Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Ability to have a lower proximity value so you have to be physically touching it. The lowest value is still not enough 0.1 you can't go any lower than that and having buttons beside each other is very difficult when it's trying to grab the other one you don't want. the example in the picture is set to 0.1 even if you put it as 0.01 it's the same as 0.1",
@@ -226,11 +223,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 32,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-07-13T19:29:26.634Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "VRC Pickup proximity value",
   "trendingScore": 2951.457370497685,
   "updatedBy": "62170296da3d53509da508f8",

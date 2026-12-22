@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "638865ca17490e50c010a149",
-  "aiCategories": [
-    "loc.website",
-    "groups.roles"
-  ],
   "aiTaggedAt": "2026-06-10T14:40:01.601616Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -354,6 +350,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-01T08:28:58.107Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'm assuming that this is accomplished by deleting the default 'Members' role. Here are some steps that I did to replicate it:\n\nCreating the group...\n\n- Create an invite only group\n\n- Have private visibility\n\n- Set the new group roles as \"Managed Invite-Only\"\n\n-Finish creating the group\n\nAfter the group is created...\n\n- Delete All the roles that you can\n\n- Create a new role not named 'Member'\n\n- Invite someone and have them join\n\nAfter the person joins, Try to do anything to the user like adding roles.",
   "error": null,
@@ -413,11 +410,16 @@
     "viewerReactions": null,
     "voteID": null
   },
+  "portalFields": [],
   "score": 40,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2024-04-08T22:21:48.203Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "groups.roles"
+  ],
   "title": "[1270] If a user joins a group and doesn't have a role auto-assigned to them, they cannot have roles added, be kicked or be banned from the group they've joined.",
   "trendingScore": 2951.3979086011905,
   "updatedBy": null,

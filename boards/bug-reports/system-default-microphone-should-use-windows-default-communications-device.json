@@ -1,10 +1,5 @@
 {
   "_id": "694624454ecb0112154e293e",
-  "aiCategories": [
-    "loc.pc-client",
-    "audio.voice",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T01:54:51.365886Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-20T04:21:25.101Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "On Windows, when \"System Default\" is selected as the microphone input in VRChat, it would be more appropriate for it to use the \"Default Communications Device\" rather than the general \"Default Device\".\n\nOn Windows, microphone devices are explicitly separated into:\n\n- Default Device (general audio)\n\n- Default Communications Device (voice and chat applications)\n\nMany voice-focused applications, such as Discord, use the \"Default Communications Device\" for microphone input. This allows users to separate their general audio device and their voice chat device.\n\nAlternatively, it would be nice to allow users to explicitly choose between:\n\n- System Default\n\n- System Communications Default\n\nThis would preserve compatibility with existing settings while giving users more control.",
@@ -54,14 +50,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/694624454ecb0112154e293e/1812733804.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/694624454ecb0112154e293e/1063127784.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-20T04:21:25.101Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "audio.voice",
+    "client.settings"
+  ],
   "title": "\"System Default\" microphone should use Windows \"Default Communications Device\"",
   "trendingScore": 2951.231871565807,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66e5da0fad6c286df7aa97db",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T13:55:35.828323Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -96,6 +92,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-14T18:46:39.636Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have an avatar station component attached to a game object with a position offset from the head bone. \n\nWith a remote player sitting in the avatar seat, my local view shows the remote player sitting in a different position than they see on their end. My local view looks like where the head bone is located, whereas the remote player view looks like it's in the game object position. \n\nThe expected behavior is for all players to see the seated player in the same position.",
@@ -117,11 +114,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66e5da0fad6c286df7aa97db/1699663959.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-14T18:46:39.636Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Different seated position for local and remote player",
   "trendingScore": 2951.3503658978175,
   "updatedBy": null,

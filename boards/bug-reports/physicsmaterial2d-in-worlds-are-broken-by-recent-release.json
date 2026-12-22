@@ -1,11 +1,5 @@
 {
   "_id": "69f549cc47cf0f98206006fe",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-13T00:32:19.829193Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -219,6 +213,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-05-02T00:48:12.306Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "A recent change (past couple days) is causing PhysicsMaterial2D to appear to be stripped from worlds (perhaps by server processing?).\n\nReferences to the PhysicsMaterial2D appear to be null on rigidbodies and udon scripts. This only happens in live instances, build and test appears to work fine so I suspect it may be server processing at fault.\n\nThis completely breaks the feel and gameplay of my world Melon & Chill suika game.\n\nI need to be able to provide a PhysicsMaterial2D to rigidbody2d and collider2d components so that they have different friction and bounce parameters.\n\nAttached are two videos showing the difference.\n\nMy main affected world: https://vrchat.com/home/world/wrld_15f7034a-b074-4812-bfcb-317eaa2741de/info\n\nMinimal Test World: https://vrchat.com/home/world/wrld_1375a8de-bee1-4176-8fb1-72945b0546f4/info\n\nNote that the text below the circles shows \"shared mat: null\" in live instances.  This is a reference to the physics 2d shared material  that is being used by the rigid bodies.\n\nIn previous versions of vrchat, as well as in build and test, the physics work as expected, and you can see the physicsMaterial2d parameters displayed in the debug text.",
@@ -251,14 +246,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f549cc47cf0f98206006fe/805233263.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69f549cc47cf0f98206006fe/1354514715.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-05-05T12:33:15.191Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.layers"
+  ],
   "title": "PhysicsMaterial2D in worlds are broken by recent release",
   "trendingScore": 2951.1923326909678,
   "updatedBy": null,

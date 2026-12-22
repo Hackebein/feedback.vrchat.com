@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5eb6045ff9f4665cc1be132a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-11-13T05:31:36.331036Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -566,6 +562,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-09T01:16:15.701Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Now that web connectivity will likely require some form of consent from the user when using Udon, I think it's a reasonable request to ask for an actual unique user ID that we can use to identify users. This could be used to do things like enable a debug console in the world, or when web connectivity is back, save progress or settings in a world.\nRight now people are using display names as \"unique\" identifiers which isn't good and already has issues since it's a display name. One issue is https://vrchat.canny.io/vrchat-udon-closed-alpha-bugs/p/onplayerjoined-doesnt-get-full-displayname-for-steam-users \nAnother issue is that \"special\" characters like \".\" get replaced in the display name with lookalikes which breaks string comparisons. \n\nRelying on display name to \"uniquely\" identify people will become more prevalent as time goes on and people make commonly used systems that depend on them. You should expose this sooner rather than later to avoid this issue.\n\nThe potential for abuse is obviously possible, but there's no reason to kneecap the systems and introduce potential issues by leaving only display names visible. Right now I can reasonably target people with just their display names, it's just possible that there will be some more people with the same name that get targeted. Worlds abusing names to harass people is something that should be reported on a world basis.",
   "error": null,
@@ -577,20 +574,25 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 329,
+  "maxScore": 332,
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5eb6045ff9f4665cc1be132a/222199252.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 329,
+  "portalFields": [],
+  "score": 332,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-09T01:16:15.701Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose unique user IDs to Udon",
-  "trendingScore": 2965.515572235952,
+  "trendingScore": 2973.3179788319635,
   "urlName": "expose-unique-user-ids-to-udon",
   "viewerIsAuthor": false,
   "viewerVote": 0,
@@ -602,6 +604,39 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "628f5cc453f1be0b5e3a2bc8",
+      "alias": "Crimson Manatee",
+      "aliasID": "65c427e7ed6eefce4ca023a2",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/81ed9eb4ac6b44b0346dc67c65de2944.png",
+      "companies": [],
+      "name": "majorvictory",
+      "urlName": null,
+      "voteID": "6b26de4487d4f29171b64ad5"
+    },
+    {
+      "_id": "64165d0cdbd2d80c96dd9c03",
+      "alias": "Indigo Carp",
+      "aliasID": "65c4c2dced6eefce4c2e1a2b",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/24ce94bde598c53afc315cf5d8b8119e.png",
+      "companies": [],
+      "name": "Trudolph",
+      "urlName": null,
+      "voteID": "6b24521b3f75b7424178d2f6"
+    },
+    {
+      "_id": "6465a6914ec0e2097635e598",
+      "alias": "Vanilla ice Alligator",
+      "aliasID": "675fd28ba367fa639203291f",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/8abee462beb208dae0bc6d375e32d0de.png",
+      "companies": [],
+      "name": "Geki",
+      "urlName": null,
+      "voteID": "6b240c743f75b74241776953"
+    },
     {
       "_id": "679fbbe2ce517e89ea632a9a",
       "alias": "Lexical Sailfish",
@@ -816,7 +851,7 @@
       "alias": "Emerald Viper",
       "aliasID": "65c52c2bed6eefce4c2a8a09",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/92440389e1868d7ef8c8fd9114d8af29.png",
+      "avatarURL": "https://canny-assets.io/images/008f74d110578dfc45ac3396c2600653.png",
       "companies": [],
       "name": "Vampurica",
       "urlName": null,
@@ -937,7 +972,7 @@
       "alias": "Obedient Hare",
       "aliasID": "65c2ff59ed6eefce4cabf780",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/5ae5e538cdae5208abb68308d135e826.png",
+      "avatarURL": "https://canny-assets.io/images/eee4135b7aad1b615a8fe78a52ffce33.png",
       "companies": [],
       "name": "Piano Walrus",
       "urlName": null,
@@ -948,7 +983,7 @@
       "alias": "Topaz Llama",
       "aliasID": "65c3d035ed6eefce4ca927d2",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/48422c298b6aee94a42070b002076bcc.png",
+      "avatarURL": "https://canny-assets.io/images/dab96f9cdf9f4ac46cf472db7a8a722e.png",
       "companies": [],
       "name": "C0D3 M4513R",
       "urlName": null,
@@ -1118,39 +1153,6 @@
       "name": "＠VoicesShiature",
       "urlName": null,
       "voteID": "6af5df2854bfbdee45172518"
-    },
-    {
-      "_id": "5ebcff491eacbb4cbc20a487",
-      "alias": "Nectar Flyingfish",
-      "aliasID": "65d3a0df0129d7ae44940120",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/215f4ed5459601bac3b57d62c3ade85e.png",
-      "companies": [],
-      "name": "SendaiNB",
-      "urlName": null,
-      "voteID": "6af5df2854bfbdee45172519"
-    },
-    {
-      "_id": "5f93a2e135d4555ef99692bb",
-      "alias": "Dry Macaw",
-      "aliasID": "67ce6197b324a962093b25fd",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/eb69eb8d1d1be3b9d79ab201f0831db2.png",
-      "companies": [],
-      "name": "hazelra",
-      "urlName": null,
-      "voteID": "68d864554f674f1b1ed549da"
-    },
-    {
-      "_id": "67b4fc0641b07da7cb2652fc",
-      "alias": "Mere Octopus",
-      "aliasID": "67b4fc06b324a962091caa17",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/5a8d2f69ff8befc4f917ddd0a34c7b06.png",
-      "companies": [],
-      "name": "ThunderChunkyXL",
-      "urlName": null,
-      "voteID": "68c83f0e004e8728235cd1df"
     }
   ]
 }

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64023be7d4f96709707f2666",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T14:43:02.051991Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -183,6 +179,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-03T18:26:47.598Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As shown in the video:\n\nhttps://files.catbox.moe/28zobv.mp4\n\nToe bones should collide with the floor when I rotate the foot, but the tip of each bone is clipping through the floor plane collider.\n\nCorrect behavior happens when the foot slidding down below the floor.",
   "error": null,
@@ -200,11 +197,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-03-03T21:16:40.514Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "[1284] Physbones not colliding properly",
   "trendingScore": 2951.4790225082675,
   "updatedBy": null,

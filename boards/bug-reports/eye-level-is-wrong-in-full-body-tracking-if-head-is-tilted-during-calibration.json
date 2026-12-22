@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65346ea3769eebbae9ebd685",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T20:37:35.327502Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-22T00:36:51.802Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Launch VRChat, wearing full-body trackers.\n\n2. Stand in front of a mirror.\n\n3. Enter FBT calibration.\n\n4. Assume a proper calibration pose, but DON'T accept the calibration yet.\n\n5. Look up towards the ceiling, at about a 45-degree angle.\n\n6. Now accept your calibration.\n\n7. Ignoring the mirror, raise your finger to eye level (maybe pointing directly into your eye, maybe parallel with the horizon, something like that).\n\n8. With your hand held like that, notice your reflection in the mirror -- your hand will be BELOW your reflection's eye.\n\n9. To confirm that it isn't just a misconfigured avatar, repeat these steps but look 45 degrees DOWN rather than up in step 5.  The problem should now be very minor.\n\n10. Just to establish that \"just don't look up\" isn't a great solution, repeat again but look straight forward in step 5.  Notice that the problem still exists!  It's subtler than looking up, but still noticeably incorrect.   \"Always look downwards during calibration\" seems to function as a workaround, but most players won't know to do this.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65346ea3769eebbae9ebd685/406601608.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-22T00:36:51.802Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "Eye level is wrong in full body tracking if head is tilted during calibration",
   "trendingScore": 2951.4301048743387,
   "updatedBy": null,

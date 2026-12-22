@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64e5653729ccbd097e83cc52",
-  "aiCategories": [
-    "loc.in-world",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-10T16:24:47.713704Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -170,6 +166,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-23T01:47:35.638Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Join world with someone in OB (I was in OB for my test, haven't iterated enough to be sure) send chat message, see if they can see it and get audio queue. Testing sample was just 4 joins on a friend due to limited available time but occurred 2/4 joins.\n\nThis occurred with both users on desktop both times it did occur, sending the chat using pressing Y and typing and hitting enter.",
@@ -188,11 +185,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-04-22T15:22:52.593Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.chatbox"
+  ],
   "title": "[1340] chatbox intermittent failure to display for new users to instance",
   "trendingScore": 2951.3945755919312,
   "updatedBy": null,

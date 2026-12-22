@@ -1,10 +1,5 @@
 {
   "_id": "68c750bb02679eb13bd1a768",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-14T23:32:38.715246Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-14T23:33:15.281Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nThe SDK incorrectly throws an error for Mobile incompatible shaders on EditorOnly objects despite those objects being removed on upload due to the EditorOnly tag. These objects being removed on upload still allows the avatar to be uploaded even with the error which may confuse some users.\n\n# Reproduction Steps:\n\n1. Set up an avatar for uploading to Android with compatible materials\n\n2. Add a mesh to the avatar w/ a PC only shader, such as unity standard\n\n3. Observe that the \"\"Error\"\" message in the SDK warning about incorrect shader usage\n\n4. Attempt to upload the avatar, it will fail with the cause being listed as the incorrect shader\n\n5. Change the tag of the new mesh object to EditorOnly \n\n6. Observe that the \"\"Error\"\" message is still there despite the mesh no longer contributing to any other performance stats \n\n7. Attempt to upload the avatar, it should succeed as the EditorOnly object is stripped from the avatar before upload\n\n# Expected Behavior:\n\nThe expected behavior is that the SDK shouldn't throw an error about materials on EditorOnly objects in the same way as it already correctly removes said objects from the performance stat listings.",
@@ -139,11 +135,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68c750bb02679eb13bd1a768/1816414335.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-09-22T16:20:08.892Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.descriptor"
+  ],
   "title": "Avatars SDK incorrectly warns of unsupported shader on EditorOnly objects for non-PC uploads",
   "trendingScore": 2951.2569021676586,
   "updatedBy": null,

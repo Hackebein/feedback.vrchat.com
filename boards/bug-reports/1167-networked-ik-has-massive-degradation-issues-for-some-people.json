@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6214743ccb3e347ce8120bfe",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T14:23:04.606254Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1060,6 +1055,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-02-22T05:27:24.624Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Networked IK seems to have degradation issues for some users and just breaks after a while for them. I noticed this yesterday at the Community Meetup on the Open Beta Build 1167 with my friend MY_MAN.\nHis Networked IK would start off incredibly slow/delayed until it got worse and worse as the instance went on. It would take minutes at a time for him to move. His IK was completely working locally, but just wasn’t syncing for remote clients. \nWe could never figure out a root cause. Everything else related to players (Parameters, Voice, Objects, Udon stuff) all synced completely fine. He has a Core I9 9900K and the issue seemed unrelated to cpu load. He also has gigabit internet, and he was able to stream perfectly fine. (Ending stream also didn’t seem to affect it at all)\nHe also tried restarting his game and pc and re-installing the open beta. Neither improved the issue. The Networked IK issue happened in both the 80-person meetup instances and an instance with just 2 of us. The only fix was to switch back to Live. Live had no issues and synced IK perfectly for him. It’s a bug caused by the open beta seemingly. \nI also recorded footage documenting the bug and our testing with it. Here’s a clip compilation of it I edited together: https://youtu.be/YO2_uCqF0l8 \nIt should hopefully show off the issue well. The first two clips have a comparison between my remote view and his local view from his stream\n(Also, apologies for the poor framerate. This beta just had really terrible performance for me)\nMy friend MY_MAN and myself will continue to test this with upcoming betas. Let us know if we need to try anything or if a cause is found. We’re available most days to test it. Hopefully it can get fixed!",
   "error": null,
@@ -1078,11 +1074,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6214743ccb3e347ce8120bfe/1001695781.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 72,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-06-26T06:09:41.676Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "[1167] Networked IK has massive degradation issues for some people",
   "trendingScore": 2951.56490291832,
   "urlName": "1167-networked-ik-has-massive-degradation-issues-for-some-people",

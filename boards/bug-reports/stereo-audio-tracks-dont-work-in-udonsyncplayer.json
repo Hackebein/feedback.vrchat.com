@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "6115adc239053d72ca1a5978",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "audio.voice",
-    "audio.steam-audio",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T01:46:28.308686Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-12T23:24:50.452Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, when using an UdonSyncPlayer (Unity), with a Stereo video (with a SINGLE, STEREO audio track) the right channel will be missing completely. This is a change from 2018 client. The Noise build does not have this bug. \nHow it used to work, and how it still does in the editor and noise build, is that each audio TRACK in the video would get sent to an audio source. Currently this is not the case, now each audio track is being treated as Mono (losing any extra channels in the track, like the right channel), and getting sent to the first audio source.  This means every YouTube video will have this issue as those are single track, dual channel, stereo just like my tests here.\nI tried splitting the stereo track, into two mono tracks, and mapping the video player to two audio sources, this works. However it shouldn't be necessary and you wont have the ability to do that for YouTube videos.\nThis is clearly a bug. I've attached a video showing the issue.\nhttps://youtu.be/UR-dUciQ7OQ",
   "error": null,
@@ -96,11 +90,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-08-12T23:24:50.452Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "audio.voice",
+    "audio.steam-audio",
+    "sdk.udon"
+  ],
   "title": "Stereo audio tracks dont work in UdonSyncPlayer.",
   "trendingScore": 2962.6509014244525,
   "urlName": "stereo-audio-tracks-dont-work-in-udonsyncplayer",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b4cd371e2f8bb53f684785f",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T23:02:13.795913Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -171,6 +166,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-07-16T17:18:41.624Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I have a simple VRC_WebPanel on my world. When running the world in a local test instance everything works fine. But when I publish the world to the VRChat servers and try to join, it causes VRChat to crash while loading in. Confirmed by toggling the VRC_WebPanel on and off and doing multiple test runs. The VRC_WebPanel makes a request to my servers though (confirmed by watching the access_log of my server).",
   "error": null,
@@ -188,11 +184,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b4cd371e2f8bb53f684785f/275180598.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2018-08-24T05:18:59.841Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "worlds.travel"
+  ],
   "title": "VRC_WebPanel causes crashes when world is published",
   "trendingScore": 2951.724668057209,
   "urlName": "vrcwebpanel-causes-crashes-when-world-is-published",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "623d92c7a6a0a6529bf1af82",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T16:09:44.030746Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -244,6 +240,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-25T10:00:39.235Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is an idea for modifying (or expanding) \"Limits\" parameters of VRCPhysBone.\n\n# Presentation video\n\nI made a video to explain this request visually. See this clip: https://drive.google.com/file/d/1BcMpgJEGXrwWPllx69oF83DfqoQAoNmv/view?usp=sharing\n\n\n# Previous request\n\nAlready we have another suggestion about MaxAngle: [\"[1181]Separate Axis of Max Angle\"]( https://vrchat.canny.io/open-beta/p/1181separate-axis-of-max-angle ). I agree that requirement and I also want such feature. But I think three pairs of angles for each axis (x,y,z) are not appropriate parameters for this issue.\n\nThe reason is:\n1. The motion of each single bone doesn't have three degrees of freedom. Except for stretching, bone's tail transform can move on the surface of a sphere around its parent transform (that is the bone's head transform). In other words, it has only two degrees of freedom.\n2. Two pairs of max angle defines rectangular area on the sphere surface. I guess it disturbs smooth movement of the bone at the corners. Actual velocity of bones will change quickly. (It is not differentiable in mathematics terms.)\n\n\n# Anisotropic MaxAngle\n\nSo I propose an idea of \"anisotropic MaxAngle with offset\".\n\nPhysBone parameter `MaxAngle` limits each bone movement within that angle. Currently, `MaxAngle` is isotropic. To make it anisotropic, let's introduce new parameter. I name it `t` for now.\n\nThis parameter changes limitation area:\n- For an axis, max-angle is equal to original `MaxAngle`.\n- For another orthogonal axis on the basement surface, `t` decreases \"effective\" max-angle as a coefficient.\n\nIf `t =1.0`:\n- The basement of the cone is a circle. \n- Effective max-angle is isotropic.\n- This is equal to current implementation.\n\nIf `t < 1.0`:\n- The basement is like an ellipse.\n- It is flattened as t decreases.\n- Effective max-angle is anisotropic.\n\nIf `t = 0.0`:\n- The basement is like a line segment.\n- It is like `FreezeAxis = true`\n- (though I'm not sure actually it will give same runtime movement.)\n\nNotes:\n- I choose the value range of `t` from zero to one for applying animation curve.\n- I think `FreezeAxisAngle` can be also applied. (Though it's not \"freeze\".)\n\n\n# Offset by angle and ratio\n\nAs previous request \"[1181] Max Angle Offset slider for PhysBones\" appeals, we need offset feature. (currently that post is [merged](https://vrchat.canny.io/open-beta/p/1181separate-axis-of-max-angle) )\n\nI think specifying in polar coordinates on the basement is appropriate in this situation rather than Euler angles on the bone. Since Euler angles leads \"out of limited area\" problem.\n\nAn `angle` and a `ratio` specifies where the bone rest position is, viewing from limitation cone area. If we limit the value range of `ratio` as `[-1.0,+1.0]`, the rest position never goes away from the limitation area, even if you change `MaxAngle` and/or `t`.\n\nNote: There are some choices for the value ranges,\n- `angle: [0,360], ratio: [0.0,+1.0]`\n- `angle: [-90,90], ratio: [-1.0,+1.0]`\n- `angle: [0,360], ratio: [-1.0,+1.0]`\n- etc.\nI prefer symmetrical one `angle: [-180,+180], ratio: [-1.0,+1.0]`\n\n\n# Use case example: bones for a skirt\n\n## The problem and the application of anisotropic MaxAngle\n\nImagine PhysBones moves a skirt. If you put bones like umbrella, basically the model moves very well.\n\nProblematic action is, you may know, moving legs up a lot. Let's consider to add `VRCPhysBoneCollider` to thighs. But, unfortunately, actual behavior would be an unexpected one. Major problems are on the root bones of each chains. They don't move up (or front) but to aside.\n\nI guess this happens because of the pull force of PhysBone moves them to downside where the rest positions are. If we narrow `MaxAngle` to prevent from moving to aside too much, the bones simply go through thighs. If we reduce pull force, the skirt will be messy even if you're just standing.\n\nIf we can use anisotropic `MaxAngle`, we can limit side rolling but keep free area to move up (or front).\n\n\n## Comparison to other methods\n\n`FreezeAxis` can also solve this problem in same way. Though the bones don't move when you walk sideways. It's not natural enough.\n\nSome people have used `Bound=Inside` colliders on Dynamic Bone for this issue. See https://yananann.hatenadiary.jp/entry/2018/11/17/195631  This is the reason \"inside-colliders\" post got many votes https://vrchat.canny.io/open-beta/p/1181-inside-colliders And now some people try to use `Plane` colliders on PhysBones same way.\n\nSince these methods need one collider for each chain, it needs more calculation cost at runtime.\n\nSo I think anisotropic MaxAngle would be reasonable way.",
   "error": null,
@@ -267,11 +264,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/623d92c7a6a0a6529bf1af82/1624591249.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 109,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-04-19T18:02:47.576Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[1184] [Request] anisotropic MaxAngle with offset",
   "trendingScore": 2951.57896661541,
   "urlName": "1184-request-anisotropic-maxangle-with-offset",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5fa6e08a06a34c2c08ff165b",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-11-21T22:30:54.344226Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-07T17:59:38.399Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Changes to the allow avatar cloning setting aren't synced after joining an instance.\nRepro: enter an instance with allow cloning off. Turn it on and wear a public avatar. Your avatar will not be clonable. The reverse also applies.",
   "error": null,
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-11-07T17:59:38.399Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "[1010] allow avatar cloning is not synced  after join",
   "trendingScore": 2968.4143582533256,
   "urlName": "1010-allow-avatar-cloning-is-not-synced-after-join",

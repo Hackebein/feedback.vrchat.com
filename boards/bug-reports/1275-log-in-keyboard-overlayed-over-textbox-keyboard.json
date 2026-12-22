@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63a166947a699875c5a53800",
-  "aiCategories": [
-    "loc.in-world",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-10T14:41:19.483443Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-20T07:39:00.351Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've encountered a bug where if I use the chatbot for the first time after logging-in, the password entry version of the keyboard will overlay over the chatbox.\n\nIt does not affect the ability to enter text in the text chat, and it gets fixed either by canceling text entry and retrying or sending a chat message.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-20T07:39:00.351Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.chatbox"
+  ],
   "title": "[1275] Log-In Keyboard overlayed over Textbox Keyboard",
   "trendingScore": 2951.49320129795,
   "urlName": "1275-log-in-keyboard-overlayed-over-textbox-keyboard",

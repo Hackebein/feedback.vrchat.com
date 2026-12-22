@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5e1c449f452bd466d14ca3eb",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "loc.main-menu",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-13T01:29:47.920601Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-01-13T10:21:19.926Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Build: 886\nSitting upside down will break the avatar, world, and social menus. Any scrolling lists will break entirely and allow you to either scroll forever or not display anything at all. \nSteps to reproduce:\nSit in an upside down chair and open the menu. Depending on how far the chair is rotated the menu will break a little less. \nI used Room of the Rain and placed a movable seat upside down. \nVideo:\nhttps://youtu.be/LrV0_QJuQC4\n(Not the greatest of quality)\nI am very confuse...",
   "error": null,
@@ -53,11 +48,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e1c449f452bd466d14ca3eb/1316675544.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-01-13T10:21:19.927Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "loc.main-menu",
+    "platforms.cross-platform"
+  ],
   "title": "Sitting in upside down chair breaks menu",
   "trendingScore": 2951.6834496164024,
   "urlName": "sitting-in-upside-down-chair-breaks-menu",

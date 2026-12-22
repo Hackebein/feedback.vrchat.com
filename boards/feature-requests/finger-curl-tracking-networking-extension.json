@@ -1,9 +1,5 @@
 {
   "_id": "69025e764be8c8df8ded3ec0",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-10-24T12:08:44.210394Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -223,6 +219,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-29T18:35:34.218Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, VRChat only transmits two parameters for each finger in the hand:\n\n* Finger Splay\n\n* Finger Curl\n\nThis results in issues when networking hand shapes, as there are 3 individual joints on each finger. Only a single bending parameter is replicated, causing desync between what the user with hand tracking sees, and what a remote user sees. This desync creates confusion between players. The issue is also hidden from the average user by only showing them how the hand tracking looks client-side and not after network replication.\n\nPlayer A can be doing a 'Flat - O' hand shape, and Player B would see a more fist-like shape. Similarly, they can do a 'Bent - V' hand shape, with the other player either seeing the fingers curl or stay flat and upright.\n\nIt would be more effective to replicate a minimum of 3 parameters for each finger:\n\n* Finger Splay\n\n* Finger Bend\n\n* Finger Curl\n\nAlternatively, all 3 joints' bend values could be replicated over the network, though it may be of negligible benefit to a majority of hand tracking users. It would definitely be welcome for owners of VR Gloves or those who communicate using Sign Language, however it may also be considered unnecessary.\n\nThe alternative method that I have explored was doing finger tracking through OSC and avatar animations, but this requires the avatar to be set up specifically with this system in mind. While doable, it is inconvenient and is not expected behavior out-of-the-box for a game which supports skeletal input.",
@@ -239,14 +236,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69025e764be8c8df8ded3ec0/1803053460.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69025e764be8c8df8ded3ec0/316878312.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 129,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-10-29T18:35:34.218Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "Finger Curl Tracking: Networking Extension",
   "trendingScore": 2965.806791498365,
   "updatedBy": "5f2cba5631807b34c94a38e1",
@@ -398,7 +400,7 @@
       "alias": "Umber Wolf",
       "aliasID": "65d166f80129d7ae444f1915",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/32e55b948d093cc9de9c79e3ddc43fbd.png",
+      "avatarURL": "https://canny-assets.io/images/63ee2ae43d347c61833022a2eec29016.png",
       "companies": [],
       "name": "Talarubi",
       "urlName": null,
@@ -464,7 +466,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,

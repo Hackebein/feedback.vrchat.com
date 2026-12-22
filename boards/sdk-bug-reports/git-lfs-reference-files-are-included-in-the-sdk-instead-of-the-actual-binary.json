@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66beb6b222043306d06ce91d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T03:09:44.368739Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -113,6 +109,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-16T02:17:22.935Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "SDK 3.7.0-beta.1 (Happened in the past too with 3.5.1, maybe others)\n\nFile Packages/com.vrchat.worlds/Runtime/VRCSDK/Plugins/ImageLoader/MacOS/arm64/libvrc_image_loader.dylib\n\ncontains a raw LFS entry instead of the binary\n\n```\n\nversion https://git-lfs.github.com/spec/v1\n\noid sha256:877e4099e99fffb8baa40ffb81b4cff75c75fc4595dda2a189fd2f07c30392d1\n\nsize 1752742\n\n```\n\nthis breaks anyone using git with full package uploads from being able to push as seen below.",
@@ -134,11 +131,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66beb6b222043306d06ce91d/1807894141.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-08-16T18:03:30.300Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Git LFS reference files are included in the SDK instead of the actual binary.",
   "trendingScore": 2951.365189107143,
   "updatedBy": null,

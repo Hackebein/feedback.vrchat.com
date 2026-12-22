@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d6b588123044f25af494f6b",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T15:05:56.722765Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -241,6 +237,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-09-01T05:34:57.653Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When you spawn multiple objects in a world, late joiners will fail to see them all. It appears that buffered spawned objects are also affected by the 1 spawned object per second restriction.\nIf the instigator leaves the world, these spawned objects will not spawn for late joiners at all.\n\nSample world:\nwrld_9a224f48-5982-45d5-89ac-f49f022925c6\nThere are two buttons. One to spawn an object, and the other to increment a count. The count is only there to show that the Always trigger works as expected.\nJoin the world with two players. Click the spawn button multiple times. Have one player leave and re join the world. Not all spawn objects will appear for the new user.\n\nRelated canny:\nhttps://vrchat.canny.io/bug-reports/p/limiting-spawn-prefab-to-1-per-second-is-a-mistake",
   "error": null,
@@ -259,11 +256,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d6b588123044f25af494f6b/128711117.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-12-22T20:15:11.535Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "[845] Spawned Objects fail to spawn for late joiners",
   "trendingScore": 2951.492546536045,
   "urlName": "845-spawned-objects-fail-to-spawn-for-late-joiners",

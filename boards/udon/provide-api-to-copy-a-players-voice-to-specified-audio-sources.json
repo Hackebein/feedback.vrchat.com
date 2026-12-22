@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60598e376d08fd53168fc1e8",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-07-07T04:40:36.186998Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -128,6 +123,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-23T06:44:07.708Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It would be useful to be able to direct a VRCPlayerAPI to copy its voice locally to one or more specified audio sources. This would disable the network voice distance checks for the duration that the player api is directed at an audio source and force them to always send voice.\nAs https://feedback.vrchat.com/feature-requests/p/working-microphone-script has been closed I'm making a new canny in the Udon board since Phase said I should and I can't find a relevant one.\nThe player api voice settings are useful for many circumstances, but they lack control for if we want to relocate players voices. For instance if I wanted to make a walkie talkie, or an intercom system in a world, I'd need to settle for a unspatialized \"voice of god.\" Even for stage performances where I want the voice to come from speakers in the world, it removes from the immersion to the point that I wouldn't really want to use the voice settings API.\nA plus would be if this was implemented in a way that we could put stuff like high pass filters on the audio source and have them affect the voice that's mirrored to the audio source. This may involve a VRC-specific component to use as the target which goes on the same game object as the audio source.\nIt would also be nice to be able to send multiple player's voices to a single output. But not absolutely necessary since we could handle it if need be by having a different source for each player. If it were included, it'd be good to be able to control the volume of each player's input to the source.",
   "error": null,
@@ -143,14 +139,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60598e376d08fd53168fc1e8/2146230147.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60598e376d08fd53168fc1e8/95164585.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 39,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-03-23T06:44:07.708Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "audio.voice"
+  ],
   "title": "Provide API to copy a player's voice to specified audio sources",
   "trendingScore": 2964.3163242996807,
   "urlName": "provide-api-to-copy-a-players-voice-to-specified-audio-sources",

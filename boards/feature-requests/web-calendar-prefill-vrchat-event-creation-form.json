@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "689224b8874a72996e12fcec",
-  "aiCategories": [
-    "loc.website",
-    "groups.calendar",
-    "web.groups"
-  ],
   "aiTaggedAt": "2026-06-13T19:33:44.640626Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -319,6 +314,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-05T15:35:20.682Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "As the operator of VRC Timeline (vrc.tl), a community-driven event calendar for VRChat events, I would like to enable event organizers to export events they already added to vrc.tl, reducing redundancy and saving their time.\n\nThis feature in its simplest form might be a URL that would prefill the event creation form. Something like https://vrchat.com/home/group/grp_xxxx/events/create?eventName=abc&start=2025-08-10T20:00Z ... Bonus points for the possibility to load an event thumbnail from a provided URL in one of the GET parameters or alternatively making this feature a multipart/form-data POST request containing the event thumbnail file.\n\nThe ultimate solution would be the possibility to add and continuously sync events through OAuth and API.",
@@ -335,14 +331,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/689224b8874a72996e12fcec/774822729.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/689224b8874a72996e12fcec/1212002187.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 61,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-09-10T13:41:37.626Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "groups.calendar",
+    "web.groups"
+  ],
   "title": "[web/calendar] Prefill VRChat Event Creation Form",
   "trendingScore": 2956.57887639935,
   "updatedBy": null,

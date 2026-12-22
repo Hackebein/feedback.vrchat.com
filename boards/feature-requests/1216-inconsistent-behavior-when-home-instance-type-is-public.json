@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62e5f49f8f638344bacea0c0",
-  "aiCategories": [
-    "loc.main-menu",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T15:33:30.886347Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-31T03:18:55.239Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Prerequisite:\n- You have set your home instance type to public.\n- Your friend has created a friend-only instance (regardless of the status of the friend).\nIssue:\n- When logging in or \"Go Home\", you will join the friend-only instance that your friend has created. However, it will not join a friend+ instance created by a friend, in which case a new public instance will be created.\nExpectation :\n- For consistency, one of the following behaviors will be used\n1. Always create a public instance when logging in or \"Go Home\", regardless of the instance created by the friend.\n2. When logging in or \"Go Home\", if a friend has created a friend-only or friend+ instance, it will randomly join one of those instances.\n- About 2, there is no suggestion as to whether or not to join a Friend Plus instance that a friend has not created but has joined.\nAdditional Notes:\n- When a user logs in or \"Go Home\", if there are already public instances open, they are currently randomly joined to one of them.  This behavior seems to be imperfectly applied to friend-only instances, so I am providing this feedback.\nIf this behavior is as expected, it is worth clarifying.",
   "error": null,
@@ -92,14 +89,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62e5f49f8f638344bacea0c0/1314052319.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62e5f49f8f638344bacea0c0/1103201931.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-18T23:55:57.599Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "worlds.travel"
+  ],
   "title": "[1216] Inconsistent behavior when home instance type is public",
   "trendingScore": 2951.536612232143,
   "urlName": "1216-inconsistent-behavior-when-home-instance-type-is-public",

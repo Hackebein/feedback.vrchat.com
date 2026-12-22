@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cdf328a7424f210e1551771",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T15:04:12.309392Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -442,6 +438,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-17T22:15:38.045Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Prior to build 772, this would result in an object that could be respawned when thrown off the world, but would still be a Local pickup.\n\nNow, the behavior is different in that, if someone who is not Master of the world picks up the Object, and lets go - it will lose physics. \n\nIf the master then picks the object up and let's go, it will fall to the ground on all clients. \n\nIf more details are needed, they can be easily provided.",
   "error": null,
@@ -459,14 +456,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cdf328a7424f210e1551771/1915977183.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cdf328a7424f210e1551771/742772341.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 40,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-08-06T20:38:23.888Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "[772] An Object with Object sync on it with \"Syncronize Physics\" unchecked will now break.",
   "trendingScore": 2951.611381011905,
   "urlName": "772-an-object-with-object-sync-on-it-with-syncronize-physics-unchecked-will-now-",

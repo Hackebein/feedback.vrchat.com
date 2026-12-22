@@ -2,7 +2,7 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "timezone": "Etc/UTC",
-  "dependencyDashboard": true,
+  "dependencyDashboard": { "enabled": true },
   "prHourlyLimit": 0,
   "packageRules": [
     { "matchManagers": ["npm"], "groupName": "npm dependencies" },

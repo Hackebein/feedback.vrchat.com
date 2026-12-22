@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63b47afa7d9b57058362cfe7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T22:33:39.399803Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-01-03T18:59:06.783Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the player's avatar animator, there's an \"Upright\" value that you can use to animate your crouch/prone animations, etc. \n\nHaving something similar exposed to VRCPlayerAPI (probably in the player's tracking data) would be useful for detecting when the player is crouching, prone, upright, etc. \n\nUse case would be to add \"sneak\" to your map in an interactive way where you must be physically crouched to avoid alerting a guard, etc.",
   "error": null,
@@ -58,11 +55,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63b47afa7d9b57058362cfe7/1356267500.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-01-03T18:59:06.783Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Allow getting player \"upright\" value in VRCPlayerAPI",
   "trendingScore": 2951.49000081682,
   "urlName": "allow-getting-player-upright-value-in-vrcplayerapi",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67e3612c80fca0b8d075d974",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T03:10:57.209677Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -178,6 +174,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-26T02:06:36.811Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When using mutli-platform build, cancelling the operation early can cause the SDK to lock up. No buttons appear in the build panel, and everything will be greyed out as if it is waiting for the build to finish. This cannot be recovered from until the Unity editor is closed and reopened.\n\nIt's hard to say whether when I cancelled it was in the middle of it building or it swapping platforms, but the latter seems extremely likely point of failure as cancelling mid-build for a single platform has always worked normally.",
@@ -194,14 +191,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67e3612c80fca0b8d075d974/410948106.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67e3612c80fca0b8d075d974/1106270922.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-05-15T22:07:53.709Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Multi-Platform Build gets stuck if cancelled halfway through.",
   "trendingScore": 2951.290788444114,
   "updatedBy": "5f2d1a0924735547e299a84f",

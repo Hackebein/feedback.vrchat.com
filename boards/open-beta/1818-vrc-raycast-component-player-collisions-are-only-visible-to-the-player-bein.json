@@ -1,11 +1,5 @@
 {
   "_id": "69cfe037d084c3d47bb98858",
-  "aiCategories": [
-    "loc.pc-client",
-    "open-beta",
-    "platforms.pc.steam",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-12-02T14:39:31.174594Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -392,6 +386,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-03T15:43:51.111Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Using the new raycast component, set the Collision Mode to anything involving players. (Modes tested: 'Hit Players', 'Hit Worlds and Players', 'Hit Custom Layers - Everything', 'Hit Custom Layers - Player, LocalPlayer')\n\n2. Attempt to view the collision in-game.\n\nWhen attempting to collide with another player, the collision is only visible to the player the raycast is colliding with; no one else.\n\nAll test were on Build 1818 on PC.\n\nVideo of the issue: https://www.youtube.com/watch?v=KHjRiAfAuHc\n\nIn the video, the Collision Mode was set to 'Hit Custom Layers - Everything'",
@@ -413,11 +408,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69cfe037d084c3d47bb98858/493624516.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 87,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-12-02T14:34:28.160Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "open-beta",
+    "platforms.pc.steam",
+    "avatars.dynamics"
+  ],
   "title": "[1818] VRC Raycast component player collisions are only visible to the player being collided with.",
   "trendingScore": 2959.821201656693,
   "updatedBy": "612a02ff537735196f11ff83",

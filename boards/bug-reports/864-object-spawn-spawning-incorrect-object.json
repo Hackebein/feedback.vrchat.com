@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5dc409e769190d216ac1e9fe",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-10T15:06:17.836980Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-11-07T12:11:19.256Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Was testing out spawning portal prefabs into a world but have struck a wall. some spawn as expected and create a portal while others don't load properly. the portals that work and dont work stay the same but i cant find any correlation between them. \n\nfor the portals that aren't working properly act very peculiar. the first one that you spawn opens a portal to your home world. then the rest wont open any portal and gives a error.\n\nerror: [network processing] incorrect number of network ids for object, expected 1 and found 2.\nerror: [objectinstantiator] could not instantiate could not assign ids\n\nbut if you go back to that first messed up portal you spawned it will spawn with a home portal again.\n\nsample world:\n\nwrld_1224e00a-0342-4a16-9762-4b496727f7bc\n\nyou click the world you want and reap the portal you want by clicking the X on the top right. if you want me to create a simpler set up for testing i can.\n\nEdit: i was able to fix the problem by moving the prefabs closer to the root assets folder. im still not entirely sure but it appeared prefabs in the Assets/jet_home/prefab/portals/ directory were having problems spawning. ",
   "error": null,
@@ -137,11 +134,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5dc409e769190d216ac1e9fe/1768861194.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-11-07T12:11:19.256Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.world-building"
+  ],
   "title": "[864] object spawn spawning incorrect object.",
   "trendingScore": 2951.6878815509262,
   "urlName": "864-object-spawn-spawning-incorrect-object",

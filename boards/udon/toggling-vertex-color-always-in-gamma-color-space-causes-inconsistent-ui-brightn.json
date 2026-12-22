@@ -1,9 +1,5 @@
 {
   "_id": "68fb8159bd33395638e46b57",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-11-22T21:56:13.023885Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -209,6 +205,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-24T13:38:33.146Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Child GameObjects appear brighter than expected under the following conditions:\n\nThe parent Canvas has \"Vertex Color Always In Gamma Color Space\" enabled.\n\nOne of the following applies to a child GameObject:\n\n(a) It has no SuperSampledUI material assigned.\n\n(b) It has a SuperSampledUI material assigned with a custom _Tint value, and the GameObject is disabled before building the world.\n\nIn these cases, it appears that a default SuperSampledUI material is assigned to the UI element at runtime, with _Tint = (1, 1, 1, 1). This results in increased brightness compared to the expected color output.\n\nIn the Unity Editor, colors appear correctly both in Edit mode and when entering Play mode.\n\nThe issue only manifests after building the world.",
@@ -225,14 +222,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fb8159bd33395638e46b57/1124807969.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fb8159bd33395638e46b57/1764083405.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-03-20T21:40:05.177Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Toggling “Vertex Color Always In Gamma Color Space” Causes Inconsistent UI Brightness on Child Objects",
   "trendingScore": 2968.5670148231748,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68a7a7e61f2dbd3e27bb0e4e",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.persistence",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-16T15:45:51.128937Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -208,6 +203,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-21T23:12:38.268Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open up vrchat\n\n2. Go into any world made by The Snooze (Note The Snooze sells maps so this can be more than just worlds upload by The Snooze it can be in any of the worlds that The Snooze sells and then are uploaded by someone else)\n\n3. Now go into any world that is made by someone else where the UI uses unity's Default UI Material (I went to gigas as an example but most places have this issue)\n\n4. Notice that all text is stuck behind the background UI\n\nThis seems to be related to something to do with the announcement feature in the worlds The Snooze makes. I think it is overwriting the default UI to sit on a different render queue. Normally Default UI Material render queue is on 3000 after hitting play on the unity editor you can see that his code for the announcement system sets the Default UI Material render queue to 4000. This cause all text to be behind all images that don't have Material set on the component (see images attached). The only way to fix this is by restarting vrchat and avoid going to The Snooze's uploads and any other creator's world that use The Snooze's prefab world as a base.",
@@ -229,14 +225,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68a7a7e61f2dbd3e27bb0e4e/1739188493.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68a7a7e61f2dbd3e27bb0e4e/817405343.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-10-29T20:09:48.793Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.persistence",
+    "worlds.layers"
+  ],
   "title": "World UI in a certain creator's world causes UI in other worlds to break",
   "trendingScore": 2951.2258645320785,
   "updatedBy": null,

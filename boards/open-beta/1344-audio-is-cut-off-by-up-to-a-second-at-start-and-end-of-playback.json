@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64f26f5433ee6009768f97a0",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:27:23.557148Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -178,6 +173,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-01T23:10:12.984Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue\n\nAudio playback, such as speech and menu sounds, may at times be \"cut off\" at the start and end of playback, **by upwards of one second,** resulting in strange or difficult to follow audio.\n\n# Example\n\nYou are in another instance with a user who uses voice activation to speak, and frequently pauses in-between words. When they pause and resume speech, the start and end of their words may be cut off by upwards of one second. As they pause frequently between words, this means many words may sound garbled or be lost as their mic activates and deactivates.\n\n# Note\n\nThis **does not effect outgoing audio.** Users on LIVE branches notice no change in audio quality nor the issues outline above **from** users on the BETA branch. The issue only affects **incoming** audio.",
@@ -196,11 +192,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-07T14:36:01.884Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice",
+    "open-beta"
+  ],
   "title": "[1344] Audio is cut off by up to a second at start and end of playback.",
   "trendingScore": 2951.435204457672,
   "updatedBy": null,

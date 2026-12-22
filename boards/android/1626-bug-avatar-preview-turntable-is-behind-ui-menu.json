@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68163b71377e07e52e6b506e",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.android",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T13:32:37.451870Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -137,6 +132,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-03T15:51:13.678Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Any avatar will clip behind the Main Menu, when spinning on its turntable in preview mode.\n\nSeverity: Urgent\n\nRepro steps:\n\n1. Open the Main Menu\n\n2. Open the Avatar menu\n\n3. Select any avatar\n\n4. You may not see a preview, because it is obscured by the Main Menu.\n\nLonger appendages may clip through the front, but essentially, the positioning of the avatar turntable needs to be placed back in front of the menu again.",
@@ -158,11 +154,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68163b71377e07e52e6b506e/1808815587.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-05-05T13:31:24.133Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.android",
+    "avatars.descriptor"
+  ],
   "title": "[1626] [Bug] Avatar preview turntable is behind UI menu",
   "trendingScore": 2951.2937404447753,
   "updatedBy": null,

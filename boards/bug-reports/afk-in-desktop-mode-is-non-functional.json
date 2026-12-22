@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6486f43a75f262091cd2a80b",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.controls",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:11:43.865505Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -132,6 +127,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-12T10:32:26.386Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Open VRChat in desktop mode\n\n2. Hit the End key\n\nNothing happens!\n\nIt does not seem related to 1260, as it does not work regardless of UI or not showing up, The bind is set, and the end key works elsewhere, but it does not trigger AFK mode.",
@@ -150,11 +146,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-06-12T10:32:26.386Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.controls",
+    "client.settings"
+  ],
   "title": "AFK in desktop mode is non-functional",
   "trendingScore": 2951.449853060516,
   "updatedBy": null,

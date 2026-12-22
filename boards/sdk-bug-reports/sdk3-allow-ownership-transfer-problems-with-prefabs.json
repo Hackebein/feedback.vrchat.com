@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f066d8a8bccb77f897c89d8",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:09:02.332575Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-09T01:06:18.494Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When it comes to prefabs, there exist the following issues with the Allow Ownership Transfer setting:\n- Allow Ownership setting does not propagate from Prefab to Prefab-instance. If you have an object in a scene with no variations from its Prefab: Open up the Prefab and uncheck Allow Ownership Transfer. Then go back to scene view: the Allow Ownership box will still be checked.\n- Allow Ownership setting does not persist. If I have a prefab in a scene, and uncheck the Allow Ownership Transfer setting, the setting will be checked again when I close and re-open the project.",
   "error": null,
@@ -50,11 +47,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-07-09T01:06:18.494Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK3] \"Allow Ownership Transfer\" problems with Prefabs",
   "trendingScore": 2951.6647422156084,
   "urlName": "sdk3-allow-ownership-transfer-problems-with-prefabs",

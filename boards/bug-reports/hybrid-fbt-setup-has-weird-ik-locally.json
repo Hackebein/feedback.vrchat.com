@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6054034b3ae6ab2b061d5f56",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-12T22:28:50.597977Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -292,6 +288,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-19T01:50:03.227Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'm uncertain when this started, but in a hybrid fullbody-tracking setup it appears that 3-point tracking is still active locally.  I'll provide video comparisons below, but it seems as if from the spine-up(including head and hands), avatars will still IK as if they were in 3-point tracking, while the rest of the avatar is in 6-point tracking. \nThis leads to unintended results, such as torso stretching and limbs collapsing where they shouldn't.  I believe this is a much older bug that people haven't caught because most people who care about doing hybrid setups do it because they can't do a non-hybrid one.  I wonder if it's been excused by users as just bad IK, as many of the people I know who complain about certain IK issues are also hybrid users.\nMy main Index + controllers with vive trackers, and the hybrid setup is Quest 2 with vive trackers.\nIn the videos below, you can see the different effects that arm extension causes on the torso and head between the two setup variants.  It seems maybe the 3-point and 6-point systems are mixing when in hybrid. \nHybrid FBT Example : \nhttps://www.youtube.com/watch?v=Zzsua_zBjL8\nStandard FBT Example : \nhttps://www.youtube.com/watch?v=BafZhbM-LZM",
   "error": null,
@@ -307,14 +304,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6054034b3ae6ab2b061d5f56/1962543989.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6054034b3ae6ab2b061d5f56/798935991.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-03-19T01:50:03.227Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Hybrid FBT Setup Has Weird IK Locally",
   "trendingScore": 2951.6294086937833,
   "urlName": "hybrid-fbt-setup-has-weird-ik-locally",

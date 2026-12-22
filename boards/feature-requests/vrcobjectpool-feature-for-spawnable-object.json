@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5ad5346b839dc146dd2b8cbb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T15:40:02.673596Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-04-16T23:40:27.536Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I know that SpawnObject feature has limit to call 1000 times per join.\n\nNow I have tried to make ArrayPool like feature and manage Spawnable-look objects.\nbut it is so difficult to initialize used game object using VRC_Trigger and some limited unity feature.\n\nso I want to add Object Pool feature to VRCSDK and SpawnObjectFromPool Trigger Action like below:\n\nObjectPool Component has one prefab property to spawn. and can set max number of live same time in scene.\nSpawnObjectFromPool can sets ObjectPool Game Object and spawn transform.\nIf exceed max number of lives. earliest object will be destroyed (or latest action will do nothing?)\nWhen spawned object is destoyed. Available pool resource will be regained.\nAnd other behavior is same as SpawnObjects.\n\n---\n(in Japanese)\n\nSpawnObjectの1000回リミットが辛いので、\nリソースを予め用意して配列管理的にオブジェクトを扱うことを試みたのですが、\n正直VRC_TriggerとUnityのコンポーネントだけでは、\n初期化とか位置設定とかラウンドロビン実装が想像以上に複雑、且つ汎用性も皆無で\n精神的にしんどくなりました。\n\nObjectPoolコンポーネントと、SpawnObjectFromPoolアクションを提案させてください。こんな感じの奴です。:\n\n・ObjectPoolはGameObject1つと、最大生成数の数字プロパティを持ちます。\n・SpawnObjectFromPoolトリガーアクションはシーンに存在するObjectPoolを指定し、また、今まで通りSpawn Locationを指定できる。\n・挙動としてはSpawnObjectとほとんど同じだが、シーン内に存在するObjectが最大生成数を超える場合は、最も古いオブジェクトが消えるか、最新のActionが何も作らずに終わる。\n\n生成数はSpawnしたObjectがDestroyされると減る。（Poolに空きができる）",
   "error": null,
@@ -48,14 +44,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ad5346b839dc146dd2b8cbb/197330475.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ad5346b839dc146dd2b8cbb/975880193.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-04-16T23:40:27.536Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "sdk.udon"
+  ],
   "title": "VRC_ObjectPool feature for Spawnable Object",
   "trendingScore": 2951.7319036970903,
   "urlName": "vrcobjectpool-feature-for-spawnable-object",

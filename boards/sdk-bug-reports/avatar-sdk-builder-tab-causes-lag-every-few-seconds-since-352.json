@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "664164db05d8dbc0310f8c14",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T01:56:43.345151Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-13T00:54:51.374Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Since Avatar SDK version 3.5.2, and including 3.6.0, whenever the Builder tab is visible and clicked, or every few seconds, Unity lags heavily and pops up a window indicating asset importing.\n\nThe amount of lag is proportional to the number of avatars in the scene.\n\nThrough investigation I've found that this is a result of a call to the method \"ValidationEditorHelpers.CheckIfUncompressedAssetBundleFileTooLarge\" that is made from the \"OnGUIAvatarCheck\" method in the \"VRCSdkControlPanelAvatarBuilder\" class.\n\nSpecifically, it is the second call to this method that happens without the use of the \"vrcFilePath\" variable.\n\nThis call seems to cause a new file to be created in the project's assets folder for each avatar in the scene, which Unity attempts to import. Each import causes further lag to the Unity editor, and when there are too many avatars this causes the loading var to pop up which blocks any input to the editor.\n\nThis is highly disruptive to my ability to work on avatars.",
@@ -138,11 +135,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/664164db05d8dbc0310f8c14/1923399062.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-14T22:12:20.066Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Avatar SDK builder tab causes lag every few seconds since 3.5.2",
   "trendingScore": 2951.3881256382274,
   "updatedBy": null,

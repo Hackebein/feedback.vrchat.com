@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f50152f9eb2ff2e8529a0cf",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T13:56:26.276950Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -313,6 +309,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-02T21:57:03.338Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As it stand, the new 3.0 FBT feature exposes a major flaw with FBT: that your arm length and your height are assumed to be proportional to each other.\nThis leads to users such as myself being incorrectly scaled to their avatar. \nOne way this defect manifests is when a user has to modify their real height to smaller than their actual height to have their FBT pose actually scaled correctly. In Avatar 3.0 this leads to the player floating above the ground, forcing the user to use a playspace moving tool to reposition themselves with their feet on the floor.\nThe solution to this is to gather more data about the player so that the FBT pose can be scaled correctly, via adding an arm span option in addition to a player height option. Otherwise, a fix for being forced to input an incorrect height setting and then floating would be to add a player offset option ingame so that a floating player can be moved back down to the ground in-game.",
   "error": null,
@@ -328,14 +325,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f50152f9eb2ff2e8529a0cf/1872299274.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f50152f9eb2ff2e8529a0cf/2024443446.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 58,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-09-02T21:57:03.338Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "FBT: Add an arm length option in addition to user height.",
   "trendingScore": 2951.5405246164023,
   "urlName": "fbt-add-an-arm-length-option-in-addition-to-user-height",

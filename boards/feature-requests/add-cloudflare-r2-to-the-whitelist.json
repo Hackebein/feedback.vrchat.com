@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63fb757457b32f45244f0ab7",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:32:12.059106Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -164,6 +160,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-02-26T15:06:28.832Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "By adding [*.r2.dev] to StringDownloader, ImageDownloader, and VideoURL whitelist, you can freely distribute data without worrying about bandwidth restrictions. Furthermore, by combining Works and R2, it becomes possible to deliver changing images such as event information with the same URL!\n\nAlso, CloudFlare does not identify the individual who accessed it, so there is no problem with security.\n\nIf possible, if [*.workers.dev] is also allowed, it will be more versatile.\n\nConsider adding [*.workers.dev] to the whitelist set for StringDownloader and ImageDownloader if you have security concerns. (These appear to be accessed via CloudFlare!)\n\n--JP\n\nCloudflare R2をホワイトリストに追加します。\n\n[*.r2.dev]をStringDownloaderとImageDownloader、VideoURLのホワイトリストに追加することで帯域制限を気にすることなく自由にデータを配信できます。さらにWorksとR2を組み合わせることで、イベント情報など変化する画像を同一のURLで配信することが可能になります！\n\nまた、CloudFlareはアクセスした個人を識別しないため安全上も問題ありません。\n\nもし可能なら[*.workers.dev]も許可されるとより様々な利用ができるでしょう。\n\nセキュリティ上の不安があればStringDownloaderとImageDownloaderに設定されたホワイトリストに[*.workers.dev]入れることを検討してください。(これらはCloudFlareを経由してアクセスしているようです！)",
   "error": null,
@@ -182,11 +179,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63fb757457b32f45244f0ab7/1148916342.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-02-26T15:06:28.832Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Add Cloudflare R2 to the whitelist.",
   "trendingScore": 2951.395235616733,
   "urlName": "add-cloudflare-r2-to-the-whitelist",
@@ -238,7 +240,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

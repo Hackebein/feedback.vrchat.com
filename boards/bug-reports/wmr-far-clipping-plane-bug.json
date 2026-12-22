@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f7786330a90b170d49f4b12",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.standalone-vr",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-14T11:51:39.098977Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -716,6 +711,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-10-02T19:57:39.758Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "WMR View Clipping Plane Bug\nI think this bug was introduced in VRChat 2020.3.3p1, build 994\nI don't own a WMR but WMR users are effected by this bug in my world. It also happens in other worlds.\nIf a large distant clipping plane is set, WMR users have bugged vision beyond a certain distance. In the attached screenshots you can see that the terrain disappears after a very short distance (first LOD?), and distant meshes appear and disappear depending on view angle.\nThe Camera is unaffected by the bug, showing what the user should be able to see.\nWorld : Test Pilots : wrld_e4908cea-023b-4749-9ad7-a898b12996e7",
   "error": null,
@@ -734,14 +730,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f7786330a90b170d49f4b12/148267522.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f7786330a90b170d49f4b12/1239174742.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 124,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-06-04T01:56:59.044Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.standalone-vr",
+    "worlds.layers"
+  ],
   "title": "WMR Far Clipping Plane Bug",
   "trendingScore": 2951.2577512483467,
   "urlName": "wmr-far-clipping-plane-bug",

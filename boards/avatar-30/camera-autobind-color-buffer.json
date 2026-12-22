@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6102e558bf45555002283f89",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T13:54:36.779178Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-29T17:28:56.624Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When one uses cameras on avatars, if the camera sees an object with a grab pass it emits the following error:\nWarning    -  RenderTexture.Create: Depth|ShadowMap RenderTexture requested without a depth buffer. Changing to a 16 bit depth buffer.\nFor worlds, we can use \nCamDepthBottom.SetTargetBuffers( rtDepthThrowawayColor.colorBuffer, TheActualDepthBuffer.depthBuffer );\nIn order to prevent the following error from happening because it has a regular texture bound, but for avatars, there's no mechanism to bind a throw away color buffer.  Could you scan for cameras on avatars, create a dummy render texture for the width/height and bind it using the above code?",
   "error": null,
@@ -57,11 +54,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-07-29T17:28:56.624Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Camera autobind color buffer",
   "trendingScore": 2951.6133711226853,
   "urlName": "camera-autobind-color-buffer",

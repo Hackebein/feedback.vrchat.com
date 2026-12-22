@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62e577e668842a44ac1998c2",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T15:32:53.321427Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -317,6 +313,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-30T18:26:46.925Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "There are three points to this entry:\n- The calibration mirror should NOT follow the head rotation. It is disorienting to say the least, and makes calibrating more difficult.\n- The calibration mirror should not appear if main mirror is active.\n- The calibration mirror should stay on for 3~5 seconds. After finishing the calibration, one must make sure the avatar calibrated properly, and repeat the process if needed. It will be best if the mirror persists throughout the entire process, disappearing either on a timer or on a trigger click (preferably both).",
   "error": null,
@@ -334,11 +331,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-17T23:02:24.924Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "[1216] [FEEDBACK] The calibration mirror can be improved",
   "trendingScore": 2951.5382651929694,
   "urlName": "1216-feedback-the-calibration-mirror-can-be-improved",

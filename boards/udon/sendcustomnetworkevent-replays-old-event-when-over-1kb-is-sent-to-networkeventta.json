@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "685959969885eb181273d354",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T11:01:31.479277Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -170,6 +166,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-23T13:41:42.422Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When a networked custom event is sent with over 1kb of data to NetworkEventTarget.Self, the next networked custom event sent from that client does not send. Instead, the 1kb+ event is replayed, but to the new event target. \n\nFor example if I send a 1.5kb event MyEvent on BehaviourA to NetworkEventTarget.Self, then send an event OtherEvent on BehaviourB to NetworkEventTarget.Owner (other player), instead, the owner of BehaviourB will receive MyEvent on BehaviourA with 1.5kb of data.\n\nHere is an example world where this can be seen:\n\nhttps://vrchat.com/home/world/wrld_451e102f-0087-4e14-a1c0-362a26a2594b",
@@ -186,14 +183,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/685959969885eb181273d354/1785126633.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/685959969885eb181273d354/794491459.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-07-16T21:10:53.063Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "SendCustomNetworkEvent replays old event when over 1kb is sent to NetworkEventTarget.Self",
   "trendingScore": 2951.2680855671297,
   "updatedBy": null,

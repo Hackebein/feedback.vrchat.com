@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ebcca1d9b0207158f407060",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T15:37:57.856367Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-05-14T04:33:33.777Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If a particular user(?) is in the same instance for a long time (more than 4 hours?),  the avatar's coordinates fly all over the place against the user's real position.\nThis issue is confirmed with the avatar lying down with a custom animation of PRONEIDLE, I don't know if it's related.",
   "error": null,
@@ -92,11 +89,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-05-14T04:33:33.777Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Avatar's coordinates bug",
   "trendingScore": 2951.671300228175,
   "urlName": "avatars-coordinates-bug",

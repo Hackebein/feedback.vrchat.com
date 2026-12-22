@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66d67725a5d88f6c9d244b66",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:26:33.658866Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-03T02:40:37.134Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Build 1501 introduced \"Interactive Object Tooltips\" settings. Although the actual behavior of each setting is quite simple, it is hard to understand that by reading the option names and the tooltips. Also, there are many inappropriate or unbalanced expressions around that.\n\nThey should be rephrased.\n\n# The labels, option names, and tooltips (Build 1501)\n\n(The numbers are the identifiers of the strings on Crowdin for the localization)\n\n```\n\n- 109034 `UI Tooltips`\n\n  - Tooltip: 13695 `Display tooltips under menus and objects.`\n\n- 109052 `Interactive Object Tooltips`\n\n  - Tooltip: 109050 `Change how tooltips on interactive objects in the world appear.`\n\n  - Options:\n\n    - 109036 `Highlight Only`\n\n      - Tooltip: 109038 `Only show the outline for interactive objects.`\n\n    - 109040 `Tether`\n\n      - Tooltip: 109042 `Show the tether line for interactive objects.`\n\n    - 109044 `Tooltip`\n\n      - Tooltip: 109046 `Show the tooltip text and tether for interactive objects.`\n\n    - 34148 `Controller`\n\n      - Tooltip: 109048 `Show the controller, tooltip and tether for interactive objects.`\n\n```\n\n# The actual behavior of interactive object display\n\n```\n\n  Highlight Only: outline\n\n          Tether: outline + tether\n\n         Tooltip: outline + tether + text\n\n      Controller: outline + tether + text + controller\n\n```\n\n# The problematic points\n\n- The `and objects` part of 13695 must be removed. As the spec has been changed, you must rephrase it.\n\n- The part `for interactive objects` of each tooltip is not needed. It is expressed by the label 109052. It is somewhat more confusing to users than helping by letting them recognize more long sentences.\n\n- With eliminating `for interactive objects`, the tooltips would be the following. They don't match with the actual behavior, and users can't understand quickly because of random omission of \"outline\", \"line\", and \"text\".\n\n```\n\n  - `Only show the outline.`\n\n  - `Show the tether line.`\n\n  - `Show the tooltip text and tether.`\n\n  - `Show the controller, tooltip and tether.`\n\n```\n\n- 109048 doesn't explain what the controller is. Rephrasing it with \"controller 3D model\" might be helpful.\n\n- It is hard to imagine or understand the actual behavior by reading the names of the option \"Highlight Only / Tether / Tooltip / Controller\". It is actually \"Highlight Only / and adding Tether / and adding Tooltip / and adding Controller\". \"Full / Medium / Less / Minimum\" might be better.  \n\n- 109052 would be better if it is rephrased to `Interactive Object Appearance` because it is doubtful whether \"outline highlight\" and \"tether\" are tooltips.\n\n- (Depending on the previous one,) 109034 would be better if it is rephrased to `UI Menu Tooltips`. Because, \"Interactive Object\" is also a kind of user interface of the world. So, there is a wrong inclusion relation, and it would confuse users.\n\n# The issues of patch note\n\n> If you've never touched this setting before, it will be set by default to \"Controller\"\n\nThis \"it\" is unclear. Readers would be confused because it is not \"this setting\".\n\n> Aside from the existing \"Controller Model + Text\" and \"Only Blue Tether and Outline\", there's now also a mode that hides the controller but leaves the text, and one that only shows the blue outline for maximum immersion.\n\nAs a whole, this sentence presents that two new options are added to the existing two. However, the reader would be confused because many unfamiliar words are put into one sentence. Dividing into several sentences would be helpful.\n\nAnd the option names don't match \"Controller Model + Text\" and \"Only Blue Tether and Outline\". That is another source of confusion.\n\nAlso, there is the meaningless, unbalanced use of \"+\" and \"and\".",
@@ -140,14 +137,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66d67725a5d88f6c9d244b66/925823892.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66d67725a5d88f6c9d244b66/1477421888.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-09-12T15:16:07.368Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "[1501] Rephrase the tooltip setting texts",
   "trendingScore": 2951.353591628638,
   "updatedBy": null,

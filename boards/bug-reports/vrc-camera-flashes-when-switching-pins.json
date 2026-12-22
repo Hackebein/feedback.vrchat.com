@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66c687b92b39b1285904115b",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.cross-platform",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-12T16:14:44.801398Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -126,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-22T00:35:05.717Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1 Open VRChat\n\n2 Open your camera\n\n3 Set pin 1\n\n4 Set pin 2 to a different position (use flying to zoom out, etc)\n\n5 Switch pin\n\n6 Screen will flash\n\nThis is visible on streams and recordings, and could be an accessibility issue if someone's switching streams quickly. It also just doesn't look great, and is jarring.\n\nMy theory is that it's seeing the blue camera ghost for a couple of frames, but I can't say for sure.",
@@ -145,11 +140,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66c687b92b39b1285904115b/611668817.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-06-09T14:41:10.773Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.cross-platform",
+    "client.camera"
+  ],
   "title": "VRC camera flashes when switching pins",
   "trendingScore": 2951.19247351189,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6071115f4f898e247fecfeb1",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T13:50:35.852343Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-04-10T02:45:51.064Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I don't upload small avatar usually. But this time I run out into a strange issue. The Font in the expression menu get mipmap close to the player when closing and re-opening the menu. At first I test if it was a graphic card issue. A shader issue. An image import issue. etc... But behold, If was because the avatar was smaller then 1 meter. The issue don't occur when you get above that.\n\nThe avatar show use the SDK 2021.03.22.18.27 with the default descriptor setting beside the view point. Changing the view point height don't fix the issue.\n\nTo reproduce. Simply have any avatar below 1m in height. The smaller you are, more often you will get blurry text.",
   "error": null,
@@ -105,11 +102,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6071115f4f898e247fecfeb1/33626369.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-04-10T02:45:51.064Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "[BUG]  Mipmap in Expression Menu",
   "trendingScore": 2951.625520881283,
   "urlName": "bug-mipmap-in-expression-menu-1",

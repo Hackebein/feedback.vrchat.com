@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e9dbfeba3d7a043c1c1d12c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-10T15:07:13.374971Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Flame Swan",
     "aliasID": "65c2913aed6eefce4ce43005",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+    "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
     "created": "2018-09-23T08:08:19.901Z",
     "name": "100の人",
     "serviceAccount": false,
@@ -80,7 +76,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -158,6 +154,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-20T15:29:47.805Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If I attach VRC_DataStorage component to a GameObject, the VRC_Trigger components attached to the GameObject do not work.\n \nThis problem have occured since VRChat 2020.1.1p3 (2020-04-17) and it had not occured in VRChat 2020.1.1p2 or previous.\n \nError log:\n2020.04.21 00:25:05 Error      -  [VRC_TriggerInternal] Unnamed:OnInteract deferred b/c view id\n \nDemo scene:\nhttps://cdn.discordapp.com/attachments/511077066628661271/701815154555355189/DataStorage-break-Trigger.unitypackage\nDemo world:\nhttps://www.vrchat.com/home/world/wrld_846ee5b7-c657-45d6-aa80-db4f5e62e09b",
   "error": null,
@@ -178,11 +175,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e9dbfeba3d7a043c1c1d12c/46150010.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 42,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-12-24T20:54:18.212Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[921] VRC_DataStorage completely breaks VRC_Trigger (VRChat 2020.1.1p3)",
   "trendingScore": 2951.4920404927248,
   "urlName": "921-vrcdatastorage-completely-breaks-vrctrigger-vrchat-202011p3",

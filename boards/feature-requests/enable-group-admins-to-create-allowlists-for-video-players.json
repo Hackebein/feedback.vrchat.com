@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6736f41fba2fc17e2bd8e24a",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video",
-    "groups.instances"
-  ],
   "aiTaggedAt": "2026-06-13T13:37:55.086526Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-15T07:11:27.853Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "\"Video players no longer play untrusted URLs in public instances, unless the domain is allowlisted by the world's creator.\"\n\nThis change will make it difficult for small Groups (who do not have their own worlds) to host their events in a group public instances when using any media servers that are not in the official allowlist (personal servers, country-specific local platforms, etc) - forcing them to contact the world creators, who often have no connection to the group. I propose enabling Groups to set their own allowlists for domains that are permitted in their Group Public instances.",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6736f41fba2fc17e2bd8e24a/1858306114.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-11-15T07:11:27.853Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video",
+    "groups.instances"
+  ],
   "title": "Enable Group Admins to create Allowlists for Video Players",
   "trendingScore": 2951.3374719291037,
   "updatedBy": null,

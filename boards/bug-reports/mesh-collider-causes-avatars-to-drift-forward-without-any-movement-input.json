@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5ca5060a0e9434604db7a276",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "avatars.fbt",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-12T23:30:10.001024Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -130,6 +124,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-04-03T19:14:18.282Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I forgot to change the mesh collider of a huge floor to a box collider and noticed that my avatar is slowly drifting forward. I did some more testing and it only get noticeable whenever the mesh is very large. Not sure if this is a known bug, but I thought reporting it doesn't hurt",
   "error": null,
@@ -147,11 +142,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-04-03T19:14:18.282Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "avatars.fbt",
+    "avatars.dynamics"
+  ],
   "title": "Mesh collider causes avatars to drift forward without any movement input",
   "trendingScore": 2951.70518712963,
   "urlName": "mesh-collider-causes-avatars-to-drift-forward-without-any-movement-input",

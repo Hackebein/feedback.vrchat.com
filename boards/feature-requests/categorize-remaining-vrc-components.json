@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61143f13f37bbd699f6f1c42",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T19:24:56.300839Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-11T21:20:19.583Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently there are plenty of VRChat related components in the SDK which don't have a proper category/path when adding a new Component. Due to this it can be a bit hard to locate and figure out what you're looking for, especially when you're new to the VRCSDK.\nBy adding the AddComponentMenu attribute to the aforementioned classes and categorizing them properly, the overall beginner experience can be more friendly. I'd generally consider this a quality of life feature.",
   "error": null,
@@ -99,11 +96,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/61143f13f37bbd699f6f1c42/1878477485.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-04-11T22:02:28.431Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Categorize remaining VRC Components",
   "trendingScore": 2951.397248249008,
   "urlName": "categorize-remaining-vrc-components",

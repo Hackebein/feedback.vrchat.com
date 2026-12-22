@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6410ebcb64aaaf45211202ae",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.cross-platform",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T22:14:58.901709Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-14T21:48:59.596Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "1. Open VRchat 2. Issue should be immediately obvious, but you can open a world and see it dropping to 10 or 0 frames every couple of seconds.\n\nI checked whether my CPU or GPU was bottlenecking and actually purchased a new graphics card to see if it would improve. They are both only running at 60% on any graphics settings and do not seem to be the problem. It only happens with this game.",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-03-14T21:48:59.596Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.cross-platform",
+    "client.settings"
+  ],
   "title": "Frequent frame rate drops",
   "trendingScore": 2970.585295987166,
   "updatedBy": null,

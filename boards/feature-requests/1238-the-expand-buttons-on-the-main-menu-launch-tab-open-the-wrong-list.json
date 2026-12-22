@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63200aa8c12eec44b7606c00",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:47:13.569480Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-13T04:44:24.879Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In the launch tab in main menu the categories such as \"Recent Worlds\" etc there is are expand buttons to view more \"+128\" etc...\nPressing these expand buttons has a seemingly random chance to take you to the wrong page. For example: pressing the expand button on \"Recent Worlds\" has a chance of taking you to \"Recently Played With\".\nA particular example that seems to repro fairly consistently is going to the Profile tab and clicking expand on Avatars (my uploaded avatars), then going back to the launch tab and clicking on any of the expand buttons there. This has a very high chance of opening the Avatars list again instead of whatever you clicked on.",
   "error": null,
@@ -96,11 +93,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/63200aa8c12eec44b7606c00/1275097289.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-13T04:44:24.879Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings"
+  ],
   "title": "[1238] The expand buttons on the main menu launch tab open the wrong list",
   "trendingScore": 2951.5229393452382,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b3881004e81107f2f1e84e9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-10T20:36:57.854082Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-07-01T07:21:36.879Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Unlike the old VRC_SyncVideoPlayer, VRC_SyncVideoStream requires VRC_VideoSpeaker to handle the audio output and it does not support any Unity audio effects such as Reverb, High Pass Filter etc. Adding these effects back could really help developing worlds with better audio experience (e.g. live stages).",
   "error": null,
@@ -49,11 +46,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-07-01T07:21:36.879Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Allowing Audio effects for VRC_VideoSpeaker",
   "trendingScore": 2951.7283519510584,
   "urlName": "allowing-audio-effects-for-vrcvideospeaker",

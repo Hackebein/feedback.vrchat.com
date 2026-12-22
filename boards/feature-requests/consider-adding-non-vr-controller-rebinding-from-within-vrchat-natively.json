@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "644c150efdefd1eb9cda022e",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T05:36:20.763707Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-28T18:48:46.137Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, the only ways in which an user can rebind non-VR controller bindings are to either force SteamInput on and create a custom profile, or to use an external rebinding application such as DS4Windows.\n\nBoth approaches are undesirable, as they cause a number of issues.\n\n1. The in-game prompts will not show the correct rebinded button, as it is not aware that anything has changed.\n\n2. If SteamInput is forced on, the incorrect controller button prompt type will appear since SteamInput emulates an XInput device.\n\n3. SteamInput is unavailable on non-Steam versions of VRChat (such as the VIVEPORT distribution), so the use of external rebinding tools such as DS4Windows is required.\n\nTo resolve this, a native way to rebind non-VR controls from within VRChat itself should be added.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-28T18:48:46.137Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.controls"
+  ],
   "title": "Consider adding non-VR controller rebinding from within VRChat natively.",
   "trendingScore": 2951.46828359127,
   "urlName": "consider-adding-non-vr-controller-rebinding-from-within-vrchat-natively",

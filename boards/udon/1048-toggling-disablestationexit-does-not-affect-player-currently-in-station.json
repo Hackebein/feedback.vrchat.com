@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6024290c36c7b0198f5a92c8",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-16T03:11:48.650725Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -164,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-02-10T18:42:20.327Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If a person were to go into a Station that has disableStationExit enabled, then you set disableStationExit to false, the player in that chair does not get the update and are unable to leave the chair, same in reverse. As well, calling ExitStation on that chair while disableStationExit is true does nothing, which would be my only way around the previous issue.",
   "error": null,
@@ -179,14 +175,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6024290c36c7b0198f5a92c8/785235182.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6024290c36c7b0198f5a92c8/633870526.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-02-10T18:42:20.327Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.persistence"
+  ],
   "title": "[1048] Toggling disableStationExit does not affect player currently in station",
   "trendingScore": 2961.866697681763,
   "urlName": "1048-toggling-disablestationexit-does-not-affect-player-currently-in-station",

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "650b90dbda47028b414d07be",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.video",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T12:36:10.713394Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-21T00:39:55.573Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I would like to be able to add a highpass/lowpass filter to the stream audio sources on the UdonSharpVideo player (AVPro). The goal is to end up with L/R highpassed sources and a 3rd mono lowpassed source.\n\nThis article further explains the issue and some not-very-ideal workarounds: https://vrclibrary.com/wiki/books/inprogress-multi-channel-live-audio-streams/page/guide\n\nreferencing this earlier request on the same topic: https://feedback.vrchat.com/open-beta/p/986-avpro-player-ignores-lowpass-reverb-and-other-filters\n\nmore users experiencing the same issue: https://feedback.vrchat.com/sdk-bug-reports/p/avpro-video-player-audio-filter-issue\n\nhttps://feedback.vrchat.com/sdk-bug-reports/p/sound-effects-are-not-applied-to-audiosource-using-avpro-that-comes-with-sdk3",
@@ -97,11 +92,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/650b90dbda47028b414d07be/2085394599.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-09-21T00:39:55.573Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.video",
+    "audio.voice"
+  ],
   "title": "USharpVideo Stream Audio does not support filters",
   "trendingScore": 2951.436863528439,
   "updatedBy": null,

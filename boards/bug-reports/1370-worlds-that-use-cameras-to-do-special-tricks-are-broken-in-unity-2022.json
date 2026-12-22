@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6539779e0c65a979211d9240",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T14:48:23.879503Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-25T20:16:30.817Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I noticed my friends world Morph your friends (https://vrchat.com/home/world/wrld_0d32dced-444b-4adf-9730-bf3da8c69db3) is very broken in VR. In Desktop it works fine.\n\nHere is a video showing the problem in VR: : https://youtu.be/CHJLN1DKKJA\n\nAfter talking with him he mentioned, that he tested this world with the first Unity 2022 beta and back then it worked fine.\n\nHere is a comment from him what may cause this issue:\"to be more specific about what is maybe broken, you can have cameras that are STACKED on top of the main camera by setting the DEPTH parameter, to have them render stuff directly in the user's screen. you can do various COOL tricks if you get those cameras to somewhat match the user's head movements, however for that to work in VR you need to match the IPD and do some wacky transformations, and that part seems to be broken.\n\nIn desktop it's a lot easier since you can just copy position and rotation of the head to the camera and it looks correct\"\n\nI  tested then some more camera worlds and found out that Μerlin's Camera Test world (https://vrchat.com/home/world/wrld_91805f98-fd56-497a-bf7e-772e434efb84) is also broken. The features portals, world miniature, avatar pedestal and rotation mirror don't work any more / break my view and make my avatar disappear.\n\nThere are maybe even more worlds, that use cameras in a similar way. But those two are the only ones I found so far that are broken.",
@@ -95,14 +92,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6539779e0c65a979211d9240/325818033.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6539779e0c65a979211d9240/306464261.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 79,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-26T14:24:57.696Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "[1370] Worlds that use cameras to do special tricks are broken in Unity 2022",
   "trendingScore": 2951.4291655241404,
   "updatedBy": null,

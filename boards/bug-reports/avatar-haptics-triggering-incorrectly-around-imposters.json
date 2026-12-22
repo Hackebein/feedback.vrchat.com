@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "65c0399885f7335ac0d4c84d",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.cross-platform",
-    "avatars.impostors",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T15:26:57.044281Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -263,6 +257,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-02-05T01:27:52.422Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Avatar haptics will trigger in strange locations around a imposter and causes \"Random\" haptics.\n\nTo reproduce:\n\n1) Enable avatar haptics.\n\n2) Turn on contact debug. (Optional)\n\n3) Show the avatar as an imposter.\n\n4) Hover around the model and feel the haptics.\n\nBellow is an image of were the haptics were activating on my controller.\n\nThe problem goes away when you show the avatar.\n\n<Amendment>\n\nI have been informed that avatar haptics do not use contacts. Regardless the bug still occurs.",
@@ -283,11 +278,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-02-13T22:34:07.469Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.cross-platform",
+    "avatars.impostors",
+    "avatars.tracking"
+  ],
   "title": "Avatar haptics triggering incorrectly around imposters",
   "trendingScore": 2951.4090074454366,
   "updatedBy": null,
@@ -318,7 +320,7 @@
       "alias": "Aegean Llama",
       "aliasID": "65c2756eed6eefce4c9617c7",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1c41927d2ba4dcf40bf1256cbb065426.png",
+      "avatarURL": "https://canny-assets.io/images/f0e47e1defffb0b599c8dc8eeaaa6330.png",
       "companies": [],
       "name": "Whaddageek",
       "urlName": null,

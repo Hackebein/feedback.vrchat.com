@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6521e7f64f50872a2481b0f7",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T16:32:14.779733Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -449,6 +443,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-07T23:21:26.569Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "After new build the Temporary Pose Space causes lag again, fps is dropping more and more with time. The problem becomes significant when its a loop between two states that use Temporary Pose Space.\n\nYou can test it on this avatar (enable sword toggle and set speed to 100%, after some time you will see fps going down significantly) - avtr_dfffc07d-7dd2-42e6-bb10-92b81c4f2a97\n\nWhile this avatar was made for a specific world (Idle Home), Even in vrchat home with just myself it got me from 240 fps to 120 in just under a minute. In populated worlds it gets you to as low as 10 fps after some time.\n\nOn the previous build when it was fixed (1351) it was fine and there was no lag.",
@@ -467,11 +462,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-08-29T20:20:31.198Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.expressions"
+  ],
   "title": "[1354] Temporary Pose Space lag is back",
   "trendingScore": 2951.358912936508,
   "updatedBy": null,

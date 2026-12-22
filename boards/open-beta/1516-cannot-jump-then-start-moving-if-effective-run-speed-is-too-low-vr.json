@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67046b3b69ba5a24b5c726c4",
-  "aiCategories": [
-    "loc.in-world",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T20:20:30.154348Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -285,6 +280,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-07T23:14:03.077Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Navigate to a world where your movement speed is below ~2.4\n\n(alternatively, navigate to a world with a run speed of 4, then crouch to below 0.65 upright).\n\n2. Jump\n\n3. While in the air, try to start moving\n\nExample world with adjustable RunSpeed (Note, you need to set jump impulse, I used 10 jump) https://vrchat.com/home/world/wrld_5690dca7-b5bd-4b98-8d37-6606c3867d9d\n\nExample world where you need crouch to hit the bug https://vrchat.com/home/world/wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b",
@@ -304,11 +300,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67046b3b69ba5a24b5c726c4/1608835159.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-10-09T17:12:37.466Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "[1516] Cannot jump then start moving if effective run speed is too low (VR)",
   "trendingScore": 2951.3445891402116,
   "updatedBy": null,

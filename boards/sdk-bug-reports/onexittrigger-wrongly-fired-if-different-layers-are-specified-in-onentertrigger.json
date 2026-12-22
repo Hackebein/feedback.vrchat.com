@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bd43f6f1b3fe33426f76776",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T13:07:02.969148Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-10-27T10:35:27.537Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If a object have OnEnterTrigger and OnExitTrigger, and triggers specify different layers each other, OnExitTrigger is also fired by a object with layer that is specified in OnEnterTrigger (not OnExitTrigger).\n\nExample setup:\nOnEnterTrigger layer A\nOnExitTrigger layer B\n\nWhen Layer B object exit, it fires OnExitTrigger (OK).\nWhen Layer A object exit, it also fires OnExitTrigger. This is not specified.\n\n---\nJapanese:\n一つのオブジェクトに OnEnterTrigger と OnExitTrigger が設定してあり、それぞれの layer が違うものを指している時に、OnExitTrigger が不適切に OnEnterTrigger で指定した layer のオブジェクトでも発火してしまう。",
   "error": null,
@@ -50,11 +47,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5bd43f6f1b3fe33426f76776/747702798.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-10-27T10:35:27.538Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "OnExitTrigger wrongly fired if different layers are specified in OnEnterTrigger and OnExitTrigger",
   "trendingScore": 2951.718377285053,
   "urlName": "onexittrigger-wrongly-fired-if-different-layers-are-specified-in-onentertrigger",

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6504e498ebe5985082420454",
-  "aiCategories": [
-    "loc.in-world",
-    "open-beta",
-    "worlds",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T16:28:35.179413Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -210,6 +204,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-15T23:11:20.053Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It seems something broke with particle velocities on the open beta. Previously I thought this happened with just avatars, but it also seems to break in worlds like Ramu's Gun Range. For example, instead of bullets firing forwards out of the gun, they drop straight to the floor with zero initial velocity.\n\nhttps://vrchat.com/home/world/wrld_9870aa37-916c-4e90-ba71-b8703c8204b3\n\nI have not tested this on Quest yet.",
@@ -228,11 +223,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-01-08T16:25:45.851Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "open-beta",
+    "worlds",
+    "avatars"
+  ],
   "title": "[1346] Particles seem to move erroneously on avatars and worlds",
   "trendingScore": 2951.4166143915345,
   "updatedBy": null,

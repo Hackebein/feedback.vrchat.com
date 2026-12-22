@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68310c31eaca030b781b5e24",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-11-25T18:18:25.083227Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -542,6 +537,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-24T00:00:49.948Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In SDK 3.8.1, multi-platform building is broken and stops responding. It stops at 25% and never continues, spitting out the error \"ArgumentOutOfRangeException: Index was out of range. Must be a non-negative and less than the size of the collection.\"\n\nI have tested this with VRCFury on and off the avatar as well. I do have EasyQuestSwitch, but this has not affected anything when uploading before the per-platform override was added. My world uploads fine with it, so I can deduct that it is not an issue",
@@ -564,11 +560,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68310c31eaca030b781b5e24/319398639.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-11-25T18:10:39.192Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[SDK 3.8.1] Multi-platform Build with Per-Platform Overrides Background Task Stops Responding",
   "trendingScore": 2957.617376820865,
   "updatedBy": null,

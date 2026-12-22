@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5d0ca183fe5d8902f1222f04",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-15T01:58:32.204729Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -515,6 +510,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-21T09:21:07.717Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As the title says, add a download limiter for avatars.\n\nIf avatar size exceeds N value then skip download and show a gray avatar instead.\n\nThis way we don't need to wait for large avatars to download and will actually free up a lot of memory and cache space.\n\n\n\nAlso partially creating it for the meme, but it would actually be nice to have as I really don't want to go into public worlds and download extremely large avatar files as I'd probably hide the avatar anyway.",
   "error": null,
@@ -530,14 +526,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d0ca183fe5d8902f1222f04/688271690.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d0ca183fe5d8902f1222f04/845215626.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 41,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-08-17T09:47:06.206Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "client.settings"
+  ],
   "title": "[Client] Avatar download size limiter",
   "trendingScore": 2951.655969868688,
   "urlName": "client-avatar-download-size-limiter",

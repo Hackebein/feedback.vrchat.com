@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "663973eb063c114bc4e001b6",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.earmuffs"
-  ],
   "aiTaggedAt": "2026-06-10T20:30:55.408344Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-07T00:20:59.377Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I have an audio processing disorder and earmuff mode is a necessity for me to understand anyone in an instance with more than a few people. As-is, even with earmuff mode tuned as finely as I can tune it, I still end up saying \"what?\" a lot, unless I've cranked it down so far and gotten so close to someone that I can't hear anyone else, and when a big crowd ends up occupying a small, close-in space (as often happens naturally in VRchat), I get terrible sensory overload and have to leave, or at minimum take breaks from the conversation. There are a few issues I have with the earmuff system, and I think changes to them would help rectify these problems. \n\nThe directionality currently allowed is quite helpful, allowing me to focus my hearing on people I'm trying to listen to, but the minimum setting allowed is still fairly wide, which presents issues when many others are nearby.\n\nThe simplest fix for this would be to lower the minimum angle for the directionality slider.\n\nA more complicated fix would be to add an optional, narrower cone in the middle of the directional cone, to allow me to specifically *amplify* the voice of whoever I'm looking at.\n\nEven better, and hardest to implement, would be to add user-based lock-on focus: if I look at someone who's talking, it amplifies their voice, and keeps doing so until I look at someone else who's talking. Integration with eye tracking would make this a seamless experience (for folks who've obtained or built eye tracking solutions).\n\nAny of these options would make it much easier to understand my friends.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/663973eb063c114bc4e001b6/1592205506.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-07T00:20:59.378Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.earmuffs"
+  ],
   "title": "Allow narrower focus of earmuff mode directionality: either angle or user-based",
   "trendingScore": 2951.3903102761246,
   "updatedBy": "6281589f32f8ee46ecfb5bea",

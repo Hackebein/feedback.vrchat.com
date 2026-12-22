@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6734cf26369a46c4d831ee75",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-15T23:38:06.607716Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -231,6 +227,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-13T16:09:10.506Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Like this : https://youtu.be/RvHcrlNzntE\n\nIt is written in machine translation.\n\n=========Machine translation==========\n\nThe cigarette object used in the video is an object created before the VRC Head Chop was created. A dummy Head is placed on the Neck bone to make the cigarette object visible from its own perspective, and the Head bone's position and rotation of the Head bone in Parent Constraint to mimic the position and rotation of the Head bone.\n\nThe attached image shows the VRC Parent Constraint set up for the tobacco object to follow the dummy Head.\n\nThis did not happen in the version where VRC Constraint was added, but has happened in recent updates.\n\nPlease check this out.\n\n===============原文==============\n\n動画で使用されているタバコのオブジェクトは、VRC Head Chopが作られる前に作成されたオブジェクトで、自身の視点からタバコのオブジェクトが見えるようにするためにNeckボーンにダミーのHeadを配置し、Parent ConstraintでHeadボーンの位置、回転を模倣するように設定しています。\n\n添付された画像は、タバコのオブジェクトがダミーのHeadに追従するために設定されたVRC Parent Constraintです。\n\nVRC Constraintが追加されたバージョンでは起きてなく、最近のアップデートで起こるようになりました。\n\nご確認よろしくお願いします。",
@@ -249,14 +246,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6734cf26369a46c4d831ee75/60619846.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6734cf26369a46c4d831ee75/140508442.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 27,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-11-14T09:24:37.668Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "VRC Constraint goes crazy only from my point of view.",
   "trendingScore": 2951.3368325347224,
   "updatedBy": null,

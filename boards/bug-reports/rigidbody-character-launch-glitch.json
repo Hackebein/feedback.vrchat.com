@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63c23b1d7c746b07631f0122",
-  "aiCategories": [
-    "loc.in-world",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-13T01:12:34.435157Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-01-14T05:18:21.526Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version:\n\nBuild 1275\n\nDescription of the bug:\n\nWhen an object has a Rigidbody component with a Collider under the parent object the player gets launched across the world when they stand on it.\n\nSteps to reproduce (how did you encounter the bug?):\n\nAdd the VRC Pickup script to an object and give that object a collider under the parent object for the player to stand on, standing or running across the object will launch the player. (repeatable on every object set up this way)\n\nAny extra files? (output logs, screenshots):\n\nHere is a Youtube video demonstrating the bug, first bed has the VRC Pickup script with Rigidbody component, second bed has only the Rigidbody component and the third bed has no scripts but the collider only. https://www.youtube.com/watch?v=b5FSXzs3BnQ\n\nAlso note the scripts and everything worked perfectly when testing inside of unity, only in VRchat client does this glitch occur.",
   "error": null,
@@ -96,11 +93,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-01-17T18:54:20.378Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.controls"
+  ],
   "title": "Rigidbody Character Launch Glitch",
   "trendingScore": 2951.487697075066,
   "urlName": "rigidbody-character-launch-glitch",

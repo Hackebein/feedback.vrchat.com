@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ee1c8b7ece8392827d07610",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T03:13:07.282903Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -124,6 +120,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-11T06:01:27.215Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Reproduce steps:\n1. Create any type of array variable\n2. Open it and press \"Edit\" button\n3. Press \"Save\" button.\nVersion: VRCSDK-UDON-2020.06.10.11.29_Closed_Community_Test\n--- Details\nin `UdonPort.EditArray(Type elementType)` `TryGetValueObject(out object value);` return as `value==null`\nThen `UdonArrayInspector` is called with null value and `_fields` remains as null.\nWhen \"Save\" button pressed, `UdonArrayInspector<>.GetValues()` is called. And `_fields.Count` cause NullReferenceException.",
   "error": null,
@@ -141,11 +138,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-06-11T19:43:48.318Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Edit-array-button causes NullReferenceException",
   "trendingScore": 2951.667850805225,
   "urlName": "edit-array-button-causes-nullreferenceexception",

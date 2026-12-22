@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66213dfaf06419c010b477fe",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T15:17:03.529801Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-18T15:36:26.809Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In an Animator Tracking Control, when only the fingers are set to \"Tracking\" (while the rest is still set to \"Animation\"), the tracking will resume only for the local player. \n\nRemote players will see the fingers still frozen (they will move for one frame and freeze again)\n\nHowever, the tracking will be seen by other players if at least one upper body part is set to Tracking (head,Hip,left arm or right arm)\n\nReproducable: (only tested with Index)\n\n-Animation Controller in Slot \"Action\"\n\n-Create Layer with humanoid animation, add an Animator Tracking Control to set everything to \"animation\" (except jaw/eyes)\n\n-Create another layer with a state that has an \"Animator Tracking Control\" attribute\n\n-Set left & right fingers to Tracking\n\n= Fingers will start being tracked again, BUT only locally, other players will see it move for a frame and then freeze again",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66213dfaf06419c010b477fe/614597266.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-18T15:36:26.809Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "Animator Tracking Control: Finger tracking only locally visible when set to \"Tracking\"",
   "trendingScore": 2951.3958944328706,
   "updatedBy": null,

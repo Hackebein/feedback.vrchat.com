@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c724f5852375e4f3a5af649",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-14T21:32:21.939869Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-02-24T08:01:28.328Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The currently used flight engine causes motion sickness by rotating the user with the vehicle, so people experience a rotation in VR that they don't experience in real life. \n\nBut people with roomscale tracking can fully rotate the head themselves to follow the verhicle rotation cause by the flight direction that is controlled by the controller. So the head rotation can be completely seperated from the flight vehicel rotation and only the position is translated to the head, causing no motion sickness. I tested this in my own game with multiple users and this solution came up as the best approach. It can be simply implemented like this:\n\ntransform.position = transform.position + (GameObject.FindGameObjectWithTag(RightController).transform.forward.normalized * (currentSpeed * Time.deltaTime));\n\nNote that \"transform.position\" is the position of the VR playspace / CameraRig",
   "error": null,
@@ -93,11 +89,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-02-24T08:01:28.329Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt",
+    "client.controls"
+  ],
   "title": "Flying without motion sickness",
   "trendingScore": 2951.7086290641537,
   "urlName": "flying-without-motion-sickness",

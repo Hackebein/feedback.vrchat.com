@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c21f34fdb4e170cb5a2c1be",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T13:06:52.213614Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-25T09:07:27.280Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "While trying to make a trivial avatar with a single triangle at a single point, I ran into a bug where both the SDK and the game miscompute the avatar's bounds as extremely wide if the avatar itself is not at (0.0, 0.0, 0.0), even though the avatar has extremely tiny bounds. This means that my avatar can be Very Poor, and then I walk 5 metres across the room, check again, and now it's Excellent.\n\nSetup:\n\n* New empty object 'Avatar':\n　* Set transform to (10.0, 0.0, 0.0)\n　* Add VRC_AvatarDescriptor\n* Under 'Avatar', new empty object 'Body':\n　* Set transform to (0.0, 1.0, 0.0)\n　* Add Mesh Filter\n　* Set a mesh to the mesh filter with bounds (0.0, 0.0, 0.0) - e.g. a single triangle made up of three vertices which are all (0.0, 0.0, 0.0).\n　* Add Mesh Renderer, set Default-Material (possibly not required)\n* Go to the VRChat tab, check Show All Avatar Performance Details\n\nExpected results:\n\n* Bounding box should have size: (0.0, 1.0, 0.0).\n* Reasoning:\n　* Avatar itself is at (0.0, 0.0, 0.0)\n　* The child node is at (0.0, 1.0, 0.0)\n　* Smallest box enclosing both of these is (0.0, 1.0, 0.0). I would also accept (0.0, 0.0, 0.0) perhaps.\n\nActual results:\n\n* Bounding box has size: (10.0, 0.0, 0.0)\n* Investigation:\n　* go.transform.position = (10.0, 0.0, 0.0)\n　* At start, bounds = Center: (10.0, 0.0, 0.0), Extents: (0.0, 0.0, 0.0)\n　* Adding renderer:\n　　r.bounds = Center: (0.0, 0.0, 0.0), Extents: (0.0, 0.0, 0.0)\n　　new bounds = Center: (5.0, 0.0, 0.0), Extents: (5.0, 0.0, 0.0)\n　　This is the bug - r.bounds is in local coordinates, but bounds is in world coordinates, but the two values have been used together in the same statement.\n　* At end, subtracting go.transform.position again:\n　　bounds = Center: (-5.0, 0.0, 0.0), Extents: (5.0, 0.0, 0.0)\n　* Resulting AABB.size = (10.0, 0.0, 0.0)",
   "error": null,
@@ -48,14 +44,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c21f34fdb4e170cb5a2c1be/2026255054.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c21f34fdb4e170cb5a2c1be/399449182.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 23,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-12-25T09:07:27.281Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Bounds calculation includes world coordinates, resulting in incorrect computed bounds",
   "trendingScore": 2951.7127186160715,
   "urlName": "bounds-calculation-includes-world-coordinates-resulting-in-incorrect-computed-bo",

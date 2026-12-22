@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5b26d92bbd748a66fd37b7eb",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T01:38:56.508300Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -269,6 +264,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-06-17T21:56:59.828Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I noticed while testing a world that occasionally a lot of triggers in the game would break; for example pens would no longer write, objects could no longer be deleted via OnEnterCollider->DestroyObject triggers, etc. \n\nAfter much testing and heartache, I found that it was being caused by deleting a prefab with a disabled game object inside of it.\n\nIt did not matter if the prefab existed at world startup, or if it was a spawned prefab.  Both would break the world.\n\n~~ Replication ~~\n\nI have a prefab that looks something like: \n\nObject\n--Enabled ON button\n--Disabled OFF button\n--Several Other Child Objects\n\nTrigger:  OnEnterCollider (TrashLayer) -> DestroyObject (parent of prefab) \n\nOnce this object is trashed, it seems that many triggers were broken; a perusal of the vrc output log found this error appearing when I would try activating one of the triggers (as an example) : \n\n---\n\n[Log:6/16/2018 7:01:48 PM] Assets/_Worlds/Prefabs/Markers/large_marker_orange.prefab (Dynamic Clone 858113:1004) triggered AnimationBool\n \n \n[Log:6/16/2018 7:01:48 PM] Replicating [3EC00000000 AnimationBool/AlwaysUnbuffered w: 1 s: draw i: 0 f: 0 b: False B: 0 p: :3EC00000000/Emitter1]\n \n[Exception:6/16/2018 7:01:48 PM] NullReferenceException\nVRC_EventDispatcherRFC.BPMPABEHGGC (VRCSDK2.VrcEvent ADINHJNPBBM)\nVRC_EventDispatcherRFC.DECODOLHNFL (VRCSDK2.VrcEvent ADINHJNPBBM, VrcBroadcastType FDIDEPPNDBB, Int32 AIPPAANABKF, Single OMOHDCODLIA)\nVRC_EventDispatcherRFC.TriggerEvent (VRCSDK2.VRC_EventHandler KNMJAPDEEMI, VRCSDK2.VrcEvent ADINHJNPBBM, VrcBroadcastType FDIDEPPNDBB, Int32 AIPPAANABKF, Single OMOHDCODLIA)\nVRC_EventLog.FMLNFNLECHI (.NDPOEEFOCPM HEEJDHOMCEG, VRC.Player ICOPGBDHELL)\nVRC.EventReplicator`2[EventType,EventEqualityComparerType].OKCHENJJFCC (.EventType HEEJDHOMCEG, Boolean GJCKIFLLOKK, .NALJHKLMIHL ICOPGBDHELL)\nVRC.EventReplicator`2[EventType,EventEqualityComparerType].ProcessEvent (.EventType HEEJDHOMCEG, .NALJHKLMIHL ICOPGBDHELL)\nVRC_EventLog+EventReplicator.ProcessEvent (.NDPOEEFOCPM HEEJDHOMCEG, .NALJHKLMIHL ICOPGBDHELL)\nVRC_EventLog.LogEvent (VRCSDK2.VRC_EventHandler JGENKKDMBGF, VRCSDK2.VrcEvent EGKJDMANNLA, Int64 GJAIGDGIFOA, VrcBroadcastType FDIDEPPNDBB, Int32 AIPPAANABKF, Single OMOHDCODLIA)\nVrcSdk2Interface.GKJHHJHODMB (VRCSDK2.VRC_EventHandler JGENKKDMBGF, VRCSDK2.VrcEvent EGKJDMANNLA, Int64 GJAIGDGIFOA, VrcBroadcastType FDIDEPPNDBB, Int32 AIPPAANABKF, Single OMOHDCODLIA)\nVRCSDK2.VRC_EventHandler.InternalTriggerEvent (VRCSDK2.VrcEvent e, VrcBroadcastType broadcast, Int32 instagatorId, Single fastForward)\nVRCSDK2.VRC_EventHandler.TriggerEvent (VRCSDK2.VrcEvent e, VrcBroadcastType broadcast, Int32 instagatorId, Single fastForward)\nVRCSDK2.VRC_EventHandler.TriggerEvent (VRCSDK2.VrcEvent e, VrcBroadcastType broadcast, UnityEngine.GameObject instagator, Single fastForward)\nVRCSDK2.VRC_Trigger+<ExecutionIterator>c__Iterator4.MoveNext ()\nUnityEngine.SetupCoroutine.InvokeMoveNext (IEnumerator enumerator, IntPtr returnValueAddress)\nUnityEngine.MonoBehaviour:StartCoroutine(IEnumerator)\nVRCSDK2.VRC_Trigger:ExecuteTrigger(TriggerEvent)\nVRCSDK2.VRC_Trigger:ExecuteTriggerType(TriggerType)\nVRCSDK2.VRC_Trigger:Trigger(GameObject, TriggerType)\nVRCHandGrasper:PKPMEPLIIIO(TriggerType)\nVRCHandGrasper:CILCGCEJGIP(Boolean)\nVRCHandGrasper:EDANBPJOJCO()\nVRCHandGrasper:Update()",
   "error": null,
@@ -286,11 +282,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b26d92bbd748a66fd37b7eb/1014975647.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T21:15:43.795Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Spawned Prefabs with Disabled Game Objects inside break syncing if deleted via DestroyObject",
   "trendingScore": 2951.509297630622,
   "urlName": "spawned-prefabs-with-disabled-game-objects-inside-break-syncing-if-deleted-via-d",

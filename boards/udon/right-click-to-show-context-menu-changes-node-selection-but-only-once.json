@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ee7dcdc4e4aa54ddcfd204c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:52:23.883946Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -82,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-15T20:41:00.319Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Right click on a node to show context menu changes node selection to that node properly. But this happens only once.\nReproduce steps:\n1. Prepare three nodes.\n2. Select 1st node.\n3. Right click on 2nd node. Then the selection changes to 2nd node.\n4. Right click on 3rd node. Then the selection remains on 2nd node. If you do delete operation, it deletes 2nd node not 3rd.\n* If you right click on free area of the graph on step 3, this issue also happens.\n--- Details\nProbably this is a bug on Unity side. ClickSelector on the node seems not to be called.\nIf you select Copy operation on step 3, then this issue doesn't happen. So, system implementation of cancelling context menu have a problem, I guess.",
   "error": null,
@@ -101,11 +98,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2020-06-22T21:57:45.630Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Right click to show context menu changes node selection but only once",
   "trendingScore": 2951.6664038458994,
   "urlName": "right-click-to-show-context-menu-changes-node-selection-but-only-once",

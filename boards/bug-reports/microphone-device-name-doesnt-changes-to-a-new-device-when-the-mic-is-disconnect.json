@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "623aa5075b3e23604c19f34f",
-  "aiCategories": [
-    "loc.quick-menu",
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "platforms.pc.steam",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-11T11:38:41.417798Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -37,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-23T04:41:43.991Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version:\n2022.1.1p3 (oculus desktop) also observed this bug in steam version\nDescription of the bug:\nIf the active microphone used in VRChat is disconnected and the device automatically changes to a new device the device name on the quick settings doesn't changes to reflect that\nSteps to reproduce (how did you encounter the bug?):\n(In the screenshot, the mic I'm using is muted physically so it should not have any voice level unless vrc switches to a new mic)\n1. set the microphone device \n2. unplug or disconnected that mic\n3. check the current device listed name, the name should still stay the same but vrc will be picking up on a different device",
   "error": null,
@@ -58,11 +52,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-03-23T04:41:43.991Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "platforms.pc.steam",
+    "audio.voice"
+  ],
   "title": "Microphone device name doesn't changes to a new device when the mic is disconnected",
   "trendingScore": 2951.581723573082,
   "urlName": "microphone-device-name-doesnt-changes-to-a-new-device-when-the-mic-is-disconnect",

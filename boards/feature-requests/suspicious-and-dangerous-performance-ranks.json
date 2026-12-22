@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "645ef68a57919908fd7097a4",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T07:28:04.457602Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -372,6 +368,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-05-13T02:31:38.583Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Performance ranks help with categorizing avatars into specific groups so the most intensive ones can be filtered out, and performance can be saved. This doesn't help a whole lot with crashers, however. This is building off of the post \"Performance Ranks Below Very Poor\" and refining it a bit. What would cause an avatar to be tagged with \"Dangerous\"? Having a particle emitter with a large number of particles. If the amount of particles on the emitter surpasses what would crash most users, the avatar will automatically be hidden, but can be shown manually, similar to Very Poor on Quest. When showing a \"Dangerous\" avatar, you will be warned that the avatar may crash VRChat. Suspicious avatars have shaders or packages not commonly used on VRChat. Unlike the Dangerous performance rank, Suspicious avatars can be shown using a setting called \"Allow Suspicious Avatars\". Suspicious avatars can also be shown using the \"show avatar\" button. Avatars in the suspicious performance rank can also be tagged as such if there's a large number of draw calls, or animations on a particle emitter that would cause the particle emitter to emit a large number of particles. Features that may be used to hide crashing weapons could be listed as \"suspicious\".",
   "error": null,
@@ -390,11 +387,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/645ef68a57919908fd7097a4/1372214762.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 58,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-07-13T20:20:53.815Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "\"Suspicious\" and \"Dangerous\" Performance Ranks",
   "trendingScore": 2951.242283004299,
   "urlName": "suspicious-and-dangerous-performance-ranks",

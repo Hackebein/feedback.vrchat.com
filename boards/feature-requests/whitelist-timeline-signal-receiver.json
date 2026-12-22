@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "610f5b631da5c71f8c07c214",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-15T22:04:56.145125Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -340,6 +336,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-08T04:19:47.145Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Testing in 1121 reveals that the Signal Track/Signal Receiver feature in Timeline is non-functional in-client. This is most likely due to the Signal Receiver script not being whitelisted.\nSignal Receiver is part of Timeline's version of animation events. It was added in 2019.1.\nThis script should be whitelisted because:\n1. It's a built-in Unity script related to a major modern Unity feature.\n2. It enables equivalent functionality on (good) Timelines to allow people to move off of using (bad) extremely long animation clips.\nWhitelisting this script with the same guards as animation clips have (i.e. only being able to fire a custom event on an UdonBehaviour) makes sense. This is especially true because you can use the Activation Track feature of Timeline to switch on/off GameObjects. Then you can abuse OnEnable on a UdonBehaviour to do whatever you want.",
   "error": null,
@@ -355,14 +352,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/610f5b631da5c71f8c07c214/413970784.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/610f5b631da5c71f8c07c214/270640884.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 48,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-08-08T04:19:47.145Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Whitelist Timeline Signal Receiver",
   "trendingScore": 2951.2451493044437,
   "urlName": "whitelist-timeline-signal-receiver",

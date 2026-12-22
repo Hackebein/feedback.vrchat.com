@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "632915b864d19d44ccd861ab",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T01:03:34.834561Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-20T01:22:00.020Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Description: I'm having an issue with VRChat's avatar function. As a quest user, many Quest-compatible avatars that I was previously able to see now appear as a Fallback avatar. I can circumvent this if I have the person clone the avatar from me, but it's happening to more and more avatars lately. This has been an issue since the \"Security update\". This is happening in every case, regardless of whether the user is my friend, I have view permissions set to full, and other settings that may limit the kinds of avatars I would normally see.\n\nRepro Steps: A PC/Quest user loads an avatar that works on both PC and Quest (as verified by the blue and green bubbles)\n\nExpected: The avatar displays normally for both the PC and Quest users in the world/area, loading the respective version of the avatar.\n\nActual: Not a 100% occurence, but most of the time, the avatar will not display for Quest users, instead loading the fallback avatar for that user. I'm not sure what allows some avatars to display and others to not. It seems random.\n\nWhile I do not have Output logs because I am a Quest User, I have heard of this happening to other Quest users",
   "error": null,
@@ -53,11 +48,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-20T01:22:00.020Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.upload-performance"
+  ],
   "title": "Random Quest-compatible avatars do not display for Quest users.",
   "trendingScore": 2951.5207324371695,
   "urlName": "random-quest-compatible-avatars-do-not-display-for-quest-users",

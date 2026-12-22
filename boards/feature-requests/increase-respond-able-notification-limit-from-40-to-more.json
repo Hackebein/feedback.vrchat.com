@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "680b7e69b0558653581fd72a",
-  "aiCategories": [
-    "loc.website",
-    "web.api",
-    "web.social"
-  ],
   "aiTaggedAt": "2026-06-13T16:47:24.301273Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-25T12:22:01.862Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently you can only respond to the latest 40 notifications.\n\nTechnically I am talking about the API /invite/{notificationId}/response\n\nIn a scenario you are getting a lot \"Request Invite\" and want to respond to them, that if you have over 40 notifications then you will not be able to reply to the old one. VRChat (API) will return\n\n {\"error\":{\"message\":\"Notification not found\",\"status_code\":404}}\n\nWhile I believe this problem does not affect most of the users, but me, and many other Japanese event hosts are admitting people to join the event by Accepting / Declining \"Request Invite\", therefore have the ability to send a message to every notification does help very much.\n\nIf I may suggest, raising the limit to 100 will be more than enough. Thank you.",
@@ -51,14 +47,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680b7e69b0558653581fd72a/141490335.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680b7e69b0558653581fd72a/407791117.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 60,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-25T12:22:01.862Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.api",
+    "web.social"
+  ],
   "title": "Increase respond-able notification limit from 40 to more",
   "trendingScore": 2951.296476083022,
   "updatedBy": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "604e123a0f4fc373f20564c9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-16T05:57:31.096390Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-14T13:40:10.091Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Problem here is, that udon can't resolve the refference to other voids e.G    AudioClip myClip = AudioClip.Create(\"SINE_WAVE\", sampleFreq * 2, 1, sampleFreq, true, OnAudioRead, OnAudioSetPosition);\nWhere it can't resolve OnAudioRead or OnAudioSetPosition (Which are other function refs, PCMReaderCallback and PCMSetPositionCallback for that matter)\nWith this method, we can create audio waves in realtime and don't have to use jank hacky methods of tripple buffering etc.\n\nBasically, i would like to have udon understand what callbacks (delegates) are\n\nOR A function that is built by vrchat to do OnAudioRead and OnAudioSetPosition that udon can understand, \nLots of love, M.O.O.N~",
   "error": null,
@@ -101,11 +97,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/604e123a0f4fc373f20564c9/1127753192.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-05-11T00:36:05.432Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "audio.voice"
+  ],
   "title": "Expose the full AudioClip.Create function (AKA. PCMReaderCallbacks)",
   "trendingScore": 2962.3482634730526,
   "urlName": "expose-the-full-audioclipcreate-function-aka-pcmreadercallbacks",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6878e5649d6cff420ad9b441",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T18:34:18.857684Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-07-17T11:58:28.398Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This may be more niche, but the ability to have a stereo 3D view on desktop would be nice. When in VR, you already have a stereo view since you're getting a separate view in each eye, but why can't we have this on desktop? On desktop, you only have a 2D view of a 3D space, and while this is fine most of the time, there are a few cases where a lack of depth perception can make things tricky, like picking up multiple objects and lining them up. Without depth perception, you might end up placing things all crooked. I've tried using the streamer camera as a way of judging distance by having a camera over me, but that requires I keep looking at another screen to see the overhead view.\n\nHow would we have a 3D view on desktop? A few games have already solved this problem years ago. Simply render a stereo view that uses color anyglyph glasses! It's not difficult to acquire a pair of ye olde red/cyan glasses, and other types could also be supported like green/magenta or amber/blue. And for the few people who have 3D comparable monitors, display modes for those could also be included.\n\nIt may not be a necessity, but the ability to see things in 3D both in and OUT of VR would mean fewer moments of desktop players awkwardly fumbling around trying to pour a cup of coffee!",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6878e5649d6cff420ad9b441/1750234128.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-07-17T11:58:28.398Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.camera"
+  ],
   "title": "Stereo 3D on desktop?",
   "trendingScore": 2951.2734642274318,
   "updatedBy": null,

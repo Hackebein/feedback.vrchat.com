@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a978f76460b745585f03438",
-  "aiCategories": [
-    "loc.pc-client",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-13T23:03:29.839820Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -116,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-03-01T05:28:22.710Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This error appears to come up whenever I go to a map that has youtube videos. \nIt will pop up for every single video, therefore spamming me with many dialog boxes when loading the map.\n\nProblem details as listed in the error:\nProblem signature:\n  Problem Event Name:\tAPPCRASH\n  Application Name:\tyoutube-dl.exe\n  Application Version:\t2018.2.11.0\n  Application Timestamp:\t54467a4f\n  Fault Module Name:\tMSVCR100.dll\n  Fault Module Version:\t6.3.9600.18895\n  Fault Module Timestamp:\t5a4b127e\n  Exception Code:\tc0000135\n  Exception Offset:\t0009d4e2\n  OS Version:\t6.3.9600.2.0.0.768.101\n  Locale ID:\t2057\n  Additional Information 1:\t1abe\n  Additional Information 2:\t1abee00edb3fc1158f9ad6f44f0f6be8\n  Additional Information 3:\t1abe\n  Additional Information 4:\t1abee00edb3fc1158f9ad6f44f0f6be8",
   "error": null,
@@ -132,11 +129,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2018-10-04T17:06:14.643Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "worlds.video"
+  ],
   "title": "YouTube video downloader has stopped working.",
   "trendingScore": 2951.1246920833332,
   "urlName": "youtube-video-downloader-has-stopped-working",

@@ -1,9 +1,5 @@
 {
   "_id": "69d7a827cde9533b23310f60",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T23:36:44.236913Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -85,6 +81,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-09T13:22:47.691Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Instantiating GameObjects is causing the original to be dropped if it has a pickup, I noticed this change in behavior in my level editor where clicking is meant to copy the object in place for easy editing. To make sure there weren't additional factors, I created a fresh script on a block pickup which only contains \"OnPickupUseDown -> Instantiate\"\n\nUnsure which update this began happening",
@@ -113,11 +110,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69d7a827cde9533b23310f60/456655990.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-04-13T14:32:01.295Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Instantiating an object with a pickup causes the pickup to be dropped",
   "trendingScore": 2951.200358271254,
   "updatedBy": null,

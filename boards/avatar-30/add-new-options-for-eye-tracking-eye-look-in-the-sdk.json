@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65d00e71498fa42717d98ee4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T13:43:28.661456Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-02-17T01:40:01.330Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "With regards to the SDK, using rotation states is limiting with regards to stylized avatars. Some models may have one singular eye and other models might be better utilising positional offsets than rotation states. There's also specific scenarios where you want to rely on different rotational+positional offsets on each eye. It would also help to add parameters in the SDK that would be compatible with eye tracking software. I'm aware that there's OSC solutions but as some people have pointed out, it's a waste of parameter space to get it working properly on the network.",
@@ -58,11 +55,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-02-17T01:40:01.330Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.tracking"
+  ],
   "title": "Add new options for Eye Tracking/Eye Look in the SDK",
   "trendingScore": 2951.4079614021166,
   "updatedBy": null,

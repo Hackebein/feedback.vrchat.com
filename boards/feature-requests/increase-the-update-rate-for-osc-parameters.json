@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "623e19b29038c860ead12d8b",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-15T19:30:08.920247Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -622,6 +617,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-25T19:36:18.228Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, float parameters update over the network at around 10Hz with no smoothing which is far too low for acceptable face tracking. To other users, face tracking looks like a laggy slideshow or a bug with your computer that you'd need to restart to fix. However, if you tie 8 of the most important face tracked parameters (eyes, eyelids, and the larger mouth movements) to two 4-axis puppets menus that you keep open at all times, you can force IK sync on these parameters and have a face that updates at the same rate as your body. Since the systems are already in place for this to work, I'd propose pushing the top 8 floats in each parameter menu through IK sync, while more would be better (though I'm aware something is planned on the roadmap, as even this IK sync fix is only a placeholder compared to the face tracking fidelity you can get it in say Neos, but it's still a very simple placeholder to add).\nThe only other way to get smooth face tracking right now is by using transitions on binary parameters, but these update much slower and have much less precision.\nHere is a demo showing the difference IK sync makes:\nhttps://youtu.be/ueZVd4xEm-c",
   "error": null,
@@ -640,11 +636,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/623e19b29038c860ead12d8b/2134319041.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 668,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-07-10T22:49:34.030Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc",
+    "avatars.tracking"
+  ],
   "title": "Increase the update rate for OSC parameters",
   "trendingScore": 2971.379538485316,
   "urlName": "increase-the-update-rate-for-osc-parameters",

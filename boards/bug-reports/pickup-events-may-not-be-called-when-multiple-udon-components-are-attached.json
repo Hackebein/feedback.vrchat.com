@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6766b150df788249e9429b85",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T00:33:23.976298Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-21T12:15:12.077Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Pickup events may not be called when multiple Udon components are attached.\n\nReproduction Procedure:\n\n(1) Create an appropriate mesh object and attach a VRCPickup.\n\n2) Add multiple Udon components that override OnPickupUseDown(), etc.\n\n3) Run ClientSim or test build\n\n4) Only the pickup event of the first Udon component added to that pickup object will be called\n\nIf you remove the Udon component that was added to that pickup object for the first time and then add it again, the pickup events of all Udon components will be called.\n\nI also tried rearranging the Udon component on the Inspector, but there was no change in the component that the pickup event is called on, so the order in the Inspector does not seem to matter.\n\nfrom VRCSDK 3.7.5\n\nReference:\n\nhttps://github.com/mimyquality/FukuroUdon/issues/18",
@@ -100,11 +97,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6766b150df788249e9429b85/1397738770.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-01-06T18:23:39.791Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Pickup events may not be called when multiple Udon components are attached",
   "trendingScore": 2951.322273112754,
   "updatedBy": null,

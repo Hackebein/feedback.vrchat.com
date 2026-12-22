@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "635334198f1d4b29b2d4badf",
-  "aiCategories": [
-    "loc.hud",
-    "client.controls",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-14T20:32:51.911954Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-22T00:06:49.427Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version: 1249\n\n\nDescription of the bug: I think this is more of an oversight than a bug, but when you play VRchat with a controller in VR, it shows the old cursor and the old cursor renders behind the UI, making it difficult to select things. This also happens on the Oculus Quest when playing with a bluetooth controller.\n\n\nSteps to reproduce (how did you encounter the bug?): Play VRchat with an xbox controller, or any normal controller in VR. This also happens on the Quest.\n\n\nAny extra files? (output logs, screenshots): Screenshots included",
   "error": null,
@@ -98,11 +94,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-10-24T17:22:16.188Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.hud",
+    "client.controls",
+    "platforms.cross-platform"
+  ],
   "title": "While playing with a normal controller in VR mode, cursor is rendered behind UI and is hard to use.",
   "trendingScore": 2951.5067949867725,
   "urlName": "while-playing-with-a-normal-controller-in-vr-mode-cursor-is-rendered-behind-ui-a",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6667190423c4e0479407e7db",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T03:12:30.105873Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -204,6 +200,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-06-10T15:17:24.455Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "(sigh)\n\nI'm relaying this on behalf of a user who I had to do a provide a SDK patch for.\n\nFor the Avatars SDK 3.6.1, in VRCSdkControlPanelAvatarBuilderV3.cs, Line 1993 contains the check for if the user is allowed to publish Avatars:\n\nif (!APIUser.CurrentUser.canPublishAvatars)\n\nThis doesn't check if this is a test build, where rank doesn't matter, so the fix is:\n\nif (!APIUser.CurrentUser.canPublishAvatars && !testAvatar)\n\nPreventing untrusted users from building, especially locally where nobody is disrupted from it, discourages them from trying out VRChat Avatar creation. This is a very easy but helpful fix.",
@@ -223,11 +220,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6667190423c4e0479407e7db/2136836579.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 24,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-07-22T17:24:37.396Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Users lacking trust rank cannot test build avatars",
   "trendingScore": 2951.272361727844,
   "updatedBy": "5bb3e7b0da8b6d259d417a09",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6445b60480aaf7092d191f6f",
-  "aiCategories": [
-    "loc.website",
-    "web.profiles"
-  ],
   "aiTaggedAt": "2026-06-13T23:28:30.483728Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -82,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-23T22:49:40.361Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Some user thumbnail images on the website weight a couple of MBs (e.g. 8 MB) and have ridiculously high resolution (found a 3840x2160 one). \n\nThis is bad for bandwidth / mobile data. \n\nIt also means there's probably not good enough compression or upload limits.\n\nSteps to easily find these kind of thumbnails:\n\nDevtools->Network->Filter for Img.\n\nNow in your right wing scroll your friends list up and down to download a bunch of thumbnails.",
   "error": null,
@@ -101,11 +98,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-23T22:49:40.361Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.profiles"
+  ],
   "title": "Some user thumbnails are CHONKY",
   "trendingScore": 2951.435034708995,
   "urlName": "some-user-thumbnails-are-chonky",

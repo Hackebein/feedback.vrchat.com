@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cfcb4e061447c0a07a66cb5",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-14T03:25:44.862261Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -201,6 +197,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-09T07:27:28.151Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "[The following is a bug report from @Shiduki_Saku that I have translated from Japanese]\n[It’s not entirely clear when this broke, but it was likely working on April 23rd at least. I’ve asked Shiduki for more details if possible.]\n\nWorld ID: wrld_9ab437bf-79c4-4747-8cbf-8d3a09768f05\nWorld ID with workaround in place (synchronize physics off): wrld_1da7dd95-0580-427e-80c2-686971e316ab\n\nReproduction steps:\n\nUser A creates (and joins) an instance of the above world. User B joins the instance. User A sees the world properly, but user B sees some objects in a different position (both static and non-static objects). [1] is a screenshot from user A’s point of view, [2] is a screenshot from user B; parts of the elevator are in a shifted position.\n\nEdit: The bug was worked around by unchecking synchronize physics. Shiduki will be uploading the broken version under a separate ID for bug reproduction purposes.\n\n[1] https://www.dropbox.com/s/scobofjea6eha4v/elevator%20bug%20user%20a.jpg?dl=0\n[2] https://www.dropbox.com/s/g25ovcztj43s8fc/elevator%20bug%20user%20b.jpg?dl=0",
   "error": null,
@@ -218,11 +215,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-20T20:24:11.297Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "World object positions are shifted",
   "trendingScore": 2951.451142352844,
   "urlName": "world-object-positions-are-shifted",

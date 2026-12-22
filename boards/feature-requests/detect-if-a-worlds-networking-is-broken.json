@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "616b3f6f06f2dc467c1696d8",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-15T19:26:02.629199Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-16T21:09:03.574Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Notify users if the world they're currently in has broken networking.\nThe prompt should ask users to create a new instance or to update VRChat.\n**Details**\nWhen VRChat or a world is updated, clients can calculate different network IDs for the same object. This will break most networking related interactions or Udon code in a world.\nWorld creators can detect broken networking easily. In my world, I wait variables to be received by a client from the master. If this never happens, an animation plays that informs the user that something is wrong.\nIt would be convenient if this functionality was built into VRChat itself, as networking issues can affect most worlds. However, most world creators have no scripts in place to warn users about the broken state of a world.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-10-16T21:09:03.574Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Detect if a world's networking is broken",
   "trendingScore": 2951.601889227844,
   "urlName": "detect-if-a-worlds-networking-is-broken",

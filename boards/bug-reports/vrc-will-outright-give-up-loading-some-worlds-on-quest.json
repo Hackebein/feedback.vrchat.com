@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "63497d617fa2ab6c09c65231",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "loc.loading-screen",
-    "platforms.standalone-vr.quest",
-    "worlds.travel",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T20:32:40.708688Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -37,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-14T15:16:49.868Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As the title says, this seems to happen when a world is intensive to first load (for example a movie world) and there is also people in it.\nwhat happens in detail is:\n1. you click on a world instance and try to join it\n2. the world will download then try to initialize\n3. after the normal amount of time to initialize vrc will go into its phase of trying to actually load you in\n4. now here vrc will give up and instead shove you into your home world (newest live update seems to throw you in a friends instance of the world you tried to join now)\n5. you are now not in the instance you tried to join\nas a note vrc will not complain about running out of memory or spit any other error messages, and will simply just act like nothing went wrong.\nas a guess this is probably an issue with how god awful the performance of loading in any avatar is (good quality or not) as this isnt something that will happen with an empty instance and will happen even if there is 2 people.\ni hope it isnt an avatar loading performance issue cause if theres anything i dont think ill live long enough to see itll be vrc actually optimizing loading things",
   "error": null,
@@ -54,11 +48,19 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-14T15:16:49.868Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "loc.loading-screen",
+    "platforms.standalone-vr.quest",
+    "worlds.travel",
+    "avatars.upload-performance"
+  ],
   "title": "Vrc will outright give up loading some worlds on quest",
   "trendingScore": 2951.513836279762,
   "urlName": "vrc-will-outright-give-up-loading-some-worlds-on-quest",

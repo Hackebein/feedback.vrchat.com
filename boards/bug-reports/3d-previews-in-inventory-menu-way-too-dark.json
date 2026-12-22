@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68a7c3c2af7b65b73a0b1ba6",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.inventory"
-  ],
   "aiTaggedAt": "2026-06-10T15:02:37.259601Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-22T01:11:30.256Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In most normal world lighting, the previews of stickers/drone skins/etc. (anything that is previewed in 3D) are so dark they can barely be seen. I assume they're only receiving direct lights and maybe the skybox, but no light probes or reflection probes, not sure. These items should have an extra light like the avatar previews have so they can be seen regardless of world lighting.",
@@ -142,11 +139,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68a7c3c2af7b65b73a0b1ba6/1898749030.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-08-26T15:53:10.147Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.inventory"
+  ],
   "title": "3D previews in Inventory menu way too dark",
   "trendingScore": 2951.26337807209,
   "updatedBy": null,

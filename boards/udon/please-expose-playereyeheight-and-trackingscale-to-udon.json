@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60614cda583e420790a0a6fa",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:58:58.020615Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -402,6 +398,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-29T03:43:22.614Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "These two pieces of data would be infinitely helpful for modifying world features based on the player's view and position data without having to use unreliable avatar bone checking methods.\nMy use case is that I need to align a pointer to match that of the built-in UI pointer and to accurately do so, in an avatar agnostic way, I need to have access to the trackingScale value (see attachment). This value would allow me to scale the pointer raycast vectors to match the requirement.",
   "error": null,
@@ -420,14 +417,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60614cda583e420790a0a6fa/2008378657.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60614cda583e420790a0a6fa/1471908085.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 60,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-05-11T00:23:08.695Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Please expose playerEyeHeight and trackingScale to Udon",
   "trendingScore": 2951.4017264500662,
   "urlName": "please-expose-playereyeheight-and-trackingscale-to-udon",

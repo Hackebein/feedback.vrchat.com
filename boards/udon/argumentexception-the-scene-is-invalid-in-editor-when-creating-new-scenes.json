@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e8ccc4c51b2c33b3fada15a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:55:52.065937Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -218,6 +214,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-07T18:54:04.955Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Creating new scenes causes the editor console to display a ArgumentException.\nThe exception it self doesn't cause any issues, but it shouldn't be there.\nLooking at the code, this is because the Udon script in question is trying to get scene objects from a invalid scene (just created)\nAdding `if (scene.IsValid()) { }` will remove the exception and still function as normal.\nArgumentException: The scene is invalid.\nUnityEngine.SceneManagement.Scene.GetRootGameObjects (System.Collections.Generic.List`1[T] rootGameObjects) (at C:/buildslave/unity/build/Runtime/Export/SceneManager/Scene.cs:88)\nUnityEngine.SceneManagement.Scene.GetRootGameObjects () (at C:/buildslave/unity/build/Runtime/Export/SceneManager/Scene.cs:75)\nVRC.Udon.Editor.UdonEditorManager.PopulateSceneSerializedProgramAssetReferences (UnityEngine.SceneManagement.Scene scene) (at Assets/Udon/Editor/UdonEditorManager.cs:245)\nVRC.Udon.Editor.UdonEditorManager.OnSceneSaving (UnityEngine.SceneManagement.Scene scene, System.String _) (at Assets/Udon/Editor/UdonEditorManager.cs:238)\nUnityEditor.SceneManagement.EditorSceneManager.Internal_SceneSaving (UnityEngine.SceneManagement.Scene scene, System.String path) (at C:/buildslave/unity/build/Editor/Mono/SceneManagement/EditorSceneManager.cs:68)\nUnityEngine.GUIUtility:ProcessEvent(Int32, IntPtr) (at C:/buildslave/unity/build/Modules/IMGUI/GUIUtility.cs:179)",
   "error": null,
@@ -236,11 +233,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e8ccc4c51b2c33b3fada15a/1103421801.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-09-20T23:15:07.442Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "\"ArgumentException: The scene is invalid\" in Editor when creating new scenes.",
   "trendingScore": 2951.606446329365,
   "urlName": "argumentexception-the-scene-is-invalid-in-editor-when-creating-new-scenes",

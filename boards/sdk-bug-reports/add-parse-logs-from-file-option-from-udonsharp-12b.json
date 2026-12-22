@@ -1,9 +1,5 @@
 {
   "_id": "68cd095dd684336408bad236",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T09:13:12.753940Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-19T07:42:21.151Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Adding the Parse Logs from File option allows world creators to take log files (like from another user) and quickly have the UdonSharp log watcher parse them, including useful in-line errors. This is helpful for creators when getting in the common situation of needing to comb through someone else's large log file from a long session to look for an error, and then figure out where that error may take place in an UdonSharp script.\n\nThis modifies only one file and adds one editor script.\n\nPR: https://github.com/MerlinVR/UdonSharp/pull/141",
@@ -231,14 +228,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68cd095dd684336408bad236/2122929954.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68cd095dd684336408bad236/201227510.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-11-18T09:35:51.538Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add Parse Logs from File option from UdonSharp 1.2b",
   "trendingScore": 2951.217207025525,
   "updatedBy": null,

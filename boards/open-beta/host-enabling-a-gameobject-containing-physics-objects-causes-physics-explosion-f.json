@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "662c3ce7ea650df542c42819",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T13:38:17.783587Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -605,6 +601,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-26T23:46:47.402Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This applies specifically to worlds where areas are manually culled by enabling and disabling those parts of the map. For simplicities sake I'll refer to each part of the map that is enabled/disabled like that as a \"zone\".\n\nI'm seeing an issue where when the instance master enters a zone, physics will go absolutely crazy for anyone already in that zone (except the master) for a few seconds. The amount of time those users lock up while everything goes crazy depends on the amount of objects. It seems to work out roughly half a second per 30 objects or so. The objects move like the world just exploded also drops those players FPS to 0 during that period.\n\nAfter a few seconds, the issue will suddenly resolve itself and all items will teleport themselves to their correct location.\n\nThis issue doesn't occur if the instance master is the first person in the area. The issue also doesn't repeat, so as long as the host has been into that zone before that session, the problem won't occur again.",
@@ -624,11 +621,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/662c3ce7ea650df542c42819/1344274507.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-05-21T17:39:56.753Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Host Enabling a GameObject Containing Physics Objects Causes Physics Explosion for Other Users",
   "trendingScore": 2951.3841236044973,
   "updatedBy": null,

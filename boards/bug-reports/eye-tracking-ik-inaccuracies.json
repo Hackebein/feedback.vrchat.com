@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a53d278f58b5b6a26c71201",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T20:37:52.227183Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-01-08T20:20:08.204Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If eyes are actually named \"LeftEye\" and \"RightEye\", VRChat will rotate them incorrectly in-game by about 90 degrees guaranteed.\n\nThe two images below are identical avatars in every way (bone rotations, muscle settings, bone weights, visemes, etc) besides for the one with the working eyes has their eye bones named \"RealLeftEye\" and \"RealRightEye\".\n\nVRChat must have something like a bug in the eye-tracking script that causes this, its the only explanation I can think of.",
   "error": null,
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-08-12T09:17:35.064Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "Eye tracking IK inaccuracies.",
   "trendingScore": 2951.0479171875,
   "urlName": "eye-tracking-ik-inaccuracies",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a0228ceb60be86be8151960",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T00:34:09.815125Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -893,6 +889,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-11-07T21:42:38.689Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Right now the SDK seems to only worry about polygon limit, which I learned is not that big of a performance hit in VRChat. Things like combining textures and meshes in blender actually help more.\n\nWe should reward avatars that seek out these optimization technique's\n\nWe could have some sort of optimization score per avatar that determines the amount of polygons that can be used, for example:\n\nIf you have only 1 mesh and 1 material your polygon limit will increase to 40-50k\n\nif you have 2 mesh and 1 material you get 30-40k polygons.. etc, etc..\n\n(Dynamic bones could also be taken into consideration with this equation, counting total child bones for example)\n\nRight now there is no incentive for people to use optimization other then being nice :)",
   "error": null,
@@ -910,11 +907,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a0228ceb60be86be8151960/232067041.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 65,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2018-12-21T05:40:34.849Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Rewarding avatars that use optimization",
   "trendingScore": 2950.980234126984,
   "urlName": "rewarding-avatars-that-use-optimization",

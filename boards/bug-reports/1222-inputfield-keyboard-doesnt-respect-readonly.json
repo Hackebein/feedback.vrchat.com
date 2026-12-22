@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62f8c1fc8bd78244c3af60d4",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T14:26:33.246521Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -312,6 +308,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-14T09:35:56.852Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When using a input field with ReadOnly checked, the input keyboard doesn't respect that and overwrites the text.\n**Expected Behaviour**\nReadOnly text will stay and keyboard won't update it (maybe a notification/error message)\n**Current Behaviour**\nEntering text from the input keyboard will override the text on a readonly field.\n**Steps to reproduce**\n1. Set up a Input Field with ReadOnly checked\n2. Upload and go to that world\n3. Click the input field and type your text\n4. See text being overwritten with the keyboard input.",
   "error": null,
@@ -330,11 +327,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62f8c1fc8bd78244c3af60d4/1997638517.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-08-28T19:50:39.238Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "[1222] InputField keyboard doesn't respect ReadOnly",
   "trendingScore": 2951.4419097486775,
   "urlName": "1222-inputfield-keyboard-doesnt-respect-readonly",

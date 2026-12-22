@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6114bcf84e86c6702c551dd0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-16T19:16:07.185857Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-08-12T06:17:28.460Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Ever since SDK 21.07.08.15.57 (the one that added dropdowns for events and variables: https://docs.vrchat.com/docs/vrchat-202131) there has been a noticeable decrease in graph responsiveness in larger graphs.\nVideo showcasing the issue:\nhttps://www.youtube.com/watch?v=sWSBz2ikBzQ\nIn the video I'm using the exact same large graph in two different projects with the different SDKs. The first part is the older SDK, which responds fairly fast. The second part is the latest SDK which is noticeably much slower.\nAttached is the picture of the full graph which I forgot to include in the video. The google drive file below is the graph asset which will work between both SDKs (Pardon the mess. Some things also had to be gutted from the graph so that it would work in both SDK versions)\nhttps://drive.google.com/file/d/1IBAzRxkDMqcKpgSbisi-axB9FC-BoJKh/view?usp=sharing",
   "error": null,
@@ -103,11 +99,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6114bcf84e86c6702c551dd0/401817870.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-08-12T06:17:28.460Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "sdk.vrcsdk"
+  ],
   "title": "Udon Graphs performance regression since SDK 21.07.08.15.57 on large graphs",
   "trendingScore": 2951.43159354332,
   "urlName": "udon-graphs-performance-regression-since-sdk-2107081557-on-large-graphs",
@@ -148,7 +150,7 @@
       "alias": "Aegean Llama",
       "aliasID": "65c2756eed6eefce4c9617c7",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1c41927d2ba4dcf40bf1256cbb065426.png",
+      "avatarURL": "https://canny-assets.io/images/f0e47e1defffb0b599c8dc8eeaaa6330.png",
       "companies": [],
       "name": "Whaddageek",
       "urlName": null,

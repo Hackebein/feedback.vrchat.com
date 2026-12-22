@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6363c73b9626830b4cb9b9e8",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-10T14:38:33.621218Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-03T13:50:51.683Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It seems that when Left/Right Fingers are set to Animation in \"Animator Tracking Control\", the fingers appear to be moving locally, but not from other people's perspective.\nIn other words, the problem is that the fingers are moving locally when they should not be moving in both viewpoints due to the Tracking Control setting.\nShare Public avatar to check. ( avtr_f497a1ec-fbf3-4c47-8f71-2120e980fbf7 )\n[JP]\n\"Animator Tracking Control\"でLeft/Right FingersがAnimationにセットされている時、ローカルでは指が動いているように見え、他の人の視点では指が動いていないように見えるようです。\nつまり正しくは、本来Tracking Controlの設定により双方の視点で動かないはずの指が、ローカルでのみ動いてしまっています。",
   "error": null,
@@ -96,11 +92,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6363c73b9626830b4cb9b9e8/1512913300.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-11-03T18:35:55.759Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking",
+    "platforms.cross-platform"
+  ],
   "title": "[1258] Animator Tracking Control does not properly block Hand Tracking locally",
   "trendingScore": 2968.0419950872592,
   "updatedBy": null,
@@ -175,7 +177,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

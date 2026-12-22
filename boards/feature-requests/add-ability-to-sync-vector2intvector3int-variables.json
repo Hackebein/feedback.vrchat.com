@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61df4d23a37ecd394f4c8bcc",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T16:26:28.073101Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-01-12T21:50:27.062Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Presently Vector2Int and Vector3Int variables cannot be synced, while their non-int versions can. Since these are a recent addition, I assume this will likely be coming anyway, but I'm making a canny regardless just so it's written down.",
   "error": null,
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-01-12T21:50:27.062Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add ability to Sync Vector2Int/Vector3Int variables",
   "trendingScore": 2951.589228921958,
   "urlName": "add-ability-to-sync-vector2intvector3int-variables",

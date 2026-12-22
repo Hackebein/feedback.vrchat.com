@@ -1,9 +1,5 @@
 {
   "_id": "68fc8c13437c021816879cd5",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-13T20:28:48.226198Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-25T08:36:35.598Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "A lot of cool things are only possible with custom server code, which requires untrusted URLs. I’m assuming the main reason is to prevent IP grabbing. If this is the case, I’m not sure if you know about this, but Discord has a “proxy” system that is extremely easy to use, which is used for activities. Basically, you set your server URL in the Discord developer dashboard, and then you can access it through a proxy at the URL [APPLICATION_ID].discordsays.com.\n\nAdding *.discordsays.com to the URL allow list would allow us to run custom server code for worlds, while also not being able to grab IPs (as it’s a proxy and it would just return the IP of Discord’s server).\n\nExample: https://cdn-public-service-prod03.ol.arparec.xyz/useruploads/1761675312738-Screen_Recording_2025-10-24_083721.mp4\n\n(I can't attach it directly for some reason)",
@@ -52,11 +49,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fc8c13437c021816879cd5/1321290161.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-10-25T08:36:35.598Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.content-gating"
+  ],
   "title": "Discord Activity Proxy (*.discordsays.com) in URL allowlist.",
   "trendingScore": 2951.2481531613757,
   "updatedBy": "68fc8b7f1f833c417c7b8680",

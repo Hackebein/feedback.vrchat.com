@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60585c8571c68b435ca0fada",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-12T23:30:08.633502Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -233,6 +229,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-22T08:59:49.058Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A bug recently came up that is rather annoying, especially with avatars that have togglable objects, due to each mesh sampling light from a different location, or avatars with separate clothing meshes, such as sleeves which can disappear at certain angles locally.  Locally the bounds and centre for meshes is restored to their default values, ignoring any changes in unity editor.  With thorough testing, confirmed this to be a local problem only, and even with the attempt to force it with animating, it is not overridden.\n\nedit: animating update offscreen to 0 and animating bounds/centre to my desired values counteracts this issue, indicating update offscreen is turned on for meshes locally.",
   "error": null,
@@ -251,11 +248,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60585c8571c68b435ca0fada/1849953774.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-09-03T20:47:17.732Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "Mesh bounds overridden with default",
   "trendingScore": 2951.2611308399473,
   "urlName": "mesh-bounds-overridden-with-default",

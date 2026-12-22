@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "681470fb54c640acaac85f6e",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T20:01:10.281709Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -267,6 +263,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-02T07:15:07.755Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Ownership can permanently desync between clients in an unexpected way\n\nThe included script can generate such a desync, please assign a TMP text field to view it, then join with 2 clients\n\n---\n\nOf note for anyone experiencing this, I've had some success mitigating it by overriding OnOwnershipRequest and returning true\n\npublic override bool OnOwnershipRequest(VRCPlayerApi requestingPlayer, VRCPlayerApi requestedOwner)\n\n{ return true; }",
@@ -292,14 +289,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/681470fb54c640acaac85f6e/604759655.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/681470fb54c640acaac85f6e/15379771.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-05T13:14:44.690Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Network Ownership desyncs",
   "trendingScore": 2968.2821841399405,
   "updatedBy": "63071528be653144bcafcbeb",

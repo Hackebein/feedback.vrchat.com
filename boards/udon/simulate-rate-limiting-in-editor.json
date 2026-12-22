@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67bf404e7df497b52ae0e119",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:24:44.173991Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-26T16:24:46.377Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, if I try to load two videos simultaneously, it works fine in the editor, but not in actual VRC (due to the rate limiting).   It would be good if the same rate limiting occurred in the editor so the problem could be apparent sooner.",
@@ -59,11 +56,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67bf404e7df497b52ae0e119/621432398.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-02-26T16:24:46.377Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Simulate rate limiting in editor",
   "trendingScore": 2951.31098848545,
   "updatedBy": null,

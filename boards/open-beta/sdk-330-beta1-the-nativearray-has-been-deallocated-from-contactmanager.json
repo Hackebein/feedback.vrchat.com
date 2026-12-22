@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64f5f7e57f9d100a46746360",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-14T09:11:44.259450Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-04T15:29:41.517Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The following stacktrace is appearing when transitioning to/from play mode:\n\n```\n\nInvalidOperationException: The NativeArray has been deallocated, it is not allowed to access it\n\nUnity.Collections.LowLevel.Unsafe.AtomicSafetyHandle.CheckReadAndThrowNoEarlyOut (Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle handle) (at <7d87237cea3743d093e22c5b98f74fba>:0)\n\nUnity.Collections.LowLevel.Unsafe.AtomicSafetyHandle.CheckReadAndThrow (Unity.Collections.LowLevel.Unsafe.AtomicSafetyHandle handle) (at <7d87237cea3743d093e22c5b98f74fba>:0)\n\nVRC.Collections.NativeList`1[T].get_Length () (at <13d2cdefdfcb463da789944b56f275ec>:0)\n\nVRC.Dynamics.ContactManager.RemoveContact (VRC.Dynamics.ContactBase contact) (at <3894c29d116744aab228d563a42e65b7>:0)\n\nVRC.Dynamics.ContactBase.OnDisable () (at <3894c29d116744aab228d563a42e65b7>:0)\n\nVRC.Dynamics.ContactReceiver.OnDisable () (at <3894c29d116744aab228d563a42e65b7>:0)\n\n```\n\nNote that this project creates and destroys PhysBones from within Awake callbacks (as part of Modular Avatar processing).",
@@ -101,11 +98,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-08T14:26:52.239Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[SDK 3.3.0-beta.1] \"The NativeArray has been deallocated\" from ContactManager",
   "trendingScore": 2951.439433244048,
   "updatedBy": null,

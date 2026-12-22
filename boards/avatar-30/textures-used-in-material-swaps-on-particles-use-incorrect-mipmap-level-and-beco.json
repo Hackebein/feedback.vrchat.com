@@ -1,10 +1,5 @@
 {
   "_id": "692fe6c377aa5e619b873af6",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-10T14:09:08.782217Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -208,6 +203,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-03T07:29:07.209Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nTextures used in a material swap on particles seem to use an incorrect mipmap compared to textures used on the original material used by the particle system.\n\nVRChat Avatar showcasing the bug:\n\nhttps://vrchat.com/home/avatar/avtr_985cb361-cea2-4502-b406-72fe3b56acb1\n\nThe avatar contains a particle system that has toggles for 3 material swaps:\n\n- The Red material is the default material the particle system was uploaded with\n\n- The Blue material is the swap material and showcases the incorrect mipmap level\n\n- The Blue(NoMipMap) material is the same as the Blue material but using a duplicate of the blue texture where the 'generate mipmaps' toggle in the texture import settings was unchecked. This material does not have the same bug as above.\n\nAll textures used on materials for this particle system test were 512x512 and should look identical aside from color.\n\nAdditional Notes:\n\n- This seems to only apply to textures that are not in use on the avatar in it's initial state. i.e. adding an additional mesh/material to the avatar that is using the same texture used on the Blue material will result in the particle system using the correct mipmap level on the Blue swap. \n\n# Reproduction Steps:\n\n1. Create a particle system\n\n2. Create an animation that swaps the material of the particle system with a material that uses a separate texture.\n\n3. Activate the particle system, observe the normal texture\n\n4. Swap materials being used by the particle system, observe the lower resolution texture\n\n# Expected Behavior:\n\nThe expected behavior is that the textures used in the particle system look as high quality as they need to, i.e. using the correct mipmap level for the distance they are at from the camera.\n\n# Attachments Description:\n\nAttached is a video showcasing the bug.",
@@ -233,14 +229,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/692fe6c377aa5e619b873af6/1271186452.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/692fe6c377aa5e619b873af6/444162752.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-12-10T16:32:55.873Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars",
+    "platforms.cross-platform"
+  ],
   "title": "Textures used in material swaps on particles use incorrect mipmap level and become blurry",
   "trendingScore": 2951.2350897536376,
   "updatedBy": null,

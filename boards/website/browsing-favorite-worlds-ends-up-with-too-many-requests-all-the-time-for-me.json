@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65e7d491665c7a6658bc0880",
-  "aiCategories": [
-    "loc.website",
-    "web.worlds"
-  ],
   "aiTaggedAt": "2026-06-15T00:34:59.353795Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -241,6 +237,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-06T02:27:29.251Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Problem\n\nBrowsing the vrchat.com/home website can end up in favorite worlds endpoint blocking you out because of too many requests (screenshots #1 #2 #3). This results in favlists dropdowns and fav/unfaving button not working properly (screenshots #4 and #5). This happens to me every time when I try to unfav a world or two to fav a new one.\n\n# How to reproduce\n\n[User perspective:]\n\nIn general it happens for me all the time when I open up the website to fav a world, but often I find my world favlists to be full, so I open favs to look for worlds to unfav, then try to fav the new world.\n\n[Tech perspective:]\n\nYou can also just open a world view page, then refresh a couple of times, and you'll see that there's a bunch of https://vrchat.com/api/1/favorites?n=XXX&offset=XXX&type=world happening and often the last few of them failing due to 429 Too Many Requests. Especially if you fav or unfav a world, because that single action also makes ~19 requests for the world favlist(!!!) and it's easy to combo with the similar ~19 requests happening right after loading the page.\n\nI believe the endpoint might have too restrictive request limits, seeing how similar spams of e.g. friend list endpoint are just fine.",
@@ -263,14 +260,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65e7d491665c7a6658bc0880/1969557271.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65e7d491665c7a6658bc0880/1369590339.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-07T14:31:19.693Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "web.worlds"
+  ],
   "title": "Browsing favorite worlds ends up with \"Too many requests\" all the time for me",
   "trendingScore": 2951.370797562027,
   "updatedBy": "5f67899159b0841fe0d3891b",

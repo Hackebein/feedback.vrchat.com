@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5ee9799712a51452ccde676a",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-12T22:44:54.400677Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-06-17T02:01:59.419Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Version: 2020.1.1\nDescription of the bug: Upon initialization of a home world, I've lately been getting stuck in a type of void. The world looks only partially loaded, with odd lighting and missing textures. Movement is not possible in this state. I can look over to another part of the world and see the tips shown in the loading screen. The loading music can also be heard. It's like I joined the world before it finished initializing. A complete restart is necessary to mitigate this, though I have experienced it happen again after restart. I fail to see a pattern to the intermittent behavior.\nSteps to reproduce (how did you encounter the bug?): I'm really not sure. The only times I've experienced it was after starting the game and joining my home world:\nhttps://vrchat.com/home/world/wrld_24c89b13-333a-43b2-96c4-a67914aaba91\nIt's possible the problem is linked to this specific world.\nAny extra files? (output logs, screenshots):\nI've attached some screenshots of the issue. First one is the normal world. The two following were taken during the glitch. I've placed a red box around the tips, usually seen on the loading page.",
   "error": null,
@@ -55,11 +51,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-06-17T02:01:59.420Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "worlds.travel"
+  ],
   "title": "Incomplete World Initialization",
   "trendingScore": 2951.6672456216934,
   "urlName": "incomplete-world-initialization",

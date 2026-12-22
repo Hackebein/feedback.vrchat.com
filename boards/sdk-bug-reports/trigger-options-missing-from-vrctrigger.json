@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5d12da0c3bb47260775a1189",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:09:13.888956Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -206,6 +202,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-06-26T02:35:56.144Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "SDK: VRCSDK-2019.06.21.13.53_Public\nUnity: 2017.4.28f1\nThe above build of the SDK is missing several triggers from VRC_Trigger including:\nOnStationEntered, OnStationExited & OnDataStorage\nI created a new unity project to test and I still does not show those options. Here is a screenshot of the options given with the chair prefab.\n\nEdit: OnStationEntered & OnStationExited do appear on objects that do not have stations.",
   "error": null,
@@ -227,11 +224,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5d12da0c3bb47260775a1189/1373396205.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-06-26T04:22:54.435Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Trigger options missing from VRC_Trigger",
   "trendingScore": 2951.69766620205,
   "urlName": "trigger-options-missing-from-vrctrigger",

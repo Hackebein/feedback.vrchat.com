@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f8c777e1902bd052039eace",
-  "aiCategories": [
-    "loc.pc-client",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T15:46:17.850929Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -255,6 +251,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-10-18T17:12:30.407Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It's historically been a bit iffy to include output logs on public canny posts due to them containing detailed records about your movements (including instance IDs that could be used to join those instances). However, it's now much worse - on both live and 1001, output logs contain _all of your friend movements_ - complete with the instance IDs they are moving to. This needs to be redacted; people should not be encouraged to put output logs on gist when they're going to out everything their friends are doing.",
   "error": null,
@@ -272,11 +269,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-11-25T03:32:24.757Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "open-beta"
+  ],
   "title": "[1001][API] Output logs now contain sensitive information about friend movements",
   "trendingScore": 2951.6451472222225,
   "urlName": "1001api-output-logs-now-contain-sensitive-information-about-friend-movements",

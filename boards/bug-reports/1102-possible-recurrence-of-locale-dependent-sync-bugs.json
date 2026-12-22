@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60bf8ebac05f844ad93022b8",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds"
-  ],
   "aiTaggedAt": "2026-06-10T14:17:08.420065Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-08T15:37:30.456Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I recently was in an instance where certain objects failed to sync for me, even after rejoining; the Japanese players in the instance reported no issues. Logs contain messages such as:\n2021.06.08 08:29:16 Error      -  [Network Processing] Could not locate object with path :927D5/omote\nWorld ID is wrld_7f2b50ab-de02-4d2c-b6ba-d1ae0c44a62b. Full logs to be sent via ticket.\nRepro: enter the building and walk through the teleporter in the attached image. Click the sphere on a JP locale client. See if you can pick up the spawned cards as a US locale client.\nI suspect that the heirarchy might contain non-ascii names - or perhaps there's a bug with prefab instantiation with SDK2 worlds.",
   "error": null,
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-06-08T15:37:30.457Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds"
+  ],
   "title": "[1102] Possible recurrence of locale-dependent sync bugs",
   "trendingScore": 2951.6187868468915,
   "urlName": "1102-possible-recurrence-of-locale-dependent-sync-bugs",

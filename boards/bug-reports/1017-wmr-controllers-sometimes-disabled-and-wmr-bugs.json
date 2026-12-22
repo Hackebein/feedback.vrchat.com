@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5fbbd95d2ae9ff0366435bd9",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T14:14:18.234989Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-23T15:46:37.018Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I noticed my right WMR controller sometimes suddenly disabled and it showed one-controller movement with only forward/backward/left turn/right turn. This is sort of Position control.\nI need shake with joystick and trigger to recover it. But even it's recovered, chance is big it's disabled again in short or long time.\nThis problem seems happens to many WMR users. Especially if you use WMR mainly for gestures / signing, you will go suddenly forward or rotate while touching touchpad....\nI try track down when problems started in old video recordings. But i know this never happened in past times, and now the problem exist for some months already.\n\nI know now VRChat seems disable the controllers sometimes for no reason, and they suddenly enabled after joystick/trigger touching. Why? I have no idea. I need find out why my right controller is disabled many times.\n\nMy friend uses also WMR, this time it seems his left controller is disabled sometimes. I can see he suddenly moves forward. Same problem as me, for me with right controller.\n\nI am afraid VRChat has more bugs for WMR users. I know already the main trigger is not more analog (means smooth 0-100% motion in pressing trigger) but just direct on/off. Before it was perfect analog control.\nAlso the WMR control in SDK2 car control is broken. So they are examples why WMR support in VRChat is lately not more good and kinda buggy.\n\nWith new headset HP Reverb2, also WMR headset... i should analyse why there are some WMR bugs lately. Is VRChat itself bad or is SteamVR lately many changed for VRChat?\n\nMore reports already made for WMR bugs in VRChat, some from me:\nhttps://vrchat.canny.io/bug-reports/p/wmr-jolt-forward-and-rh-gesture-stuck\nhttps://vrchat.canny.io/bug-reports/p/wmr-controller-issue\nhttps://vrchat.canny.io/bug-reports/p/cant-walk-properly-with-wmr-headset-after-update\nhttps://vrchat.canny.io/bug-reports/p/vehicles-in-maps-are-no-longer-driveable-for-wmr\nhttps://vrchat.canny.io/bug-reports/p/vrchat-build-984-is-bugged-for-wmr-users\nhttps://vrchat.canny.io/bug-reports/p/right-controller-touchpad-bug-in-build-984",
   "error": null,
@@ -52,11 +47,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-11-23T15:46:37.018Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "[1017] WMR controllers sometimes disabled and WMR bugs.",
   "trendingScore": 2951.645636445106,
   "urlName": "1017-wmr-controllers-sometimes-disabled-and-wmr-bugs",

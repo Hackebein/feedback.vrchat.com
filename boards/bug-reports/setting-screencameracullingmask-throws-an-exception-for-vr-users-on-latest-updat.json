@@ -1,11 +1,5 @@
 {
   "_id": "694221dddfefcddb86f35714",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.udon",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T01:24:58.850446Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -485,6 +479,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-17T03:22:05.458Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This broke worlds that depend on this API, making them completely unplayable since this throws a \"Object reference not set to an instance of an object.\" exception and halts the executing Udon component.\n\nNote that this is only affecting VR users only.\n\nThe error is originating from inside the setter of \"VRCCameraSettings.CullingMask\":\n\n'VRCSDK3RenderingVRCCameraSettings.__set_CullingMask__UnityEngineLayerMask__SystemVoid",
@@ -501,14 +496,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/694221dddfefcddb86f35714/1815513795.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/694221dddfefcddb86f35714/1913801489.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 186,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-12-17T15:10:15.615Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.udon",
+    "sdk.vrcsdk"
+  ],
   "title": "Setting ScreenCamera.CullingMask throws an exception for VR users on latest update.",
   "trendingScore": 2951.2328554410196,
   "updatedBy": "5b40c40c2353645d955d3c39",

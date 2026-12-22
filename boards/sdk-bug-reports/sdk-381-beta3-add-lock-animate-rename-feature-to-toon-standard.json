@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68280a055b754852b9d8872d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T03:12:11.687326Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -512,6 +508,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-17T04:01:09.146Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently if you want to animate most of the features on the new Toon Standard shader any other material on the same mesh will also be animated. It would be amazing if you could have a feature like Poiyomi's rename feature where by renaming the specific component of that shader when animated it will only affect that specific material within the mesh. \n\nFor example currently if I have an Eye material and a Skin Material on the same mesh and I wanted to have two different floats on my avatar, one for Eye hue, and one for Skin hue using this shader and I animate them accordingly it would not work. Both my Eye and Skin would animate together, and currently the only work around one would have for this is to separate anything that animates the same settings onto separate meshes. I would need an Eye mesh and a Body mesh instead of having them combined on the same mesh in order to have them not affect eachothers animations.\n\nhttps://gyazo.com/54fc87aa945f3821301077af006e7a7d (Visual Example)",
@@ -530,14 +527,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68280a055b754852b9d8872d/772206256.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68280a055b754852b9d8872d/1958876028.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 112,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-05-17T04:01:09.146Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK 3.8.1-beta.3] Add Lock/Animate/Rename feature to Toon Standard",
   "trendingScore": 2962.3745532077087,
   "updatedBy": null,

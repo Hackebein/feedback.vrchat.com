@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64a3509fa6bebe09b2c8f17d",
-  "aiCategories": [
-    "loc.website",
-    "social.instances"
-  ],
   "aiTaggedAt": "2026-06-12T22:53:24.168167Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-03T22:50:07.919Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When I try to share invite+ link for event instance, they are not working.\n\nIt seems to be format of URL generated has wrong format.\n\nSite gives,\n\nhttps://vrchat.com/home/launch?worldId=wrld_xxxxxxxxxxxxx&instanceId=33354~private(usr_yyyyyyyyyyyyyy)~canRequestInvite~region(us)~nonce(812df912-fed0-4866-8256-7d1ea0094186))\n\nbut it is not working.\n\nIf we change URL like,\n\n1. Remove ~canRequestInvite\n\n2.Change \"private(usr....\" to \"friends(usr....\"\n\nit seems start working and can use invite me to join instance.",
@@ -95,14 +92,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64a3509fa6bebe09b2c8f17d/1450791441.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64a3509fa6bebe09b2c8f17d/670155459.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-03T22:58:27.302Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "social.instances"
+  ],
   "title": "Invite+ link not works on non-intance creator",
   "trendingScore": 2951.4586762053573,
   "updatedBy": null,

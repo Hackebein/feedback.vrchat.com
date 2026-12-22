@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e1fe1e1c1a167695fc401b4",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T15:06:30.380684Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -116,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-01-16T04:09:05.860Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "While it appears you have fixed movement animations on generic avatars, movement animations on humanoids are still non-functional.\nIf a custom movement animation has keyframes that aren't humanoid flexes (and thus aren't synced by the network IK), the animation will appear to play correctly locally but remote players will not see the animation.\nExample: avtr_86cbeb8a-1886-4449-8e81-478dccdaa43f\nThis avatar uses blend shapes for the movement animations. Locally running appears to work correctly. Other people will just see you slide around playing the idle animation.",
   "error": null,
@@ -134,11 +131,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e1fe1e1c1a167695fc401b4/1394996696.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 26,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-01-16T04:09:05.860Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "[894] Movement animations for humanoids still broken",
   "trendingScore": 2951.6829567708332,
   "urlName": "894-movement-animations-for-humanoids-still-broken",

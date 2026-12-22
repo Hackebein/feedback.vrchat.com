@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60203c671b69e46e615e3ebf",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:55:22.146010Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-02-07T19:15:51.348Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Udon SDK worlds will prevent many functions of Unity UI components as buttons or toggles to perform actions as:\n-Material.copyPropertiesFromMaterial\n-PostProcessingVolume.Profile\n*this two methods where tested, but the likelyhood of other affected methods is high*\nIf any of this actions is perform in a UI component, other totally normal actions as gameobject.active will not play.\nThis functions work perfectly on play mode, not on live.\nSDK version 2021.01.28.19.07",
   "error": null,
@@ -58,11 +55,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-02-07T19:15:51.348Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Udon+ Unity UI components",
   "trendingScore": 2951.6345182539685,
   "urlName": "udon-unity-ui-components",

@@ -1,9 +1,5 @@
 {
   "_id": "69c7a311b20a4a9141a59dd7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-14T23:35:23.764401Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -85,6 +81,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-28T09:44:49.305Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The \"Scale\" on the component does not actually change the scale or size of the image.\n\nThe expected behaviour is making the image bigger or smaller.\n\nBut when testing, it does not do this. Changing this number in editor has no effect whatsoever to the actual image in-game.",
@@ -106,11 +103,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69c7a311b20a4a9141a59dd7/860904615.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-04-07T10:10:13.178Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "VRC Avatar Pedestal \"Scale\" has no effect",
   "trendingScore": 2951.2026443727923,
   "updatedBy": null,

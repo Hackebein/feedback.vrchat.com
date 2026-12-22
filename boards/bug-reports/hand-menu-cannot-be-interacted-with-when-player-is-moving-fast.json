@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e07d99b7236cd7b88e68e2d",
-  "aiCategories": [
-    "loc.quick-menu",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-11T10:07:19.187809Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -246,6 +242,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-28T22:39:23.435Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When a player is moving quickly, such as when falling or in a vehicle that can be driven, the menu on one's hand can't be clicked on even when the cursor beam is clearly aimed at it. It's as if the menu is being rendered on your hand but the actual interact surface is being left behind.\nThis can result in some problematic situations such as being caught in an infinite falling loop and respawning only to fall again without being able to escape into another world, or being unable to unmute the microphone if in a vehicle being driven by someone else.",
   "error": null,
@@ -261,14 +258,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e07d99b7236cd7b88e68e2d/558264081.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e07d99b7236cd7b88e68e2d/769114469.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 94,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-06-30T08:10:27.535Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.quick-menu",
+    "client.controls"
+  ],
   "title": "Hand menu cannot be interacted with when player is moving fast",
   "trendingScore": 2951.616501679894,
   "urlName": "hand-menu-cannot-be-interacted-with-when-player-is-moving-fast",

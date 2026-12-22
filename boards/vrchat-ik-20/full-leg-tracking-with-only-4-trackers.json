@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "629fded15b28f821ad23d323",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:20:05.391990Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-06-07T23:27:13.556Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is a new configuration that I thought could be a good midpoint between a 3-tracker setup and a 5-tracker setup (while potentially giving very similar results to 5 trackers).\n\nInstead of having 5 trackers (feet, lower legs, and hip), it could be possible to achieve a similar result by removing the hip tracker (feet and upper legs) and moving the lower-leg trackers to the thighs. Since bones don't change their size, this would calculate the position of the hip based on the location of both thigh trackers.\nThis is currently not possible as one of the thigh trackers is always assigned to the hip.\n\nBenefits:\n- One less tracker is needed;\n- Lower legs are also fully tracked (since it is a bone being connected by 2 fully tracked bones, therefore IK would only need to connect them);\n- Less occlusion (as the thighs are less occluded overall by bending the hip and by the arms).\n\nDrawbacks:\n- Hip's X-axis rotation information is missing (ideally it would be calculated based on the proximity of its simulated location and the headset's).\n\nBelow is a mockup of what the tracker's positions would visually look like.",
   "error": null,
@@ -53,11 +50,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-06-07T23:27:13.556Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Full leg-tracking with only 4 trackers",
   "trendingScore": 2951.5668527612434,
   "urlName": "full-leg-tracking-with-only-4-trackers",

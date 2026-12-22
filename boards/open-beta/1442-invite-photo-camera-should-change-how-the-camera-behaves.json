@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "661b1a4ed2528d9089bab094",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:37:50.012605Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -84,6 +80,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-13T23:50:38.835Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nInvite Photos are now also being taken with the normal camera, which is great! \n\nThere are a few issues with how this is currently implemented though.\n\n1. The Camera does not tell you anywhere that you are taking an Invite Photo\n\n2. You can easily swap out of taking an invite Photo without ever noticing it\n\n# Suggestion:  \n\nThe Camera should be out into some sort of \"Invite Mode\" when taking pictures for an Invite / Invite Request\n\nThis mode should do 2 things:\n\n1. Tell the user that they are currently taking an Invite / Invite Request Photo with some sort of banner\n\n2. Prevent the user from changing the Camera Mode \n\nThere should probably also be some sort of button to Exit this mode, so that if the user decides that they don't want to take an Invite Photo any more and just want to use the camera normally again they can.\n\n# Attachments:  \n\nHere is a video showcasing the issue:\n\nhttps://streamable.com/9ker8l",
@@ -100,14 +97,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/661b1a4ed2528d9089bab094/1565785449.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/661b1a4ed2528d9089bab094/487787115.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-13T23:50:38.835Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "[1442] Invite Photo Camera should change how the camera behaves",
   "trendingScore": 2951.3866270717594,
   "updatedBy": null,

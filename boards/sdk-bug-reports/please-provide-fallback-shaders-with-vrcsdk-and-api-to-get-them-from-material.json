@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66d6cfaf149b741b9748e4d6",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T03:11:06.285650Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-03T08:58:23.172Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Please provide fallback shaders with VRCSDK and API to get them from material.\n\nThere are multiple possible use cases like:\n\n- To create avatar with exactly same look with and without Fallback\n\n  - Currently, since we don't have fallback shaders, we cannot create avatar consistently looks same with and without fallback.\n\n- To create Editor Extensions that shows the fallback-ed version of the avatar.\n\n  - There are some editors exists but their implementation might can be different.\n\n  - There is no documentation that explains the exact algorithm for parsing VRCFallback tag so we don't know which shader will be applied for wired VRCFallbackTag like `ToonCutoutUnlit`.\n\n- To retrieve list of properties used in each fallback shader.\n\n  - I want to get (current) list of properties supported in each fallback shader to remove unused properties from the material.\n\n    - There are list of properties copied to fallback material on creator docs, but some  fallback shader may not use some properties on the list (like Toon does not use most properties but `_MainTex`).",
@@ -60,11 +56,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66d6cfaf149b741b9748e4d6/772195054.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 70,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-03T08:58:23.172Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Please provide fallback shaders with VRCSDK and API to get them from material.",
   "trendingScore": 2963.0003208667736,
   "updatedBy": null,
@@ -403,7 +405,7 @@
       "alias": "Obliged Tyrannosaurus",
       "aliasID": "65c28b1ded6eefce4cf1afa8",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/0d36cc888069046452d5d9ccf88cef20.png",
+      "avatarURL": "https://canny-assets.io/images/e79ef5beefe7084d5e87c2cdce9d2da3.png",
       "companies": [],
       "name": "pitoru",
       "urlName": null,

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60d7ce60965da14cf1ad2f04",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.persistence"
-  ],
   "aiTaggedAt": "2026-06-15T22:06:27.401051Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -465,6 +460,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-27T01:03:28.598Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If I try to upload a part of the world, I will not be able to upload it because the Blueprint ID is not accessible on the screen where the configuration screen after the build should be displayed.\nI tried to detach the blueprint ID, change to another ID, re-open Unity, and pre-login to the API server, but there was no improvement.\nGiven the following error during upload, the large world that takes more than 5 minutes to build, and the recent prevalence of DDoS, I suspect that DDoS Protection's automatic logout is preventing us from seeing the blueprint ID.\n\nI am trying to upload the world from Japan.\n\n[<color=orange>Always</color>] Could not authenticate - Not logged in\nUnityEngine.Debug:LogError(Object, Object)\nVRC.Core.Logger:LogError(String, DebugLevel, Object)\nVRCSDK2.<>cDisplayClass35_0:<Start>b0(String) (at Assets/VRCSDK/Dependencies/VRChat/Scripts/RuntimeWorldCreation.cs:96)\nVRCSDK2.RuntimeWorldCreation:Start() (at Assets/VRCSDK/Dependencies/VRChat/Scripts/RuntimeWorldCreation.cs:102)",
   "error": null,
@@ -482,7 +478,7 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60d7ce60965da14cf1ad2f04/415110798.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60d7ce60965da14cf1ad2f04/1758909598.jpeg",
   "opportunities": [],
   "pinnedComment": {
     "_id": "68dd729d1d0d92ddfcf5b161",
@@ -527,11 +523,17 @@
     "viewerReactions": null,
     "voteID": null
   },
+  "portalFields": [],
   "score": 87,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-10-01T18:27:41.888Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.persistence"
+  ],
   "title": "Failed World Upload Due to Blueprint ID Error",
   "trendingScore": 2951.25489208168,
   "urlName": "failed-world-upload-due-to-blueprint-id-error",

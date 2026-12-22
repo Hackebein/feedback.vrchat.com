@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "680dd4dd2025a645abdf2932",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:13:50.303457Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -133,6 +129,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-27T06:55:25.522Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I am in the process of adding a prefab that processes string loaded information and adds it to a TMPUGUI object, however I have run into an obstacle where I am unable to dynamically scale the headers due to an inability to access the TextMeshProUGUI.fontSize property.\n\nSeeing as this doesn't seem like an overstep in any direction and is just basic TMP support, please add support for us to be able to Get this property! Setting it from Udon would be great as well.",
@@ -149,14 +146,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680dd4dd2025a645abdf2932/756367676.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/680dd4dd2025a645abdf2932/1551774704.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-27T06:55:25.522Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Add support for TextMeshProUGUI.fontSize property",
   "trendingScore": 2951.583945315407,
   "updatedBy": null,

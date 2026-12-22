@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "664cb6d3e74b30ba6e48ac8e",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T09:07:17.840097Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-21T14:59:31.103Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The pre-build validation for \"Load in Background\" on audio clips does not seem to be aware of the new \"VRC Animator Play Audio\" state behavior.\n\nNo autofix is provided, SDK lets you attempt to upload, upload will fail in post-build validation.\n\nRepro:\n\n- Use the \"VRC Animator Play Audio\" component with audio clips that have \"Load in Background\" disabled.\n\nAvatar SDK 3.6.0, Unity 2022.3.22f1",
@@ -98,11 +94,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/664cb6d3e74b30ba6e48ac8e/1514771524.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-21T14:59:31.103Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[Avatar SDK] Audioclips in VRC Animator Play Audio not handled by Validator",
   "trendingScore": 2951.386472488426,
   "updatedBy": "629fc21f2b0c690b785dab7f",

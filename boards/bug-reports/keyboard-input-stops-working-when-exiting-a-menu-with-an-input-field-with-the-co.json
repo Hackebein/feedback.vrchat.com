@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5e48a46261ed814a6368b57f",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-12T23:03:30.451986Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-16T02:09:38.778Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When you exit a input field in the menu using your controllers menu button and not Esc on keyboard the game stops taking keyboard input until you open a menu with an input field again and exit it by pressing Esc. Can be repro with these step every time. Causes problems when stuck using a single controller with the keyboard.",
   "error": null,
@@ -51,11 +48,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e48a46261ed814a6368b57f/751962530.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-02-16T02:09:38.778Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.controls"
+  ],
   "title": "Keyboard input stops working when exiting a menu with an input field with the controller",
   "trendingScore": 2951.6816265906086,
   "urlName": "keyboard-input-stops-working-when-exiting-a-menu-with-an-input-field-with-the-co",

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6643b78a8fb5982d6cf911ca",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "platforms.pc.desktop",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-15T23:39:27.421357Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -43,7 +37,7 @@
         "alias": "Imaginative Sloth",
         "aliasID": "65c26df1ed6eefce4c5aac1a",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+        "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
         "created": "2022-02-26T09:43:27.682Z",
         "name": "syncpulse",
         "serviceAccount": false,
@@ -399,6 +393,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-14T19:12:10.930Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The Linux VR Adventures Discord has been complaining about this for few weeks now, so we think this should be fairly easily reproducible.\n\nWhen a video player loads a video through Proton, the game hangs fully for a short bit. Some users report 3-5 seconds. This makes for a really bad experience, especially when video playback fails and it'll continuously retry.\n\nLVRA thinks the issue started popping up around April 23rd, the VRChat Proton issue at https://github.com/ValveSoftware/Proton/issues/1199#issuecomment-2078623279 thinks it specifically happened from OB 2024.2.1-1446-4e35ef12c2-Release\n\nReproduction steps:\n\n1. Start VRChat on Linux through Proton\n\n2. Load a video in the video player\n\n3. The game will completely hang with 'Attempting to resolve URL' as last log output until the yt-dlp process is logged as started\n\nAlthough technically another issue, opening profile links makes a similar hang appear which might be a clue towards URL handling being the core issue.",
@@ -415,14 +410,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6643b78a8fb5982d6cf911ca/819820842.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6643b78a8fb5982d6cf911ca/998599978.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 94,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-18T17:47:20.896Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "platforms.pc.desktop",
+    "worlds.video"
+  ],
   "title": "VRChat Proton video playback freezes for a few seconds",
   "trendingScore": 2951.387116369048,
   "updatedBy": null,

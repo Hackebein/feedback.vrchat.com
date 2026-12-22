@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "639f5fe2409c5961f3501315",
-  "aiCategories": [
-    "loc.main-menu",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-10T15:43:54.975579Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-12-18T18:45:54.767Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Background can get offset so you can move it with a cursor outside the menu. It's also moving very quickly when you move the cursor. This persisted when moving between tabs as well. Rest of the menu seemed to work as it should.\n\nThe issue was temporary and solved itself. Couldn't reproduce the problem. \n\nVideo for reference: https://youtu.be/WKFbvacqJD8",
   "error": null,
@@ -53,11 +50,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-12-18T18:45:54.767Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client"
+  ],
   "title": "Background misbehaving [1275]",
   "trendingScore": 2951.4933620453044,
   "urlName": "background-misbehaving-1275",

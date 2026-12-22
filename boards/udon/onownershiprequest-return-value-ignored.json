@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6054b64e5418412aceb944e3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:58:50.266631Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -165,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-19T14:33:50.570Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "if the owner sets the return value to false and another user requests ownership they will take ownership locally and the original owner will also keep ownership.\ntested here: https://vrchat.com/home/world/wrld_7c2af5c7-c87d-4fbe-bf1c-4be6bdff595a",
   "error": null,
@@ -185,11 +182,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6054b64e5418412aceb944e3/1676416135.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-04-27T20:36:11.265Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "OnOwnershipRequest return value ignored.",
   "trendingScore": 2951.6249967857143,
   "urlName": "onownershiprequest-return-value-ignored",

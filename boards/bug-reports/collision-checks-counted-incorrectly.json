@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c96e3f0336645167f6e9022",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamic-bones",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T21:40:03.680057Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -403,6 +398,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-24T01:57:04.549Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Ever since the performance ranks were introduced, \"dynamic bone collision checks\" have been counted wrongly.\n\nDynamic bone does not actually calculate collisions for the root bone (the first bone in the chain). The root bone does not do a collision check at all. VRChat still counts it, however. This means all \"collision checks\" stats are off by one (per component). While this is already bad for the performance ranks themselves, it becomes a problem when dynamic bones are being automatically disabled over it.\n\nPlease correct this off-by-one issue ASAP.",
   "error": null,
@@ -421,11 +417,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c96e3f0336645167f6e9022/301863864.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-07-02T19:49:34.695Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamic-bones",
+    "avatars.upload-performance"
+  ],
   "title": "Collision checks counted incorrectly",
   "trendingScore": 2951.6971800578704,
   "urlName": "collision-checks-counted-incorrectly",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cddf168e174981a0e7e1f89",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-15T03:10:09.696309Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -671,6 +667,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-16T23:25:28.292Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The proposal is to include the pen system implemented in the official world \"Presentation Room\" in the VRCSDK so that it can be used in the user world as well.\nThis will significantly improve pen system synchronization in all user worlds.\n\nIn addition, it was confirmed in Build 772 that the accuracy of ObjectSync was significantly reduced. These phenomena are particularly fatal in the world where drawing is the main topic.\nFirst of all, it is hoped that the accuracy of ObjectSync will be improved, but we also propose to make the official pen system available to the user.\nAs a result, drawing world etc. will not be influenced by the specification change of ObjectSync.\n---------------------------\n［Japanese］\n公式のペンシステムをVRCSDKに実装する\n\nこの提案は、公式ワールド「プレゼンテーションルーム」で実装されているペンシステムをVRCSDKに含むことで、ユーザーワールドにおいても使用できるようにすることです。\nこれにより、全てのユーザーワールドにおいてペンシステムの同期が大幅に改善されることになります。\n\nまた、ビルド772においてObjectSyncの精度が著​​しく低下していることが確認されました。こういった現象は、ドローイングをメインとしたワールド等において特に致命的な問題です。\nまずObjectSyncの精度が改善されることが望まれますが、合わせて公式のペンシステムをユーザーが使用できるようにすることを提案します。\nこれにより、ペンを使用したドローイングワールド等がObjectSyncの仕様変更に左右されなくなります。",
   "error": null,
@@ -689,11 +686,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cddf168e174981a0e7e1f89/1237260064.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 558,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-07-10T22:47:40.744Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Implement the official pen system in VRCSDK",
   "trendingScore": 2971.6259759931127,
   "urlName": "implement-the-official-pen-system-in-vrcsdk",
@@ -943,7 +945,7 @@
       "alias": "Oxblood Kangaroo",
       "aliasID": "65c2a219ed6eefce4c62e5a7",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/69d6523858d3e2497c27427f62ed56c3.png",
+      "avatarURL": "https://canny-assets.io/images/ac01b96d1f60d5deed1ba0f1a6f510a2.png",
       "companies": [],
       "name": "Eliх",
       "urlName": null,
@@ -1064,7 +1066,7 @@
       "alias": "Empty Barracuda",
       "aliasID": "65c2a2bced6eefce4c7aea88",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2155e19bce116a0de0384562f48f71ca.png",
+      "avatarURL": "https://canny-assets.io/images/db9a3055f90cd088c11f22f1b42f86ad.png",
       "companies": [],
       "name": "Beanthusiast",
       "urlName": null,

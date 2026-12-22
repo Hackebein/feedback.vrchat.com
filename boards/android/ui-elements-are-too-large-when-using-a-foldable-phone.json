@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64deb625659b8409991b93fd",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.android",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T13:41:06.870442Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-18T00:07:01.537Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When using a foldable phone, the size of the unique UI element in Android Alpha is too large.\n\nProbably because we are determining the size of the UI element based on the horizontal length of the screen.\n\nUI elements need to be adjusted to take into account when using a foldable phone.",
@@ -60,11 +56,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64deb625659b8409991b93fd/310607107.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-18T00:07:01.537Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.android",
+    "client.settings"
+  ],
   "title": "UI elements are too large when using a foldable phone.",
   "trendingScore": 2951.4450471577384,
   "updatedBy": null,

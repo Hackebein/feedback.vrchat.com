@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "624827982f3c470938f8f32f",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-15T19:31:18.133314Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-02T10:38:16.727Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It would be useful to have an exposed parameter for whether or not you are holding a world object in your hand. \n\nOne use case for this is the ability to disable gesture based facial expression control while holding an object. Enabling Gesture lock works to some degree, but with controllers other than the Index Controllers, this also completely disables finger movement, which may not be wanted.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-02T10:38:16.727Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions"
+  ],
   "title": "IsHolding Parameter",
   "trendingScore": 2951.580886426918,
   "urlName": "isholding-parameter",

@@ -470,11 +470,11 @@ def needs_retag(post: dict | None) -> bool:
 
 def clear_ai_tags_for_retag(post: dict) -> bool:
     """Clear AI tag fields so the post will be re-classified. Returns True if modified."""
-    had = post.get("aiTaggedAt") is not None or post.get("aiCategories") is not None
+    had = post.get("aiTaggedAt") is not None or post.get("tags") is not None
     post.pop("aiTaggedAt", None)
     post.pop("aiTaxonomyVersion", None)
-    if post.get("aiCategories") is not None:
-        post["aiCategories"] = []
+    if post.get("tags") is not None:
+        post["tags"] = []
         return True
     return had
 
@@ -488,14 +488,14 @@ def sanitize_ai_tags(post: dict, tree: dict | None) -> bool:
         if clear_ai_tags_for_retag(post):
             modified = True
 
-    raw = post.get("aiCategories")
+    raw = post.get("tags")
     if raw is None:
         return modified
 
     flat = tree["flat_ids"]
 
     if not isinstance(raw, list):
-        post["aiCategories"] = []
+        post["tags"] = []
         post.pop("aiTaggedAt", None)
         post.pop("aiTaxonomyVersion", None)
         return True
@@ -522,7 +522,7 @@ def sanitize_ai_tags(post: dict, tree: dict | None) -> bool:
     unknown_removed = any(c not in flat for c in original)
 
     if malformed or unknown_removed or cleaned != original:
-        post["aiCategories"] = cleaned
+        post["tags"] = cleaned
         post.pop("aiTaggedAt", None)
         post.pop("aiTaxonomyVersion", None)
         return True
@@ -569,7 +569,7 @@ def needs_ai_retag(previous_post: dict | None, current_post: dict | None) -> boo
 def carry_over_ai_tags(target: dict, previous: dict | None) -> None:
     if not previous:
         return
-    for key in ("aiCategories", "aiTaggedAt", "aiTaxonomyVersion"):
+    for key in ("tags", "aiTaggedAt", "aiTaxonomyVersion"):
         if key in previous:
             target[key] = previous[key]
 
@@ -1184,7 +1184,7 @@ def tag_post(
     api_key: str | None,
 ) -> dict:
     """Classify a post in a single LLM call. Returns either a success dict
-    {\"aiCategories\": [...], \"aiTaggedAt\": iso, \"aiTaxonomyVersion\": n} or a
+    {\"tags\": [...], \"aiTaggedAt\": iso, \"aiTaxonomyVersion\": n} or a
     failure marker {\"failed\": True} when the API call could not be completed.
 
     A failure marker is NOT stamped onto the post, so a transient error (rate
@@ -1205,14 +1205,14 @@ def tag_post(
     # Posts with no classifiable text can't be categorized from text; skip the
     # LLM call and record an explicit empty (unclassifiable) verdict.
     if _has_no_classifiable_text(post):
-        return {"aiCategories": [], "aiTaggedAt": tagged_at, "aiTaxonomyVersion": tax_ver}
+        return {"tags": [], "aiTaggedAt": tagged_at, "aiTaxonomyVersion": tax_ver}
 
     user_prompt = _build_user_prompt(post, board_slug)
     cats, err = _run_classify(eff_key, tree, user_prompt, board_slug, post)
     if err:
         print(f"[WARN] AI categorize failed for post {post.get('_id')}: {err}")
         return failed
-    return {"aiCategories": cats or [], "aiTaggedAt": tagged_at, "aiTaxonomyVersion": tax_ver}
+    return {"tags": cats or [], "aiTaggedAt": tagged_at, "aiTaxonomyVersion": tax_ver}
 
 
 def apply_ai_tags(
@@ -1223,7 +1223,7 @@ def apply_ai_tags(
     system_prompt: str | None,
     api_key: str | None,
 ) -> None:
-    """Mutate post with aiCategories/aiTaggedAt per retag rules."""
+    """Set archive tags and their classification metadata per retag rules."""
     if not needs_ai_retag(previous_post, post):
         carry_over_ai_tags(post, previous_post)
         return
@@ -1232,13 +1232,13 @@ def apply_ai_tags(
         _warn_missing_key()
         carry_over_ai_tags(post, previous_post)
         return
-    tags = tag_post(post, board_slug, tree, system_prompt, api_key)
-    if tags.get("failed"):
+    classification = tag_post(post, board_slug, tree, system_prompt, api_key)
+    if classification.get("failed"):
         carry_over_ai_tags(post, previous_post)
         return
-    post["aiCategories"] = tags["aiCategories"]
-    post["aiTaggedAt"] = tags["aiTaggedAt"]
-    post["aiTaxonomyVersion"] = tags.get("aiTaxonomyVersion")
+    post["tags"] = classification["tags"]
+    post["aiTaggedAt"] = classification["aiTaggedAt"]
+    post["aiTaxonomyVersion"] = classification.get("aiTaxonomyVersion")
 
 
 def run_ai_tag_jobs(
@@ -1264,15 +1264,15 @@ def run_ai_tag_jobs(
     def _tag_one(post: dict, board_slug: str) -> bool:
         if quota_stop.is_set() or _MINIMAX_LIMITER.stop_requested:
             return False
-        tags = tag_post(post, board_slug, tree, system_prompt, api_key)
+        classification = tag_post(post, board_slug, tree, system_prompt, api_key)
         if quota_stop.is_set() or _MINIMAX_LIMITER.stop_requested:
             return False
-        if tags.get("failed"):
+        if classification.get("failed"):
             return False
-        post["aiCategories"] = tags["aiCategories"]
-        post["aiTaggedAt"] = tags["aiTaggedAt"]
-        if tags.get("aiTaxonomyVersion") is not None:
-            post["aiTaxonomyVersion"] = tags["aiTaxonomyVersion"]
+        post["tags"] = classification["tags"]
+        post["aiTaggedAt"] = classification["aiTaggedAt"]
+        if classification.get("aiTaxonomyVersion") is not None:
+            post["aiTaxonomyVersion"] = classification["aiTaxonomyVersion"]
         if write_fn:
             write_fn(board_slug, post)
         return True

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "676175fb078d60e5392a7383",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T00:37:18.864049Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -127,6 +123,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-17T13:00:43.413Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When a world appears in the Games category it sometimes shows the Public player count and sometimes shows the Total Public + Private player count.\n\nThe number that appears depends on where the value was last cached by the client:\n\n- When a world is first loaded in most other categories, the Total Public + Private player count gets cached in the client as the displayed player count in world lists.\n\n- However, the results that are first loaded into the Games category show just the Public player count. \n\nAny previously cached player count is not invalidated, and the Total Public + Private count for some worlds is now displayed alongside just the Public count for other worlds in all the world lists. \n\nThis means that worlds that appear in the front page of the popular category often times get their Total Public + Private count cached before the user clicks on the Games tab.  This leaves other worlds looking like they have nobody in them by comparison.\n\nThe end result is an even heavier bias that favors user attention towards the very most popular worlds when browsing the Games category, since the difference can be orders of magnitude.",
@@ -146,11 +143,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/676175fb078d60e5392a7383/1051521005.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-12-17T13:00:43.413Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Player Count for worlds that appear in the Games category show inconsistent player counts",
   "trendingScore": 2951.3255473991403,
   "updatedBy": null,

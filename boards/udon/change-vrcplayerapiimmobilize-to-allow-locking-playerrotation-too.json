@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ffc9be7bcf34a5f51994d32",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T05:56:28.680986Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-11T18:41:43.551Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently the only way to prevent players from turning when e.g. using a thumbstick is to have them use a station. If I wanted to use the thumbstick input for something else without a station this I would have to rely on teleportating him every update.\nIdeally we could use the Immobilze function in Udon with the following 4 options: 'Mobil' (or off), 'Translation', 'Rotation' and 'Both'. For desktop players that are currently using mouse and keyboard 'Rotation' should have no effect. If they used a controller on the other hand it should be active. Opening a menu would unlock rotation for desktop players with controllers for obvious reasons (I'd also have a usecase for locked rotation in desktop mode with mouse and keyboard but I don't thing this would even be considered).\nAdditionally maybe a bool option called 'AutoClearOnRespawn' or similar would be nice, although this could be done in Udon too...",
   "error": null,
@@ -100,11 +97,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-01-11T18:41:43.551Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Change VRCPlayerApi.Immobilize to allow locking playerrotation too",
   "trendingScore": 2951.6272836739417,
   "urlName": "change-vrcplayerapiimmobilize-to-allow-locking-playerrotation-too",

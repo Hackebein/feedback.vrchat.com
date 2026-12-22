@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67f82cfa47e4d7cfb60434e0",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T13:44:45.556082Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-10T20:41:30.347Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Animators area huuuge reason VRChat performs so poorly, mainly as FX layers stack up. FX layers, while cheap, adds animator idle time linearly. Blend trees while more expensive due to typecasting most times, seems to be the way to go to avoid the mass load of layer idle timers.\n\nAll this comes down to Compute Time, it can be labeled as \"Active Animator Time\", measured in either Microseconds or Milliseconds. This can be done on the server as animators are single thread and most single thread workloads on servers are generally about as slow as a mid-range VR PC, and thus the time it takes to compute on the server then gets graded into Excellent, Good, Medium, Poor and Very Poor ranks, with a hard compute time limit (Medium or better?) set on mobile platforms like Android, iOS, and Quest Standalone which don't have as much CPU horsepower.",
@@ -59,11 +56,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67f82cfa47e4d7cfb60434e0/1595764654.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-04-10T20:41:30.347Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "Animator Compute Time for Avatar Performance Metric",
   "trendingScore": 2951.2999436288815,
   "updatedBy": null,

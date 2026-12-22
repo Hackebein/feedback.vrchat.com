@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6273350c28aab652a4acf5a0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T09:09:54.028618Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-05T02:23:08.310Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If I disable the VRC Phys Bone Collider component in the inspector, I expect the gadget not to render that component either, same as with Capsule Collider.\nCurrently, the gadget renders whether the component is enabled or not.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-05T02:23:08.311Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "VRC Phys Bone Collider gadget renders even when component is disabled",
   "trendingScore": 2951.573983210979,
   "urlName": "vrc-phys-bone-collider-gadget-renders-even-when-component-is-disabled",

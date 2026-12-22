@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "655d79bbf52e854710238b96",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.osc"
-  ],
   "aiTaggedAt": "2026-06-13T00:20:00.723484Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +116,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-22T03:47:07.391Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When registering an OSC JSON service with the VRChat game client, the VRChat client reads my HOST_INFO endpoint. It then will begin sending OSC traffic to the correct OSC port specified in the HOST_INFO endpoint. However the OSC IP specified in the HOST_INFO endpoint is ignored and traffic is always sent to my LAN interface instead of my specified OSC IP.",
@@ -139,11 +136,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/655d79bbf52e854710238b96/396701700.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 34,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-11-22T15:55:27.781Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.osc"
+  ],
   "title": "OSCQuery does not read the OSC IP from my TCP/JSON service.",
   "trendingScore": 2957.151776487456,
   "updatedBy": null,

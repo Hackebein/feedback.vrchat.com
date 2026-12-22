@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c9a45c9d36e3d27a4d5c44f",
-  "aiCategories": [
-    "loc.in-world",
-    "audio"
-  ],
   "aiTaggedAt": "2026-06-13T02:52:30.196837Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-03-26T15:31:21.058Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Information:\nCurrently facing a bug in which any video, livestreamed or normal, will start loud compared to what it should be.\n\nSteps to replicate:\nCreate your standard VRC_Sync Video Stream and audio source.\nDisable the game object present on the audio source, but not the audio source component itself.\nEnable the object via a trigger.\n\nExpected outcome:\nAudio will be loud and audible from any location, disabling and re-enabling the gameobject via the trigger will fix this, it will only occur once per current instance session (user must rejoin for such to occur again).\n\nAdditional information:\nI am using a local enable trigger.\nIt is a standard audio source with nothing attached to it, i've attempted to use ONSP and the audio mixer, neither changed anything.\nIt seems to only occur on streamed audio, as the audio is constantly syncing with the video sync, it plays the audio with no delays inbetween which verifies this, whereas a standard direct file, will instead reset everytime the game object is disabled, and as such seems to not be affected by it.",
   "error": null,
@@ -178,11 +175,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-07-12T14:22:15.838Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio"
+  ],
   "title": "Video Stream Audio Spike on First Trigger",
   "trendingScore": 2951.3770737367727,
   "urlName": "video-stream-audio-spike-on-first-trigger",

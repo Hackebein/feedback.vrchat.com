@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "660ca68c5fbd3bb76556ba5f",
-  "aiCategories": [
-    "loc.hud",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:56:10.616834Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-03T00:45:00.103Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Selecting 'Move' to adjust the position of the Radial Menu on your HUD causes it to snap to a far corner (far left for left hand, far right for right hand) and then cause your controller to vibrate nonstop until you close the Radial Menu - and doesn't allow you to actually adjust the position of the Radial Menu. \n\nIt stays in that far corner until you close and reopen the game.",
@@ -53,11 +50,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-04-03T00:45:00.103Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.hud",
+    "client.settings"
+  ],
   "title": "[BUG] On-Hud Radial Menu Move Not Working",
   "trendingScore": 2951.3990465608467,
   "updatedBy": null,

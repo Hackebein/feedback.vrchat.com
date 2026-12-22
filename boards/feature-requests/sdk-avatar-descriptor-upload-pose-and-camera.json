@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62e82abaeb9a3044b8524545",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-16T11:50:58.354576Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-01T19:34:18.004Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently when uploading an avatar you see your avatar either in the bicycle pose or something put in the animator.\nHowever it would be nice to be able to provide details on how the thumbnail is captured by supplying a pose/animation and a camera position (with settings)\nIn the avatar descriptor adding a section called \"Upload\" or \"Thumbnail\" could include an animation and a reference to a camera object present in the scene.\nThis camera's settings (FOV/Clipping/background etc) are then used when the upload initiates.",
   "error": null,
@@ -93,11 +90,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-01T19:34:18.005Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "SDK: Avatar Descriptor Upload Pose and Camera",
   "trendingScore": 2951.5523409871034,
   "urlName": "sdk-avatar-descriptor-upload-pose-and-camera",

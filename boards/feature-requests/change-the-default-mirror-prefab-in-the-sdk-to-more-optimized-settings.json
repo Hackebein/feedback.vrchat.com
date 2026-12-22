@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b66bef77db44c33546c9f6e",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-14T14:52:01.686110Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-05T09:10:15.439Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, the mirror prefab in the SDK has antialiasing set to 8 and certain layers such as UI enabled. Setting the default antialiasing to 1 and turning off the UI and UIMenu layers would help improve performance for worlds with mirror settings set to the default.",
   "error": null,
@@ -134,11 +131,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b66bef77db44c33546c9f6e/231881560.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2018-09-05T03:49:05.590Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Change the default mirror prefab in the SDK to more optimized settings.",
   "trendingScore": 2951.723738116733,
   "urlName": "change-the-default-mirror-prefab-in-the-sdk-to-more-optimized-settings",

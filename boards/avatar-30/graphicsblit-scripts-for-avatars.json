@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bd3664a45613e4c30e48776",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-11-10T19:04:59.290199Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -586,6 +582,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-10-26T19:08:58.137Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "(Edit: Added \"for avatars\" to the post title. VRCGraphics.Blit is available for worlds, but not avatars.)\n\nThe Shader Community's Request for Graphics.Blit\n\n- What is Graphics.Blit?\n\n[Graphics.Blit](https://docs.unity3d.com/ScriptReference/Graphics.Blit.html) allows you to copy a source texture into a destination render texture using a shader. Being able to do this allows for shaders to write to render textures in a manner that does not require cameras\n\n----\n\n- Why do we want Graphics.Blit?\n\nCurrently shader creators are using cameras and render textures to emulate what Graphics.Blit does. Cameras were not made for this purpose and have a relatively high amount of overhead. On top of this, in order to effectively mimic Graphics.Blit we need two cameras to achieve the same effect. This doesn’t mean Graphics.Blit replaces cameras though, it allows for most use cases to run much quicker.\n\n----\n\n- What uses this camera workaround currently?\n\n[GPU particles](https://www.youtube.com/watch?v=ui87t55nEmk). Anyone who's experimented with GPU particles knows how much faster these particles run compared to Unity's built in particle system. GPU particles in their current form can run a million particles in [1.43ms](https://cdn.discordapp.com/attachments/419351657743253526/504454404477419520/unknown.png) on the GPU. That's amazing already, but because we have to use cameras, [~0.7ms of CPU time(camera0 and camera1)](https://cdn.discordapp.com/attachments/419351657743253526/504453505285881856/unknown.png) is spent on updating the cameras. Graphics.Blit can bring the CPU time from ~0.7ms to ~0.07ms.\n\nGPU particles are not the only shader which will perform better using Graphics.Blit. Any shader which has uses a 2 camera and render texture setup will be faster using Graphics.Blit. \n\n            Other use potential cases for Graphics.Blit\n\n* GPU dynamic bones\n\n* Cheap Gaussian blur\n\n* Fluid Simulation\n\n* Grass/Hair Simulation\n\n* Procedurally generating Data\n\n* Virtual Keyboard for mutes\n\n* AI for Shader pets following you around\n\n* Simple games and puzzles. Pong, Flappy bird, and the beginnings of Doom have been done with cameras already\n\n* Worlds with snow dynamic, rain puddles, and water ripples\n\n----\n\n- Why should time be spent on Graphics.Blit when only shader creators will be using it?\n\nEven though this is going to mostly only effect shader creators, everyone benefits from this change. GPU particles have been released to the public for a while and has been the only way for VRChat users to get millions of particle without completely destroying FPS. Graphics.Blit would increase the room for innovation.\n\n----\n\n- What would a Graphics.Blit component from the VRC SDK look like?\n\nWe would like to see two scripts added to the SDK, a Blit Controller, and a Blit Component.\n\nThe Blit Controller should be a component which can be added to game objects on avatars and worlds. The Blit Controller should also have one input, an array of Blit Components. The purpose of this controller is to handle the order in which each blit is executed. In order for a shader to store stateful information, there need to be two render textures and two blits. The order in which these two blits are run is important, and this controller handle that. The Blit Controller component should run Graphics.Blit for every Blit Component in the array, in order.\n\nThe Blit Component should hold two inputs, a source texture and a destination texture. Where is the material at? Well in order to allow shaders to be animated in VRC we think that using the shared material from the mesh renderer on the game object would be ideal. The blit component should have a RunBlit function which takes the mesh renderer’s shared material  and runs Graphics.Blit with the source,destination, and shared material.\n\nAlso the RunBlit function should pass a couple extra bits of information to the shader. Namely the game object’s localToWorldMatrix, worldToLocalMatrix, and position. We think this is important because with Graphics.Blit you get no outside information. Some of the existing camera effect require position information. \n\nWe have included a GitHub link which contains a mock implementation of what we think would be the best way to implement this for the use cases we have. It is under the MIT licence so feel free to use anything from our implementation. We want to make this as easy as possible on development time.\n\nOur mock implementation: https://github.com/Merlin-san/Blit-Component\n\nWe aren't sure if components update on both PlayerLocal and Player for the local player, but updating more than once per frame should be avoided if that's the case.\n\n----\n\n- Safety System\n\nCurrently the render texture/camera work around that we use requires that you are friends with another user in order for that user to see the render texture. This was implemented before the safety system. If Graphics.Blit is implemented, render textures should be either apart of the safety system under \"shaders\", or its own category under \"render textures\"\n\n- The shader community,\n\nToocanzs, Merlin, Elixir, Xiexe, Blake447, Okano, snail, Tykesha, .Captain., Claw, Quantum, Nulliel, Naelstrof, Wakamu, 1001, Nave, Neitri, SCRN, Silent",
   "error": null,
@@ -600,14 +597,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5bd3664a45613e4c30e48776/1401890154.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5bd3664a45613e4c30e48776/2116711062.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 872,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-01-04T00:02:17.308Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Graphics.Blit Scripts for avatars",
   "trendingScore": 2971.9368211561623,
   "updatedBy": "63691297469f06772579fe6f",
@@ -979,7 +981,7 @@
       "alias": "Umber Wolf",
       "aliasID": "65d166f80129d7ae444f1915",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/32e55b948d093cc9de9c79e3ddc43fbd.png",
+      "avatarURL": "https://canny-assets.io/images/63ee2ae43d347c61833022a2eec29016.png",
       "companies": [],
       "name": "Talarubi",
       "urlName": null,

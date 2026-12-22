@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "64ef9615b8929459f6b4a127",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T16:26:03.955993Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -232,6 +226,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-30T19:18:45.237Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This bug is visible in my world at https://vrchat.com/home/world/wrld_3f6d7439-1d54-4190-b7c5-f96168cd8913 - the glyphs on the wall directly in front of where the player spawns (press the yellow gear) do not render properly in beta 1342.\n\nIn the release build, these all render properly, however in the beta they flicker and swap to the wrong glyph.\n\nThis shader operates by having a texture which is a long strip containing every glyph. The shader does some math to the world position of the mesh (using a random() function that abuses float inaccuracy), and uses that result to select an index, which then becomes an offset in the texture.\n\nGlyphs only disappear because the texture is set to clip rather than repeat, if it were set otherwise it would only appear to choose the wrong glyph.",
@@ -250,11 +245,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-11T14:26:19.471Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "open-beta"
+  ],
   "title": "[1342 Beta] Shader relying on world position is broken",
   "trendingScore": 2951.4387974189817,
   "updatedBy": null,

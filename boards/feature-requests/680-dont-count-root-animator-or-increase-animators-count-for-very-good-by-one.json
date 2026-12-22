@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c1c501feae5437079edbb06",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T16:01:15.105485Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-21T02:29:51.497Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I suggest to not count Animator on root (where AvatarDescriptor is set) GameObject. \nThat's because for now with only using root Animator it's only posible to customize animations by overriding pre-defined movement-based animations. You can not add standalone or custom animation using this. Only way to add extra animations is to use at least one extra Animator. If goal is to minimize number of Animators it's possible to attach another animator on Armature GameObject and put all animations and state machines into that.",
   "error": null,
@@ -49,11 +46,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-12-21T02:29:51.498Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "[680] Don't count root Animator or increase Animators count for \"Very Good\" by one.",
   "trendingScore": 2951.7135368964946,
   "urlName": "680-dont-count-root-animator-or-increase-animators-count-for-very-good-by-one",

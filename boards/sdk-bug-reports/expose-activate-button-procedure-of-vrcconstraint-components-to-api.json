@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66cfea42456f7b1c5f837c95",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T03:09:39.191522Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -176,6 +172,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-29T03:25:54.776Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In UnityEditor, VRCConstraint component inspectors have \"Activate\" and \"Zero\" buttons, which calculate rest value and offset value internally. When it comes to adding them from C# script, we have to calculate offset value manually since the \"Activate\" method is not public in API.\n\nThe calculation process is not obvious and a bit complicated, so providing existing implementation may be helpful. Is it possible to expose the procedure as a public method like “ActivateAndPreserveOffset”?",
@@ -192,14 +189,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66cfea42456f7b1c5f837c95/902872945.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66cfea42456f7b1c5f837c95/557815877.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-09-10T08:55:34.087Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Expose \"Activate\" button procedure of VRCConstraint components to API",
   "trendingScore": 2951.354595236442,
   "updatedBy": null,

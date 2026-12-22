@@ -1,10 +1,5 @@
 {
   "_id": "68f7bd531f25d26c3dad9158",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization",
-    "monetization.credits"
-  ],
   "aiTaggedAt": "2026-06-10T15:35:59.305758Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -80,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-21T17:05:23.288Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently \"Purchase\" (#96946) is used as:\n\n- a verb in Wallet->Credits as a button to buy credits.\n\n- a noun in Wallet->Transactions->Type as a transaction type text.\n\nIt should be split into 2 separate strings as it can have a different translation as a verb and noun.",
@@ -102,11 +98,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68f7bd531f25d26c3dad9158/139553867.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-10-22T15:22:49.358Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization",
+    "monetization.credits"
+  ],
   "title": "\"Purchase\" (#96946) should be separated",
   "trendingScore": 2951.2489936507936,
   "updatedBy": null,

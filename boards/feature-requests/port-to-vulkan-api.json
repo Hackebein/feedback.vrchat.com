@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "631b8513eb571e44bb84198c",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.standalone-vr",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-16T13:45:23.213928Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +118,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-09T18:25:23.462Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I know this has been posted many, many times, though running Vulkan in OpenGL Compatibility Mode (if supported in Unity) will cause minimal disruptions in what is already uploaded. OGL on Vulkan (how Compatibility Mode works) uses the same intermediate format as normal OpenGL 3.0/4.0, but works with it in a more optimized manner.\nPros: \n- Additional ring of compatibility, mainly for the Meta Quest Pro/ Quest 3 rumored to have Vulkan-Only mode and the V44 for the Quest 2 implementing possible Vulkan 1.1 support.\n- Less overhead needed, meaning less lag/stalling on lower end VR systems (near minimum)\n- Is supported in 2019.3 and newer LTS versions of Unity by default\nCons:\n- Slightly more programming overhead, ensuring things remain compatible between the two APIs \n- Some VRChat-standard shaders may need tweaking to support Vulkan properly\n- Some market segments may suffer with lack of Vulkan support, like RX 4xx/GTX9xx cards, Quest 2 (initially), and some Gaming Laptops.\n\nEDIT: Quest 2 has supported Vulkan since Firmware V30, and runs Vulkan 1.2. Unity 2021.5 enabled Vulkan support to be used with it's platform.",
   "error": null,
@@ -141,11 +137,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631b8513eb571e44bb84198c/1765909706.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-09T18:25:23.462Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.standalone-vr",
+    "client.settings"
+  ],
   "title": "Port to Vulkan API",
   "trendingScore": 2951.245865906085,
   "urlName": "port-to-vulkan-api",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5df7730447821e4d14bacbc3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T23:36:46.834023Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -164,6 +160,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-16T12:05:24.751Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "After encountering another bug (https://feedback.vrchat.com/vrchat-udon-closed-alpha-bugs/p/clicking-the-checkbox-on-getcomponentinchildren-broke-the-udon-graph-editor) and restarting the editor, I was able to reload my udon graph - however, half of the noodles are gone, and saving changes fails silently. See screenshot for console errors shown on load.\n\nRepro:\n\n1. Load the project at https://www.dropbox.com/s/75lfeibq4i69iav/udonsandbox-nosavingyouthistime.7z?dl=0\n2. Open the udon graph attached to the \"Shuffle\" object\n3. Attach a noodle as shown in the second screenshot\n4. Save (ctrl-S)\n5. Close the udon graph.\n6. Reopen the udon graph. Your new noodle is gone.",
   "error": null,
@@ -185,11 +182,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5df7730447821e4d14bacbc3/637013814.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2019-12-17T01:14:03.974Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Save silently fails with broken graph",
   "trendingScore": 2951.685454935516,
   "urlName": "save-silently-fails-with-broken-graph",

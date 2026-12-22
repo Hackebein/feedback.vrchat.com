@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "604f2b47a733212cd16259c2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.upload-performance",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:53:17.888800Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -243,6 +236,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-15T09:39:19.955Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When you try the avatar in game it shows pink for a split second in menu then defaults to no material\nHow to replicate:\n1.- Make a fresh project, switch to android platform and import sdk(skip this if you already have a project)\n2.- Create Diffuse material add whatever texture to it and slap it on a cube or whatever mesh\n3.- Upload that as an avatar\nJust like that it all seems fine in unity but in VRChat it doesn't work at all\n\n.\n.\n\nPlatform: Quest 1\nCurrent VRChat build version: 1061",
   "error": null,
@@ -261,11 +255,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/604f2b47a733212cd16259c2/955503963.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-03-15T17:50:30.082Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.upload-performance",
+    "sdk.vrcsdk"
+  ],
   "title": "VRChat/Mobile/Diffuse broken in latest SDK3(2021.03.09.13.58) for avatars",
   "trendingScore": 2951.485859761905,
   "urlName": "vrchatmobilediffuse-broken-in-latest-sdk3202103091358-for-avatars",

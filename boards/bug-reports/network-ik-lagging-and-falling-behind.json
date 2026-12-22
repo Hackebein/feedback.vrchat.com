@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cdf94b01a69fa159ea282aa",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-12T23:52:04.688296Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1048,6 +1044,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-18T05:14:24.679Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "With the recent update, eventually when a room gets too full (say 30+ people) other players movements start falling behind what they are actually doing in real time as they continually stutter. The delay behind their real time movements gradually builds up. This is very noticeable when other people appear to be frozen for a second or two, make only small incremental movements after every pause, and start talking to people in the room who aren't even remotely close to them. I can only guess that this is because the server can't keep up with all the ik calculations.",
   "error": null,
@@ -1063,14 +1060,19 @@
   "mergeCount": 4,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cdf94b01a69fa159ea282aa/532546926.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cdf94b01a69fa159ea282aa/2066034242.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 591,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-04-22T05:49:51.478Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Network IK lagging and falling behind",
   "trendingScore": 2951.672294950397,
   "urlName": "network-ik-lagging-and-falling-behind",

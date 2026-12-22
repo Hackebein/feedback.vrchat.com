@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6530fd3652aa0e90f0ef6aa8",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-15T16:01:29.898727Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -150,6 +146,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-19T09:56:06.288Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Creating a new instance, joining other instances and other parts of VRChat's menus are broken when joining this world. Appears to happen both on desktop and VR. Mostly happens when having low framerate (~30 fps), with higher framerates like 60 everything works fine, but I cannot confirm that this is in anyways related to the framerate. \n\nTo repoduce join the world, open up the menu and try creating a new instance of any VRChat world. This bug seams to be present both in stable and open beta.\n\nwrld_cac764e2-de1e-4c6e-bc93-0a13ddf6b039",
@@ -169,14 +166,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6530fd3652aa0e90f0ef6aa8/626777559.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6530fd3652aa0e90f0ef6aa8/2073274155.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "needs more information",
   "statusChanged": "2023-10-20T15:25:10.406Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "VRChat Menu broken in world when low fps",
   "trendingScore": 2962.417930392664,
   "updatedBy": null,

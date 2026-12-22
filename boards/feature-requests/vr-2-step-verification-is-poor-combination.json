@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5db73c518f072b4cc5279090",
-  "aiCategories": [
-    "loc.login",
-    "account.2fa",
-    "account.auth"
-  ],
   "aiTaggedAt": "2026-06-15T07:56:15.939694Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -795,6 +790,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-10-28T19:06:57.568Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The reason: 2-factor security code is on your phone, but how can you look at it with VR headset on?\n\nIt's very akward to stare every time between phone and headset you just pulled off your head to watch phone code. You cannot look at phone while in VR. Desktop users have no problems, but VR users cannot do it fast, because there is also timer on code. For some people, it's even more work to put on properly headset on the head.\n\nSo i am thinking login FIRST in vrchat.com site, verify it with 2-factor code. This should lock your login automatically for next login, so you don't need login again in VRChat, because the ip address or session is registered.\nThis may also special timed login, so you have like 1 hour time to login VRChat before it's invalid.\n\nIt's even bad idea to log off btw in VRChat - because you need login and do 2-factor security step again. If you're in streaming while kicked off by server error or hacked client, you dont want let others see what you type there in login.... and yes, again put off your headset to look on phone.\n\nThis is why VR + 2 factor security login combination is not great, more stupid in use. There should better and easier solutions to login with VR without need grab your phone because the 2-factor code step. Login on website is simple solution to make it easier. \n\nAnother idea is special app on your phone to give login permission with click. For example Blizzard / Battle.net has this way to authorize the login by click and you don't need enter code.",
   "error": null,
@@ -813,11 +809,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5db73c518f072b4cc5279090/412076398.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 37,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-10-28T19:06:57.568Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.login",
+    "account.2fa",
+    "account.auth"
+  ],
   "title": "VR + 2 step verification is poor combination.",
   "trendingScore": 2951.6877088227516,
   "urlName": "vr-2-step-verification-is-poor-combination",

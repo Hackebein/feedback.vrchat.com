@@ -1,9 +1,5 @@
 {
   "_id": "6955efc64a73c3a76b36f80c",
-  "aiCategories": [
-    "loc.in-world",
-    "social.instances"
-  ],
   "aiTaggedAt": "2026-06-10T20:29:15.653214Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-01-01T03:53:42.919Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, VRChat Team can display \"Attention\" messages to everyone in the instance, in addition to notifications delivered by system via the group.\n\n```\n\n2026.01.01 02:06:06 Debug      -  [ModerationManager] The floatiness is intentional, messing with update rates\n\n2026.01.01 02:15:30 Debug      -  [ModerationManager] We're real bunched up at spawn, perhaps spread out a bit\n\n2026.01.01 02:25:09 Debug      -  [ModerationManager] I've reduce the limit, lets ge the count down to something where we can actually talk\n\n2026.01.01 02:53:35 Debug      -  [ModerationManager] I've been requested to get people to drop their reference cubes at the countdown clock\n\n```\n\nThis would be a useful feature to have for instance owners (e.g. groups), locked behind a permission (for moderators).",
@@ -101,11 +98,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6955efc64a73c3a76b36f80c/2054904876.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-01-01T03:53:42.919Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.instances"
+  ],
   "title": "Allow instance owners to send message pop-ups to people in the same instance",
   "trendingScore": 2951.2281462946435,
   "updatedBy": "68098a4626271974ef4d2775",

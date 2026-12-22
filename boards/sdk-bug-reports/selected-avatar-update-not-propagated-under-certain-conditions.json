@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66565a0108f0214d1f26d686",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-09-23T21:46:53.124883Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -176,6 +172,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-28T22:26:09.125Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Under certain conditions, a change to the scene where one avatar is disabled and another one is enabled may cause the SDK to not propagate an update to the avatar being selected, causing the build process to target the wrong avatar (and fail because it is disabled).\n\nRepro:\n\n1. 2 avatars in the scene, one with a blueprint attached one without.\n\n2. Avatar with blueprint attached is enabled, the other one disabled.\n\n3. Open the SDK panel as a popup window (not docked), select the Builder tab.\n\n4. Close the SDK panel.\n\n5. Disable the avatar with the blueprint attached, enable the avatar without a blueprint attached.\n\n6. Open the SDK panel again, see that the \"Avatar Info\" still displays details from the avatar with the blueprint, attempting to upload will result an error as the build process will attempt to build the disabled avatar.\n\nThis bug is (usually) avoided if the SDK remains open the entire time, or if it is docked (even if it is not in focus).\n\nSee attached screenshot for the SDK targeting an avatar that has no blueprint attached, but displays details of a blueprint (fallback eligibility, last updated, version).",
@@ -197,11 +194,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66565a0108f0214d1f26d686/1766466560.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-05-30T14:44:49.486Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Selected Avatar update not propagated under certain conditions",
   "trendingScore": 2962.765766071154,
   "updatedBy": "63c9760ef519ef0b8ce99165",

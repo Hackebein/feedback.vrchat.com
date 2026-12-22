@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62e5af6d68842a44ac2b00f6",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T15:34:22.210364Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +116,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-30T22:23:41.114Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "With portal prompts, there's a noticeable lag between when I pull the trigger and when the fade to black begins. This can make it a bit confusing as to whether I successfully entered the portal or not. It would be good to start the fade out immediately, even if there's additional processing needed before the prior world can be unloaded.",
   "error": null,
@@ -137,11 +134,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-18T20:56:06.417Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "[1216] Portal prompts have a delay before fadeout occurs",
   "trendingScore": 2951.4696114169974,
   "urlName": "1216-portal-prompts-have-a-delay-before-fadeout-occurs",

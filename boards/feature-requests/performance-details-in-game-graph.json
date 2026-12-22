@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "649049f9b2da4d09528860b8",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T10:23:09.325552Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-19T12:28:41.916Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I want a graph in-game that will tell me generally what is giving me the most lag.\n\nLike an in-game Task Manager, it will tell me how much player avatars are taking up my CPU/GPU, how much goes to networking, how much goes to the world itself.\n\nThat way people can KNOW whether or not the world is causing lag, or if it's somebody with a specific avatar, or if it's just all avatars in general.\n\nThis would be useful to everyone.\n\nCreators would more easily be able to figure out what causes lag.\n\nPeople just hanging out in a public world could instantly tell who's avatar is causing the most lag, and hide it if necessary from the menu.\n\nWe already have a system for automatically hiding Very Poor avatars, but if a more real-time statistic could be made, this functionality could be improved.",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-06-19T12:28:41.916Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "Performance Details In-game Graph",
   "trendingScore": 2951.4616059209657,
   "updatedBy": null,

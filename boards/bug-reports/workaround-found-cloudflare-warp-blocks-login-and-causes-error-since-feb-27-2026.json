@@ -1,12 +1,5 @@
 {
   "_id": "69a286a4b21eee53cc431623",
-  "aiCategories": [
-    "loc.website",
-    "loc.pc-client",
-    "loc.unity-sdk",
-    "web.auth",
-    "account.auth"
-  ],
   "aiTaggedAt": "2026-09-16T10:29:10.717934Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -770,6 +763,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-28T06:09:40.013Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "**Summary**\n\nSince around February 28, 2026, connecting through Cloudflare WARP (VPN mode) prevents logging in or properly using VRChat across all platforms — the website, Unity SDK, and the VRChat client app.\n\nThis is problem, because **VRChat's own help pages explicitly state that Cloudflare WARP is allowed:**\n\n> \"As a last resort for connection issues, try using a VPN. **Cloudflare's WARP is allowed**, but some other VPNs may be blocked.\" — [VRChat keeps crashing or has issues launching properly](https://help.vrchat.com/hc/en-us/articles/1500002247921)\n\n> \"Try using Cloudflare's WARP tool\"— [Troubleshooting Connection Issues with VRChat](https://help.vrchat.com/hc/en-us/articles/360062658433)\n\n**Symptoms (all with WARP enabled)**\n\n**1. VRChat Website (vrchat.com)**\n\n- Login appears to succeed momentarily, then immediately redirects back to the login page.\n\n- This loops indefinitely. (recording attatched to this post)\n\n**2. VRChat SDK (Unity Editor)**\n\n- Login fails with the following errors: (screenshot attatched to this post)\n\n  - `Unauthorized, try logging out and in again`\n\n  - `\"Missing Credentials\"`\n\n  - `NullReferenceException` at `VRCSdkControlPanelAvatarBuilder.cs:1491`\n\n- Stack trace points to `VRCApi.cs:288` in `MakeRequestWithResponse`\n\n**3. VRChat Client App (PC)**\n\n- Login itself succeeds.\n\n- Immediately placed in the Error World.\n\n- Cannot navigate to any other world — always sent back to Error World.\n\n- VRChat is effectively unusable.\n\n**All three services work normally when WARP is disabled.** WARP was working fine with VRChat until approximately February 26, 2026. This timing coincides with the API and Social/Friends List maintenance on Feb 26–27 (per https://status.vrchat.com).\n\n**Why This Matters: Many Users Need WARP**\n\nMany users, including myself, rely on Cloudflare WARP because **without it, VRChat times out when loading other players' avatars**, making multiplayer sessions impossible. The symptoms without WARP:\n\n- Avatar loading for other players stalls completely → other players' movement/voice freezes → timeout → \"VRChat is not responding\"\n\n- Occurs reliably with 10+ players in an instance; does not occur when alone\n\n- Own avatar loading and world loading are unaffected\n\n- This is a well-documented, long-standing issue reported by many users (see Related Reports below)\n\n**The current situation means VRChat is completely unusable either way:**\n\n- WARP off → avatar loading timeouts in any populated instance\n\n- WARP on → cannot log in / stuck in Error World\n\n**Environment**\n\n- OS: Windows 11 Home\n\n- CPU: 13th Gen Intel Core i7-13700F\n\n- GPU: NVIDIA GeForce RTX 4070\n\n- RAM: 32GB\n\n- ISP: Katch Network (Japan)\n\n- Connection: Wi-Fi\n\n- VRChat Build: Build ID 22116304\n\n- VRChat SDK: 3.10.0\n\n- Unity: 2022.3.6f1\n\n- Cloudflare WARP: 2026.1.150.0 (VPN mode)\n\n**Attachments**\n\n- Video: Website login loop (to be attached)\n\n- Screenshot: Unity SDK \"Missing Credentials\" error (to be attached)\n\n**Related Reports**\n\n**WARP/VPN connection issues (same or similar problem):**\n\n- [\"World is incompatible with current platform\" when using VPN and Cloudflare Warp](https://feedback.vrchat.com/bug-reports/p/world-is-incompatible-with-current-platform-when-using-vpn-and-cloudflare-warp)\n\n- [Connection issues through Cloudflare's WARP](https://feedback.vrchat.com/bug-reports/p/connection-issues-through-cloudflares-warp)\n\n**Avatar loading timeout (the reason WARP is needed):**\n\n- [Connection timed out or VRChat stopped responding error (too often)](https://feedback.vrchat.com/bug-reports/p/connection-timed-out-or-vrchat-stopped-responding-error-too-often)\n\n- [Recent increase in timeouts, disconnected, and not responding messages](https://feedback.vrchat.com/bug-reports/p/recent-increase-in-timeouts-disconnected-and-not-responding-messages)\n\n- [Frequent disconnections](https://feedback.vrchat.com/bug-reports/p/frequent-disconnections)\n\n- [Connection Issues to VRChat (Possible Routing Problem to Photon Server)](https://feedback.vrchat.com/bug-reports/p/connection-issues-to-vrchat-possible-routing-problem-to-photon-server)\n\n- [VRChat connection interrupted while downloading Avatars/Worlds](https://ask.vrchat.com/t/vrchat-connection-interrupted-while-downloading-avatars-worlds/41508)\n\n**Update: Output log analysis**\n\nI compared output_log.txt captured with WARP ON vs WARP OFF. With WARP ON, every API call after login is rejected with 401 \"Missing Credentials\". The log reveals the reason: \"authToken doesn't correspond with an active session\" — and the source IP address (Cloudflare WARP IPv6) changes between requests. This may mean VRChat's API is binding sessions to IP addresses, but WARP rotates its exit IP on every request, so the server treats each subsequent call as an invalid session.\n\nThis session-IP validation likely became stricter with the Feb 26–27 maintenance, as the same setup worked fine before that date.\n\nI have submitted a support request with full output log and details on VRChat Help Desk.",
@@ -800,11 +794,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69a286a4b21eee53cc431623/1699311160.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 46,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-03-11T14:31:10.827Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "loc.pc-client",
+    "loc.unity-sdk",
+    "web.auth",
+    "account.auth"
+  ],
   "title": "[Workaround Found] Cloudflare WARP blocks login and causes Error since Feb 27, 2026",
   "trendingScore": 2956.0346369934355,
   "updatedBy": "62e183282143e444a8713653",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6707ba1d500aebb0fa9682b0",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-13T19:34:54.238450Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -41,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-10T11:27:25.259Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I would like to request the addition of URL redirection functionality for string loading and image loading in VRChat, similar to the existing feature for videos and livestreams. This would allow creators to serve dynamic assets like strings and images from trusted URLs easier, enhancing content flexibility and reducing redundancy. The feature should be restricted to trusted URLs to avoid potential misuse or malicious activities by third parties.\n\nCurrently, VRChat supports URL redirects for videos and livestreams utilizing YT-DLP, enabling creators to dynamically update content without requiring re-uploads or modifications to assets. Extending this feature to string loading and image loading would provide similar benefits, including:\n\n1.  Enhanced Asset Management:\n\n-   This feature enables creators to manage assets like images and strings on the server-side, allowing them to cycle through different versions without needing to overwrite or replace files at the same URL. A common problem is that users are forced to overwrite files (*e.g., /string/whitelist.json*) to apply changes, which can lead to caching issues depending on the service used.\n\n-   By simply pointing requests to */string/whitelist/* to a different file, creators can avoid overwrites and ensure more efficient updates.\n\n2.  Consistency Across Media Types:\n\n-   By using URL redirection for both strings and images, the management of different media types in VRChat becomes more streamlined. This reduces the need to overwrite files, minimizing caching issues and providing a smoother workflow for creators working with text, images, and videos.\n\nEnabling URL redirects for string loading and image loading in VRChat, restricted to trusted URLs, would provide significant flexibility and efficiency to creators while maintaining security. The current implementation for videos and livestreams has proven successful, and extending the same approach to strings and images would streamline workflows and improve content management, without compromising user safety.",
@@ -60,11 +56,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6707ba1d500aebb0fa9682b0/1359232073.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-10T11:27:25.260Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.content-gating"
+  ],
   "title": "Enable URL redirect for Stringloading / image loading",
   "trendingScore": 2951.345491417697,
   "updatedBy": "6389256d477b8d0c8d64d809",

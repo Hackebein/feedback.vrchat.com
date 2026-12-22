@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b81460765c59b7bc1fafb34",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-14T14:54:53.121538Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -471,6 +467,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-08-25T12:05:27.713Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Adding depth render to the camera in forward rendering is a very small bit of c# that needs to be added to the camera. This is the editor version:\n\n[RequireComponent(typeof(Camera))]\npublic class EnableCameraDepthInForward : MonoBehaviour {\n#if UNITY_EDITOR\n\tvoid OnDrawGizmos(){\n\t\tSet();\n\t}\n#endif\n\tvoid Start () {\n\t\tSet();\n\t}\n\tvoid Set(){\n\t\tif(GetComponent<Camera>().depthTextureMode == DepthTextureMode.None)\n\t\t\tGetComponent<Camera>().depthTextureMode = DepthTextureMode.Depth;\n\t}\n}\n//credit: Shader Forge\n\nWith this, proper depth blending can be used for shaders like water and intersection highlight etc, without need for workaround. When this is not enabled the only way to get working depth blend is with a directional light that has shadows enabled to force on the depth texture.\n\nDepth blending allows for shoreline effects, fading in water depth, fog, intersection highlighting, and that's just the beginning.",
   "error": null,
@@ -488,11 +485,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5b81460765c59b7bc1fafb34/862843573.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 72,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-08-25T12:05:27.713Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Enable depth texture in forward render camera",
   "trendingScore": 2970.4210921495774,
   "urlName": "enable-depth-texture-in-forward-render-camera",

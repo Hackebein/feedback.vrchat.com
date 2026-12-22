@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f9c7587a5334745d406a591",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T15:47:37.647011Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -212,6 +207,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-10-30T20:20:23.263Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Not sure if this is an issue exclusive to this Open Beta but we have discovered that if you do an animation on an avatar and interrupt it before it finishes by switching into another avatar, your tracking is not restored and your avatar is either in a generic state or your lose access to hand gestures. Also tested, Reset Avatar does not fix the issue.\nThis works for both AV2 models and AV3 models and switching from AV2 to AV2, AV2 to AV3, AV3 to AV2 and AV3 to AV3. \nI have a YouTube video that goes through three examples of this here: https://youtu.be/yPNe3FqXTfM\nSteps to reproduce: \n1. With the expression menu, start an animation.\n2. Close the expression menu without canceling the animation.\n3. Change into another avatar.\n4. Experience results. \nI imagine this problem has to do with the fact that by interrupting the animation the avatar does not go into a RestoreTracking state to restore tracking. It is strange that the problem persists between avatars.\n\nEdit, an additional note that I recently remembered! If you're doing an animation that you can move in, for example: one that doesn't automatically cancel when you move, and you fall off the map and hit the respawn border, your tracking in that case also tends to get messed up and odd too. I've experienced this on a previous build with some friends",
   "error": null,
@@ -229,11 +225,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-30T21:21:28.724Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions",
+    "avatars.tracking"
+  ],
   "title": "[1007] Interrupting Animations by Changing Avatars does not Restore Tracking",
   "trendingScore": 2951.6366442873677,
   "urlName": "1007-interrupting-animations-by-changing-avatars-does-not-restore-tracking",

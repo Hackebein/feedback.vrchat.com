@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5c741ebd0b065240161e3a84",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-11T15:16:58.975948Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -427,6 +422,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-02-25T16:58:37.687Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "As SteamVR returns trackers to 0, 0 co-ordinates (as far as I know) when their tracking is lost, this causes full body players in game to fly across the world.\nA better solution for this would be great, maybe freeze a player in their current location until tracking is regained?\nI know SteamVR allows you to check if tracking is lost, but I'm not sure if it has already thrown the trackers across the play space before showing tracking is lost in the SDK.\nThis feature would be nice if it is possible though! :)",
   "error": null,
@@ -444,11 +440,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 44,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-02-25T16:58:37.688Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.dynamics"
+  ],
   "title": "Handle loss of Tracker tracking better",
   "trendingScore": 2951.7079615591933,
   "urlName": "handle-loss-of-tracker-tracking-better",

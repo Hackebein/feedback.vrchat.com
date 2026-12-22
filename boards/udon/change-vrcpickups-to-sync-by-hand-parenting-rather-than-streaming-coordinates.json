@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6899eeefe8a3bd06051d4b0f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T09:14:45.677226Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -143,6 +139,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-11T13:23:59.021Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, based on the way things behave under heavy network traffic, it seems like VRC Pickups are always constantly sending their position and rotation over the network while they're being carried?   But VRChat is already sending the bone positions of all the players in the world; why not just send a one-time manual sync of the hand (right or left) that picked up the object, and the object's offset relative to the hand, and then until the object is dropped just apply that with parenting (or at least copy the hand's matrix and apply it to the untransformed offset, same thing) instead of continuing to send the object's whole position and rotation every frame when it's trivial to reconstruct from the hand data that every client already has....\n\nThis is implementable in Udon and works fine; it would just be nice if it were how the default VRCPickup system worked too, rather than having to try and recreate such basic functionality to make it more efficient...",
@@ -162,11 +159,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6899eeefe8a3bd06051d4b0f/2051381647.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-08-11T13:23:59.021Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Change VRCPickups to sync by hand parenting rather than streaming coordinates",
   "trendingScore": 2951.265256709656,
   "updatedBy": "603b04282fa90e5c53608eb6",

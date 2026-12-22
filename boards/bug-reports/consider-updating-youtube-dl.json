@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6165bf213440b17cc97c1556",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T21:47:50.178283Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -173,6 +169,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-12T17:00:17.941Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The original version of youtube-dl has a known throttling issue:\nhttps://github.com/ytdl-org/youtube-dl/issues/29326\nThe same behaviour can be observed using VRChat's version of youtube-dl, manifesting in-game as slow/stuttering playback. The lack of maintenance of the original youtube-dl project has created many forks aiming to fix some of the issues present in the latest release of youtube-dl. One of these forks that is actively maintained is yt-dlp (https://github.com/yt-dlp/yt-dlp), which includes a workaround for this throttling issue:\nhttps://github.com/yt-dlp/yt-dlp/pull/492\nPlease consider including the fix into VRChat's version of youtube-dl, or even better, switch to using yt-dlp.",
   "error": null,
@@ -192,11 +189,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-10-13T22:13:14.427Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.settings"
+  ],
   "title": "Consider updating youtube-dl",
   "trendingScore": 2951.6028224421298,
   "urlName": "consider-updating-youtube-dl",

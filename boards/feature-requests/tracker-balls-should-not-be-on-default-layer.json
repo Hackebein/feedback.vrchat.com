@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f70c20053d8d56a8ba2398e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-15T10:10:27.760722Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-09-27T16:46:56.850Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Tracker balls should not be on the default layer but instead be on player or PlayerLocal plus MirrorReflection that allows world creator to make mirrors than only reflect as little as possible for good performance while allowing people with full body to calibrate more easily.\nThere are a lot of worlds that use for example environment layer for the world mesh or a lot of mirrors only show the players.",
   "error": null,
@@ -95,11 +92,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 29,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-03-24T18:46:42.682Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Tracker balls should not be on default layer",
   "trendingScore": 2951.630065504299,
   "urlName": "tracker-balls-should-not-be-on-default-layer",

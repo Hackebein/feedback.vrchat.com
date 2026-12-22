@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ff81fa3d462d934ba79dd94",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-15T22:05:05.080010Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -117,6 +113,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-08T09:02:27.151Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "On the avatar I'm making I have it setup to have multiple UV maps on a poiyomi shader that are swapped in-between  to act as multiple texture states. When I use a puppet menu that is used for facial expression it it swaps the texture if not on the default to the previous state or to default sometimes after a few UV swaps it will flicker to the second UV. ive checked over my animations and have found no issues in animations triggering the uv swap or with the FX layer not being set up properly they work in blender and the two systems are relatively separate for being in the same controller file and they don't even do anything that would affect each other one drives blendshapes the other drives a specific value. hopefully if this is a bug it is fixed quickly cuase multiple meshes is dumb and really can be done differently and more performantly with shader changes and blend shapes and its not that hard. anyways happy chatting out there hopefully a workaround is found to this bug or its fixed because I would love to se the magic of 3.0 unhindered by bugs blocking us from doing more performant things with our avatars.",
   "error": null,
@@ -134,11 +131,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-01-20T07:06:12.038Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor"
+  ],
   "title": "2-axis puppet changing textures",
   "trendingScore": 2951.63863780754,
   "urlName": "2-axis-puppet-changing-textures-1",

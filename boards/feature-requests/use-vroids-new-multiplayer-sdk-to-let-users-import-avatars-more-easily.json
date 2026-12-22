@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e451a4241b8243db622f91f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.descriptor",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T07:56:07.887790Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-02-13T09:43:30.272Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRoid has released a multiplayer SDK, here are the details (I translated this from their announcement using Google:)\n\"In addition, a new “Multiplayer SDK” function will be added to the “VRoid SDK” SDK for developers that can call avatar models into games and services through VRoid Hub. This enables the development of services and games in which multiple players call and operate their own avatars on a single playground. With this SDK, developers can provide not only VR communication platform but also multi-player play of fighting games that bring their own characters.\"\nThey are also updating VRoid to export lightweight models:\n\"With VRoid Studio, a 3D avatar model making tool provided by the VRoid project, it is now possible to export a VRM file (a file format for handling 3D avatar model data) while reducing the drawing load of the created model Become. With this function, avatar users will be able to enjoy various game services using their avatar more easily than ever.\"\nVroid has a contact form for any game dev to apply for their new SDK. This is a great opportunity to not only gain a new source of avatars, but use this in tandem with lightweight exporting so avatars run well on Quest too.\nOriginal announcement link: https://www.pixiv.co.jp/news/press-release/article/9174/\nTheir contact form: https://vroid.pixiv.help/hc/ja/requests/new?ticket_form_id=360000063802\nJust translate each line before you put in information and you'll be good to go.",
   "error": null,
@@ -52,11 +48,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e451a4241b8243db622f91f/1946304301.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 51,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-02-13T09:43:30.272Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.descriptor",
+    "avatars.upload-performance"
+  ],
   "title": "Use Vroid's new multiplayer SDK to let users import avatars more easily.",
   "trendingScore": 2951.6817817791007,
   "urlName": "use-vroids-new-multiplayer-sdk-to-let-users-import-avatars-more-easily",

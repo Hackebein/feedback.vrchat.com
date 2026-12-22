@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5aaa0c48ae8d5a06e50ee35b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-12T22:24:18.974093Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -554,6 +549,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-03-15T06:01:44.503Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Instigator Local triggers are convenient for setting up buttons or world items that only some people can see, but it is currently impossible to limit this behavior based on owner or master player types. Since all the currently available Owner and Master triggers are broadcasted by default, any actions executed in those triggers will be seen by everyone.\n\nA simple use case for this is a button that only appears for the room master. Ideally, you would set up an OnEnable MasterLocal trigger in your world that shows the button only for the master, but right now that is currently impossible. Setting the trigger to Local will have it activate for everyone because they all observe the OnEnable event. Setting it to any of the current Master types will simply broadcast the enable event to everyone in the room.\n\nAs a result, I would like to see OwnerLocal and MasterLocal type triggers added to the trigger system. This would also bring the trigger system up to parity with the SendRPC event which already supports these as target types.",
   "error": null,
@@ -568,14 +564,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5aaa0c48ae8d5a06e50ee35b/801866887.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5aaa0c48ae8d5a06e50ee35b/1251705677.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 119,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2021-07-20T00:28:18.910Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "sdk.world-building"
+  ],
   "title": "Add MasterLocal and OwnerLocal trigger types for trigger system",
   "trendingScore": 2951.135127022156,
   "urlName": "add-masterlocal-and-ownerlocal-trigger-types-for-trigger-system",

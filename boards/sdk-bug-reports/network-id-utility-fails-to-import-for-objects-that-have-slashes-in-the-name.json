@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6812ee688c92179179e797f5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:10:58.753678Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-01T03:45:44.751Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Steps:\n\n1. Create a scene\n\n2. Create a gameobject with a slash in the name, or a gameobject as a child of another gameobject with a slash in the name (basically, scene path has a slash in it)\n\n3. Attach a component that makes it networked, such as VRCObjectSync or an udon script with networking on it\n\n4. Generate and export network IDs\n\n5. Attempt to import the network IDs\n\nAs a result of the file using slashes as separators, the network IDs will fail to import for these objects. Unfortunately, using slashes to signal section (for example, \"/// PATREON ///\") is a common practice among many creators, and this causes problems for transferring network IDs between projects when a separate PC vs Quest scene or unity project is used.",
@@ -144,11 +141,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6812ee688c92179179e797f5/1658814699.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2025-08-11T07:33:26.775Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Network ID utility fails to import for objects that have slashes in the name",
   "trendingScore": 2951.2672441765876,
   "updatedBy": null,

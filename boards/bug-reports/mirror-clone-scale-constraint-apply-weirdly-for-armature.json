@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "672de554d36aa06c00c35250",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-12T23:36:08.441673Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-08T10:17:56.406Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Since the latest update, personal avatar scalers like the Jackal scaling system and Mag's scale adjuster have been broken for the local mirror clone. This means that in mirrors or cameras, the scale seems to be getting applied twice.\n\nIt appears this has to do with constraints not running in the mirror clones.\n\nDexvoid highlighted a temporary workaround, although this is undesirable and also doesn't guarantee this will keep working in the future as the behavior will get changed again.\n\nTo make them work again for now there is a workaround to add source to the constraint on the armature that looks at the head bone with a weight of 0. This makes the local version be incorrectly scaled twice up as well, which then can be compensated by having all scale animations be the square root of the original value.\n\nI've attached a couple images of the discord message, workaround fix applied to the constraint in unity, and a screenshot of in-game showing the issue. Here a scale of .4x has been selected. You can see the eye height is a little below the pool table, but in the mirror the local clone got a lot smaller than .4x",
@@ -235,14 +232,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672de554d36aa06c00c35250/25534576.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/672de554d36aa06c00c35250/523746876.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 52,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-11-13T10:50:03.535Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Mirror clone scale constraint apply weirdly for armature",
   "trendingScore": 2951.3371781035053,
   "updatedBy": null,

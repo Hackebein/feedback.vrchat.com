@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "657bff6b3fdfe9a63d4ed7b4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T19:36:29.557502Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-15T07:25:31.611Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "There are several tools that modify avatars with `IVRCSDKPreprocessAvatarCallback`.\n\nThese tools may well cause avatars to be below the Hard Limit when they are built. (For examle, removing unnecessary objects will make an avatar be below the Hard Limit of the Quest Avatar.)\n\nHowever, the current VRCSDK Control Panel does not allow pressing the Build or Upload buttons if the avatar is over the Hard Limit at pre-build check. This is very inconvenient.\n\nI know we can use the Public API, but it seems silly to prepare a special button for this.\n\nSince VRCSDK already has a post-build check system, I would like SDK to have a button like \"Build Anyway & Try Uplaod\" or \"Build & Upload without pre-check\" to try to build anyway even if it is over limits at pre-build check. (Of course, if post-check also fails, upload the avatar will be aborted.)\n\nProbably this is also happening in the case of using `OnSdkBuildStart`, which is marked as a PublicAPI.\n\nAlso, this affects the display of performance ranks ( https://feedback.vrchat.com/sdk-bug-reports/p/theres-no-way-to-know-actual-post-preprocesscallback-avatar-performance-rank ) and the fallback avatar setting ( https://feedback.vrchat.com/avatar-30/p/i-would-like-to-be-able-to-set-a-fallback-in-vrchat-for-avatars-that-meet-the-av ).",
@@ -54,11 +50,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/657bff6b3fdfe9a63d4ed7b4/1403737051.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 48,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-15T07:25:31.611Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "[FEEDBACK] Please provide way for Official Control Panel to avoid pre-check",
   "trendingScore": 2951.419453376323,
   "updatedBy": null,

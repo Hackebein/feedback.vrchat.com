@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "645bfe783bff770908eb4637",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-12T23:08:42.325100Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-05-10T20:28:40.172Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Lens flares are always visible in the mirror, regardless of setting (sometimes only at certain angles), and they can be quite annoying, ***as they black out a huge portion of the mirror*** making it so you can't see through it anymore.\n\nI tried everything to even manually filter it out of the mirror in my own world, but there seems to be no way of actually excluding it  (i can only make it render through the mirror if i exclude the PickupNoEnvironment layer).",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-05-10T20:28:40.172Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "Lens Flares visible in transparent portable mirror (blinding)",
   "trendingScore": 2951.4665000429895,
   "updatedBy": null,

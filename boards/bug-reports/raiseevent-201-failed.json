@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631522e46777615ae9b8ef2e",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T01:01:08.416908Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +116,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-04T22:12:52.054Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When leaving / joining a new world, VRChat encountered an error. (Haven't reproduced it yet.)\nI was unable to open my menu. I was still able to move, but other players thought I had crashed.\n\nHere's a log snippet. Let me know if you need the full log, I saved it elsewhere.\n```\n2022.09.05 00:06:30 Log        -  [Behaviour] Destination fetching: wrld_23cb275f-bc8e-4f62-998a-b16053b1cdf6:19074~hidden(usr_4da3cfac-907f-4ea1-bfe5-f59a866f7ef0)~region(use)~nonce(52bb51c1-ac79-4950-8d11-072a1bfa52fc)\n2022.09.05 00:06:30 Log        -  [Behaviour] Fetching world information for wrld_23cb275f-bc8e-4f62-998a-b16053b1cdf6\n2022.09.05 00:06:30 Log        -  [Behaviour] Destination fetching: wrld_23cb275f-bc8e-4f62-998a-b16053b1cdf6:19074~hidden(usr_4da3cfac-907f-4ea1-bfe5-f59a866f7ef0)~region(use)~nonce(52bb51c1-ac79-4950-8d11-072a1bfa52fc)\n2022.09.05 00:06:30 Log        -  [Behaviour] Starting transition to wrld_23cb275f-bc8e-4f62-998a-b16053b1cdf6:19074~hidden(usr_4da3cfac-907f-4ea1-bfe5-f59a866f7ef0)~region(use)~nonce(52bb51c1-ac79-4950-8d11-072a1bfa52fc)\n2022.09.05 00:06:30 Log        -  [Behaviour] Successfully left room\n2022.09.05 00:06:30 Log        -  [Behaviour] Destination set: wrld_23cb275f-bc8e-4f62-998a-b16053b1cdf6:19074~hidden(usr_4da3cfac-907f-4ea1-bfe5-f59a866f7ef0)~region(use)~nonce(52bb51c1-ac79-4950-8d11-072a1bfa52fc)\n2022.09.05 00:06:30 Log        -  [Behaviour] Resetting game flow because \"Destination world set\": [SkipLogin]\n2022.09.05 00:06:30 Log        -  [Behaviour] waiting for UI Manager\n2022.09.05 00:06:30 Log        -  [Behaviour] showing disconnect reason\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Log        -  [Behaviour] showing alert\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Log        -  [Behaviour] checking for account info update\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Log        -  [Behaviour] checking terms of service\n2022.09.05 00:06:31 Log        -  [Behaviour] TOS current version: 8, accepted: 8\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Log        -  [Behaviour] set connect error state\n2022.09.05 00:06:31 Log        -  [Behaviour] checking for youtube-dl updates\n2022.09.05 00:06:31 Log        -  [Behaviour] setup crash logging\n2022.09.05 00:06:31 Log        -  [Behaviour] show first time settings\n2022.09.05 00:06:31 Log        -  [Behaviour] wait for auth token\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Log        -  [Behaviour] launching in normal manner\n2022.09.05 00:06:31 Log        -  [Behaviour] entering main loop\n2022.09.05 00:06:31 Log        -  [Behaviour] Beginning room transition\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\n2022.09.05 00:06:31 Log        -  [Behaviour] Refreshing RemoteConfig\n2022.09.05 00:06:31 Warning    -  RaiseEvent(210) failed. Your event is not being sent! Check if your are in a Room\nThe 'RaiseEvent(210) failed' errors then repeats every frame.\n```",
   "error": null,
@@ -137,11 +134,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-07-16T21:45:14.449Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "RaiseEvent (201) failed",
   "trendingScore": 2951.376256140873,
   "urlName": "raiseevent-201-failed",

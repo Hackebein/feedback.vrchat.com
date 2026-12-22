@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ff0aff31afe7336d4ee1fe5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:56:29.431369Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -529,6 +525,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-02T17:40:03.936Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Checking VRCPlayerApi.IsUserInVR for the local player (Networking.LocalPlayer) does not return true if they are in VR when called too early in the program's lifetime (such as from within the Start event).",
   "error": null,
@@ -547,11 +544,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ff0aff31afe7336d4ee1fe5/1537602668.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 70,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-04-15T02:08:13.566Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "VRCPlayerApi.IsUserInVR for the local player is not returned correctly when called too early.",
   "trendingScore": 2951.579417045304,
   "urlName": "vrcplayerapiisuserinvr-for-the-local-player-is-not-returned-correctly-when-calle",

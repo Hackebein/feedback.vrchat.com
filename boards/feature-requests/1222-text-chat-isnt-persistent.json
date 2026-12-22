@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "62f7e4c53ad44e449d5d7974",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.quick-menu",
-    "social.instances"
-  ],
   "aiTaggedAt": "2026-06-10T15:38:52.572685Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -381,6 +376,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-13T17:52:05.307Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The current implementation of text chat lacks any kind of persistence. Combined with the restrictions on it, it is difficult to use in a conversation. \nTL;DR: Either implement a chat log like an MMO, or make the text buffer something that stays around indefinitely. Doing it this way is the worst of both systems.\nThe OSC-based text chat systems that have been developed to this point have a neat quirk - they are essentially a block of values which correspond to a tileset. All updates are just changing the state of the values, and all updates have the same priority. There's no permanence because it's just a state or configuration of the underlying system, but that's okay because the source controls what's in the buffer. Given that avatar parameters sync fast, you can type quickly and respond to people in a conversation as fast or as slow as you want. \nA traditional text chat system, on the other hand, is something you submit messages to, and the messages are relayed to other people. Messages are appended to their logs and can't be edited. However, because of the visible logs, you can always see what someone has said in your presence and any corrections they follow it up with. \nThis system takes the worst aspects of both systems and combines them with new problems. \nUsers submit messages to a text buffer which is heavily rate limited (so it can't be updated often) and has no history (so following what's been said is difficult to impossible). \nThe default settings limit to friends only and have a long timeout when an arbitrarily chosen message rate is reached. The rate picked is so low a typical conversation overflows it. It is possible for people to be talked to and not realise it, or miss messages and never know.\nOn top of that, the way messages appear depends on the receiver rather than the sender's settings.\nOther platforms like cluster implement a conventional text chat system on top of their bubbles which appends the messages to a log. Generally speaking, text chat has been implemented in games and online services fine for the past 20 years. It would be a good idea to either study their best practises, or make a proper attempt to refine the new systems the community has created.",
   "error": null,
@@ -399,14 +395,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62f7e4c53ad44e449d5d7974/595835315.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62f7e4c53ad44e449d5d7974/88776353.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 48,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-09-20T20:56:23.253Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.quick-menu",
+    "social.instances"
+  ],
   "title": "[1222] Text chat isn't persistent.",
   "trendingScore": 2951.5179362979497,
   "urlName": "1222-text-chat-isnt-persistent",

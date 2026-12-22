@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6263d7b32899fa5285c50ae9",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.expressions",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T17:52:27.299152Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -250,6 +245,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-23T10:40:51.756Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It would be useful to be able to switch avatars triggered by Expression Menu or Contacts.\nI think this is more beneficial now since the IK-Beta has been updated to save the calibration when switching avatars.\nThis allows players to switch avatars in their own unique way without having to open the menu.\nSpecifically, like the \"Avatar Parameter Driver\" available in Animator, this could be accomplished by adding a new Behavior that allows the player to switch avatars by specifying their avatar's Blueprint ID.\nIt would be good to check the ID at the time of Build so that only public avatars and private avatars uploaded by the user can be specified.\nThis idea was conceived when I saw that some people wanted to make each avatar as light as possible.\nConsidering the combination of accessories, outfits, etc., it is inevitable that a single avatar will contain many components and a large amount of data. This is probably why some avatars are really \"heavy\".\nConversely, giving this up would allow to create multiple patterns of avatars with lighter data. I think the people I mentioned above are doing this.\nBut even in such a case, switching avatars is still a bit of a hassle. Even if you can switch avatars via Wing.\nThis suggestion is also intended to present an additional option for those who have such problems.\nJP:\nExpression MenuやContactsをトリガーとしてアバターを切り替えることが出来ると便利だと思いました。\nこれは、IK-Betaにてアバターを切り替えてもキャリブレーションが維持される様になったことでより大きなメリットを持つようになったと思います。\nこれにより、プレイヤーはメニューを開かずに、自身のユニークな方法でアバターを切り替える事が出来ます。\n具体的には、Animatorで利用出来る\"Avatar Parameter Driver\"のように、アバターのBlueprint IDを指定することでアバターを切り替えることが出来る新たなBehaviorを追加することで実現可能だと考えます。\npublicアバターと自身がアップロードしたprivateアバターのみを指定出来るよう、Build時にIDを確認するのが良いと思います。\nこの案は、1つ1つのアバターを出来るだけ軽量化したい人々が居るのを見て発案しました。\nアクセサリーや衣装などの組み合わせを考えれば、1つのアバターに多くの要素が含まれ、データ量が大きくなることは避けられません。\nこれが、一部のアバターが\"重い\"理由でしょう。\n逆に言えば、これを諦めることで、軽量化された複数パターンのアバターを作成出来ることになります。先程の人々はこれをしているのだろうと思います。\nしかしそのような場合でも、現状ではアバターの切り替えが少し手間になってしまいます。Wingでアバターを切り替えられるとしてもです。\nこの提案は、そのような悩みを持つ人にさらなる選択肢を提示するためのものでもあります。",
   "error": null,
@@ -268,11 +264,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6263d7b32899fa5285c50ae9/1718256226.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 43,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-07-13T20:51:23.180Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.expressions",
+    "avatars.upload-performance"
+  ],
   "title": "Switching avatar using ExMenu and/or Contacts",
   "trendingScore": 2951.4500106679893,
   "urlName": "switching-avatar-using-exmenu-andor-contacts",

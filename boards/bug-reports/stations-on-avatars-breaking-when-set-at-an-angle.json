@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "649e9f4fe135f5332bf87ca8",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-13T01:42:40.770269Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-30T09:24:31.921Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The angle that an avatar station is rotated affects whether VR tracking ends up lining up with the animation.\n\nSitting in an avatar station sometimes sends avatars peoples' view points in all directions when tracking returns. I've discovered that this is affected primarily on the angle the station object is upon entering a station. Y rotations are not affected while Z and X rotations consistently break when set at non zero angles. It seems the when tracking is restored the angles aren't applying properly.\n\nTo reproduce:\n\n1. Create an avatar station at any angle X or Z\n\n2. Have another user in VR sit at the station\n\n3. Observe their new pretzel form\n\nThis has been reproducible using the avatar with ID:\n\navtr_8805f410-c141-4da1-848c-bd2d24e98226\n\nUnity package of this can be provided upon request.",
@@ -51,14 +47,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/649e9f4fe135f5332bf87ca8/71073453.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/649e9f4fe135f5332bf87ca8/1915751463.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-06-30T09:24:31.921Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics",
+    "avatars.fbt"
+  ],
   "title": "Stations On Avatars Breaking when set at an angle",
   "trendingScore": 2951.4590175231483,
   "updatedBy": null,

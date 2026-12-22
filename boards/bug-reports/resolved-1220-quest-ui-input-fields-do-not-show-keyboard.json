@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "62f32f3df3715546c0da37d7",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "loc.in-world",
-    "platforms.standalone-vr.quest",
-    "client.chatbox"
-  ],
   "aiTaggedAt": "2026-06-13T01:11:03.266310Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-10T04:08:29.836Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Previous to this beta, a bug existed with the VRC URL Input Field which prevented Quest users from accessing it in game. **However**, the standard UI Input Field was still functional, and provided use for other misc. text inputs throughout the game.\n\n**Within release 1220, this is now reversed.** VRC URL Input Fields successfully activate on-screen keys, **but the built in UI Input Fields fail to activate the keyboard.**",
   "error": null,
@@ -53,11 +48,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-10T04:08:29.837Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "loc.in-world",
+    "platforms.standalone-vr.quest",
+    "client.chatbox"
+  ],
   "title": "[RESOLVED] [1220] [Quest] UI Input Fields do not show keyboard",
   "trendingScore": 2951.5477982556217,
   "updatedBy": null,

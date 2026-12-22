@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "676546dc92dd14a520c658dc",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance",
-    "worlds.content-gating",
-    "account.age-verification"
-  ],
   "aiTaggedAt": "2026-06-13T12:38:59.429390Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-12-20T10:28:44.081Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Players who's avatars are hidden by content gating currently are displayed as grey robots, they should instead use the fallback system so long as the user's fallback itself passes the content gate. I think this would be a pretty important change when the content gating and age verification systems are connected, since instances of avatars being hidden by age gating will likely become the most common type of avatars npt being shown.",
@@ -55,11 +50,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/676546dc92dd14a520c658dc/1929153182.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-12-20T10:28:44.081Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance",
+    "worlds.content-gating",
+    "account.age-verification"
+  ],
   "title": "Content gated avatars should be replaced by fallback",
   "trendingScore": 2951.3249034771825,
   "updatedBy": null,

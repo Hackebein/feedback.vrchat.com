@@ -1,9 +1,5 @@
 {
   "_id": "699f33232308826deb788cdf",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T22:48:50.220171Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-25T17:36:35.679Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In Udon, the InputUse and InputGrab events are sent by Use and Grab inputs, and pass several parameters to Udon programs, including HandType (whether it's the left/right hand). On gamepads, Use and Grab are combined, and both gamepad triggers can be pressed to use them.\n\nThe problem: Both the Left & Right triggers register as HandType.RIGHT, meaning that no distinction can be made between the Left and Right triggers in Udon for gamepad controls, which currently limits our possible control schemes for worlds.\n\nFor example, I'm making a movement-heavy world inspired by a freerunning game where the left trigger is jump, and the right trigger activates special abilities. Left trigger was chosen because it allows the player to continuously use both analog sticks to keep moving, without having to lift their thumb off the right stick to jump.\n\nI'm currently unable to distinguish between these two triggers, leading to a more interrupted experience on mobile devices and desktop when using a gamepad, since moving and jumping are often required simultaneously.\n\nThis appears to be a bug, as each trigger is only ever pressed with its corresponding hand, yet both register as Right. If there is a better VRChat-friendly way of distinguishing the two triggers from each other, then it has eluded my testing.",
@@ -151,11 +148,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/699f33232308826deb788cdf/1653149196.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-02-26T15:46:57.228Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "InputUse & InputGrab Events have incorrect HandType for Gamepad Triggers",
   "trendingScore": 2951.213526191093,
   "updatedBy": null,
@@ -252,7 +254,7 @@
       "alias": "Empty Barracuda",
       "aliasID": "65c2a2bced6eefce4c7aea88",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/2155e19bce116a0de0384562f48f71ca.png",
+      "avatarURL": "https://canny-assets.io/images/db9a3055f90cd088c11f22f1b42f86ad.png",
       "companies": [],
       "name": "Beanthusiast",
       "urlName": null,

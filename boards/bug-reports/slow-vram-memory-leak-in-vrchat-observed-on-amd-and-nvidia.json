@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "682bccd29c5d9b5e7f4d9f29",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T01:31:00.395352Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -82,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-20T00:29:06.144Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Start VRChat in VR\n\n2. Play in the same instance for 1-2 hours. If the instance is more populated it may occur faster.\n\n3. Observe almost 1GB higher average VRAM usage.\n\nI know that AMD specifically has an issue with VRAM usage when using Smooth Motion at this time. I have Smooth Motion disabled. I am using a Pimax Crystal Light VR headset. I still seem to observe a VRAM memory leak that takes about an hour or two to take up almost an entire 1GB of VRAM that should otherwise be free. Rejoining or moving instances doesn't seem to free up this VRAM, only restarting VRChat. I have talked to several people and some are observing this on nVidia cards and other VR headsets as well. I believe this is a separate issue from the known AMD driver issue.\n\nMy current hardware configuration:\n\nAMD Ryzen 9 5950x\n\nRadeon RX 6800 XT 16GB\n\n2TB NVME\n\nVR: Pimax Crystal Light (Pimax 1.39.1 software), in Lighthouse mode.\n\nSteamVR: 2.9.6 (2.10 currently has an issue with Pimax VR not starting in VRChat at all).\n\nI know I have several different things that could all be causing problems, but I am hearing about this slow VRAM memory leak in VRChat from several people. I do not see this in other VR games when disabling Smooth Motion.\n\nCurrent work around: Restart VRChat entirely every few hours to free up VRAM.",
@@ -98,14 +94,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/682bccd29c5d9b5e7f4d9f29/629695196.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/682bccd29c5d9b5e7f4d9f29/811356424.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-05-23T14:33:20.544Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.settings"
+  ],
   "title": "Slow VRAM memory leak in VRChat observed on AMD and nVidia.",
   "trendingScore": 2951.28832713459,
   "updatedBy": null,

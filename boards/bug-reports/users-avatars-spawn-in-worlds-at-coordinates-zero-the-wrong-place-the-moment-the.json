@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5f023115704332659edb8a9e",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T02:38:44.389012Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -84,7 +79,7 @@
         "alias": "Flame Swan",
         "aliasID": "65c2913aed6eefce4ce43005",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+        "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
         "created": "2018-09-23T08:08:19.901Z",
         "name": "100の人",
         "serviceAccount": false,
@@ -261,6 +256,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-05T19:59:17.325Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since the last big update users avatars (not their viewpoint though) spawn first at x y z 0,0,0 while their avatars are loading in for the first time. After they have loaded in, their avatars jump back to the right place. In some cases this can be very annoying, because they are not where they are supposed to be, for example in front of a stage or in the middle of a room because it was built around the zero coordinates of the world.",
   "error": null,
@@ -279,11 +275,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f023115704332659edb8a9e/250402275.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 28,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-01-25T20:25:18.223Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "avatars.upload-performance"
+  ],
   "title": "Users avatars spawn in worlds at coordinates zero / the wrong place the moment they are loading",
   "trendingScore": 2951.412800914352,
   "urlName": "users-avatars-spawn-in-worlds-at-coordinates-zero-the-wrong-place-the-moment-the",

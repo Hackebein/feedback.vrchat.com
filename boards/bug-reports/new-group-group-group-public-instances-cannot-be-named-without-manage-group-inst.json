@@ -1,10 +1,5 @@
 {
   "_id": "68d9f47dc1542103d1d27e09",
-  "aiCategories": [
-    "loc.in-world",
-    "groups.instances",
-    "groups.roles"
-  ],
   "aiTaggedAt": "2026-06-12T23:53:23.674276Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -156,6 +151,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-29T02:52:45.652Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "A new instance should not be considered to be renamed before it is ever joined.\n\nA new Group/Group+ instance being created for the first time is unable to be named using the VRC+ exclusive naming system, as the instance is considered to be \"renamed\" at that point (see \"Instance rename failed\" in the screenshot.\n\nThis means that my group members are unable to create new named instances (despite subscribing to present a named lobby) without being able to also close ***any*** group instance.\n\nThis is the only relevant permission, which affects all instance types for that group:\n\nManage Group Instances\n\nAllows role to rename or close a group instance.",
@@ -174,14 +170,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68d9f47dc1542103d1d27e09/2030190592.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68d9f47dc1542103d1d27e09/497896620.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-10-10T00:00:08.429Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "groups.instances",
+    "groups.roles"
+  ],
   "title": "New Group/Group+/Group Public instances cannot be named without \"Manage Group Instances\" permission.",
   "trendingScore": 2951.252847304894,
   "updatedBy": null,

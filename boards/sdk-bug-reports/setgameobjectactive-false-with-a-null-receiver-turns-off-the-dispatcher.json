@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c1b3661cc5b193d72736020",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T13:08:02.319504Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-20T06:27:45.242Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "SetGameObjectActive False with a null receiver (None) turns off the dispatcher causing the instance to break. Disabled dispatcher stops you from sending any broadcasts, making everything local. If the master has the dispatcher disabled, all other players who join will then be stuck in a black screen unable to do anything except quit.",
   "error": null,
@@ -91,11 +88,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 13,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-12-20T06:27:45.243Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "SetGameObjectActive False with a null receiver turns off the dispatcher",
   "trendingScore": 2951.7136982754632,
   "urlName": "setgameobjectactive-false-with-a-null-receiver-turns-off-the-dispatcher",

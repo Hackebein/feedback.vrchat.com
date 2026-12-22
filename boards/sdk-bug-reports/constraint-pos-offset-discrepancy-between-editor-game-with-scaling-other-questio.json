@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64ce3700353aab0990c3221f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T19:36:23.157951Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-05T11:48:16.693Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Regarding patch 2023.2.4p1, the changelog notes \"Fixed translation offsets for position constraints not scaling correctly\"\n\nTranslation offsets for position constraints not scaling correctly don’t normally scale as these are world space offsets.\n\nVRC must then have logic to specifically scale these values in addition to the normal scaling.\n\nThis now means that the behaviour seen in the unity editor, and in VRC is different.\n\nWhile the behaviour that VRC does is what someone unfamiliar with this this quirk would expect, the difference in behaviour between editor and ingame is not.\n\nI’ll note that this difference in behaviour is also not documented in the avatar scaling docs linked in the dev update.\n\nWill tools like AV3Emulator need to emulate the logic vrc has added for constraints?\n\nDoes this fix also effect parent constraints?, the patch note only mentions position constraints\n\nWill VRC implement scaling of other components that don’t normally scale, such as audio, lights or particle systems (of which the default setting won’t scale)?",
@@ -51,14 +47,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64ce3700353aab0990c3221f/1836100544.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64ce3700353aab0990c3221f/346286740.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-05T11:48:16.693Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.dynamics"
+  ],
   "title": "Constraint pos offset discrepancy between editor & game with scaling + other questions",
   "trendingScore": 2951.4476915525793,
   "updatedBy": null,

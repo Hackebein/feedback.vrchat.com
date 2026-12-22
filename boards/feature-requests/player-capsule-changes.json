@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6189d8ee3d4aca5dc98b2015",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-15T21:07:38.094379Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-11-09T02:11:58.703Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The Player capsule was designed arbitrarily when it was implemented. This has created a limit in what content creators can do in choice of map design. Forcing an arbitrary standard that has pained map creators for years.\nI suggest adjusting the collider height to the player head position now and offset it upwards by 8% of the total camera height\nThis way the capsule collider for maps can be used to stop big avatars, and enable crouching in gameplay use, of course map creators can choose to keep the avatar height standard for their game's for \"fair play\" but you can also alter player player speed and health depending on this height \nThis could be used to fix the quest collider being off center, the collider width size discrepancy with local and networked capsule",
   "error": null,
@@ -96,11 +93,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6189d8ee3d4aca5dc98b2015/1440800688.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-11-09T02:11:58.703Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.layers"
+  ],
   "title": "Player Capsule Changes",
   "trendingScore": 2951.5978405952383,
   "urlName": "player-capsule-changes",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65f9131ac088b7ae04b4630b",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T14:49:47.553197Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1590,6 +1586,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-19T04:22:50.337Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When a texture is compressed using crunch compression, the new estimated memory usage field in the avatar stats shows the crunched size, not the actual size in memory after crunch decompression. This is not ideal, as it will encourage users to juice these numbers by crunch-compressing textures, when this doesn't actually help memory usage, and makes load hitching worse.\n\nAs a concrete example, this avatar shows a texture memory of 10.67 MB, but an estimates memory usage of 0.48 MB. The avatar contains a single 4k all-white texture that has been crunch-compressed. https://vrchat.com/home/avatar/avtr_ef3447a0-5fea-4a7d-aa5d-d4d9a75aeb74",
@@ -1606,14 +1603,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f9131ac088b7ae04b4630b/615797738.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65f9131ac088b7ae04b4630b/1447706046.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 76,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-03-27T19:02:03.950Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.upload-performance"
+  ],
   "title": "[1431] Estimated memory usage appears to show pre-crunch-decompression size",
   "trendingScore": 2951.203672304669,
   "updatedBy": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64c179a0556e9c099023ef96",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T15:53:49.087793Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-07-26T19:53:04.150Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nIn the latest open beta \"SetManualAvatarScalingAllowed(true)\" was changed to no longer set a player back to their preference height which is great!  \n\nHowever, there is one problem with that, there is no way to set a player back to their preference height. Which is something worlds might want to do if a player is e.g. outside of an area where the world would like to take control about it.  \n\nIn my AudioShrink world I have something called \"Safe Zones\", in these zones I would for example like to set the player back to their preference height.  \n\n(Preference Height being the height that they chose with the Height Slider)\n\n# Suggestion:\n\nThere are multiple way on how this functionality could be added back:\n\n1. Add a \"SetAvatarEyeHeithToPreferenceHeight\" method, this could be used to well, set the player back to their preference height.\n\n2. Add a GetAvatarPreferenceHeight(VRCPlayerAPI playerApi, float preferenceHeight) method, this could be used to get the players preference height which in return could be used to set the player to it.\n\nAdding either (or even both) would be great! As it would allow us give the player back their original height after we are done with what ever we did with them before though Udon.",
@@ -52,11 +49,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-07-26T19:53:04.150Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[1318] Add a \"SetAvatarEyeHeithToPreferenceHeight\" or \"GetAvatarPreferenceHeight\" method",
   "trendingScore": 2951.4500129050925,
   "updatedBy": null,

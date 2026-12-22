@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "647444f194dd5b0901dc8509",
-  "aiCategories": [
-    "loc.website",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-10T20:46:15.998329Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-05-29T06:23:45.590Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Problem:\n\nThe new report system is not as instant as the old report system.\n\nCurrent process:\n\nIt takes you to a support page, where you have to fill in the information manually, which can take potentially up to ten minutes.\n\nHow to improve:\n\n-When you click on a profile to report, the Moderation Report ticket should already be selected.\n\n-Your VRChat email and username should autofill, since you're already signed into your account.\n\n-It should also autofill the username or the user ID of the person you're reporting.\n\n-If VRChat can open up the folder to your player logs via the Debug settings page, VRChat should automatically collect them and submit them in the report ticket.\n\nSimply put, the only things that should be manually input are the subject, a brief description or body of why you're reporting the user, and optionally, video or screenshot evidence.",
@@ -139,14 +136,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/647444f194dd5b0901dc8509/1926702916.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/647444f194dd5b0901dc8509/61496472.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-05-29T06:23:45.590Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "moderation.safety-system"
+  ],
   "title": "Autofill information on Moderation Report ticket",
   "trendingScore": 2951.2626242757938,
   "updatedBy": "600bb08cb76d6f78b108fb38",

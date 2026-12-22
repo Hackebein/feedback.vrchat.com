@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65d6eaa52c5e5807e929158a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-12-15T08:26:06.975285Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -222,6 +218,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-02-22T06:33:09.910Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Disabling 'Eyes & Eyelids' in the Animator Tracking Control component can leave an avatar stuck partway through a blink (due to the simple movement-pausing method of the component), which causes jank and clipping issues when mixed with expressions that affect the eyes.\n\nNow, since the automated eye tracking/blinking is calculated entirely locally from my understanding, this would mean each remote client is essentially its own dice roll for whether or not the eyelids are broken for anyone anywhere in an instance after entering a synced expression that involves disabling eye movement/blinking (provided your avatar is visible to them). The more users in a lobby, the higher the chance your avatar is currently broken for *someone*.\n\nAdditionally, there should be a minimum delay before the first blink after re-enabling 'Eye & Eyelids' to allow for an expression to be exited before blend shape stacking can occur.",
@@ -241,11 +238,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65d6eaa52c5e5807e929158a/1512390683.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-03-04T15:09:06.807Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.tracking"
+  ],
   "title": "[BUG] Animator Tracking Control: avatars can get stuck mid-blink",
   "trendingScore": 2971.6898140392486,
   "updatedBy": null,

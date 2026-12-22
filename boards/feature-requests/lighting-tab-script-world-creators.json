@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c3d5716f328106c82678d8a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-14T15:01:25.002848Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-01-15T03:44:22.289Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "So... we are missing the last piece of the puzzle in day and night cycle for maps, Ambient Light has been an hinder for many, and using realtime skybox is usually not an option as it creates a whole lot of extra work and you may not want to use that specific Skybox for the environment light effect you want to create.\n\nAnd as we are missing the ability to Edit the Lighting Tab in Unity we are in need of going the script way, so i added Example (GIF) and the reference script (Picture 1) that is running with a animation showing it should be possible to add ingame as realtime animating lighting settings.\n\nSo our request is for VRChat to create a basic script for us to use, this so we can use the whitelisted asset for control over the lighting Tab via Animations.\n\nThere may be more settings and parameters from the Lighting Tab that could be of interest adding to this Script, i hope the comments can pinpoint them out. :)\n\nIl add a reference to Unity Documents also:\nhttps://docs.unity3d.com/2017.4/Documentation/ScriptReference/RenderSettings-ambientLight.html",
   "error": null,
@@ -92,14 +89,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c3d5716f328106c82678d8a/943413725.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5c3d5716f328106c82678d8a/161597065.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 35,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-01-15T03:44:22.290Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "Lighting Tab Script - World Creators",
   "trendingScore": 2951.7110631630294,
   "urlName": "lighting-tab-script-world-creators",

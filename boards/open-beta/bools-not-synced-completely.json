@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "627e6bebe7b8370b7fde64a1",
-  "aiCategories": [
-    "loc.pc-client",
-    "open-beta",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-14T07:34:49.385393Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -618,6 +613,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-13T14:32:11.401Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I use GTAvaCrypt for shader encryption. This uses 32 bool parameters as key, as you can see in image #1. This 32 bools has to be synced completely, so the other players will see an fully decrypted avatar.\nNon beta/ik-beta (1194.9): As you can see on image #2, all looks normal. On left side, it's my view with an encrypted Merino (tall). On the right side, it's a friends view (Mini-Mint). All looks good when Mint looks at Merino. Merino is fully decrypted for both.\nOpen beta (1197): On the image #3, the result looks good on the left side view for me. But on the right friends side, the mesh on Merino looks broken (decryption partially fails).\nIn the image #4, custom animations are disabled on the right friends view. This is, how it looks, when nothing will be decrypted (looks like expected). \nConclusion:\nI don't know, whats exactly wrong. But it seems, like the most bools will be synced, but not all (because of the difference between image #3 and #4). Maybe there is a bug for bool syncing?\nBTW: I use the latest SDK (VRCSDK3-AVATAR-2022.05.12.23.07_Public).",
   "error": null,
@@ -640,11 +636,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 19,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-05-18T22:20:39.119Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "open-beta",
+    "avatars.expressions"
+  ],
   "title": "Bools not synced completely?",
   "trendingScore": 2951.571719540344,
   "urlName": "bools-not-synced-completely",

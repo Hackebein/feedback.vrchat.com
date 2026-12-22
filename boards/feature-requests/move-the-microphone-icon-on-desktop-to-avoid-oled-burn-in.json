@@ -1,9 +1,5 @@
 {
   "_id": "692d0bf2d34e623e69a0fd0c",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop"
-  ],
   "aiTaggedAt": "2026-06-13T21:35:32.587866Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-12-01T03:30:58.936Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "So, if a piece of a UI stays statically in a single place, it has potential for burn-in on OLED displays. On desktop, it would make sense to either move the microphone icon randomly each relaunch or hide it completely when unused (for example the same status for 20+ seconds).",
@@ -97,11 +94,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-12-01T03:30:58.936Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop"
+  ],
   "title": "Move the microphone icon on Desktop to avoid OLED burn-in.",
   "trendingScore": 2951.237734751984,
   "updatedBy": null,

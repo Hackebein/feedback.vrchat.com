@@ -1,14 +1,6 @@
 {
   "__v": 0,
   "_id": "6740705d5e0ec061baefae8d",
-  "aiCategories": [
-    "loc.pc-client",
-    "loc.standalone-vr",
-    "loc.loading-screen",
-    "platforms.pc.steam",
-    "platforms.standalone-vr.quest",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-12T22:22:03.223444Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -38,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-11-22T11:51:57.400Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "CPU usage very high when loading worlds and Connecting/Initializing world messages displayed.\n\nAt these moments tracking not working well on Oculus Rift CV1 and opening overlay might freeze. Also SteamVR chaperone floor grid becames visible. Same behaviour on Quest Pro (SteamVR PCVR) via Steam Link.\n\nOn latest SteamVR Beta 2.9.2 it became more apparent since instead of chaperone grid it now displays black background.\n\nSeems like infinite loop running somewhere in code at these moments and not yeilding properly.\n\nThis issue not related to current build and was observed for a while, at least starting from EAC and maybe even before that.",
@@ -54,14 +47,23 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6740705d5e0ec061baefae8d/1871929867.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6740705d5e0ec061baefae8d/1738425761.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-11-22T11:51:57.400Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "loc.standalone-vr",
+    "loc.loading-screen",
+    "platforms.pc.steam",
+    "platforms.standalone-vr.quest",
+    "client.settings"
+  ],
   "title": "High CPU usage when loading worlds",
   "trendingScore": 2951.334537412368,
   "updatedBy": null,

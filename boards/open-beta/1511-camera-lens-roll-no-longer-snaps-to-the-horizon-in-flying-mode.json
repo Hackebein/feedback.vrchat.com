@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66ebde2c2efdbe54032b332b",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T20:17:29.307680Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -338,6 +334,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-19T08:17:48.480Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In previous versions, turning on flying mode would lock the roll of the camera lens to the horizon. In the latest beta, the lens now rolls to match how you're holding the camera. This makes it very difficult to take level photos/videos\n\nEnabling the auto-level behavior helps, but that locks the pitch as well as the roll. I still want to be able to pitch the camera up and down, just not have it roll to the side.\n\nThis could be fixed by either restoring the old roll-snapping of flying mode (maybe in 90° increments so it works with portrait orientation), or changing the auto-level behavior to only lock roll instead of locking roll and pitch.",
@@ -356,14 +353,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66ebde2c2efdbe54032b332b/163278364.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66ebde2c2efdbe54032b332b/181778704.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 22,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-09-24T20:47:32.298Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "[1511] Camera lens roll no longer snaps to the horizon in flying mode",
   "trendingScore": 2951.350224589947,
   "updatedBy": null,

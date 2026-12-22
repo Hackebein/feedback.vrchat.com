@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "5d65c07a075f2b6001b83c0f",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "platforms.cross-platform",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-11T00:32:05.166832Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -118,6 +112,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-08-27T23:44:58.207Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Whenever I get disconnected due to timeout and I try rejoining the same instance I was booted from the game softlocks either by not loading past 100% or by staying on a black screen for a long time. Internet connection is fine. Possible issue with Photon?\nI live in Germany.\nHappens on both 2019.3.1p1 and 2019.3.1p2 (build numbers 842 and 845 respectively)",
   "error": null,
@@ -135,11 +130,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 7,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2019-08-27T23:44:58.207Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "platforms.cross-platform",
+    "client"
+  ],
   "title": "Game softlocks when trying to rejoin the same instance after getting disconnected for timeout",
   "trendingScore": 2951.690991188823,
   "urlName": "game-softlocks-when-trying-to-rejoin-the-same-instance-after-getting-disconnecte",

@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "653cb418dd3011b600b6aed2",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.main-menu",
-    "loc.quick-menu",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-12T22:12:50.226327Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -313,6 +307,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-28T07:11:20.429Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Since the newest update, ive noticed a MASSIVE frame time issue when opening the UI.\n\nI have attached 2 Videos, (one with Virtual Desktop Debug and the other with SteamVR Debug), and Virtual Desktop is JUST fine, however, when looking at the SteamVR debug, it shows frame times going red like CRAZY. \n\nIf you look closely in the videos, you can even see it stutter and chop.\n\nVideo #1 https://cdn.discordapp.com/attachments/775275020268077069/1167719413550698547/7df3d669421073a825b28aac692c4130.mp4?ex=654f2673&is=653cb173&hm=ec3f292c931c975c621f9629f4afe72799f230d66c0b899d760e709ffe202af4&\n\nVideo #2 https://cdn.discordapp.com/attachments/775275020268077069/1167718961295671366/4e8fdd63e28246d85604de920a3e2c98.mp4?ex=654f2607&is=653cb107&hm=be201c782842c355eaaa8b069b38eb15e47341c7ac6a439b1181b5fa61aa9d90&\n\nCurrently, as of making this post, we have updated GPU Drivers (6900xt with LIGHT OC), Windows Updated to latest, all VRC setting are EXCATLY the same from the last update, except for turning OFF Anti-Aliasing (cause I thought for SOME reason, that was the issue), x570 Mobo with JUST updated BIOS to 4601. *and if it REALLY helps, im using the \"--disable-hw-video-decoding\" parameter when launching the game.\n\nI honestly CANT think of anything else to report. cause all other games like, Beat Saber, HLA, Pavlov. All run JUST FINE, and without the Frame Timing issue!\n\nBeat Saber is a easy to run game, and even with cranked settings its just fine, HLA is a little more intense, and I only saw issues when loading (cause HLA is on our HDD, not our SSD), and Pavlov, is. well, fine.\n\nI hope others have this issue, cause if its just me, I know the devs prob will skip over this and never fix it.",
@@ -331,11 +326,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-28T07:11:20.429Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.main-menu",
+    "loc.quick-menu",
+    "platforms.cross-platform"
+  ],
   "title": "Frame Times go WILD when Menu UI is open",
   "trendingScore": 2951.412310666336,
   "updatedBy": null,

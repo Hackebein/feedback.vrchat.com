@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "650a373e276e8a4252e09da8",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T16:30:46.560076Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -240,6 +236,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-20T00:05:18.522Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The chatbox notification sound plays at full volume upon hearing it for the first time when entering a world.\n\n**Steps to reproduce:**\n\n1. Enable chatbox notification sound\n\n2. Join a new instance\n\n3. Have someone send a chatbox message from very far away\n\n4. Have them send a second chatbox message\n\n**Actual result:**\n\nThe *first* chatbox sound will play at full volume as if next to your ear despite being far away, the *second* will play at a normal volume (Or be quiet depending on how far away they are)\n\n**Expected result:**\n\n*Both* chatbox sounds play at the appropriate volume according to the distance from the player\n\n**Notes:**\n\n- As far as I understand, this only happens the first time a message is sent from a specific user in an instance. Afterwards, any other chatbox pings from that user are played correctly. If a different user sends a message, the sound then plays incorrectly. *(EDITED)*\n\n- This has been happening for a very long time but I've listed the build number as 1347 because it's still an issue on the latest build as of writing this.",
@@ -258,11 +255,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-01-23T23:44:52.402Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "Chatbox notification sound plays at max volume regardless of distance upon first message",
   "trendingScore": 2951.413141984127,
   "updatedBy": null,

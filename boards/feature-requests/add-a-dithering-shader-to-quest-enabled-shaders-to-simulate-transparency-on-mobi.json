@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6152224d19523109580f3d5c",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.impostors"
-  ],
   "aiTaggedAt": "2026-06-10T16:20:23.095437Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -459,6 +454,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-09-27T19:58:05.757Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Dithering (or screendoor transparency) has been long-used as a cheaper mobile-friendly way to render see-through objects, because it's just rendering less of the pixels overall, in a specific pattern to fake the effect. Unlike normal transparency, it does not re-draw (or overdraw) any overlapping geometry because it's using a screenspace mapping, so if it overlaps it'll just render any pixel once, and I can't imagine it's any more expensive than the toon shader is. Here is an example video showing off what dither transparency looks like in unity: https://youtu.be/VG-Ux8RHMoA",
   "error": null,
@@ -474,14 +470,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6152224d19523109580f3d5c/1435881777.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6152224d19523109580f3d5c/1791224965.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 89,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-09-27T19:58:05.757Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.impostors"
+  ],
   "title": "Add a dithering shader to quest-enabled shaders, to simulate transparency on mobile.",
   "trendingScore": 2969.0303041080656,
   "urlName": "add-a-dithering-shader-to-quest-enabled-shaders-to-simulate-transparency-on-mobi",

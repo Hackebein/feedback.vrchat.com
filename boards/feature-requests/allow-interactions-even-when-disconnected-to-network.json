@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64e83c995a26a9d52355f35a",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T20:29:17.598812Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -132,6 +127,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-25T05:31:05.207Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Sometimes I just want to take a picture or remember who's in the world, or to remember world instance ID before I try to reconnect.\n\nWould be nice to just show a big warning for network disconnected and not limit my movement. Extremely disorienting as well. Not good for VR.",
@@ -150,11 +146,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-08-25T05:31:05.208Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera",
+    "client.controls"
+  ],
   "title": "Allow interactions even when disconnected to network",
   "trendingScore": 2951.442073753307,
   "updatedBy": null,

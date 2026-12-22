@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b4eb6699011a9385a3f1065",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-11T03:33:14.432632Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -157,6 +153,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-07-18T03:39:21.807Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When the client changes blueprint ID's for their currently equipped avatar, if the blueprint ID is private, and the avatar requesting the ID does not match the account that uploaded, please decline the request and do not change their avatar.",
   "error": null,
@@ -173,11 +170,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-07-18T03:39:21.808Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "Server side check for changing to private avatar blueprints",
   "trendingScore": 2951.7267397304895,
   "urlName": "server-side-check-for-changing-to-private-avatar-blueprints",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5be5e4b092c8756ccad1bcdb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-15T13:08:07.648607Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-11-09T19:49:04.326Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "For some time now I've been using the transform in the VRCCam to preposition the camera for Avatar uploads.  But since the latest SDK update:\n(VRCSDK-2018.11.05.17.42_Public) \nUnity no longer seems to use the transforms inputted into the VRCCam found in VRCSDK/Dependencies/VRChat/Resources/VRCCam.\n\nI'm not sure if this was intended in the latest update but it just means I have to set the position of the camera each time I upload an avatar.",
   "error": null,
@@ -95,11 +91,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-11-09T19:49:04.327Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "VRCCam no longer uses the default transform",
   "trendingScore": 2951.7171180472883,
   "urlName": "vrccam-no-longer-uses-the-default-transform",

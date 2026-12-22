@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6655168f494c408361f1fddd",
-  "aiCategories": [
-    "loc.in-world",
-    "client.chatbox",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-15T23:39:21.165049Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -251,6 +246,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-27T23:26:07.495Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "In desktop mode, VRChat keyboard close randomly (about once every two times) when clicking on the orange area of ​​the attached image.\n\nThis seems to be the same whether it's a normal InputField or a VRC_InputField.\n\nThis issue has been occurring for about a week. (Probably around the time the Japanese UI was added.)\n\nThis issue is causing problems as it means that copy and paste using the keyboard is no longer possible, so please fix this.\n\nsupplement: This phenomenon occurs in any world, but I created a demo world just in case.",
@@ -272,11 +268,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6655168f494c408361f1fddd/684578492.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 58,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-28T19:55:10.633Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.chatbox",
+    "client.controls"
+  ],
   "title": "VRChat keyboard frequently crashes when clicking",
   "trendingScore": 2951.3849536342595,
   "updatedBy": null,

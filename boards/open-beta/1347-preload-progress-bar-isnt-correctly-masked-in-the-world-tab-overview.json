@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "650b4ba1c40ad354f74229e5",
-  "aiCategories": [
-    "loc.main-menu",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T16:29:31.292476Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -85,6 +81,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-20T19:44:33.895Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nWhen starting to Preload a World you will see a little progress bar at the bottom of the World Thumbnail when looking at the World in the \"overview\" of the Worlds Tab.  \n\nThis little progress bar is not correctly being masked though, this results in you being able to see it fly to the side when switching form the Worlds Tab to a different Tab (e.g. Settings)\n\n**Reproduction Steps:**  \n\n1. Start Preloading a World in the Main Menu\n\n2. Go back to the Worlds Tab \"overview\" and find the world you are currently preloading in it  \n\n3. Now switch over to the Settings Tab\n\nIf you do this you will notice the progress bar flying out to the left side of the menu.\n\n# Expected Behavior:  \n\nThe Preload progress bar in the Worlds Tab overview should be properly masked, just like everything else in said Tab is.\n\n# Attachments:  \n\nHere is a video showcasing the issue: \n\nhttps://youtu.be/1K_cHf7eNhc",
@@ -103,11 +100,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-21T15:02:47.432Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "worlds.travel"
+  ],
   "title": "[1347] Preload progress bar isn't correctly masked in the World Tab overview",
   "trendingScore": 2951.4368499685847,
   "updatedBy": null,
@@ -171,7 +173,7 @@
       "alias": "Imaginative Sloth",
       "aliasID": "65c26df1ed6eefce4c5aac1a",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/f16451130efee67daf83223a1f3c65e7.png",
+      "avatarURL": "https://canny-assets.io/images/a9491cf24b1181b611a9bf73824ffd14.png",
       "companies": [],
       "name": "syncpulse",
       "urlName": null,
@@ -226,7 +228,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

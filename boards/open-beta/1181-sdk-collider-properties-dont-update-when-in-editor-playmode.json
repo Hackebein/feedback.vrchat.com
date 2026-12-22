@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6225b85401cae017d065f1a4",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-10T16:09:02.681111Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,6 +115,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-03-07T07:46:28.077Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The properties of the VRC Phys Bone Collider component in the SDK don't appear to have any affect when modified in the editor Playmode. \nI would expect the transforms affected by the collider to update as I changed the collider properties, but it seems to only recognize the initial values (Figure 3 and Figure 4 were screenshotted in the same editor Playmode instance after changing the Position property). \nThe figures attached only show changes in Position, but the behavior is the same no matter the change to the collider. \nThis isn't the end of the world, but it makes it significantly harder to create and test PhysBone colliders.",
   "error": null,
@@ -138,11 +135,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-03-30T20:40:42.933Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[1181] SDK Collider Properties Don't Update When In Editor Playmode",
   "trendingScore": 2951.581069955357,
   "urlName": "1181-sdk-collider-properties-dont-update-when-in-editor-playmode",

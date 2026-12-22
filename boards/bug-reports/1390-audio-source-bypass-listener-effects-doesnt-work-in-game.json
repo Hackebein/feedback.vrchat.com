@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "658fc5457d91252a51fa539b",
-  "aiCategories": [
-    "loc.in-world",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-10T14:49:07.062033Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -163,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-30T07:22:45.997Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If you have Audio Listener setup with a Reverb/Echo filter inside a world, normally you'd be able to make audio source components not be affected by enabling \"Bypass Listener Effects\". While it works perfectly fine in-editor with the Client Simulator, it completely ignores the bypass in-game.\n\nI'm mainly trying to make a \"Music\" audio source not be affected by reverb/echo while allowing other sources (including player voices) to be affected.",
@@ -182,11 +179,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/658fc5457d91252a51fa539b/2107831490.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-01-08T16:10:19.424Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "audio.voice"
+  ],
   "title": "[1390] Audio Source Bypass Listener Effects doesn't work in-game.",
   "trendingScore": 2951.4166188541667,
   "updatedBy": null,

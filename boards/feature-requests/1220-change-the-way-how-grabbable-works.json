@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "62eed1cf7abe1c44c0b1b94c",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T15:35:38.357348Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -40,7 +36,7 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
         "name": "Rozenix",
         "serviceAccount": false,
@@ -159,6 +155,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-06T20:40:47.833Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "# Issue:\nThe way `Grabbable` is implemented right now is not really that nice. A lot of people prefer the way you could move the mirror before. The current implementation will force the mirror to always look at you when you are holding it and there is no way to move / tilt it away from you.\n# Suggestion:\nChange the `Grabbable` button to a `Pickup Mode` button. Basically when Pickup Mode is enabled, it behaves like the mirror does in 1218, so just like a normal pickup. Maybe still allow to move it closer or further away with the thumbstick though.\nThis is how I and other would want to move the mirror, it allows for a more free placement of it.",
   "error": null,
@@ -176,11 +173,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2022-08-17T23:04:09.677Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "[1220] Change the way how Grabbable works",
   "trendingScore": 2951.538109457672,
   "urlName": "1220-change-the-way-how-grabbable-works",
@@ -287,7 +289,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

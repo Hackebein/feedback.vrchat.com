@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64da97500baab1096ceebd6d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-14T23:35:28.387619Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -564,6 +559,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-14T21:06:24.913Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Latest SDK versions are missing VRC Ultra setting entirely and viewport defaults to mobile, which gets in the way of work due to being unable to see PC-only features such as directional light shadows for things like depth pass (needed for water shader).\n\nSetting manually to VRC High works and play mode will run at what seems to be VRC High, but after leaving play mode, it defaults back to VRC Mobile.\n\nI've tried adding VRC Ultra manually by recteating settings from older project, but restarting Unity will delete said profile.\n\nI've tested on version 3.2.1 and 3.2.3, so I don't know exactly when this issue began, but it's there and it's easy to replicate by making a new world project.",
@@ -586,11 +582,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64da97500baab1096ceebd6d/1915128809.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 155,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-02-12T18:44:31.873Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "client.settings"
+  ],
   "title": "VRChat World SDK missing VRC Ultra quality, defaults to VRC Mobile.",
   "trendingScore": 2951.381429265873,
   "updatedBy": null,

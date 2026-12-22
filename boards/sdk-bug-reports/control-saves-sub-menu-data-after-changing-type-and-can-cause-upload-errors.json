@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64049667508fa44512486d10",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-13T19:36:23.276650Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-05T13:17:27.157Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When you set a control's type to \"Sub Menu\", select a sub menu for it, then change it back to any other control type it will remember the selected sub menu.\n\nIf the sub menu has any errors (for instance, unknown parameters) they will show up in the SDK panel even though it's not actually being used.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-03-05T13:17:27.157Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Control saves sub menu data after changing type and can cause upload errors",
   "trendingScore": 2951.4788587367725,
   "urlName": "control-saves-sub-menu-data-after-changing-type-and-can-cause-upload-errors",

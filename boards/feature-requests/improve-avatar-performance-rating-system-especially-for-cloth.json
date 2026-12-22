@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ca22dd4e939ac736b76591d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-11T15:17:03.790885Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -205,6 +201,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-04-01T15:27:16.459Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Rating should include other aspects of avatar settings, like there is rating for cloth vertices, but cloth perform completely different with 500 vertices depending on:\n- Use Gravity\n- Continuous Collision\n- Solver Frequency - ESPECIALLY this one.\n\nI can make both avatar with 500 vertices that will be lagging as hell and ones that perform better than similar ones with dynamic bones, yet both of them will get same rating.\n\nSame for some settings in dynamic bones, etc.\n\nPlease look into this, and create system for more advanced ratings, where one property can affect another one.",
   "error": null,
@@ -220,14 +217,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ca22dd4e939ac736b76591d/1390415974.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ca22dd4e939ac736b76591d/1601266362.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 224,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-07-11T22:52:53.036Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Improve avatar performance rating system, especially for cloth",
   "trendingScore": 2951.457708922729,
   "urlName": "improve-avatar-performance-rating-system-especially-for-cloth",

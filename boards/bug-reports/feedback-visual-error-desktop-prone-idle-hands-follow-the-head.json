@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5b8efb47906c2e77458bcb34",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T20:42:08.260303Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-09-04T21:38:15.472Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Introduced Build 625  (and in  2018.3.1 Open Beta), visual error with arms not respecting the prone idle animation, as arms are always following the camera. Issue as the hands always following  the head conflicts with custom idle positions that animate the body and arms in poses like \"sleeping\" and thus prevent the use of them in desktop with this new control feature for proning.\n\nSuggest making the arms  follow the prone animation at times they are not used in desktop.  \n\nSteps to duplicate:   Observe how your arms follow your head when proning in desktop. Auxiliary test, use a custom prone where the hands look best resting with the body and observe the miss-match.\n\nUntested but It is plausible the arms to head rigging may conflict these sleepy animations in VR mode as well, IF deactivating the controllers (which makes arms follow the animation) now make the arms follow the head in VR.\n\nPhoto shows desktop arms following head in prone, in a world that allows the user to mirror view upwards. One arm should be behind the head and the other behind the back.",
   "error": null,
@@ -94,11 +91,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2023-07-18T19:34:05.664Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "[Feedback] Visual error, desktop prone idle hands follow the head",
   "trendingScore": 2951.4562548627646,
   "urlName": "feedback-visual-error-desktop-prone-idle-hands-follow-the-head",

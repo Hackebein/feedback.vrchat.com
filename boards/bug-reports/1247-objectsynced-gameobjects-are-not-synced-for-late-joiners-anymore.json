@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6348ab8a5ba8d2451448fd5e",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T14:37:18.565816Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -622,6 +618,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-14T00:21:30.157Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since the latest update, I noticed that Object Synced components are not synced for late joiners anymore, but it will sync again once someone grabs the GameObject.\nTo reproduce it :\n- Place an object synced GameObject somewhere in the world (let's say from location A to location B, location A being the original spawn point)\n- Rejoin the instance (someone else needs to stay in the world)\n- After rejoining, the object synced GameObject is at the original position for the late joiner (location A), but the person in the instance still sees it at location B.",
   "error": null,
@@ -640,11 +637,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6348ab8a5ba8d2451448fd5e/1521565993.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2026-02-23T20:25:12.966Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "[1247] ObjectSynced GameObjects are not synced for late joiners anymore",
   "trendingScore": 2951.214714315476,
   "urlName": "1247-objectsynced-gameobjects-are-not-synced-for-late-joiners-anymore",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "62e5982118817744a18f41ee",
-  "aiCategories": [
-    "loc.in-world",
-    "social.friends",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-16T11:51:51.639519Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-07-30T20:44:17.642Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Losing your friends in large worlds or trying to meet up with the person you literally just joined off is one of the most frequent annoyances I experience in VRChat.\nAllowing users to ask friends to teleport to them solves this almost entirely for most worlds.\nConsiderations:\n1) Since it requires you being friends, it won't cause annoyance to general public world users and people you don't know.\n2) Most of the time, the friend you joined in the social menu would WANT you to be able to find them.\n3) Getting lost during group meetups and activites hinders the core social experience of VRChat. Users have to resort to communication outside VRC (discord or telegram). As such, the extra UI activity is always less of an intrusion than what players have to resort to now.\n4) This also safely allows players in social instances to respawn if something goes wrong, the world breaks, an avatar is annoying, or they need a break - as they can easily return to the social interaction whenever.\n5) No risk of walking in on private conversation since a confirmation is required.\n___\nThis feature is one of the most commonly utilized among power users I know, before the implementation of EAC, and is a feature that just VASTLY improves the overall social user experience in VRChat.",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-07-30T20:44:17.642Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "social.friends",
+    "worlds.travel"
+  ],
   "title": "Social > Ask to teleport to friend",
   "trendingScore": 2951.5534646742726,
   "urlName": "social-ask-to-teleport-to-friend",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6305ec0f04437e44b5c06fb3",
-  "aiCategories": [
-    "loc.main-menu",
-    "loc.hud",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-16T11:54:23.947892Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-24T09:14:55.782Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "* HUD Hidden\nIt is useful to turn off the HUD when playing the game world.\n* Mirror resolution\nIn Pimax, the mirror resolution must be infinite to be sharp.\n* Smooth camera screen\nWhen broadcasting, I have to turn it on every day...\n* Culling mode\nIn Pimax, there's an issue where the world is partially cut off in the default culling mode.\nTo solve this, I change the culling mode, and I have to press a button every time you turn on the game.\nThese settings should be set every time you restart the game.\nEvery day I turn on the game, I spend time setting it up one by one.",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-24T09:14:55.782Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "loc.hud",
+    "client.settings"
+  ],
   "title": "For permanent settings in open beta features",
   "trendingScore": 2951.5350072718256,
   "urlName": "for-permanent-settings-in-open-beta-features",

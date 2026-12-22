@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67f1809ff01b47c087d005c9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T03:09:28.719546Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -206,6 +201,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-04-05T19:12:31.776Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If we call `IVRCSdkAvatarBuilderApi.BuildAndUpload` just after changing visible avatars like changing scene or adding avatar to scene, `IVRCSdkAvatarBuilderApi.BuildAndUpload` may fails.\n\nThis is because that in BuildAndUpload VRCSDK sets blueprint id and then awaits somewhere, but control panel may resets blueprint id with console log `Loaded data for an avatar we do not own, clearing blueprint ID`, after awaiting VRCApi.GetAvatar.\n\nIf control panel reset blueprint id while `IVRCSdkAvatarBuilderApi.BuildAndUpload` is in progress, upload API call may fails.\n\nhttps://github.com/anatawa12/ContinuousAvatarUploader/issues/75",
@@ -222,14 +218,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67f1809ff01b47c087d005c9/607743058.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67f1809ff01b47c087d005c9/523801178.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-05-12T21:22:29.902Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Calling IVRCSdkAvatarBuilderApi.BuildAndUpload just after changing scene may results avatar id reset and fails to upload",
   "trendingScore": 2951.291984442791,
   "updatedBy": "5e4ca2145f9b3726b3b389e7",

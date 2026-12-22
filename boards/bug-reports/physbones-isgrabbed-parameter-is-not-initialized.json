@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "643f2a20ac596f189d7dc1be",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T00:32:07.992809Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-18T23:39:12.987Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When the IsGrabbed parameter of PhysBone is True, the parameter is not initialized when the component is deactivated.\n\nAnd even if you enable the component again, the parameter remains True and PhysBone's Grab does not work.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-18T23:39:12.987Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "PhysBone's IsGrabbed parameter is not initialized.",
   "trendingScore": 2951.4702676521165,
   "updatedBy": null,

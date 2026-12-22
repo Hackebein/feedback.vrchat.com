@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61b528cea1bfd32aae418458",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-16T19:14:30.010234Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-12-11T22:40:14.108Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version:\nSDK 2021.11.24.16.20\nDescription of the bug:\nUnity is unable to record an animation that swap material references in indexes #2 and #4 in the same animation.\nSteps to reproduce (how did you encounter the bug?):\n- Record an animation for any model with at least 5 materials.\n- Add a Material Reference property for either index 2 or 4.\n- Attempt to add a Material Reference for index 4 or 2 (depending on which you added originally)\n- Watch as all parts of model that were using the first material magically get the material for the second.\nAny extra files? (output logs, screenshots): I can send my entire project folder, upon request.\nIt appears that this is a super specific and oddball Unity bug that I'm running into where you're unable to swap materials #2 and #4 on a model, without it also swapping the other material. It appears that Unity has fixed this bug in 2021.2.0a17, but no clue when that'll be backported to the 2019 branch. Any idea what we can do to get this oddly specific bug fix to a version of Unity that we can use for VRChat, as it's making it very difficult to animate material swaps for an avatar?\nFor Reference, Bug is documented here: https://issuetracker.unity3d.com/issues/material-is-applied-to-two-slots-when-applying-material-to-a-single-slot-while-recording-animation",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-12-11T22:40:14.108Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Specific Unity Bug When Animating Material Swap",
   "trendingScore": 2951.5920418320106,
   "urlName": "specific-unity-bug-when-animating-material-swap",

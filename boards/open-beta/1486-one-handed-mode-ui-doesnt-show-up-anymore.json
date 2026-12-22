@@ -1,13 +1,6 @@
 {
   "__v": 0,
   "_id": "66b131bb68b91ff08d28496d",
-  "aiCategories": [
-    "loc.action-menu",
-    "loc.hud",
-    "client.controls",
-    "platforms.pc.steam",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-08-01T16:36:23.730375Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -271,6 +264,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-05T20:10:35.661Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The little wheel with the arrows pointing in different directions that used to show up when one-handed mode was active doesn't show up anymore. It's missing both when opening the Action Menu and when a controller disconnects/loses tracking. I'm using Index controllers and haven't been able to confirm if this occurs on others.\n\nI'm going to assume this is a bug, but in case it isn't, I'd like to see it return. It acted as a helpful indicator of if one-handed mode was active. In this latest beta I find myself not realizing I'm in one-handed mode when a controller disconnects/loses tracking until after I've already attempted to strafe and end up turning or vice versa.",
@@ -290,11 +284,19 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66b131bb68b91ff08d28496d/2108176217.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-31T19:50:31.988Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.action-menu",
+    "loc.hud",
+    "client.controls",
+    "platforms.pc.steam",
+    "open-beta"
+  ],
   "title": "[1486] One-Handed Mode UI doesn't show up anymore",
   "trendingScore": 2954.8103658101395,
   "updatedBy": null,

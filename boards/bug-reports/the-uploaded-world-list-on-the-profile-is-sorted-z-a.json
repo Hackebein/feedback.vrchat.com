@@ -1,9 +1,5 @@
 {
   "_id": "68d29ea6e9faabc68057f469",
-  "aiCategories": [
-    "loc.main-menu",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T02:07:20.208860Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -79,6 +75,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-23T13:20:38.327Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "The uploaded world list on the profile is initially sorted in Z-A order, even though the sort order is configured to \"Added Date\".\n\nHow to reproduce:\n\n1. Open Main Menu\n\n2. Go to profile\n\n3. Scroll down to the \"Uploaded Worlds\" section\n\n4. Click the \"+N\" button\n\n5. Check what the list is sorted by",
@@ -101,11 +98,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68d29ea6e9faabc68057f469/199221764.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-09-24T14:26:30.198Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "client.settings"
+  ],
   "title": "The uploaded world list on the profile is sorted Z-A",
   "trendingScore": 2951.25623573082,
   "updatedBy": "6163d2754d39c94e1e8f96dc",

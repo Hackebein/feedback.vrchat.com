@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bc538d661de9d36778fa2cf",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-14T14:55:59.301229Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-10-16T01:03:18.811Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A feature I’d like to suggest interfacing with the Trust system is the ability for VRChat to detect if your shader has Cull Off, and to flag that option on fallback shaders. \n\nI frequently use single-sided meshes when modeling to reduce poly count and create the illusion of, say, an inside of a jacket, without actually extruding the polys. This is a common optimization technique in the industry and the fact that the VRChat fallback shaders have culling on by default means any models created that rely on double sided shaders have parts that appear invisible from one side when the user that uploaded the avatar is not Trusted or a Friend.\n\nI would greatly appreciate a system that modifies the fallback shader to match the culling mode of the uploaded shader.\n\nThanks,\nCheers.",
   "error": null,
@@ -50,11 +47,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5bc538d661de9d36778fa2cf/599465174.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 37,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-10-16T01:03:18.811Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "Fallback Shaders - Backface Culling",
   "trendingScore": 2951.7208570732955,
   "urlName": "fallback-shaders-backface-culling",

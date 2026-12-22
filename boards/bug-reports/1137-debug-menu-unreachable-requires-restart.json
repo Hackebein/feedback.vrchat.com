@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "61620958af145237ca042edc",
-  "aiCategories": [
-    "loc.in-world",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T14:19:17.543642Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -184,6 +180,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-09T21:27:52.233Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The debug menu will occasionally be placed far away from the player and become unreachable. This requires a restart to fix.\nPlease make the debug menu reset to be in front of the player when toggling it.\nhttps://youtu.be/GHJOkKMAuR0",
   "error": null,
@@ -201,11 +198,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-10-09T21:27:52.233Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.settings"
+  ],
   "title": "[1137] Debug menu unreachable, requires restart.",
   "trendingScore": 2951.6038016154102,
   "urlName": "1137-debug-menu-unreachable-requires-restart",

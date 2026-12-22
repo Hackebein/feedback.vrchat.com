@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5a4d236200b43a3b0b9aeb42",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-11T09:54:07.877914Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -119,7 +115,7 @@
         "alias": "Cerulean Walrus",
         "aliasID": "65c2c188ed6eefce4c8dca22",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/41ca2a005a3748c1b23845bb678bce80.png",
+        "avatarURL": "https://canny-assets.io/images/8c0ad2fb8da4f6107d9120911096bf2b.png",
         "created": "2017-10-01T10:07:41.630Z",
         "name": "MotoFckr9k",
         "serviceAccount": false,
@@ -411,6 +407,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-01-03T18:39:30.619Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "About every minute or so my unity freezes for 6-7 seconds. \n\nProfiler snapshot:\nhttps://imgur.com/RxECFIN\n\nThis appears to be some monoio problem. \n\nThe vrc line is just computing version date for an editor gui label which could probably only be computed once and stored instead of recomputing it each OnGui call.",
   "error": null,
@@ -428,11 +425,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a4d236200b43a3b0b9aeb42/821417422.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-01-03T18:39:30.619Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Sdk control panel freezes unity occasionally.",
   "trendingScore": 2951.0226510664684,
   "urlName": "sdk-control-panel-freezes-unity-occasionally",

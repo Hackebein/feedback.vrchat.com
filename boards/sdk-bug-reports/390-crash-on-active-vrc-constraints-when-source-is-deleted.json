@@ -1,9 +1,5 @@
 {
   "_id": "68e47cc6c0b63f7a233b1693",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T09:13:10.962594Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -120,6 +116,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-07T02:36:54.609Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Reproduction steps:\n\n1. Create 2 gameobjects. Hierarchical relationship does not matter.\n\n2. Create a constraint (rotation, for example), and assign the the first object as a source for the second\n\n3. Lock the inspector to show the object with the constraint. The sources menu does not have to be expanded\n\n4. Delete the tracked object from scene view\n\n5. Unity crashes\n\nReproduction video attached",
@@ -145,14 +142,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68e47cc6c0b63f7a233b1693/2118278306.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68e47cc6c0b63f7a233b1693/1965838602.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-10-09T08:21:14.965Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[3.9.0] Crash on active VRC constraints when source is deleted",
   "trendingScore": 2951.25334702877,
   "updatedBy": null,

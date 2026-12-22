@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6052a85910d63d789b4a04b7",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:55:11.650126Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -39,6 +35,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-03-18T01:09:45.985Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It'd be useful to be able to set some arbitrary data with each player in the world, retrievable from the player's PlayerAPI object both locally and from other clients (synced):\n```\nvoid VRCPlayerAPI.setData(byte[]);\nbyte[] VRCPlayerAPI.getData();\n```\nFor example, a health bar, team association, score.\nIt's currently possible have per-player global state by having each player take ownership of an UdonBehavior with synced variables on it, but managing the ownership through players joining or leaving is pretty tricky.",
   "error": null,
@@ -57,11 +54,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6052a85910d63d789b4a04b7/761304751.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-03-18T01:09:45.985Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Set and retrieve arbitrary synced per-player data",
   "trendingScore": 2951.630880191799,
   "urlName": "set-and-retrieve-arbitrary-synced-per-player-data",

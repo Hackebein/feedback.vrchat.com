@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67ad05931ad515fad043e867",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-07-09T22:55:39.041653Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -168,6 +164,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-02-12T20:33:23.473Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Sending an absolute file path to `/dolly/Export` doesn't cause VRChat to save the JSON contents to that file. It just ignores it and saves it to the documents folder anyway.\n\nIn an ideal world, passing null or an empty string would cause it to save in the documents folder, passing a valid absolute file path would cause it to save to that file instead, and passing an invalid file path would log an error to the log file.",
@@ -187,11 +184,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ad05931ad515fad043e867/306230770.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:59:39.234Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.camera"
+  ],
   "title": "[1582] Dolly export doesn't export to other file paths",
   "trendingScore": 2951.163186220238,
   "updatedBy": null,
@@ -222,7 +224,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

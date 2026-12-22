@@ -1,11 +1,5 @@
 {
   "_id": "69c89abde973eddc175598ce",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "audio.voice",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-10T14:59:30.363344Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-03-29T03:21:33.978Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Gotta mention, this is the first time this has happened and I have absolutely no idea how to even replicate it, but I'd still like to report it in case this does happen to others too.\n\nThis happened in a club world, everything seemed to be fine, until suddenly the audio cut out. \n\nI thought my headset started acting up, but system sounds still came through, and checking my audio meters, sure enough, VRC was maxing out the meters (adjusting it made the typical DC offset-ish sound, hard to explain tbh).\n\nI did try setting the in-game master volume to zero, that didn't help and the output was still maxed out. Rejoining the world also didn't help, I also noticed that during loading the output was still maxed out for some reason. I would've thought that would stop or at least pause it but nope.\n\nOnly a full restart of the game has fixed it. \n\nI can't 100% call this a bug report as this just randomly happened for the first time ever, in a somewhat public club world setting with no avatar blocking at all, so there's a chance it could've been a malicious avatar but I'm gonna guess that's unlikely to permanently break the audio output...\n\nAlso the 3p-beta is slightly behind open-beta so maybe it is fixed there now too? I really don't know...\n\nWhat I did find is strange log entries when the audio breaking happened, around line 150174. Maybe that could be related to the audio breaking?\n\nI forgot I had the launch command in so the log file is massive, to the point where neither Gist nor Pastebin would take it. \n\nhttps://github.com/Plastermaster/vrc_logs/blob/main/output_log_2026-03-28_23-42-49.txt\n\nName: output_log_2026-03-28_23-42-49.txt\n\nSize: 18052832 bytes : 17 MiB\n\nSHA256: 56c7baca2d4dffa049f824343dd8e12fcfcd373936844bef8948d2cf4010e359",
@@ -57,11 +52,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69c89abde973eddc175598ce/235139807.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-03-29T03:21:33.978Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "audio.voice",
+    "open-beta"
+  ],
   "title": "[1802] (3p-beta) Audio breaking (with DC offset on output)",
   "trendingScore": 2951.2058674815344,
   "updatedBy": "5c704db9ec7a9a4d36d196d2",

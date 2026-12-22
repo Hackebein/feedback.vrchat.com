@@ -1,10 +1,5 @@
 {
   "_id": "69e745a07246a9cbb083eefe",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T02:53:52.004089Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-21T09:38:40.797Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I don't see a good reason for VRChat's servers to know the name of an avatar when I view avatar details of a locally built SDK Test Avatar, this is a privacy concern to me.\n\nIf the name of the SDK Test Avatar is theoretically something like \"Robot for [person's full name]\" locally for a commission before upload, that could create a compliance issue when that person's personal data may be leaked to VRChat servers involuntarily/without expectation.\n\n1. Navigate to My Avatars, then to the SDK Test Avatar category.\n\n2. Click on an avatar.\n\n3. Press \"View Avatar Details\" on your SDK Test Avatar.\n\n4. Check the logs. You'll find a HTTP request for a `local:sdk_<avatar name>` avatar.\n\n```\n\n2026.04.21 09:24:20 Error      -  [API] [150, 404, Get, -1 https://api.vrchat.cloud/api/1/avatars/local:sdk_zeropoly] Abandoning request, because - Avatar Not Found\n\n2026.04.21 09:24:20 Debug      -  [AssetBundleDownloadManager] Starting download of Avatar @ unknown MB, 0 still queued.\n\n2026.04.21 09:24:20 Debug      -  [AssetBundleDownloadManager] [103] Unpacking Avatar (SDK: zeropoly by )\n\n```\n\n```\n\n2026.04.21 09:00:55 Error      -  [API] [133, 400, Get, -1 https://api.vrchat.cloud/api/1/avatars/local:sdk_Tutorial_Avatar_Robot_v1 (1 light)] Abandoning request, because - \"malformed url\"\n\n2026.04.21 09:00:55 Error      -  \"malformed url\"\n\n2026.04.21 09:00:55 Debug      -  [AssetBundleDownloadManager] Starting download of Avatar @ unknown MB, 0 still queued.\n\n```",
@@ -66,14 +62,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69e745a07246a9cbb083eefe/1982121983.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69e745a07246a9cbb083eefe/775372203.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-04-21T09:38:40.797Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "avatars.upload-performance"
+  ],
   "title": "Viewing avatar details of a local SDK Test Avatar tries to fetch (non-existent) avatar details from the VRChat API (metadata information leak)",
   "trendingScore": 2951.197726634636,
   "updatedBy": "68098a4626271974ef4d2775",

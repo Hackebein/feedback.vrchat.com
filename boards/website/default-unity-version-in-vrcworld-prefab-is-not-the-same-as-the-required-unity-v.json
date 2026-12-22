@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "63cdef0f3ece782e00825f0a",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T00:35:04.353730Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -83,6 +79,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-01-23T02:21:03.444Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The documentation at https://docs.vrchat.com/docs/vrc_scenedescriptor says: \"Unity Version: Unity version being used, you should never need to touch this\". I think I need to touch it though. I guess I assume Unity 2019 has been used for a long time since it's 2023 now, so this seems like something that maybe slipped through the cracks a long time ago, idk whether this will effect my build if I change it.",
   "error": null,
@@ -102,11 +99,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-18T15:34:55.894Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Default Unity Version in VRCWorld prefab is not the same as the required Unity Version for SDK3",
   "trendingScore": 2951.430767609127,
   "urlName": "default-unity-version-in-vrcworld-prefab-is-not-the-same-as-the-required-unity-v",

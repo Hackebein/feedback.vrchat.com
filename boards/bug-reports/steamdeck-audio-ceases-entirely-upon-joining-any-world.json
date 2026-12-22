@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "63389f458ba87a44acfb1458",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T01:45:07.064994Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-10-01T20:12:53.070Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Pretty much the title. When I boot the game on the deck, the audio is fine. I can hear the loading sounds and music as usual.\nBut as soon as I get into a world, it just stops all audio, including voices and menu/ui sounds, _including_ steam deck system UI audio.\nI tried spawning into worlds both with (my usual) and without video players to see if it was an AVPro problem, but there was no change.\nI tried the deck on the beta stuff, again no change.\nI checked all in-game audio controls. I checked my system audio settings. I tried with a completely different system audio output device.\nNo change.\nAgain, I can hear audio just fine UNTIL I get into the world. After that, NO audio works until I close the game.",
   "error": null,
@@ -94,11 +90,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-10-01T20:12:53.071Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "audio.voice"
+  ],
   "title": "Steamdeck: audio ceases entirely upon joining any world",
   "trendingScore": 2951.5171001273147,
   "urlName": "steamdeck-audio-ceases-entirely-upon-joining-any-world",

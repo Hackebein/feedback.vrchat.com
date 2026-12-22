@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6167586503b37f0499d492ea",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T15:27:50.301807Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -122,6 +118,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-13T22:06:29.365Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A togglable option to allow avatars Eye-tracking to fixate on the lens. So for example, when I take a picture with a friend, their eyes are fixated on the camera instead of me. Since Eye tracking is local, it seemed plausible. \nAlso a \"blink\" prevention toggle could be useful to prevent users from blinking while the camera is in use, unless the player is using a gesture.",
   "error": null,
@@ -139,11 +136,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 55,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-10-13T22:08:03.744Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "[1137] Camera - Avatar Eye tracking and Blinking Toggles",
   "trendingScore": 2951.602493546627,
   "urlName": "1137-camera-avatar-eye-tracking-and-blinking-toggles",

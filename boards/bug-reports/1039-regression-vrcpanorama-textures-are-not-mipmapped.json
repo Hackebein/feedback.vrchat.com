@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6007aa1f9f683a5a8eaf39a6",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.world-building"
-  ],
   "aiTaggedAt": "2026-06-10T14:14:50.267131Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-20T03:57:19.530Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In 1039, textures loaded by VRC_Panorama no longer have mip maps (confirmed using nsight). This results in very jaggy rendering from a distance due to aliasing effects.",
   "error": null,
@@ -54,11 +50,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-01-20T03:57:19.530Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.world-building"
+  ],
   "title": "[1039 regression] VRC_Panorama textures are not mipmapped",
   "trendingScore": 2951.638784280754,
   "urlName": "1039-regression-vrcpanorama-textures-are-not-mipmapped",

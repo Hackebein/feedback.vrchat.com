@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6264f9edaf45ea52873694fa",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:17:14.327349Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -76,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-24T07:19:09.009Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "In 6 point tracking, some avatars (which worked perfectly before 11 point tracking update) have their chest pushed forward.\nThis is causing a warp around their chest and neck and making the avatars look very weird.\nI am facing this issue since the IK-beta Build 11901. (I simply didn't have a chance to try the non-live Build 11748)\nAfter carrying out some experiments I now guess this is due to the Chest Bone pointing upwards, regardless of the original (desired) rotation.\nThe images show how the Bones should be located (Unity capture) and the actual position in VRChat.\nThe Chest Bone (and perhaps the Neck Bone) is losing the desired angle and aligned vertically.\nThe very avatar I suffer this issue is made with VRoid Studio, converted through blender.\n(I saw my friends' non-VRoid avatars facing the same issue too)\nIt didn't work properly in the legacy IK, but it worked perfectly with the IK 2.0, which really delighted me.\nHowever it faces another issue here in the latest update.\nThank you.",
   "error": null,
@@ -94,14 +91,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6264f9edaf45ea52873694fa/851421055.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6264f9edaf45ea52873694fa/1387891627.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-24T07:19:09.009Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Chest Bone forcibly pointing upward in 6 point tracking",
   "trendingScore": 2951.5748200545636,
   "urlName": "chest-bone-forcibly-pointing-upward-in-6-point-tracking",

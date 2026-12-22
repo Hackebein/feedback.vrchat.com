@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f1b97835202aa785c7f3975",
-  "aiCategories": [
-    "loc.action-menu",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-10T13:48:11.253093Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -135,6 +131,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-07-25T02:22:59.531Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When holding down a button in a menu, the parameter automatically resets after about a second, even if it's still being held.\nThis prevents any animators that relied on holding the button for a duration, or to consistently change avatar states for the duration of the press.\nIn this video link, all 3 attempts at using the button are attempting to hold it down.\n(You can tell when I actually release the button based on the sound effect that plays)\nhttps://youtu.be/ye3_ffOOBVE",
   "error": null,
@@ -152,11 +149,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2020-07-25T03:10:02.614Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.action-menu",
+    "avatars.expressions"
+  ],
   "title": "[BUG] Buttons in Menus cannot be held down.",
   "trendingScore": 2951.660768414352,
   "urlName": "bug-buttons-in-menus-cannot-be-held-down",

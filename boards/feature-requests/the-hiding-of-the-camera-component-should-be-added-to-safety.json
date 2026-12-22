@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65f00ca74c9a4177d08d3352",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-13T13:36:22.635430Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-12T08:04:55.184Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Thank you for all your development work.\n\nNow, the capacity of the RenderTexture is currently not reflected in the capacity of the TextureMemory.\n\nThis also makes it easy to create a high load situation by placing multiple Camera components on the avatar.\n\nHowever, RenderTexture is variable and I think that the capacity limit is strict.\n\nSo, would it be possible to add hiding the Camera component to Safety?\n\nPlease consider this.",
@@ -53,11 +50,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-03-12T08:04:55.184Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance"
+  ],
   "title": "The hiding of the Camera component should be added to Safety.",
   "trendingScore": 2951.403735643188,
   "updatedBy": "5edbb04c74f96457af2c2e52",

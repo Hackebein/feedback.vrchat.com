@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "68261901cfcb95b8fae5464f",
-  "aiCategories": [
-    "loc.main-menu",
-    "avatars.marketplace"
-  ],
   "aiTaggedAt": "2026-06-10T15:42:34.410563Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -176,6 +172,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-15T16:40:33.660Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# TL;DR\n\nLet creators make their public Avatars listed in the Avatar Marketplace for a price of 0V/.\n\n# The Idea\n\nThe new Avatar Marketplace feature is a great addition for creators who want to sell their Avatars.\n\nBut what if a creator want to \"sell\" (but \"share\" would be a better word) for free? Let me explain:\n\nI'm an Avatar creator and I don't personally like the idea of \"selling\" an Avatar, I prefer sharing them to the community.\n\nI like the idea of having a menu where people can find, try, and select an Avatar within the VRChat menu, like this Avatar Marketplace.\n\nSo the idea is simple, let an Avatar creator share Avatars for free, meaning it's not the idea of **buying** an Avatar, but rather ability to directly select it.\n\n# Implementation\n\nOne proposition is to add a new field in the Avatar dictionary. The key would be something like \"listed\", and the value could be a boolean (True/False). And the value would be False by default.\n\nIt would only work on a \"public\" avatar, not a \"private\" avatar.\n\n- If the value is True, then the Avatar will be listed in the Marketplace **for a price of 0V/**. The buttons will be different, instead of \"buying\" the Avatar, you could just select it\n\n- If the value is False (by default), it means that the only way to get this avatar, is like today, select if from an Avatar Pedestal (or from the API), and it will not being listed in the Avatar Marketplace\n\nAlso, if this feature is being implemented inside the VRChat API, Avatar search worlds could continue existing, using now the official way to search for Avatars.\n\nMaking this feature official, could prevent unwanted exterior Avatars information database to scrap and grab Avatar information, making them deprecated.\n\n# History\n\nIt's been years that players are looking for a way to get \"public\" Avatars from a sort of a search engine.\n\nSeveral solutions has been created over years, like public databases that store VRChat avatars information and where you can access with third party applications, or from an Avatar search world for example.\n\nVRChat did not implement an \"Avatar Search\" feature inside their menu for a reason:\n\nAvatars creator want players to came in their world, in order to get them from an official Avatar Pedestal.\n\nBut let be honest, today, we have \"Avatar Search Worlds\", that are not always up to date, but they are one of the most visited worlds in VRChat, because people want to find Avatars following keywords (type, category... e.g: furry...) or from a specific author (like an author a player want to follow)\n\nAlso, some Avatar Creator are not always up to create a world just for storing Avatar Pedestals.\n\n# Inconvenient\n\nMaking an Avatar listed in the Avatar Marketplace would make the \"favorite\" list feature compromise, as it could become a way to **avoid** store an Avatar in the player favorite list as it could be easily accessible in the Avatar Marketplace.\n\n# Conclusion\n\nSo, we could make an \"listed\" option for Avatar Creator to make their \"public\" avatars listed for FREE in the Avatar Marketplace, in order to share them to the community, while \"unlisted\" \"public\" Avatars would not being listed in the Avatar Marketplace.\n\nAgain, the idea is to not have the same behavior as \"buying\" an Avatar, but rather the ability for a player to find and select and avatar for free from the Avatar Marketplace.",
@@ -192,14 +189,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68261901cfcb95b8fae5464f/1611422491.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68261901cfcb95b8fae5464f/164925895.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 44,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-05-15T16:40:33.660Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "avatars.marketplace"
+  ],
   "title": "Allow free avatars in Avatar Marketplace",
   "trendingScore": 2967.6888549998826,
   "updatedBy": null,

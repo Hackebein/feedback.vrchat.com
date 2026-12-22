@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "643dad2c1882b3090ae12433",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T15:11:48.146996Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-17T20:33:48.831Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I checked on the release version of the Quest edition. While opening the VRChat Debug menu and pressing the Quest Home button, the AFK parameter did not change from False and did not play the AFK motion. When I pressed the Home button, only hand tracking stopped working and remained fixed when the hands were lowered, but the tracking for the face orientation remained intact. In the Animator Control section of the Debug menu, it remained tracked.",
   "error": null,
@@ -98,11 +93,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/643dad2c1882b3090ae12433/1623250408.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-17T20:33:48.831Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.settings"
+  ],
   "title": "AFK parameter is not functioning properly.",
   "trendingScore": 2951.470441626984,
   "updatedBy": null,

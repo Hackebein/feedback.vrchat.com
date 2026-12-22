@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6631df27d7250abc5ba84ac9",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-13T13:48:32.073238Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -177,6 +172,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-01T06:20:23.550Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This isn't a bug report because technically it's working as intended, but I digress, I recently wrote a blog article about what video codecs work with VRChat. Trying to load anything but VP8 within the webm container gives the following errors when using the Unity Video Player:\n\nError: Unsupported video codec 'VP9' found <url>\n\nError: Unsupported video codec 'AV1' found in <url>\n\nIt's not that the system lacks the capability to play these, using AVPro or remuxing it into mp4 makes it play fine.\n\nThis is really annoying because it requires remuxing all open format content into mp4 for just compatibility with one of the two video players, it would be immensely helpful to be able to use webm files verbatim.",
@@ -193,14 +189,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6631df27d7250abc5ba84ac9/971458584.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6631df27d7250abc5ba84ac9/846962236.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-01T06:20:23.550Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "worlds.video"
+  ],
   "title": "Support VP9 and AV1 within webm for Unity Video Player",
   "trendingScore": 2959.9933881923575,
   "updatedBy": "5bb3e7b0da8b6d259d417a09",

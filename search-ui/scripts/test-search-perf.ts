@@ -72,7 +72,8 @@ function fuzzyTerms(query: unknown): Array<{ text: string; expansions: number }>
 async function main(): Promise<void> {
   const root = await fetch(searchUrl());
   const version = ((await root.json()) as { version?: { number?: string } }).version?.number;
-  assert.equal(version, "3.9.0");
+  const expectedVersion = process.env.OPENSEARCH_TEST_VERSION ?? "3.9.0";
+  assert.equal(version, expectedVersion, `Expected OpenSearch ${expectedVersion}`);
 
   const { bases, docs } = saturatedCorpus();
   const sample = docs[0];

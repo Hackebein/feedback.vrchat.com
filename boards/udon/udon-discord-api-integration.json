@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65edfa088d9f52b863c3cdee",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.content-gating"
-  ],
   "aiTaggedAt": "2026-06-13T23:00:54.592001Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -127,6 +122,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-10T18:20:56.257Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Proposing an Udon wrapper around the Discord API for world creators to create more immersive worlds.\n\nhttps://discord.com/developers/docs/reference\n\nDiscord already has an extensive API to interact with their services, poll servers for users, grab their groups, post messages to channels, retrieve messages from channels, etc..\n\nThe amount of new and exciting things creators could do in their worlds if they had this ability is almost endless.\n\nI feel like this is an especially important and needed feature of the game, especially since crafting URL's at runtime is still being artificially disabled.\n\nThe entire Discord API does not need to be exposed from the get go, not that it would be very difficult to do.\n\nErrors are already returned in JSON format which means they can easily be parsed in Udon without any additional development required from VRC devs.\n\nInteracting with the API is a simple HTTP/REST library requiring you to formulate your request inside of a JSON object, so again, not much is needed from VRC devs to expose the ability for us to start interacting with the Discord API.\n\nEssentially we just need https://discord.com/api whitelisted and an object that cant post and receive a JSON 'payload' to/from the URL.\n\nThank you for your consideration, I know this will be a widely appreciated feature for world creators and players.",
@@ -146,11 +142,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65edfa088d9f52b863c3cdee/118751833.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 50,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-03-10T18:20:56.257Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.content-gating"
+  ],
   "title": "Udon Discord API Integration",
   "trendingScore": 2951.3997606806442,
   "updatedBy": null,

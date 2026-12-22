@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6261e979ee7e23528a5b6461",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:15:43.837650Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -226,6 +221,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-21T23:32:09.409Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Currently, VRChat's IK2.0 will limited connected trackers to a max of 8 tracker pucks in SteamVR ( + 1 HMD and 2 hand controllers). Specifically, it picks the first 8 tracked devices in SteamVR that aren't the HMD or hands. This makes it unnecessarily inconvenient when your VR setup has more than 8 additional tracked devices for whatever reason (example: VR gloves using Opengloves driver) and you want to use the new IK to its fullest potential.",
   "error": null,
@@ -244,11 +240,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6261e979ee7e23528a5b6461/124233455.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 33,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-06-03T02:12:42.229Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "avatars.fbt"
+  ],
   "title": "Add support to populate more connected trackers",
   "trendingScore": 2951.567322797619,
   "urlName": "add-support-to-populate-more-connected-trackers",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6013f67f0a534070877a0362",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-16T07:56:35.849790Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -136,6 +132,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-01-29T11:50:23.020Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Please whitelist the CinemachinePathBase methods, such as FindClosestPoint, EvaluatePosition, EvaluatePositionAtUnit, EvaluateOrientation etc. For whatever reason, the type itself is exposed but none of its methods are. Cinemachine paths are completely unscriptable.\nI would like to use these instead of implementing my own bezier curves (which will probably be too slow) and I cannot think of any reason why none of it is whitelisted.",
   "error": null,
@@ -154,11 +151,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6013f67f0a534070877a0362/714062956.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-03-10T21:54:01.034Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Whitelist CinemachinePathBase Methods",
   "trendingScore": 2951.6313867063495,
   "urlName": "whitelist-cinemachinepathbase-methods",

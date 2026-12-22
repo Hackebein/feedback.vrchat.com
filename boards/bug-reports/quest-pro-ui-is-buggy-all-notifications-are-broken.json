@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6524be420be48a09ab9aac9f",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "social.friends"
-  ],
   "aiTaggedAt": "2026-06-13T00:57:11.358906Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +156,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-10-10T03:00:18.636Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. open vrchat on quest pro, 2. send a friend request. 3. observe the friend request toggle revert back to \"add friend\"\n\n1. open vrchat on quest pro, 2. try to accept a friend request via friend-to-be's profile 3. observe the friend request toggle revert back to \"accept friend request\"\n\n1. open vrchat on quest pro, 2. have a friend send an invite to a world, 3. observe no notification on headset\n\n1. open vrchat on quest pro,  2. have someone in a world initiate a vote to kick on a third person, 3. observe no vote-to-kick notification upon checking notifications tab",
@@ -179,11 +175,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-10-10T03:00:18.636Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "social.friends"
+  ],
   "title": "Quest Pro UI is buggy (all notifications are broken)",
   "trendingScore": 2951.356781259921,
   "updatedBy": null,

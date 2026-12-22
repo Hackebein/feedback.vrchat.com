@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "64965275ff147f09175ceb30",
-  "aiCategories": [
-    "loc.website",
-    "groups.instances"
-  ],
   "aiTaggedAt": "2026-09-28T22:18:25.626255Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Toffee Tortoise",
     "aliasID": "65c26da3ed6eefce4c4d0863",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+    "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
     "created": "2020-12-04T16:04:04.984Z",
     "name": "Rozenix",
     "serviceAccount": false,
@@ -260,6 +256,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-24T02:18:29.909Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue:\n\nWhen clicking on a Group Public or Group+ Instance on the website, you would normally expect there to be a Unlocked Link you can share with friends or others so that they can join. \n\nThis is currently not the case though. When clicking on a Group Public or Group+ you will get an \"Unlocked Link\", but this link just brings you to the world it self and not the Instance you are in.\n\n# Expected Behavior:  \n\nI would expect these to work similarly to how Public and Friends+ Instances work.\n\n1. Group Public:\n\n- When clicking on a Group Public Instance you should always be able to see / get the Unlocked Link as that's also how normal Public worlds work.\n\n2. Group+:\n\n- When clicking on Group+ you should be able to normally copy the Locked Link and generate an Unlocked Link if you want to (this is how Friends+ works)\n\n- Being able to get an Unlocked Link should either be locked behind a permission or be limited Group Members only\n\n# Attachments:  \n\nHere are pictures showcasing the issue:",
@@ -279,14 +276,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64965275ff147f09175ceb30/1416801593.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64965275ff147f09175ceb30/504900851.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-10-12T14:45:38.398Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "groups.instances"
+  ],
   "title": "Unlocked Links don't work for Group+ & Group Public",
   "trendingScore": 2965.1385240698637,
   "updatedBy": null,

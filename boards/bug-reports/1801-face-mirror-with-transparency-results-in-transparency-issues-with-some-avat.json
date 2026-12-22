@@ -1,9 +1,5 @@
 {
   "_id": "69a13cb01754927aa218157d",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T14:59:24.397911Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -215,6 +211,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-27T06:41:52.291Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Issue\n\nThis bug seems to primarily affect some Poiyomi configurations where the 'Opaque' preset is reapplied to a material after another preset was applied.\n\nSeems to have recently cropped up due to one of the recent mirror fixes in the last update as I and at least one other person on the Poiyomi Discord only noticed this on our avatars in the last two days.\n\nSpecifically this issue primarily affects materials that have their Alpha Destination Blend set to One as apposed to OneMinusSrcAlpha.\n\nAttached IDs are of the same avatar using the exact same poiyomi material with the only difference between them being 'Alpha Destination Blend' being modified (See Attachment 2).\n\nAvatar 1 (Has the Mirror Issue):\n\navtr_139d9b9a-03f7-44bc-8625-fc46bda95acc\n\nAvatar 2 (Does not have the Issue):\n\navtr_ec659aeb-9359-4fe3-80a7-eb6878838fa9\n\n# Repro Steps:\n\n1. Change into an avatar w/ a shader where the 'Alpha Destination Blend' is set to one. Avatar 1 above is one such avatar.\n\n2. Open Face Cam.\n\n3. Change Face Cam Opacity to something less that 100%. In my testing mine was set to 50%. Lower opacity makes the issue more obvious\n\n4. Observe the transparency issues on the avatar.\n\n# Attachments:\n\nAttachment 1 is screenshot is an example of the transparency issues. Personal Mirror is on the Left, Face Cam Mirror is on the Right with the issues.\n\nAttachment 2 is a screenshot of the settings of 4 different materials with different Alpha Destination Blend settings. The ones with 'OneMinusSrcAlpha' do not have any issues in the FaceCam while those that are set to 'One' do have issues.",
@@ -234,14 +231,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69a13cb01754927aa218157d/656362946.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69a13cb01754927aa218157d/1526024338.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-03-09T20:02:02.026Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "[1801] Face Mirror with Transparency results in transparency issues with some avatars.",
   "trendingScore": 2951.210653686106,
   "updatedBy": null,

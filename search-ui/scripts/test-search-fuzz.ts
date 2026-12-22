@@ -2,7 +2,7 @@
  * Property tests for the gateway query builder and the private-board matcher.
  *
  * Building a query never throws. A plain query stays inside the clause budget
- * and OpenSearch 3.9.0 does not answer 400 or 500. Swapping unquoted terms
+ * and OpenSearch does not answer 400 or 500. Swapping unquoted terms
  * does not change the query or the ranking. Where the two matchers are
  * comparable (no stemming, no synonym expansion), they return the same posts.
  *
@@ -10,7 +10,7 @@
  * queries are not in the agreement set.
  */
 import assert from "node:assert/strict";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { privateMatchScore, filterPrivatePosts, toStoredPost } from "../../feedback-search-bridge/src/core/private-search";
 import type { StoredPrivatePost } from "../../feedback-search-bridge/src/core/private-store";
 import { buildLuceneQueryBody } from "../server/lucene-query";
@@ -227,7 +227,8 @@ async function assertUnquotedOrder(left: string, right: string): Promise<void> {
 async function main(): Promise<void> {
   const root = await fetch(searchUrl());
   const version = ((await root.json()) as { version?: { number?: string } }).version?.number;
-  assert.equal(version, "3.9.0", "fuzz tests run against OpenSearch 3.9.0");
+  const expectedVersion = process.env.OPENSEARCH_TEST_VERSION ?? "3.9.0";
+  assert.equal(version, expectedVersion, `Expected OpenSearch ${expectedVersion}`);
 
   const { bases, docs: rich } = saturatedCorpus();
   await recreateIndex(index);

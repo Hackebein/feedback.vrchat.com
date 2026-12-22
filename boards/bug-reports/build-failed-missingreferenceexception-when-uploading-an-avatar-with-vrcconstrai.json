@@ -1,10 +1,5 @@
 {
   "_id": "68d0cb19437b8119ad991e44",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.upload-performance",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-10T16:01:38.981570Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -168,6 +163,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-09-22T04:05:45.179Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "# Summary\n\nThe build fails because of a MissingReferenceException caused by VRCConstraints.\n\n# Steps to Reproduce\n\n1. Create an avatar that uses `VRCPositionConstraint` (possibly with multiple sources).  \n\n2. Attempt to build and upload the avatar through the VRChat SDK.  \n\n3. The build process fails with the following error:\n\n```\n\nBuild Failed\n\nYour avatar failed to build or upload because of the following reason\n\nThe object of type \"VRCPositionConstraint\" has been destroyed but you are still\n\ntrying to access it.\n\nYour script should either check if it is null or you should not destroy the object.\n\nWe recommend taking a look at the console for more details\n\n```\n\nNote: The object of type \"VRCPositionConstraint\" can sometimes be replaced by other types of VRCConstraints depending on the avatar setup.\n\n# Expected Behavior\n\nThe avatar should upload successfully without exceptions.\n\n# Actual Behavior\n\nThe upload process fails with a MissingReferenceException.\n\n# Environment:\n\n- VRChat SDK version: 3.8.2\n\n- Unity version: 2022.3.22f1\n\n- Reproducible: Sometimes\n\n# Additional Information\n\n- After a build fails, VRCConstraints-related preview errors occur repeatedly and indefinitely until Unity is restarted.\n\n- According to [@vr_hai](https://bsky.app/profile/just.hai-vr.dev/post/3lvc7cgtbj22e), the issue seems to be caused by VRCConstraintManager.\n\n- This is my first bug report, so please let me know if any additional information is needed.",
@@ -187,14 +183,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68d0cb19437b8119ad991e44/1487229157.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68d0cb19437b8119ad991e44/382033903.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-09-22T14:35:58.890Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.upload-performance",
+    "avatars.dynamics"
+  ],
   "title": "Build Failed / MissingReferenceException when uploading an avatar with VRCConstraints",
   "trendingScore": 2951.2202306514982,
   "updatedBy": null,

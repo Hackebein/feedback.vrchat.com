@@ -1,10 +1,5 @@
 {
   "_id": "69772aeb4ec659cff8162e97",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-12T21:11:14.952176Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -399,6 +394,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-01-26T08:50:51.942Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I was reading through Vrchat docs and found this launch option\n\n--disable-amd-stutter-workaround\n\nhttps://docs.vrchat.com/docs/launch-options\n\nAfter disabling it with launch option quest pro over steam link or virtual desktop is no longer stuck on 45fps all the time. This on an 7800x3d and rx 7900 xtx. It hits 90fps very much more often.\n\nStreamed headsets with HMD side reprojection should not need to go half refresh rate unlike displayport to have a good reprojection and i always found it strange it kept getting stuck on 45.\n\nI believe AMD have patches this in drivers since long ago. And this workaround is redundant and now leads to performance loss rather then fixing an issue. It should have been fixed for so long now that not allot people are on that old drivers anymore.\n\nI also did not find any stability issues enabled hardware video decoding with modern drivers.\n\nso you can give that a try aswell if you want to offload some cpu load\n\n--enable-hw-video-decoding",
@@ -415,14 +411,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69772aeb4ec659cff8162e97/904587913.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69772aeb4ec659cff8162e97/443099811.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2026-02-12T14:40:46.486Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "AMD stutter workaround that is turned on by default seems to cause more issues then it fixes with modern drivers.",
   "trendingScore": 2951.225945499989,
   "updatedBy": null,

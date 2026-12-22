@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5df6a86387aded2de32c8201",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-12T13:06:16.242089Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -338,6 +334,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-15T21:40:51.349Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The Quaternion.ToAngleAxis node always throws an error if it is present in the nodegraph, even if its outputs aren't used in anything.\n\n[UdonBehaviour] VRC.Udon.VM.UdonVMException: The VM encountered an error!\nException Message:\n  An exception occurred during EXTERN to 'UnityEngineQuaternion.__ToAngleAxis__SystemSingleRef_UnityEngineVector3Ref__SystemVoid'.\n  Cannot retrieve heap variable of type 'Vector3' as type 'Single'\n----------------------\nProgram Counter was at: 26\n----------------------\nStack Dump:\n----------------------\nHeap Dump:\n  84: (0.0, 0.0, 0.0, 0.0)\n  85: (0.0, 0.0, 0.0, 0.0)\n  86: (0.0, 0.0, 0.0)\n  87: 0\n  88: UnityEngineQuaternion.__ToAngleAxis__SystemSingleRef_UnityEngineVector3Ref__SystemVoid\n----------------------\nInner Exception:\n ---> VRC.Udon.VM.UdonVMException: An exception occurred during EXTERN to 'UnityEngineQuaternion.__ToAngleAxis__SystemSingleRef_UnityEngineVector3Ref__SystemVoid'. ---> VRC.Udon.Common.Exceptions.HeapTypeMismatchException: Cannot retrieve heap variable of type 'Vector3' as type 'Single'\n  at VRC.Udon.Common.UdonHeap.GetHeapVariable[T] (System.UInt32 address) [0x00063] in C:\\VRChatGit\\UdonVM\\Udon\\Common\\Source\\Heap\\UdonHeap.cs:159 \n  at VRC.Udon.Wrapper.Modules.ExternUnityEngineQuaternion.__ToAngleAxis__SystemSingleRef_UnityEngineVector3Ref__SystemVoid (VRC.Udon.Common.Interfaces.IUdonHeap heap, System.UInt32[] parameterAddresses) [0x0000a] in C:\\VRChatGit\\UdonVM\\Udon\\Wrapper\\Source\\Modules\\UnityEngine\\ExternUnityEngineQuaternion.cs:622 \n  at VRC.Udon.VM.UdonVM.Interpret () [0x0027a] in C:\\VRChatGit\\UdonVM\\Udon\\VM\\Source\\UdonVM.cs:224 \n   --- End of inner exception stack trace ---\n  at VRC.Udon.VM.UdonVM.Interpret () [0x00292] in C:\\VRChatGit\\UdonVM\\Udon\\VM\\Source\\UdonVM.cs:228 \n   --- End of inner exception stack trace ---\n  at VRC.Udon.VM.UdonVM.Interpret () [0x00346] in C:\\VRChatGit\\UdonVM\\Udon\\VM\\Source\\UdonVM.cs:263 \n  at VRC.Udon.UdonBehaviour.RunProgram (System.UInt32 entryPoint) [0x0001b] in H:\\tools\\Unity\\projects\\Udon Test\\Assets\\Udon\\UdonBehaviour.cs:1837",
   "error": null,
@@ -355,14 +352,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5df6a86387aded2de32c8201/1652826529.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5df6a86387aded2de32c8201/852288717.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 65,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2020-07-16T21:59:35.395Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Quaternion.ToAngleAxis Broken",
   "trendingScore": 2951.662429265873,
   "urlName": "quaterniontoangleaxis-broken",

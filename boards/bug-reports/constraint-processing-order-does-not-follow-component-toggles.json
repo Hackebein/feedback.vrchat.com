@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66ccac0fef1890c3ce19e948",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-12T21:51:12.737871Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -232,6 +228,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-26T16:23:43.475Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "It is expected that the Constraint component processes its dependencies in topological order when there are no cycles in the dependency graph. However, it seems that VRC Constraints cannot correctly handle changes in dependencies caused by toggling components, leading to cases where it fails to derive a consistent solution even when one exists.\n\nIn the sample avatar, there are four objects: Source, X, Y, and Z, all existing flatly. Source, X, and Z each have a child cube. Source is animated to be at X=-1 on even frames and at X=1 on odd frames. Each object has a Constraint component attached, and these components are controlled via animation so that the dependency changes as shown in the left diagram for the first two seconds after loading, and then to the right diagram thereafter.\n\nNeither of these dependency sets contains cycles, and by processing them in topological order, all constraints can be satisfied (i.e., all cubes are positioned at the same location as Source). However, if the processing order is incorrect, one of the cubes may reference the previous frame's position, resulting in it being displayed at a different position from the other cubes.\n\nIn the sample avatar with automatic conversion, everything works as expected before switching dependencies, but after the switch, it seems that the correct order is not being maintained.\n\nUnfortunately, Unity Constraints also exhibit a similar (but different a bit) issue, where the processing order is incorrect before the dependency switch but correct after the switch.\n\nIf accurate conversion from Unity Constraints is a priority, it would be beneficial to make VRC Constraints behave similarly to Unity Constraints. Otherwise, it would be ideal to process the dependencies in the correct order derived from the dependency graph. Could you please consider addressing this issue?\n\nSample Avatar: avtr_afc5ee48-560c-4ebf-8316-c74bc109e1a3",
@@ -253,11 +250,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66ccac0fef1890c3ce19e948/416003768.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-08-27T18:33:57.797Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.dynamics"
+  ],
   "title": "Constraint processing order does not follow component toggles",
   "trendingScore": 2951.3592356398813,
   "updatedBy": null,

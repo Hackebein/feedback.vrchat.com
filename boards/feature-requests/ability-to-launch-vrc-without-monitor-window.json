@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5bdefbbfa1e5c741952750b0",
-  "aiCategories": [
-    "loc.pc-client",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T16:11:15.454386Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-11-04T14:01:35.144Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "This is a bit of a first world problem, but I've noticed that VRChat requires that it be opened on the same monitor as the VR headset. I recently switched to using one GPU for my monitor/Unity windows and a second for just the Rift, but at the moment launching VRChat requires that I plug a second cable from my monitor to the VR GPU, run VRC on it, and then disable the second monitor so that my windows don't open on the VR monitor while I'm using my desktop. Oddly enough, when I disable the VR monitor and VRC's desktop window moves over to the Non-VR GPU monitor, it still seems to run great. \n\nTotally a bit of a fringe case, but if this is something that is easy to do it'd be immensely helpful.",
   "error": null,
@@ -92,11 +89,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5bdefbbfa1e5c741952750b0/1310784156.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 62,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-11-04T14:01:35.145Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "client.controls"
+  ],
   "title": "Ability to launch VRC without monitor window",
   "trendingScore": 2951.7159902017197,
   "urlName": "ability-to-launch-vrc-without-monitor-window",

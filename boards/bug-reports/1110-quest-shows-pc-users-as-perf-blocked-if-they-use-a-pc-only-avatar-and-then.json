@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60d60cefd073b3552f133dc7",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-12T20:53:13.464875Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -547,6 +542,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-06-25T17:05:51.011Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "A PC user who switches to a PC-only avatar will show as performance blocked on Quest, even if that user switches to a cross-platform avatar afterward.\nThis only applies if the cross platform avatar is below the Quest users minimum performance display setting, so avatars that are properly optimized for Quest do not have this issue.\nTo reproduce: \nHave a PC user join a Quest user with a Poor or Very Poor avatar. Then have that PC user switch into a PC-only avatar and back into the cross-platform one. This will result in the avatar being performance blocked until either user rejoins the lobby or until the PC user switches into a Medium or above ranked Quest avatar.\nIt is possible with flicking through Show Avatar, Hide Avatar, and Use Safety Settings with the quick menu that you can glitch the avatar to display as Medium or Excellent, which I assume is the loading and perf-blocked avatars ranks, to once again see the PC user using the Very Poor avatar even if the setting showed displayed is Use Safety Settings.",
   "error": null,
@@ -562,14 +558,20 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60d60cefd073b3552f133dc7/1993681578.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60d60cefd073b3552f133dc7/79103574.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 206,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2021-07-28T00:32:40.080Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "avatars.upload-performance"
+  ],
   "title": "[1110] Quest shows PC users as perf blocked if they use a PC-only avatar and then a cross-platform avatar.",
   "trendingScore": 2951.6057883416006,
   "urlName": "1110-quest-shows-pc-users-as-perf-blocked-if-they-use-a-pc-only-avatar-and-then",

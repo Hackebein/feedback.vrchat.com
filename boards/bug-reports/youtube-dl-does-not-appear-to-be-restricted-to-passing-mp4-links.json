@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5a99af19662dbc14d5d77fc2",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video",
-    "audio.voice"
-  ],
   "aiTaggedAt": "2026-06-13T23:03:27.772359Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -735,6 +730,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-03-02T20:07:53.330Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "To fix the long standing issue of video panels trying to play back formats they can not, please update the YouTube-DL calls to use the `-f mp4` option.\n\n`youtube-dl -f mp4 -g [URL]`\n\nIf this is indeed missing, adding it will help prevent ear piercing audio (literally) from being produced when Unity tries to decode audio of the wrong format.",
   "error": null,
@@ -749,14 +745,20 @@
   "mergeCount": 2,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a99af19662dbc14d5d77fc2/806999363.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5a99af19662dbc14d5d77fc2/1570759319.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 51,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2018-06-21T22:05:17.270Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video",
+    "audio.voice"
+  ],
   "title": "YouTube-DL Does Not Appear to be Restricted to Passing MP4 Links",
   "trendingScore": 2951.127654050926,
   "urlName": "youtube-dl-does-not-appear-to-be-restricted-to-passing-mp4-links",

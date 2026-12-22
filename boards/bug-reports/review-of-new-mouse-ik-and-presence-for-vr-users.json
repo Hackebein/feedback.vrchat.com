@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "58f0ede5058c8e2bcee8a5eb",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt",
-    "avatars.tracking",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T01:11:15.061590Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -296,6 +290,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2017-04-14T15:42:29.607Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "TL;DR on the bottom but take the time to read.\n\nA couple DISCLAIMERS before I begin: My mission here isn't to humiliate or degrade the designer of the IK for Mouse movements or devs in general who are working on this. I and many others understand that the IK systems are under constant redevelopment, but the point of early access is feedback, so please take it critically, but not personally. The development team does a lot of great work and we all want the game to be better and not worse in the end. I consider IK that is not working as intended a bug and not a patch, thus posted in Bug Reports.\n\nPRESENCE:\nQuick background. VRChat's goal appears to be something that no other chat community in the VR zone has right now: A high level of fidelity and presence. The graphics are good, the interactions and body movements have a level of believability which leads to a high degree of presence and the game gives you customizability without usually dipping into the strange Uncanny Valley. *This changed as of this patch*.\n\nVRChat took a step backwards in terms of presence with this patch's review of Mouse IK solutions. As long as this is still under heavy review and work, backwards doesn't necessarily mean a lack of progress. But let's talk about where the IK has moved backwards so we can make more progress.\n\nIK:\nIdle Pose\nLet's begin with what people see first, and probably one of the worst parts of the IK right now: the idle pose. This has changed from something loose and smooth, like how a body should be, to stiff and not unlike a beefcake bro on the beach. The female model idles like a male with a stick up its ass, to put it as basic as possible. The shoulders need to be relaxed, the pose needs to change, the neck needs to exist a bit more as it looks like a turtle. From the collection of female avatars I've seen in mouse mode, the idle IK in general needs to take a chill pill.\n\nMotion\nWalking and running are two things that, if done poorly, pull people observing the motion out of the game. A walk and a run need to look natural and gender-specific. The IK for mouse users fails in this regard. There is nothing feminine about the female walk and run animation. There needs to be more hip motion, shoulder motion, elbow motion. There needs to be a more light, smooth feel of motion and not a stomping run. The avatar should appear like it's easily moving under its own power, not Weird Al in his \"Fat\" music video.\n\nLet's focus on specific body parts.\n\nHead\nWe understand that the head is bugged and there's no IK on it. It will be fixed. The question is \"how\" and let's take a look at that. \n\nIn the pre-patch IK, when a user shot their head upwards and downwards, the back bone, hips and legs all adjusted in a forward or backward arc which, when done in rapid succession, was obviously a pelvic thrust. VRChat employees are quoted as to saying it looks like \"humping\" and is not acceptable. The community agrees in general that it's in bad taste and oh exploitable, so let's review. Obviously one mission in this IK review is to normalize and eliminate this thrust. There are many solutions to this issue, but I like tackling these with the KISS principle (Keep It Simple, Stupid). One could remove the arcing of the body by setting the head not to arc until a certain degree threshold, utilizing the neck and head as a normal body would. Say you look 50 degrees upwards, the back doesn't have to arch, but if you look straight up, it would look unnatural if it didn't. But then we're back to the humping, right? Not at all, if we introduce the lovely concept of -delays-. If a player looks straight up, the characters head and neck goes to the 50 degree threshold and -waits a second or two- before adjusting its body to accommodate for the fact that it needs to look straight up for the user. To the user it looks like it's straight up the whole time, but to other players it looks up, waits, then looks straight up. So now, if someone decides to spaz up and down with their mouse, the character only looks up and down, not forcing its body into a convulsion of hip thrusts. The user could look up, wait two seconds, look down, wait two seconds, but instead of looking like humping, it looks like someone just being stupid, which you can't bug fix for.\n\nChest, Torso, Shoulders\nThe chest and torso appear static and they need animations and movements. The shoulders look and move like they're built for a football player, not a normal person which I discussed under Motion. They look completely unnatural and I can't review it beyond that. It's a huge presence hit for users around the user.\n\nFeet\nThe feet IK wasn't worked on in the idle pose. The feet don't do anything, even when the character spins. In the old IK, the feet would adjust and replant themselves according to the characters movement. Now they're static, not unlike a spinning top, which looks absolutely ridiculous and reminds the players observing that this is a game and the presence is lost. Revert this section of the IK back to the old version as there wasn't anything wrong with the feet and leg IK for the keyboard and mouse players.\n\nTL;DR: Focus on the head and feet section, especially how the neck connects to the body, the points about back and hip arcing, and the delays to solve the issue of \"humping\". Solve the losses to presence reviewed above.\n\nI welcome any questions or comments on this write-up and everyone should expect edits to this post after the Q&A.",
   "error": null,
@@ -313,11 +308,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/58f0ede5058c8e2bcee8a5eb/334053588.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2019-04-01T22:45:57.150Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt",
+    "avatars.tracking",
+    "client.settings"
+  ],
   "title": "Review of New Mouse IK and Presence for VR Users",
   "trendingScore": 2950.8563609523812,
   "urlName": "review-of-new-mouse-ik-and-presence-for-vr-users",

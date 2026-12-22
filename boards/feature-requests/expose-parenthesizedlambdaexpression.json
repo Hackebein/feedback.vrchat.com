@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66fb0dae6fe15dce41afee31",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T13:38:00.165833Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-09-30T20:44:30.782Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "So basically right now players need to always send custom event and pre-set the UI button actions from inspector.\n\nHowever it would be useful if people could do this inside a code.\n\nLike lets say you have 10 commands that give different int value.\n\nSo instead of the current method of making 10 void functions, action1(), action2() etc.\n\nYou could have action(int target);\n\nand in the code before you have your UI buttons chosen through an array and make them execute the action(int target) function with the ints of your choosing.",
@@ -56,11 +53,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66fb0dae6fe15dce41afee31/475572798.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-09-30T20:44:30.782Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Expose ParenthesizedLambdaExpression",
   "trendingScore": 2951.3490552248677,
   "updatedBy": "66c0b0f95fce616bbb405f44",

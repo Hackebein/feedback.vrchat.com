@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "67d46b10fb67e87145cedf94",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.camera",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-10-27T16:41:05.285111Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -135,6 +129,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-14T17:44:48.909Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "enable spout streaming\n\nimport 4 paths\n\nenable multistreaming\n\nstart dolly\n\nVRCSender2, 3 and 4 look different than VRCSender1\n\nVRSL light projection image is missing on the senders 2,3 and 4\n\nright after starting the Dolly, VRSL light projection image from VRCSender1 are bleeding into all other camera views (or some other sort of reflection  / projection)\n\nafter closing the camera and reopening it no lightprojections are visible on senders 2,3 and 4\n\nafter starting the dolly sometimes some of the cameras still see the camera path indicators (and clip through them)",
@@ -157,14 +152,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d46b10fb67e87145cedf94/1848465601.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67d46b10fb67e87145cedf94/1889735315.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2025-03-17T13:19:53.363Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.camera",
+    "open-beta"
+  ],
   "title": "Dolly multistreaming inconsistencies between cameras",
   "trendingScore": 2951.3073328413175,
   "updatedBy": null,

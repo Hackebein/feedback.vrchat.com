@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "66fcfec085915889b3041cd5",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T16:05:17.148203Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-02T08:05:20.717Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This issue only affect the local camera ghost but results in some entertainingly large/small cameras.\n\nSteps:\n\n1. wear an extremely large/small avatar as it's most noticeable at the extremes. scaling seems to work.\n\n2. quit and re-launch vrchat.\n\n3. open the camera and set anchor to local or world to view camera ghost\n\n4. it'll look normal at the size of the current avatar\n\n5. switch to a normal sized avatar and observe the camera being either too small or too big. \n\n6. this persists across worlds and until the play session ends.\n\nIncluded image of a normal sized camera ghost and extremely small/large ghosts for comparison.\n\nOnly tested this on PCVR so I am unsure if it affects other platforms/desktop.",
@@ -59,11 +54,18 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66fcfec085915889b3041cd5/180467076.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-02T08:05:20.717Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.camera"
+  ],
   "title": "Camera ghost size dependent on avatar worn upon initial startup",
   "trendingScore": 2951.348396188823,
   "updatedBy": null,

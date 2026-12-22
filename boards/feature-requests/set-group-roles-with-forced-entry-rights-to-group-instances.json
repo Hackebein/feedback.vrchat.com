@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "67219e9c228d65cb8e5d14ef",
-  "aiCategories": [
-    "loc.website",
-    "groups.roles",
-    "groups.instances"
-  ],
   "aiTaggedAt": "2026-06-13T15:46:03.473789Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -507,6 +502,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-10-30T02:49:00.801Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "We would like to allow users with a specific group role to enter a group instance, regardless of the maximum number of instances.\n\nWhen holding a group event, we would like the ability to re-enter if a performer or staff member is disconnected from the group instance due to time-out or other reasons.\n\nWhen this function is enabled, the maximum number of instances should be set to 70, and users with a specific group role should be able to enter up to 80 instances, ignoring the maximum number of instances for a maximum of 10 users.\n\nUser events contribute greatly to VRChat's popularity, and we would like to see them implemented to facilitate the operation of such events.\n\nCould this be implemented in a way that the instance owner's admission privileges can be granted as a group role limited to group instances?",
@@ -526,11 +522,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67219e9c228d65cb8e5d14ef/700928565.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 829,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-10-30T02:49:00.801Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "groups.roles",
+    "groups.instances"
+  ],
   "title": "Set group roles with forced entry rights to group instances.",
   "trendingScore": 2970.799020459155,
   "updatedBy": null,
@@ -638,7 +640,7 @@
       "alias": "Mild Swift",
       "aliasID": "65c282bbed6eefce4caf92e8",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/1fbe36526163729543d214224071bbee.png",
+      "avatarURL": "https://canny-assets.io/images/3d10dd0b4417126bdfa00550c72d9b13.png",
       "companies": [],
       "name": "KintsugiTiger",
       "urlName": null,

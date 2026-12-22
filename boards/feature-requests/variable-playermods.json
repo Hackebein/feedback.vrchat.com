@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ab0a679b38415700129d963",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T12:41:05.860402Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -324,6 +320,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-03-20T06:13:13.101Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've heard that overwriting PlayerMods once it's set is currently not possible, so maybe there could be a way to modify a world's PlayerMods through triggers locally?\n\nApplication possibilities would be: Timed speed potions, Items that grant you the jump ability or a higher jump once you obtain them, surfaces that prevent you from jumping and slow you down once you step on them, etc. This would allow more creative features to be done for worlds.\n\nThis is assuming it's not possible already in-game.",
   "error": null,
@@ -340,11 +337,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-07-13T21:57:08.192Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Variable PlayerMods",
   "trendingScore": 2951.137492582672,
   "urlName": "variable-playermods",

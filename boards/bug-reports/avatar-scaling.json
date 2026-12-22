@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65f3be52ce97a0bc192218a3",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.descriptor"
-  ],
   "aiTaggedAt": "2026-06-10T15:33:23.605565Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-03-15T03:19:46.706Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1.Load avatar with >100m tall. \n\nFor example)250m tall avatar\n\n2.For me, it appears as 250m tall.\n\n3.For other players, it appears as 1.57m or whatever, not synced, floating in sky.\n\nEspecially when I use >1000m avatar, scaling dial even shows incorrect height value.(1.57m)\n\nExpected result is everyone see 250m avatar.\n\nIt seems VRC client is not recognizing correct eye height value of >100m avatars. Maybe there is a measurement range limits in code, which should be unlimited for correct working.\n\nMacro/micro communities are suffering with this issue. We often use >100m avatars, sometimes more than few kilometers avatars.\n\nI hope it to be fixed on next update.",
@@ -53,11 +50,16 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-03-15T03:19:46.707Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.descriptor"
+  ],
   "title": "avatar scaling",
   "trendingScore": 2951.4032506795634,
   "updatedBy": null,

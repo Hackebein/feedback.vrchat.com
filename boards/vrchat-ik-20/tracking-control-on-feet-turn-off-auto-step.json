@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "648cb2e6555b72901c1e405e",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T16:25:39.255538Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -78,6 +74,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-06-16T19:07:18.140Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently when tracking control is set to \"Animate\" on the feet, it will not turn off the IK for the legs when upright is above 0.65, but it will below. This is inconsistent with what that setting is supposed to do. \n\nMy suggestion is simply to make it, so like anything else set to \"animate\", have the legs respect animations regardless of Upright. \n\nThank you!",
@@ -97,11 +94,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/648cb2e6555b72901c1e405e/515457433.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-06-16T19:07:18.141Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "Tracking Control On Feet Turn Off Auto Step",
   "trendingScore": 2951.4616171825396,
   "updatedBy": null,

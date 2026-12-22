@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "64dee6c3158d5e09a83dd0c1",
-  "aiCategories": [
-    "loc.mobile-app",
-    "loc.in-world",
-    "platforms.mobile.android",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-10T13:30:36.690843Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -328,6 +322,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-08-18T03:34:27.638Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Most of the time I'll get 60fps fine, but the app will occasionally drop to 1 fps or less for multiple seconds at a time, then inexplicably recover some time later.\n\nNot even sure what to do to cause this, but it seems like manually setting a framerate cap instead of VSync makes it happen more frequently\n\nHave tried disabling app battery optimizations, disabling power saver, using a charger, setting phone to performance mode, disabling virtual memory, etc. with no change.\n\nEdit: Got it on video – https://youtu.be/Qm0XIsiQMEk\n\nEdit 2: Still happens after disabling virtual memory – https://youtu.be/Og2BUYi2HmM\n\nOS: Android 12 / OneUI4.1 \n\nCPU: Snapdragon 855 / Kryo 485 \n\nGPU: Adreno 640\n\nRAM: 6GB Physical + 6GB Virtual",
@@ -346,11 +341,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-08-23T16:11:20.933Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "loc.in-world",
+    "platforms.mobile.android",
+    "client.settings"
+  ],
   "title": "[1335] Random Drops to 1fps",
   "trendingScore": 2951.4424011574074,
   "updatedBy": null,

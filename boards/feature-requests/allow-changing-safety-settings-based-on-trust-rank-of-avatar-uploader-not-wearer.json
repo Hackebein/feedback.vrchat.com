@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "609437725e520537240acb2f",
-  "aiCategories": [
-    "loc.main-menu",
-    "moderation.safety-system",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T20:26:03.573980Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -133,6 +128,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-06T18:37:38.329Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "One of recent trends on the dark side of VRChat is uploading various malicious/highly objectionable avatars as public on New User accounts, so that moderation action hits those accounts instead of a Trusted \"main\" account. \nOne handy solution for this problem could be letting people set safety settings based on trust rank of the uploader of the avatar (new user) instead of its wearer (trusted user). This even makes more sense in general - it's the content maker's trust level that needs to be taken into account, not content user's, as the former have the ultimate control over what said content is. This will also solve the issue of robot visitors - if they use content uploaded to trusted accounts, there's much less reason to hide them.\nThe way I see this proposal implemented, all avatar-related settings would be applied according to uploader's trust rank, whereas other settings (voice, user icon, maybe portals if implemented) would be applied according to user's rank. Alternatively, an option to choose the old behavior can be added.",
   "error": null,
@@ -151,11 +147,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/609437725e520537240acb2f/616379089.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 89,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-06T18:37:38.329Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "moderation.safety-system",
+    "avatars"
+  ],
   "title": "Allow changing safety settings based on trust rank of avatar uploader, not wearer",
   "trendingScore": 2951.6236749043537,
   "urlName": "allow-changing-safety-settings-based-on-trust-rank-of-avatar-uploader-not-wearer",

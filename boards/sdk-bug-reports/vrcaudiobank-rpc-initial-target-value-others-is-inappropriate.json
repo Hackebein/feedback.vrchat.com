@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5ad2812e9d0ead21cbad3ca2",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-11T09:59:07.521221Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -33,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-04-14T22:31:10.335Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "If you add SendRPC action to VRC_AudioBank from \"Events from Scene\" menu item (for example Play), you'll see its target value is \"Others\" in advanced mode.\nThen, other players hear the sound but a player triggering the action doesn't. I think this is inappropriate behavior as initial setting and \"All\" is \nuseful.\n\nEnvironment: VRCSDK-2018.02.28.21.21\nWorkaround: After adding SendRPC, check advanced mode on, and change target value to All (or other value you want)",
   "error": null,
@@ -52,11 +49,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5ad2812e9d0ead21cbad3ca2/1958411245.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-04-14T22:31:10.336Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "VRC_AudioBank RPC initial \"target\" value \"Others\" is inappropriate",
   "trendingScore": 2951.1523383895506,
   "urlName": "vrcaudiobank-rpc-initial-target-value-others-is-inappropriate",

@@ -1,9 +1,5 @@
 {
   "_id": "69dfe7c6ffd2bb8def47044f",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-10T14:04:16.782413Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -11,7 +7,7 @@
     "alias": "Quinacridone magenta Amphibian",
     "aliasID": "67114f750f7e723d6eff2aa8",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/8a070515b1e045d974de715952040cbf.png",
+    "avatarURL": "https://canny-assets.io/images/a7e1b6be3383ab7666a042f837a38b67.png",
     "created": "2024-10-17T17:55:00.970Z",
     "name": "橘花【きつか】",
     "serviceAccount": false,
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-04-15T19:32:22.666Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When a PhysBone component has a root with multiple children and is set to Multi Child Type = Ignore, the root bone is counted is a physbone affected bone.\n\nThis makes it more difficult to split a skirt, hair setup, or similar dynamic system into multiple sections for collision optimization, because the common root transform is effectively duplicated in the count.\n\nHaving an extra physbone component seems cheap in comparison to collision checks that could be saved.\n\n## Expected Behavior\n\nIf a transform is not affected by a physbone it should not be counted as a transform affected by a physbone.\n\n## Minimal Reproduction\n\nUse the simplest possible hierarchy:\n\n* `BoneParent`\n\n  * `BoneChild1`\n\n  * `BoneChild2`\n\nSetup:\n\n* Add one PhysBone component to `BoneParent` with BoneChild1 as ignored.\n\n* Add a second PhysBone component to `BoneParent` with BoneChild2 as ignored.\n\n* Set `multiChildType` to `Ignore` on both components\n\n## Expected Result\n\n`PhysBones Affected Transforms` should be `2`\n\n## Actual Result\n\n`PhysBones Affected Transforms` is reported as `4`\n\nThere are not even 4 bones to transform in this setup.\n\n## Why This Matters\n\nSplitting large dynamic systems into multiple PhysBones can reduce collision complexity.\n\nHowever, the current counting method discourages this optimization because shared transforms are effectively penalized multiple times (and you get one more physbone component on top of that).\n\n## Suggested Improvement\n\nIf the root of a PhysBone has multiple children and `multiChildType` is set to `Ignore`, the root transform itself should not be counted as a PhysBone affected transform.\n\nIn that configuration, the root is acting only as an organizer transform and is not part of the active simulated chain.\n\nThis would:\n\n* Produce the expected result in minimal hierarchies\n\n* Avoid double-counting shared parent transforms\n\n* Better match how creators expect `Ignore` mode to behave\n\n## Minimum viable fix psedocode\n\nthis.affectedTransforms -= this.root.childCount > 1 && this.multiChildType == Enum:Ignore",
@@ -87,20 +84,25 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 2,
+  "maxScore": 3,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69dfe7c6ffd2bb8def47044f/1836032765.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/69dfe7c6ffd2bb8def47044f/318813737.jpeg",
   "opportunities": [],
   "pinnedComment": null,
-  "score": 2,
+  "portalFields": [],
+  "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-04-21T15:44:12.924Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars"
+  ],
   "title": "Ignored PhysBone Root Counted Toward Affected Transform Limit",
-  "trendingScore": 2951.197711289279,
+  "trendingScore": 2972.2792533952097,
   "updatedBy": "67114f74fb43558c4795ab40",
   "urlName": "ignored-physbone-root-counted-toward-affected-transform-limit",
   "viewerIsAuthor": false,
@@ -113,6 +115,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6a4abb0ef51f79a5dbe3a9a5",
+      "alias": "Dandelion Dove",
+      "aliasID": "6a4abb0ef51f79a5dbe3a9ae",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/6cd525e9652860ea59d2c829b772b144.png",
+      "companies": [],
+      "name": "5incerism",
+      "urlName": null,
+      "voteID": "6b25b9bc87d4f2917185546f"
+    },
     {
       "_id": "6a5f9e9bd4058d953b392a6f",
       "alias": "Intimate Otter",
@@ -129,7 +142,7 @@
       "alias": "Quinacridone magenta Amphibian",
       "aliasID": "67114f750f7e723d6eff2aa8",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/8a070515b1e045d974de715952040cbf.png",
+      "avatarURL": "https://canny-assets.io/images/a7e1b6be3383ab7666a042f837a38b67.png",
       "companies": [],
       "name": "橘花【きつか】",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cdfa4f47e92c1159438f89d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T05:50:48.739578Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -12,7 +8,7 @@
     "alias": "Binding Condor",
     "aliasID": "65c28068ed6eefce4c52fc90",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/70cde677671ad2efe0439d243d6dec09.png",
+    "avatarURL": "https://canny-assets.io/images/04a2e0c4ca45076ddc56efe441e07994.png",
     "created": "2018-08-24T07:39:04.453Z",
     "name": "Phasedragon",
     "serviceAccount": false,
@@ -201,6 +197,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-18T06:23:48.570Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "World creators can already do a lot with triggers, standard assets, built in components, and final IK. But a major issue that I run into time and time again is how to interact with the player. Some of my best worlds completely ditch the vrchat player and give you a new one, whether that be a big robot, a racing vehicle, or a tiny platformer. But the problem with these is that I always end up locking the player in place and giving them pickups. While this has some benefits in the social aspect of hearing nearby players, there is a certain level of disconnection that ruins immersion. If we had better interaction with the player, this could be improved significantly to build these complex systems directly on top of the vrchat player rather than replacing them.\n\nFirst of all, we need a trigger that will activate based on what device you are using. It could be future proofed by letting us type in a string, checking it with the XRDevice, and if they match then fire the trigger. Or it could also be matched against more generic terms like VR or Desktop.\n\nSecond, we need hand and root tracking. Just a simple script that sets the transform of an object to copy the transform of your vr hands. This would allow for much more immersive connection between the player and the world, such as with menus or touchable buttons.\n\nAnd third, a script that takes analog inputs from the player and writes to an animator float. X and Y of left/right directional inputs. Animators are the basis of complex world logic, and the more information we give them the more we can do.\n\nBut here's the thing:  none of this needs to be networked. These scripts can and should be entirely local, and if the world creator decides, they can use objectsync. This is exactly what broke datastorage and made prop api so difficult to deal with (not that it was even intended to be used in the way it was). We don't need more fine-tuned complicated scripts that do a dozen different things behind the scenes and break after 6 months. We just need a few simple, generic ways to bridge the gap between the player and the world.",
   "error": null,
@@ -219,11 +216,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cdfa4f47e92c1159438f89d/957752182.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 68,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-03-23T05:08:29.217Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "The smallest features that would make the biggest impact pre-udon",
   "trendingScore": 2951.6302387549604,
   "urlName": "the-smallest-features-that-would-make-the-biggest-impact-pre-udon",

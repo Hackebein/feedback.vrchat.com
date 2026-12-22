@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "64f8556a48833a11d287a89e",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-13T11:44:38.818156Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -329,6 +324,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-06T10:33:14.532Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "I don't think anyone likes having to set the forced camera near distance setting to their preferred settings every time they launch the game.\n\nInstead of having it reset every time in order to avoid rare visual oddities in a few worlds why not make it persist but also allow worlds to limit it with Udon or maybe just a toggle? Just like they currently have the ability to do so for avatar scaling.",
@@ -348,11 +344,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/64f8556a48833a11d287a89e/1716053026.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 87,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-09-06T10:33:14.532Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera",
+    "client.settings"
+  ],
   "title": "Forced Camera Near Distance Udon Access",
   "trendingScore": 2952.4787535209352,
   "updatedBy": null,

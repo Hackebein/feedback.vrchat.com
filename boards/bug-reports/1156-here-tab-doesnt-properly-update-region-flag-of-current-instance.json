@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "61a8793ef577ab330e941175",
-  "aiCategories": [
-    "loc.hud",
-    "loc.quick-menu",
-    "client"
-  ],
   "aiTaggedAt": "2026-06-10T14:22:33.956515Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-12-02T07:43:58.069Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Noticed when I went from an EU instance to an USW instance, the Here tab retained the EU flag, and when I went to a JP instance, it switched to that properly, but when I switched out of the JP instance, the here tab did not update then and it's currently stuck as the JP flag.\n\nUpdate: did more tests this morning and determined EU and JP flags will display correctly, but when switching to a US instance (either W or E) the Here tab will retain the international flag (EU or JP) of the last instance you were in before switching to a US server.\n\nUpdate 2: This bug also applies to flags displayed when viewing someone's location via their QM profile.",
   "error": null,
@@ -57,11 +53,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-12-02T07:43:58.069Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.hud",
+    "loc.quick-menu",
+    "client"
+  ],
   "title": "[1156] Here tab doesn't properly update region flag of current instance",
   "trendingScore": 2951.5933681861775,
   "urlName": "1156-here-tab-doesnt-properly-update-region-flag-of-current-instance",
@@ -124,7 +126,7 @@
       "alias": "Toffee Tortoise",
       "aliasID": "65c26da3ed6eefce4c4d0863",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/b932732e70ec08de439e87d3a3824514.png",
+      "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
       "companies": [],
       "name": "Rozenix",
       "urlName": null,

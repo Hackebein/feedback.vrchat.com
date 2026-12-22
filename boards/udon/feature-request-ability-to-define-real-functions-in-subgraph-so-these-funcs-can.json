@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5dfcd9362454083ff1758840",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-15T22:57:12.908255Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -125,6 +121,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-12-20T14:22:46.125Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Subgraphs feels incomplete. Curently you can only use it more like as macro or shorthands for certain \"static\" commands. It's hard to pass arguments directly, you need to define variables and use it to pass any information into subgraph code. It's inconvenient and counter-intuitive. I belive there is should be a way to define custom node type with data parameters. If it were possible to create \"pure\" functions, the community could easily and quickly create libraries for Udon programs, which can greatly simplify and speed up the process of developing scripts.",
   "error": null,
@@ -142,11 +139,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2020-07-16T23:20:15.687Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Feature Request: Ability to define \"real\" functions in subgraph, so these funcs can be called with arguments (including ref and out) and with return values. Ability to make convenient libraries.",
   "trendingScore": 2951.6619235896164,
   "urlName": "feature-request-ability-to-define-real-functions-in-subgraph-so-these-funcs-can",

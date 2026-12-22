@@ -1,14 +1,6 @@
 {
   "__v": 0,
   "_id": "5e8ee4df7b2bc43ca5bfff8a",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.standalone-vr",
-    "loc.pc-client",
-    "platforms.standalone-vr.quest",
-    "platforms.pc.steam",
-    "platforms.cross-platform"
-  ],
   "aiTaggedAt": "2026-06-10T20:17:20.524716Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -162,6 +154,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-09T09:03:27.669Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Version:　VRChat 2020.1.1p1\nDescription of the bug: There is a severe drop in FPS when the number of people in a world goes above 10. Also, opening the menu in that state will cause a freeze.\nSteps to reproduce (how did you encounter the bug?):\nPlay VRChat using Quest and reappear when the number of users in the world exceeds 10.\n",
   "error": null,
@@ -180,11 +173,20 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5e8ee4df7b2bc43ca5bfff8a/1334093081.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 59,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-12-24T20:48:22.858Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.standalone-vr",
+    "loc.pc-client",
+    "platforms.standalone-vr.quest",
+    "platforms.pc.steam",
+    "platforms.cross-platform"
+  ],
   "title": "Decrease in fps on Quest/low spec PCs due to VRChat update (VRChat 2020.1.1).",
   "trendingScore": 2951.49205198082,
   "urlName": "decrease-in-fps-on-questlow-spec-pcs-due-to-vrchat-update-vrchat-202011",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6843d069ce98c4503502949c",
-  "aiCategories": [
-    "loc.main-menu",
-    "localization"
-  ],
   "aiTaggedAt": "2026-06-10T15:38:56.674576Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -123,6 +119,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-06-07T05:38:49.778Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "https://crowdin.com/editor/vrchat-application/19/en-zhcn?view=comfortable#108758\n\ntheir are 2 usage:\n\n1. MM > Avatar > My current avatar page, platform capacity, \"Not Available\";\n\n2. MM > Social > All users > Filter > recieve notifications, \"Not Available\";\n\nthey are means:\n\n1. The avatar are not support this platform;\n\n2. The user are currently not online and not recieving message, offline completely.\n\nThis need to split, the string should not be used in here, as the string context says: MM FilterFriends > Avaliablilty.\n\nOr I have to re-translate the entier menu about avaliability :(\n\nPls dont do that.\n\nGame client: l-test\n\nversion: 1647",
@@ -141,14 +138,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6843d069ce98c4503502949c/1901771683.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6843d069ce98c4503502949c/1556714615.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-06-20T18:05:29.652Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "localization"
+  ],
   "title": "Split \"Not Available\" for avatar details page and social filter menu.",
   "trendingScore": 2951.279290729167,
   "updatedBy": null,

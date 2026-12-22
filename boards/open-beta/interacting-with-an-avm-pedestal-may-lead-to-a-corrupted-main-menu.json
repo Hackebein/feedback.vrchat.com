@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68a099404e060ce4ade53bb9",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.main-menu",
-    "avatars.marketplace"
-  ],
   "aiTaggedAt": "2026-07-09T23:35:35.263298Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -173,6 +168,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-08-16T14:44:16.664Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When interacting with certain AVM pedestals, the main menu can become visually corrupted. Elements from another menu section are rendered underneath the current menu, producing an overlap visual error.\n\n**~Repro~**\n\n- Open VRChat and go to a world that contains AVM pedestals (example: https://vrchat.com/home/world/wrld_57514404-7f4e-4aee-a50a-57f55d3084bf).\n\n- Interact with an AVM pedestal, preferably a pedestal that contains a bundle of avatars.\n\n- In the UI, click `More Details` for any avatar in the bundle.\n\n- Close the avatar details menu.\n\n- Interact with another AVM pedestal.\n\n- Navigate to a different section of the menu\n\n- Observe that elements from another menu section render underneath the current menu. A video showing the repro steps more clearly is attached.\n\n**~Video~**\n\nhttps://drive.google.com/file/d/1FM1AuT1uBnYks5b783_rYLmQk8kN4tlH/view?usp=sharing",
@@ -189,14 +185,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68a099404e060ce4ade53bb9/1626331923.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68a099404e060ce4ade53bb9/1160242023.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2026-07-09T20:57:51.119Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.main-menu",
+    "avatars.marketplace"
+  ],
   "title": "Interacting with an AVM Pedestal May Lead to a Corrupted Main Menu",
   "trendingScore": 2951.1654903224207,
   "updatedBy": null,

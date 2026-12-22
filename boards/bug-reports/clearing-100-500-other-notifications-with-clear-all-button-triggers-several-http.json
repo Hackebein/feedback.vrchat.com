@@ -1,9 +1,5 @@
 {
   "_id": "697f59409b69d81209572a3f",
-  "aiCategories": [
-    "loc.main-menu",
-    "social"
-  ],
   "aiTaggedAt": "2026-06-10T16:32:03.449957Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -270,6 +266,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2026-02-01T13:46:40.566Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "When \"Clear All\" is pressed, the client tries to clear all notifications individually instead of a single API end-point request to wipe Other Notifications. This triggers HTTP 429 Too Many Requests rate-limiting and fails to remove some notifications.\n\n1. Acquire 100-500 unread Other Notifications.\n\n2. Open Quick Menu, go to Notifications tab, expand to Main Menu, and click \"Other Notifications\". (Required, because [\"Clear All\" doesn't work for Other Notifications](https://feedback.vrchat.com/bug-reports/p/1769-clear-all-doesnt-work-for-other-notifications) in Quick Menu.)\n\n3. (Dunno if needed:) Drag the scroll bar through 100-500 Other Notifications, for tons of POST requests to have \"seen\" a notification. (I had 332 Other Notifications.)\n\n4. Press \"Clear All\" in Main Menu.\n\n5. Check the logs for 429 responses (\"Abandoning request\" / \"429: notification see failed\")\n\nExpected behavior: All notifications are removed without rate-limiting, or with a single API request.\n\nActual behavior: Rate-limited as the client tries to delete each notification individually, some notifications can't be cleared due to rate-limiting. The issue is exacerbated by [Moderation Report Closed notifications being duplicated](https://feedback.vrchat.com/bug-reports/p/moderation-report-closed-notifications-are-duplicated).\n\n**Full** `output_log_2026-02-01_09-55-54.txt` and `output_log_2026-02-01_12-27-34.txt` (sensitive) are available privately in [ticket #661183](https://help.vrchat.com/hc/en-us/requests/661183). A sample:\n\n```\n\n2026.02.01 12:46:14 Debug      -  AnswerNotification for notification:<Notification from username:, sender user id:8JoV9XEdpo to  of type: localNotifs, id: 15952038, created at: 02/01/2026 12:35:39 UTC, details: {{}}, type:localNotifs, m seen:True, message: \"This instance has been closed.\n\nNo one will be able to join you in this instance.\">\n\n2026.02.01 12:46:14 Debug      -  Remove notification from AllTime notifications:<Notification from username:, sender user id:8JoV9XEdpo to  of type: localNotifs, id: 15952038, created at: 02/01/2026 12:35:39 UTC, details: {{}}, type:localNotifs, m seen:True, message: \"This instance has been closed.\n\nNo one will be able to join you in this instance.\">\n\n2026.02.01 12:47:06 Debug      -  Saving Avatar Data:avtr_8a33bffc-c9dd-45a5-a18e-55a18a31c0ef\n\n2026.02.01 12:47:37 Warning    -  AmplitudeAPI: upload payload size too large - 232387 > 131072 for 10 events, breaking up into smaller batches\n\n2026.02.01 12:47:39 Error      -  [API] [443, 429, Post, -1 https://api.vrchat.cloud/api/1/notifications/not_1d5570cb-f0fe-461e-8963-53ad54e47c26/see] Abandoning request, because - Too Many Requests\n\n2026.02.01 12:47:39 Error      -  429: notification see failed: Too Many Requests\n\n2026.02.01 12:47:39 Error      -  [API] [444, 429, Post, -1 https://api.vrchat.cloud/api/1/notifications/not_b0525a48-3559-4b98-8d11-0c34bdbc027d/see] Abandoning request, because - Too Many Requests\n\n2026.02.01 12:47:39 Error      -  429: notification see failed: Too Many Requests\n\n2026.02.01 12:47:39 Error      -  [API] [445, 429, Post, -1 https://api.vrchat.cloud/api/1/notifications/not_d34ec130-210b-4e79-9886-c8c0a6a727c6/see] Abandoning request, because - Too Many Requests\n\n2026.02.01 12:47:39 Error      -  429: notification see failed: Too Many Requests\n\n2026.02.01 12:47:39 Error      -  [API] [446, 429, Post, -1 https://api.vrchat.cloud/api/1/notifications/not_720f8ed4-9ab6-432e-8184-bbca7ef932f6/see] Abandoning request, because - Too Many Requests\n\n2026.02.01 12:47:39 Error      -  429: notification see failed: Too Many Requests\n\n2026.02.01 12:47:39 Error      -  [API] [447, 429, Post, -1 https://api.vrchat.cloud/api/1/notifications/not_982940f8-3bb8-4cc0-858c-46804c2d9da7/see] Abandoning request, because - Too Many Requests\n\n2026.02.01 12:47:39 Error      -  429: notification see failed: Too Many Requests\n\n2026.02.01 12:47:39 Error      -  [API] [450, 429, Post, -1 https://api.vrchat.cloud/api/1/notifications/not_5d8a213f-9a3b-41a8-ba0a-ef5609c5c996/see] Abandoning request, because - Too Many Requests\n\n2026.02.01 12:47:39 Error      -  429: notification see failed: Too Many Requests\n\n2026.02.01 12:47:39 Error      -  [API] [451, 429, Post, -1 https://api.vrchat.cloud/api/1/notifications/not_102a1eae-c1eb-45f9-bbc6-8e44207acee8/see] Abandoning request, because - Too Many Requests\n\n2026.02.01 12:47:39 Error      -  429: notification see failed: Too Many Requests\n\n```",
@@ -295,14 +292,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/697f59409b69d81209572a3f/548441422.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/697f59409b69d81209572a3f/622912094.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2026-02-05T16:44:26.594Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.main-menu",
+    "social"
+  ],
   "title": "Clearing 100-500 Other Notifications with \"Clear All\" button triggers several HTTP 429 Too Many Requests responses",
   "trendingScore": 2951.219347165768,
   "updatedBy": "68098a4626271974ef4d2775",

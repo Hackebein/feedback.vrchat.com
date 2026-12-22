@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "609fc54170b6b53f5d6240bd",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-12T11:21:23.109364Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -128,6 +124,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-15T12:57:37.875Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Theres an error in VRCSdkControlPanelWorldBuilder.cs:\n\nAssets\\VRCSDK\\Dependencies\\VRChat\\Editor\\ControlPanel\\VRCSdkControlPanelWorldBuilder.cs(323,13): error CS0103: The name 'isSdk3Scene' does not exist in the current context\n\nAssets\\VRCSDK\\Dependencies\\VRChat\\Editor\\ControlPanel\\VRCSdkControlPanelWorldBuilder.cs(345,29): error CS0103: The name 'isSdk3Scene' does not exist in the current context\n\nlatest unity and av3 package.",
   "error": null,
@@ -145,11 +142,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-15T12:57:37.875Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[Avatar3] Doesnt work",
   "trendingScore": 2951.6225151884923,
   "urlName": "avatar3-doesnt-work",

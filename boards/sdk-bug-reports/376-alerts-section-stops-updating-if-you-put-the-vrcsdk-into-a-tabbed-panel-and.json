@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "67ccdb6abc3d08c4d7dfbc1f",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T01:55:25.986159Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -402,6 +398,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-03-09T00:06:02.763Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If you put the VRCSDK into a tabbed section of the unity window, then switch to another unity tab (thus hiding the vrcsdk), the \"alerts\" section of the builder dialog stops updating forever.\n\nThis is because VRCSdkControlPanelBuilder is unsubscribing from ObjectChangeEvents.changesPublished in `_validationsContainer.RegisterCallback<DetachFromPanelEvent>`, but then never subscribes again.\n\nAdditionally, while the Alerts section now only updates when changes are made to the scene (which is nice), the Build & Upload button still continues to run its own validations on a schedule every 1 second (VRCSdkControlPanelAvatarBuilder) rather than sharing the results from Alerts.",
@@ -418,14 +415,19 @@
   "mergeCount": 1,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ccdb6abc3d08c4d7dfbc1f/1929074050.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/67ccdb6abc3d08c4d7dfbc1f/1901447766.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2025-08-14T22:25:37.440Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[3.7.6] \"Alerts\" section stops updating if you put the vrcsdk into a tabbed panel and then select another tab",
   "trendingScore": 2951.2660891071428,
   "updatedBy": "5fa08ddb2644fb4c5a3dfe75",

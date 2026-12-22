@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "68170298c7490e9b7a3de2ff",
-  "aiCategories": [
-    "loc.in-world",
-    "moderation.safety-system",
-    "worlds.layers"
-  ],
   "aiTaggedAt": "2026-06-13T15:40:32.952292Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -301,6 +296,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-05-04T06:00:56.046Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "[Feature]\n\nHide yourself within mirrors and camera's for remote users (Avatar & Nameplate UI)\n\nin game worlds such as (but not limited to.): Murder 4, Among Us, Prison Escape, Hide & Seek, Magic Freeze Tag, Blackout! (slightly), Infected, Ghost & many more players can use things like Mirrors or camera's to remove the World & only show remote users to give themselves something similar to an ESP allowing them to see players through walls when they otherwise clearly wouldn't be able to allowing them to see a remote user come up behind them and this is primarily an issue for game worlds.\n\nthere should be a indicator aswell to show that someone is using a mirror as right now we can see and prove x user is using a camera and is likely using it for x purpose BUT with mirrors users have no way to prove or know someone is using a mirror in the slightest unless they're being very blatant about it (known as \"closet cheating\") but with a indicator people can call out someone for using a mirror and allows groups to remove suspected cheaters more easily: \"hey, please stop using the personal mirror, we're able to clearly see that you're using it when you shouldn't.\"\n\n[Safety & QOL]\n\nthe setting should be put into the Safety settings and in the per user menus (similar to that of Avatar Cloning) so this way people can choose to hide themselves from others within Mirrors and Cameras to prevent cheating &/ or harassment (yes blocking exists but people get really upset about that & causes other issues primarily within game worlds.)\n\nreason why it should be present in the safety settings: users in game worlds or hangout worlds typically use a mirror or camera to either cheat or find x user to harass them (while people like friends typically use it to find other friends and navigate to them easier so allowing it to be set as a safety setting allows friends to find friends while preventing people cheating with built-in features)\n\n[Worlds]\n\nworld creators SHOULD be allowed to turn on or off the Camera or Personal mirrors in selected areas or the ability to control the mirrors or cameras masking layer.\n\n[Implementation]\n\n1 • use the built-in shader global's: https://creators.vrchat.com/worlds/udon/vrc-graphics/vrchat-shader-globals/ to inject a pass into all avatar compiled shaders to hide the user's nameplate and avatar from remote users cameras and mirrors\n\n2 • create a new layer: HidePlayer that will hold x user's Nameplate and Avatar so they no longer render within the Remote user and UI masking layer for cameras and mirrors",
@@ -317,14 +313,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68170298c7490e9b7a3de2ff/2031254681.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68170298c7490e9b7a3de2ff/2011837843.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 20,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-05-04T06:00:56.046Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "moderation.safety-system",
+    "worlds.layers"
+  ],
   "title": "Camera's and Mirrors safety setting",
   "trendingScore": 2951.2715794742066,
   "updatedBy": "618ece8f22b63e309408b761",

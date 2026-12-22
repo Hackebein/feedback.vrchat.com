@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "60f377e9728f971061ef8b4b",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T09:09:08.719303Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -161,6 +157,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-07-18T00:38:01.462Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Trying to rename any variable in Udon Graph will act as if the variable name already exists and append a number. If a number exists, it increments the number.",
   "error": null,
@@ -180,11 +177,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-07-24T02:30:35.982Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "[SDK 2021.07.15.13.46] Renaming a variable in UdonGraph always adds a number",
   "trendingScore": 2951.614186430225,
   "urlName": "sdk-202107151346-renaming-a-variable-in-udongraph-always-adds-a-number",

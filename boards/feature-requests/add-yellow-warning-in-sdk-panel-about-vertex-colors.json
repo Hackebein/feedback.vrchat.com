@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6295b7a016a2eb1a0b2a0d66",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk",
-    "avatars.upload-performance"
-  ],
   "aiTaggedAt": "2026-06-10T20:18:55.748948Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-05-31T06:37:20.976Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I've encountered a lot of people, especially beginner creators just getting their first model on quest, or even professionals who wanted to port their model and weren't aware, and its a pretty common issue to run into, even for models that don't need vertex colors, since the VRChat mobile shaders force the vertex colors to be used. It doesn't need to prevent an upload, just advise the player that they are there and that it may cause issues for the android build. I'm sure it would go a long way to make things easier and more immediately obvious as to why their model looks weird. \nI've included a proof of concept i whipped up in a few seconds in Photoshop to show my idea.",
   "error": null,
@@ -96,11 +92,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-05-31T06:37:20.976Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk",
+    "avatars.upload-performance"
+  ],
   "title": "Add yellow warning in SDK panel about vertex colors",
   "trendingScore": 2951.5682945453045,
   "urlName": "add-yellow-warning-in-sdk-panel-about-vertex-colors",

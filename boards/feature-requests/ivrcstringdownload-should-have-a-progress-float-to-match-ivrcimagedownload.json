@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "663d3e4d8690ced7ee5403dc",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T13:40:31.939839Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-09T21:21:17.391Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "IVRCImageDownload objects have a \"Progress\" property that returns a float to indicate the download progress. IVRCStringDownload on the other hand does not, in spite of being the functional equivalent object for strings. When the user has a slow connection and/or for larger strings, this provides no way for the world (and thus the player in turn) to know if anything is actually happening.\n\nFor even greater feature parity, the \"State\" property would also be nice to add, which currently exists to indicate the state of a loading image (VRCImageDownloadState), but has no equivalent for loading strings.",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/663d3e4d8690ced7ee5403dc/325371330.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-05-09T21:21:17.391Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "IVRCStringDownload should have a \"Progress\" float to match IVRCImageDownload",
   "trendingScore": 2951.3889524685846,
   "updatedBy": null,

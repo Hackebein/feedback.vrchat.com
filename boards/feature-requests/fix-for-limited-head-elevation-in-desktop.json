@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "6030cb5288d77f03b9ef77bb",
-  "aiCategories": [
-    "loc.pc-client",
-    "avatars.tracking",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-15T03:14:00.748002Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -131,6 +126,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-02-20T08:41:54.453Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'm not too sure if this is something I'm doing wrong or just a part of the game, but in desktop mode when you look up or down, your avatar's head only goes about 45 degrees in both directions and, configuring the muscle settings in unity does not seem to affect this at all. This issue only affects desktop, in VR your head can tilt all the way up or down. If this is a 'feature' in the game, why does this happen and can you remove this dumb thing? It makes it kinda hard to make head-following objects for desktop users go past this 45 degrees of rotation.",
   "error": null,
@@ -148,11 +144,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-02-20T08:41:54.453Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "avatars.tracking",
+    "avatars.fbt"
+  ],
   "title": "Fix for limited head elevation in desktop",
   "trendingScore": 2951.627944909061,
   "urlName": "fix-for-limited-head-elevation-in-desktop",

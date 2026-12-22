@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "662c3914f01635d0b148fbdb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-14T03:12:21.432194Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -582,6 +578,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-04-26T23:30:28.857Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Historically the SDK didn't care about GameObjects sharing the same names. On much older versions of the SDK you'd get a warning that it may cause issues but it was only a warning and wouldn't cause problems for most worlds. Though it would also offer a \"fix\" button to auto-rename those duplicated names for you (this no-longer exists).\n\nSomething recently seems to have changed and now the SDK is failing to compile the world if any GameObjects (at the same level in the heiarchy) have the same name. What's worse is that this doesn't seem to stop the process of the upload, but does break the build, so the SDK will then upload whatever the last successful build was (in my case, a completely different world from a different scene) breaking the live copy of the world (as it'll upload a broken file, which will fail to load and kick people back to home).\n\nI've seen at least 3 other people complain about this in the Discord in the last few days, so something's changed that has suddenly caused this to become an issue despite no update to the SDK itself.\n\nThis form doesn't let me enter 3.5.2 as the SDK version as it wants an Integer only which makes no sense.",
@@ -601,14 +598,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/662c3914f01635d0b148fbdb/1123772588.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/662c3914f01635d0b148fbdb/1249492264.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 12,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-09T21:24:56.525Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "SDK Suddenly Cares About Duplicate GameObject Names",
   "trendingScore": 2951.3864747189155,
   "updatedBy": null,

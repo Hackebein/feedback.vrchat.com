@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6262e4ea313f58529c551bc5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "avatars.dynamics"
-  ],
   "aiTaggedAt": "2026-06-13T09:08:38.225329Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -129,6 +125,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-04-22T17:24:58.101Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It appears that physbone gravity will begin inverting down the hirarchy when colliding with a collider.\nEssentially pulling upward when colliding with a collider at certain angles.\nHere is a quick video demonstrating the issue (same as gif):\nhttps://imgur.com/HFzmabz",
   "error": null,
@@ -149,11 +146,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-04-22T17:24:58.101Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "avatars.dynamics"
+  ],
   "title": "[Bug?] Physbone gravity inverting?",
   "trendingScore": 2951.5775565492727,
   "urlName": "bug-physbone-gravity-inverting",

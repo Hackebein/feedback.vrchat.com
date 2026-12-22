@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "66a21444ed4eb764dbf78894",
-  "aiCategories": [
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T20:06:31.613925Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -129,6 +124,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-25T09:00:52.002Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently the hand-tracking pinch gestures seem to only be allowed if the confidence level of the tracking for that finger is high enough (or something?). The little blue dots flicker in and out and thus it seems to miss 75% of the pinches. On top of this the threshold for how close the little dots need to be to each other before the command activates is way too precise. Especially on a quest 2/pro where the tracking isnt that accurate.\n\nI think a solution for this would be one or more sliders in the options that would control the sensitivity and/or increase the activation radius for the gestures.",
@@ -148,11 +144,17 @@
   "ogImageURL": null,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-08-22T14:26:20.486Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "client.controls"
+  ],
   "title": "[1481] Too hard to hit hand-tracking pinch controls",
   "trendingScore": 2951.3625015343914,
   "updatedBy": null,

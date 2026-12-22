@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6387d1940a783b7bca1651f5",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T22:33:33.531729Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -40,6 +36,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-11-30T21:56:36.693Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "this will help making better syncd worlds.\n\nnon-owners send data to owner, then the owner broadcasts to eveyone else.\n\nfor example..\n\n[UdonP2P] int playerId;\n\n[UdonP2P] int eventId;\n\n[UdonP2P] int data123;\n\n// Non-Owner\n\nvoid send_to_owner() {\n\n\tplayerId = GetGlobalRoomPlayerID();// emmm...\n\n\teventId = 123123;\n\n\tdata123 = 50000000;\n\n\tPostP2PDataToOwner();\n\n}\n\n// Owner\n\npublic override void OnP2PDataDeserialization() {\n\n\tif (playerId==1) {\n\n\t}\n\n}",
   "error": null,
@@ -57,11 +54,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-11-30T21:56:36.694Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "add network APIs to sync data from non-owners to owner",
   "trendingScore": 2951.4994157804235,
   "urlName": "add-network-apis-to-sync-data-from-non-owners-to-owner",
@@ -113,7 +115,7 @@
       "alias": "Flame Swan",
       "aliasID": "65c2913aed6eefce4ce43005",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/cd2ba0c2d3d9d85f24e05d8e2dc55a49.png",
+      "avatarURL": "https://canny-assets.io/images/8f0b0014c7beba7597192efc3faf436f.png",
       "companies": [],
       "name": "100の人",
       "urlName": null,

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "631930e593b14f449f8ffbf0",
-  "aiCategories": [
-    "loc.in-world",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-10T14:27:29.410120Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-08T00:01:41.957Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "VRChat Version: 1231\nDescription of the bug: \nSteps to reproduce (how did you encounter the bug?): I pulled out a camera, set it to hide local player and pointed it at a mirror. I still show up in the camera and so does the camera itself.\nA fix or solution to the camera seeing itself in the mirror could be to introduce a “self mirror mask” setting which would allow a VRChat camera user to avoid appearing in their shots which they don’t want to be in.",
   "error": null,
@@ -51,11 +48,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-09-08T00:01:41.957Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.camera"
+  ],
   "title": "[1231] Player and Camera show up in mirror (even when player is masked by camera settings)",
   "trendingScore": 2951.5307138673943,
   "urlName": "1231-player-and-camera-show-up-in-mirror-even-when-player-is-masked-by-camera-se",

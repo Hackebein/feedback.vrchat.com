@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5c25b11ca97e634961773a52",
-  "aiCategories": [
-    "loc.pc-client",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-12T23:53:26.212721Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-12-28T05:14:04.295Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "When overwriting a ID with a new update of the world the map does not load the new content in VRC. It instead sends you to the previous version even though the upload was successful and you made a new room. There are 2 work arounds. Shut VRC down and restart and load the map. Or write to another ID.",
   "error": null,
@@ -91,11 +88,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2018-12-28T05:14:04.296Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "worlds.travel"
+  ],
   "title": "New map upload not updating",
   "trendingScore": 2951.710731506283,
   "urlName": "new-map-upload-not-updating",

@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66a80c22af44ec60d264a266",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-10T15:22:00.869877Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-29T21:39:46.674Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "On uSharpVideo players switching the default method to Stream will use AV1 videos. In a looping playlist, AV1 has a half-second performance hitch causing a half-second freeze. Haven't tested every video player, but h.264 never had notable and severe hitches like this.\n\nPC\n\nRyzen 7 7800x3D\n\nRTX 4070\n\n32 GB RAM",
@@ -53,11 +50,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66a80c22af44ec60d264a266/1769922835.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2024-07-29T21:39:46.674Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video"
+  ],
   "title": "AV1 Performance Hitch on Video Change",
   "trendingScore": 2951.3732396709656,
   "updatedBy": null,

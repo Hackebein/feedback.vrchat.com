@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66999780b0eb4a6c9c2a6c26",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T01:56:02.207868Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -199,6 +195,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-07-18T22:30:24.026Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "1. Create a button that takes ownership of an array of gameobjects\n\n2. Populate the array with 500 objects that have udonsharp scripts on them. UdonSharp scripts syncing method doesn't matter and it doesn't need to have any synced variables.\n\n3. Load 2 clients into the world and take turns pressing the button until someone gets kicked from the world.",
@@ -218,11 +215,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66999780b0eb4a6c9c2a6c26/102733189.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 8,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-08-06T22:26:55.681Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon"
+  ],
   "title": "Taking ownership of too many objects kicks users to home world",
   "trendingScore": 2951.37110271164,
   "updatedBy": null,

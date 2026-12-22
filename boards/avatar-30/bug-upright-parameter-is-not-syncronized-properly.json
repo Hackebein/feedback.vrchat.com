@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5f3485fbf016e37c02c1bd37",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.fbt"
-  ],
   "aiTaggedAt": "2026-06-10T13:53:02.827837Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -81,6 +77,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-08-13T00:14:51.656Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The default parameter \"Upright\" is not syncronized over the network at all by default, putting it in the parameters as a user specified parameter causes it to be syncronized on avatar load but it does not update after the initial load, clicking reset avatar will set it to its current (local) value however again itll be stuck at this value and will not syncronize updated values over the  network.\nSuggested behaviour:\nPlease make the non user definied parameters (especially Upright) syncronize over the network, as in continously update their value like it does locally. These parameters especially upright is very useful for certain effects that wont be possible without them syncronizing properly.",
   "error": null,
@@ -99,11 +96,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5f3485fbf016e37c02c1bd37/236731899.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 25,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-08-13T00:14:51.657Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.fbt"
+  ],
   "title": "[BUG] Upright parameter is not syncronized properly.",
   "trendingScore": 2951.6433725479496,
   "urlName": "bug-upright-parameter-is-not-syncronized-properly",

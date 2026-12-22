@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5e91f9d3019d2f253b8156fc",
-  "aiCategories": [
-    "loc.pc-client",
-    "avatars.upload-performance",
-    "client.settings"
-  ],
   "aiTaggedAt": "2026-06-14T03:37:57.911476Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -13,7 +8,7 @@
     "alias": "Aegean Llama",
     "aliasID": "65c2756eed6eefce4c9617c7",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/1c41927d2ba4dcf40bf1256cbb065426.png",
+    "avatarURL": "https://canny-assets.io/images/f0e47e1defffb0b599c8dc8eeaaa6330.png",
     "created": "2020-04-05T12:35:14.620Z",
     "name": "Whaddageek",
     "serviceAccount": false,
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-04-11T17:09:39.403Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since the new patch went live any time someone joins a world, or if I join a world, my client will hang due to the game trying to go out to retrieve something for their avatar and waiting instead of doing the job asynchronously.  This results in high-population worlds (eg; The Great Pug) being unvisitable, because VRChat will just sit and wait for 20-odd player's worth of whatever it's sending requests for, and times out the server times out the client in the meantime.  As best I can tell looking at the output log, the culprit lies in the Amplitude API;\n\n2020.04.13 02:53:00 Error      -  AmplitudeAPI: upload failed with exception - Connection refused\n  at System.Net.Sockets.SocketAsyncResult.CheckIfThrowDelayedException () [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Core.BestHTTP.PlatformSupport.TcpClient.General.TcpClient.Connect (System.Net.IPEndPoint remoteEP) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Core.BestHTTP.PlatformSupport.TcpClient.General.TcpClient.Connect (System.Net.IPAddress[] ipAddresses, System.Int32 port) [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Core.BestHTTP.HTTPConnection.Connect () [0x00000] in <00000000000000000000000000000000>:0 \n  at VRC.Core.BestHTTP.HTTPConnection.ThreadFunc (System.Object param) [0x00000] in <00000000000000000000000000000000>:0 \n  at System.Threading.ExecutionContext.RunInternal (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) [0x00000] in <00000000000000000000000000000000>:0 \n  at System.Threading.ExecutionContext.Run (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state) [0x00000] in <00000000000000000000000000000000>:0 \n\n2020.04.13 02:53:00 Error      -  AmplitudeAPI: UpdateServer: unhandleable error code: Exception - discarding this batch of 10 events",
   "error": null,
@@ -51,11 +47,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-04-11T17:09:39.403Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "avatars.upload-performance",
+    "client.settings"
+  ],
   "title": "[VRChat 2020.1.1] Amplitude API causes VRChat Client hangs when loading avatars, creates connection timeouts in high-population worlds.",
   "trendingScore": 2951.675519257606,
   "urlName": "vrchat-202011-amplitude-api-causes-vrchat-client-hangs-when-loading-avatars-crea",

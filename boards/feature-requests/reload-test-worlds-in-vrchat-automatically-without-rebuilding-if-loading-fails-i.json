@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "6415322215256f2de832042e",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.loading-screen",
-    "sdk.clientsim",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-13T07:26:32.168783Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -36,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-03-18T03:38:10.598Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I am a creator doing world testing using Build and Test in Unity. When I try to open local instances with 2 or more clients, sometimes not all the clients can access the world due to errors such as, \"Your connection to VRChat timed out,\" \"Instantiating the scene failed,\" or \"VRChat is not responding.\" When either of those errors occur, VRChat tries to send me to my home world when I am in local testing mode, which will understandably be blocked with an error message that says that I cannot go to online worlds while in local testing mode. \n\nUnfortunately, I cannot do much when that error screen pops up as pressing OK or just waiting will cause VRChat to keep attempting to send me to my home world, and reloading the same clients in Unity does not help as the clients who have that error message will not be redirected to the local world again. The only way to fix this is to close all instances of VRChat and rebuild the world in Unity to test again. However, doing this is tedious for some creators that have world that take longer to build.\n\nTo address this, there should be a way for creators doing local world testing to reload the local world if an error occurs so they can get back to that world quickly without having to waste time going through the rebuilding process in Unity. If errors such as a connection timeout occur, VRChat must provide a way for creators to reload the local test world and redirect the clients to the test world automatically instead of trying to redirect to the home world and getting blocked every time due to being in local test mode.",
   "error": null,
@@ -53,11 +48,18 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-03-18T03:38:10.598Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.loading-screen",
+    "sdk.clientsim",
+    "worlds.travel"
+  ],
   "title": "Reload test worlds in VRChat automatically without rebuilding if loading fails in local test mode",
   "trendingScore": 2951.4753737169312,
   "urlName": "reload-test-worlds-in-vrchat-automatically-without-rebuilding-if-loading-fails-i",

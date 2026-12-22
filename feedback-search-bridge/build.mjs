@@ -30,12 +30,23 @@ const userscriptBanner = `// ==UserScript==
 // ==/UserScript==
 `;
 
+// Ship a single userscript, with no external worker URL or extra permissions.
+const worker = await esbuild.build({
+  entryPoints: [join(__dirname, "src/core/search-worker.ts")],
+  bundle: true,
+  format: "iife",
+  target: "es2020",
+  minify: true,
+  write: false,
+});
+
 await esbuild.build({
   bundle: true,
   format: "iife",
   target: "es2020",
   legalComments: "none",
   entryPoints: [join(__dirname, "src/userscript/entry.ts")],
+  define: { __SEARCH_WORKER__: JSON.stringify(worker.outputFiles[0].text) },
   outfile: join(dist, "feedback.vrchat.com.user.js"),
   banner: { js: userscriptBanner },
 });

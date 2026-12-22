@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "62ebc15c9707f144a069386a",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.loading-screen",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-16T11:51:51.467454Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -164,6 +159,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-08-04T12:53:48.521Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "After Security Update (2022.2.2), I heard that it seemed to slow down to enter instances.\nHowever, I could not make an accurate comparison with a sufficient number of samples because of another entering problem in JP region, which I usually use.\nTherefore, although the number of samples is small, I compared the time to enter world (Initializing World time in VR mode) for each region other than JP (USW, USE, and EU regions).\nAs a result, I found the difference in the part shown in \"[Behaviour] Spent X.XXXXXXXXs waiting to enter room.\" in my log files.\nThe attached image shows the result of the comparison of these parts.\nIs this fixable?\n[JP]\nSecurity Update (2022.2.2)後、インスタンスに入るのが遅くなったように感じる、という話を聞きました。\nしかし、私が普段利用しているJPリージョンでは別のJoin遅延問題が発生していたため、十分なサンプル数での正確な比較が行なえませんでした。\nよって、サンプル数は少ないですが、JP以外の各リージョン…すなわち、USW, USE, EUリージョンについて、インスタンスに入るまでの時間(VRモードでいう、Initializing Worldの時間)を比較しました。\nその結果、自身のログファイルから、\"[Behaviour] Spent X.XXXXXXs waiting to enter room.\"で示されている部分に差異があると分かりました。\nその部分の比較結果を添付した画像に示します。\nこれは修正可能なものですか?",
   "error": null,
@@ -184,11 +180,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/62ebc15c9707f144a069386a/1161526023.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 9,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2022-08-04T12:53:48.521Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.loading-screen",
+    "worlds.travel"
+  ],
   "title": "Slowed down to enter an instance?",
   "trendingScore": 2951.476045444775,
   "urlName": "slowed-down-to-enter-an-instance",

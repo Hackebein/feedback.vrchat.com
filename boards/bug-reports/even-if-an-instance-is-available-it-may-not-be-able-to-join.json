@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "651414a2e95e97093972fb28",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-10T20:34:21.907893Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +73,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-27T11:40:18.204Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "If the following procedure is followed, \"Instance is full\" is displayed even though there is actually room in the instance, and join cannot be performed.\n\n1. Try to Join to an instance that is really full and see the \"Instance is full\" message.\n\n2. Some people disappear from the instance in question, and an opening is created.\n\n3. Join to an instance that appears to be vacant.\n\n4. \"Instance is full\" message is displayed and you cannot join.\n\nThis problem will be resolved if the player who is trying to Join moves to another instance before performing step 3.\n\nTranslated by Deep L\n\n=======以下日本語原文=======\n\n以下の手順で操作を行うと、実際にはインスタンスに空きがあるにも関わらず「Instance is full」と表示され、Joinが出来なくなります。\n\n1.本当にインスタンスが満員のインスタンスへJoinしようとし「Instance is full」のメッセージを見る。\n\n2.該当のインスタンスから人が何人かいなくなり、空きが生まれる。\n\n3.空いているように見えるインスタンスへJoinをする。\n\n4.「Instance is full」のメッセージが表示されJoinできない。\n\nこの事象は手順3を実施する前にJoinしようとするプレイヤーが別のインスタンスへ移動すると解消されます。\n\n翻訳：Deep L",
@@ -93,14 +90,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651414a2e95e97093972fb28/1062101028.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/651414a2e95e97093972fb28/455118000.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 11,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-09-28T15:22:36.716Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.travel"
+  ],
   "title": "Even if an instance is available, it may not be able to Join.",
   "trendingScore": 2951.4353618154764,
   "updatedBy": null,

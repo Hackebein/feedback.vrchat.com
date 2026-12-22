@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "650808accb1e7009501f97d9",
-  "aiCategories": [
-    "loc.mobile-app",
-    "platforms.mobile.android",
-    "client.osc"
-  ],
   "aiTaggedAt": "2026-06-10T13:35:39.603451Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -349,6 +344,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-09-18T08:22:04.773Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "2023.3.2p1m outputs the following every one minute to the log file.\n\n```\n\n2023.09.18 16:10:38 Log        -  UnityEngine.AndroidJavaException: java.lang.NoClassDefFoundError: Class not found using the boot class loader; no stack trace available\n\n  at UnityEngine.AndroidJNISafe.CheckException () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at UnityEngine.AndroidJNISafe.CallStaticObjectMethod (System.IntPtr clazz, System.IntPtr methodID, UnityEngine.jvalue[] args) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at UnityEngine.AndroidReflection.GetMethodMember (System.IntPtr jclass, System.String methodName, System.String signature, System.Boolean isStatic) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at UnityEngine._AndroidJNIHelper.GetMethodID (System.IntPtr jclass, System.String methodName, System.String signature, System.Boolean isStatic) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at UnityEngine.AndroidJavaObject._Call[ReturnType] (System.String methodName, System.Object[] args) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at VRC.OSCQuery.Android.AndroidDiscovery.getMulticastLock (System.String lockTag) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at VRC.OSCQuery.Android.AndroidDiscovery+<acquireMultiCastPeriodically>d__16.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Action.Invoke () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at System.Action`1[T].Invoke (T obj) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 \n\n  at Cysharp.Threading.Tasks.UniTask+DelayPromise.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at Cysharp.Threading.Tasks.Internal.PlayerLoopRunner.RunCore () [0x00000] in <00000000000000000000000000000000>:0 \n\n  at UnityEngine.LowLevel.PlayerLoopSystem+UpdateFunction.Invoke () [0x00000] in <00000000000000000000000000000000>:0 \n\n```",
@@ -368,11 +364,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/650808accb1e7009501f97d9/1211610733.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2023-10-26T22:03:12.579Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.mobile-app",
+    "platforms.mobile.android",
+    "client.osc"
+  ],
   "title": "exception logs on every one minute",
   "trendingScore": 2951.4289852562833,
   "updatedBy": null,

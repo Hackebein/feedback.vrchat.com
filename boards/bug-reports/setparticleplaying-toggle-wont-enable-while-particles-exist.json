@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "5afd494af13a115b8ae8749c",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-13T01:24:53.920211Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -77,6 +72,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2018-05-17T09:20:10.829Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Replication: \n\nAdd particle system parented to an object that can be picked up.\n\nAdd a trigger to the object (OnPickupUseDown, etc), with the action \"SetParticlePlaying\" set to Toggle. \n\nAttempt to enable the particle system.  It will work the first time to enable, then the 2nd time to disable, but it will not re-enable the particle system emission until no particles still exist. \n\nIf you set it to True on OnPickupUseDown and False on OnPickupUseUp, then it works as expected; enabling/disabling the emission as the buttons are pressed and released.",
   "error": null,
@@ -94,11 +90,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5afd494af13a115b8ae8749c/1058199175.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2022-10-18T21:13:57.246Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "SetParticlePlaying -> \"Toggle\" Won't enable while particles exist.",
   "trendingScore": 2951.509619449405,
   "urlName": "setparticleplaying-toggle-wont-enable-while-particles-exist",

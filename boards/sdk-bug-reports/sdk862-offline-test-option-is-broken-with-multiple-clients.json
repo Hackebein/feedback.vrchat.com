@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5dc3bf2a7d05142bf0df45eb",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T22:09:05.326244Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -412,6 +408,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-11-07T06:52:26.487Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Please fix multi-client \"Offline Testing\" or provide a better way to test networking without a full world upload.\n\nThe SDK provides two buttons for testing. One is for local testing and the other is for full uploads. Local testing, or \"Offline Testing\", still requires a network connection and also provides an option for the number of clients. While some things appear to work with only one client, when using more than one client, local testing breaks and behavior is unreliable. Since this is built right into the SDK, people believe that it is correct functionality and think that their world is broken, wasting many hours of debugging and more bad testing. \n\nKnown issues:\n-Network IK only sends for master\n-OnPlayerJoined/OnPlayerLeft triggers do not fire\n-Sitting in stations force all clients to the same position\n-Object ownership does not act properly between clients\n-Sometimes only the master can execute ANY triggers\n-Some clients do not make it to the same instance\n-Some clients are kicked to home\n\nPrevious canny relating to multi-client local testing was closed with the response that using the same account for the same instance is not supported. Users are required to log into different accounts. This is not a solution. The general user does not know they are required to have multiple accounts to test their own worlds properly. Multiple accounts can only enter the same world if the world has been fully uploaded. Some users also have a very slow or limited connection and uploading a full world is impractical. \n\nhttps://vrchat.canny.io/bug-reports/p/multi-client-bugs",
   "error": null,
@@ -427,14 +424,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5dc3bf2a7d05142bf0df45eb/114911366.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5dc3bf2a7d05142bf0df45eb/648848590.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 94,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2020-07-17T00:19:51.911Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "[SDK][862] \"Offline Test\" option is broken with multiple clients",
   "trendingScore": 2966.775019626971,
   "urlName": "sdk862-offline-test-option-is-broken-with-multiple-clients",
@@ -497,7 +499,7 @@
       "alias": "Sweet Reindeer",
       "aliasID": "65cabcfbed6eefce4cf48ad4",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/c1f6dc3ac906a65506323f52aa67dfa5.png",
+      "avatarURL": "https://canny-assets.io/images/1aac6423ec2c5c4a540af7df703b945b.png",
       "companies": [],
       "name": "Equinn",
       "urlName": null,

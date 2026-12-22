@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "65ab3fe05652a7add4d25662",
-  "aiCategories": [
-    "loc.in-world",
-    "loc.hud",
-    "avatars"
-  ],
   "aiTaggedAt": "2026-06-12T23:14:34.604988Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -140,6 +135,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-01-20T03:37:04.019Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Reopening https://feedback.vrchat.com/bug-reports/p/local-players-dont-cast-shadows-caused-by-lights-in-avatars-on-cameras\n\n# Expected behavior\n\nObjects comprising local players cast shadows in cameras similar to a player's view.\n\n# Actual behavior\n\nObjects comprising local players do not cast shadows on cameras.\n\n\"Cameras\" means both photo camera and Camera components in avatars.\n\n# Description / How to reproduce\n\n**1. Open test world**\n\nI prepared a world for testing culling behavior: https://vrchat.com/home/world/wrld_8d64c603-280f-4dd9-811e-d1db875676ad\n\nThis world contains spheres for each layers.\n\n(see also: https://feedback.vrchat.com/bug-reports/p/culling-mask-for-lights-in-avatars-modified-unexpectedly )\n\n**2. Switch to the test avatar**\n\nSwitch to the test avatar that has a light with shadow.\n\n**3. Check casted shadow**\n\nIn the first-person view, the sphere in PlayerLocal layer is casting shadow.\n\nIn the camera view, the sphere in MirrorReflection layer should cast shadow but actually not.\n\nIt is tested with world object for easy observation, but meshes in the local avatar behaves similarly.\n\n# Environment\n\nVRChat build 1392",
@@ -160,14 +156,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65ab3fe05652a7add4d25662/1977817795.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65ab3fe05652a7add4d25662/1429788945.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 172,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2024-01-22T14:49:21.899Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "loc.hud",
+    "avatars"
+  ],
   "title": "Local players don't cast shadows caused by lights in avatars on cameras",
   "trendingScore": 2967.9477203014844,
   "updatedBy": null,

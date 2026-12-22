@@ -1,12 +1,6 @@
 {
   "__v": 0,
   "_id": "664e3746b566cad9528769c3",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-14T03:25:02.976468Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -113,6 +107,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-05-22T18:19:50.222Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "On the Quest platform, when clicking on a pre-filled VRCUrlInputField, the focus is set to the beginning of the URL. This behavior is inconsistent with the PC/PCVR version, where the focus is correctly set to the end of the string, allowing normal and more convenient typing behavior.\n\nVideo of the issue:\n\n- https://youtu.be/gSU8lyfVZMc\n\nMight be related to:\n\n- https://feedback.vrchat.com/open-beta/p/1400-wrong-cursor-position-when-clicking-on-pre-filled-url-input-field",
@@ -129,14 +124,21 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/664e3746b566cad9528769c3/751311302.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/664e3746b566cad9528769c3/1128183398.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 17,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-05-31T02:07:40.033Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "loc.standalone-vr",
+    "platforms.standalone-vr.quest",
+    "sdk.udon"
+  ],
   "title": "VRCUrlInputField Incorrect Focus Issue on Quest",
   "trendingScore": 2951.3837973015875,
   "updatedBy": null,

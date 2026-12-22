@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "631e0b9971e5cf44c414cb5f",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "client.controls"
-  ],
   "aiTaggedAt": "2026-06-10T16:16:12.800928Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -167,6 +162,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2022-09-11T16:23:53.965Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'm using an AMD 5950X. Assigning cpu31 in any bitmask to --affinity blocks VRC to start.\nevery mask tested <= 7FFFFFF works. every mask >7FFFFFF  doesn't work. \nI'm currently using 7FFF0000 which works. FFFF0000 is what i want to use but doesn't work.",
   "error": null,
@@ -182,14 +178,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631e0b9971e5cf44c414cb5f/209766489.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/631e0b9971e5cf44c414cb5f/554823557.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 10,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2022-10-18T20:40:59.915Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam",
+    "client.controls"
+  ],
   "title": "[1238] not all CPU bitmasks are working with affinity start parameter",
   "trendingScore": 2951.510431276455,
   "updatedBy": null,

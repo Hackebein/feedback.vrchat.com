@@ -1,10 +1,5 @@
 {
   "_id": "68fe8595000b2172f630bfeb",
-  "aiCategories": [
-    "loc.website",
-    "groups.instances",
-    "groups.creation"
-  ],
   "aiTaggedAt": "2026-06-13T20:33:01.433616Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -34,6 +29,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-26T20:33:25.477Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Allow group leader to set a specified world as a hub. If a group member sets this as their homeworld, it will automatically open the instance to the Group. Once everyone leaves it will close the instance waiting for a new member to login or return to homeworld. Opening the instance shouldn't be a problem as you can already set your home world settings to invite, friends, or public.\n\nShow as \"Group Hub\" in Group Instances tab and if someone sets this as their homeworld have VRC scan for the open instance, if one does not exist, create a new one.\n\nAlternative Option\n\nWhen selecting \"Go Home\" change options to \"Personal\" \"Group\" \"Default\" and change the \"No\" to an X on the top right.",
@@ -53,11 +49,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68fe8595000b2172f630bfeb/821494607.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 14,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-10-26T20:33:25.477Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.website",
+    "groups.instances",
+    "groups.creation"
+  ],
   "title": "Group Home World",
   "trendingScore": 2951.313560792494,
   "updatedBy": null,

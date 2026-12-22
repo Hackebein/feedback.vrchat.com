@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5fabc31f0c53650bb8540148",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T15:02:16.365630Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -75,6 +71,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2020-11-11T10:55:27.240Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "regarding the 3.0 locomotion, i have a parameter set up that switches between locomotion blend trees, on my end its working fine but on other players point of view its very jittery and wrong, it was working fine on the day that i uploaded it, and then something broke it on vrcs side, its as if some of the running speed values are going from whatever the sprint speed is in the world and 0, causing the severe jittering",
   "error": null,
@@ -92,11 +89,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 3,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2020-11-11T10:55:27.241Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "3.0 locomotion issue",
   "trendingScore": 2951.6419570486114,
   "urlName": "30-locomotion-issue",

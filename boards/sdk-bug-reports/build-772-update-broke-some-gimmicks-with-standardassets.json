@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "5cdeef3068f8470b2be07485",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.vrcsdk"
-  ],
   "aiTaggedAt": "2026-06-15T13:06:53.667028Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -164,6 +160,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2019-05-17T17:28:16.451Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I made a gimmick that can get player's bottom collider position with the  FirstPersonController and FollowTarget scripts of StandardAssets, but it doesn't work anymore since build 772. It still works in the Unity editor though.\n\nReproduce:\nwrld_87213d88-a1b6-4520-aa30-acd91703f981\nhttps://github.com/chiugame/VRC_BugReport_CharacterControllerDontFollow\n\nStandardAssets required.\n\n- Press the button at the center.\n- Then the capsule should be left side, the cube's position, at least they are in the Unity editor or before build 772, but now you'd see it at right side.\n\nJapanese:\nStandardAssetsのFirstPersonControllerとFollowTargetを使用して足元のコライダーの位置を取得するギミックを作りました。\nしかしながらBuild 772にて正しく動作しなくなりました。\nUnityEditor上では正常に動作します。\n\n再現：\nwrld_87213d88-a1b6-4520-aa30-acd91703f981\nhttps://github.com/chiugame/VRC_BugReport_CharacterControllerDontFollow\n\nStandardAssetsが必要\n\n・ワールドに入って正面にあるボタンを押します。\n・UnityEditor・Build 772以前であればCapsuleは左にあるCubeの位置に移動していましたが、現在は右にあるままです。",
   "error": null,
@@ -182,11 +179,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/5cdeef3068f8470b2be07485/318354805.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 174,
   "sourceFeatureExtractionItem": null,
   "status": "closed",
   "statusChanged": "2024-04-24T19:51:19.886Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.vrcsdk"
+  ],
   "title": "Build 772 update broke some gimmicks with StandardAssets",
   "trendingScore": 2951.39257452381,
   "urlName": "build-772-update-broke-some-gimmicks-with-standardassets",

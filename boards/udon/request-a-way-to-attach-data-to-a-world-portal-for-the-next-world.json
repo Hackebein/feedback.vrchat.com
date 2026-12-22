@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "60a2b80d01ecff4f8b4c131c",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon",
-    "worlds.travel"
-  ],
   "aiTaggedAt": "2026-06-16T05:59:07.190758Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -166,6 +161,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-05-17T18:38:05.027Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "I'm requesting key-value formatted data that is attached to a world portal and stored in memory for the next world to read when the player enters the portal. \nThis would be modifiable at runtime, and would be filterable on the receiving side.\nThe receiving world could have a whitelist of world id's in the scene descriptor, if they wanted to filter what worlds they allow data from.\nThis effectively would let you transfer data between worlds, of course this can come with limits on the amount of data that can be passed along, but it could give rise to multi-world experiences and smaller world sizes overall.",
   "error": null,
@@ -184,11 +180,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/60a2b80d01ecff4f8b4c131c/165859833.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 33,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2021-05-17T18:38:05.027Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon",
+    "worlds.travel"
+  ],
   "title": "[Request] A way to attach data to a world portal for the next world",
   "trendingScore": 2951.6221825016537,
   "urlName": "request-a-way-to-attach-data-to-a-world-portal-for-the-next-world",

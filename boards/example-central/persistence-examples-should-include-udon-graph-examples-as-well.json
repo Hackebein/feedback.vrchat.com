@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "679601b732619fcee7c0327d",
-  "aiCategories": [
-    "loc.unity-sdk",
-    "sdk.udon"
-  ],
   "aiTaggedAt": "2026-06-10T15:45:05.627133Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -82,6 +78,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-01-26T09:34:47.313Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently, it seems the intended way to learn Persistence outside of the documentation is through the examples provided in the Example Central. However, all of these examples only use U# and no Udon Graph. In fact the ONLY Udon Graph example for persistence is practically hidden all the way at the bottom of the PlayerData page, under a massive table. How are graph users ever suppose to learn this?\n\nI request that the Persistence examples in Example Central (Position Sync, Persistent Pen, Persistent Idle Game, Leaderboard, Persistent Post-Processing Settings, Player Data Types, HealthBar, RPG, and Unlock Items) include Udon Graph examples as well.\n\n(Also while you're at it, Mute Others and Player Join Zones could use some Graphs as well)",
@@ -101,11 +98,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/679601b732619fcee7c0327d/1319754463.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 21,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-01-26T09:34:47.313Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.unity-sdk",
+    "sdk.udon"
+  ],
   "title": "Persistence examples should include Udon Graph examples as well",
   "trendingScore": 2951.897437502,
   "updatedBy": null,

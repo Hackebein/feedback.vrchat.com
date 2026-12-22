@@ -1,10 +1,5 @@
 {
   "_id": "68e7e0e0a8669abe1d157178",
-  "aiCategories": [
-    "loc.in-world",
-    "groups.calendar",
-    "moderation.safety-system"
-  ],
   "aiTaggedAt": "2026-06-10T20:34:32.267147Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -115,6 +110,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2025-10-09T16:20:48.283Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Repro:\n\n1. Select an event from the group calendar\n\n2. Try to report the event in the top right.\n\n3. See \"report category 'event' does not exist\"",
@@ -134,11 +130,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/68e7e0e0a8669abe1d157178/1771635892.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2025-10-14T19:07:06.199Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "groups.calendar",
+    "moderation.safety-system"
+  ],
   "title": "Event reporting broken",
   "trendingScore": 2951.2523165972225,
   "updatedBy": null,

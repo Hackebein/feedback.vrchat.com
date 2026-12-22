@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "642d28f7964ac68f2c5d1d87",
-  "aiCategories": [
-    "loc.in-world",
-    "sdk.udon",
-    "open-beta"
-  ],
   "aiTaggedAt": "2026-06-14T09:11:58.028144Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -349,7 +344,7 @@
         "alias": "Toffee Tortoise",
         "aliasID": "65c26da3ed6eefce4c4d0863",
         "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/6e373366b46aa050aa3c4e781de1ca28.png",
+        "avatarURL": "https://canny-assets.io/images/654c7f1cf6cd9613d6014814f7a90f8f.png",
         "created": "2020-12-04T16:04:04.984Z",
         "name": "Rozenix",
         "serviceAccount": false,
@@ -762,6 +757,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-05T07:53:27.080Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "It seems various udon or other various things for worlds do not properly sync between the two branches causing networking discrepancies between them. For example, if a person on live writes with a world marker, the person on open beta will not see it, or if a person in open beta flies a jet, the person on live won't see it as well. \n\nMaking a canny in case this could be rectified but assuming this was expected.\n\nEdit: Actually I wonder if something more was changed because most of the scripts in Evolvedant Arcade straight up do not work on the OB even in an instance by myself.\n\nBroken world: https://vrchat.com/home/world/wrld_b7acb016-d29f-498b-9d40-0b9a6c38a820",
   "error": null,
@@ -780,11 +776,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/642d28f7964ac68f2c5d1d87/1832445601.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 30,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2023-04-12T01:28:54.874Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "sdk.udon",
+    "open-beta"
+  ],
   "title": "Udon Networking doesn't sync between live and open beta",
   "trendingScore": 2951.472583814484,
   "updatedBy": null,

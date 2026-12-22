@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "658afbe62bf38653cf5434b3",
-  "aiCategories": [
-    "loc.in-world",
-    "moderation.safety-system",
-    "social.instances"
-  ],
   "aiTaggedAt": "2026-11-10T11:32:03.136542Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -1443,6 +1438,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-12-26T16:14:30.693Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Currently if you are the creator of a world, you have moderation powers in all instances of that world. Most notably, you can kick people without a vote-to-kick. This is an old rule from before Groups were implemented in VRChat, and I believe it has become redundant now. Current world creator moderation powers:\n\n- Has moderation powers in any instance of the world (even in private and group public instances)\n\n- Can warn users\n\n- Can force mic off\n\n- Can kick users\n\n- Can see people that blocked them on Here list\n\n- Can see who started vote-kicks\n\nIf you incur the anger of a world's creator, they currently have the ability to simply kick you on sight from any instance of their world. And if the world creator is controlling enough, they can patrol all public instances and completely prevent you from using public instances of their world. If you happen to share the same friend groups, they can even join friends+ instances and kick you there too.\n\nWith the new [Creator Guidelines](https://hello.vrchat.com/community-guidelines), world creators are not allowed to automate blacklisting of people from their worlds using Udon scripts, and in-world moderators aren't allowed to punish people using udon moderation tools unless the they has broken rules in that instance. However there are no rules saying that a world creator can't just instant-kick those people on sight using the world creator moderation powers.\n\nI believe moderation powers should be exclusive to group moderators in their instances, and instance owners in their private instances. The world creator should not have moderation powers in public instances, in other group's group public instances, or in other people's private instances. Basically, just remove the world creator moderation powers.\n\nThere are feature requests for the exact opposite point if view too. Some world creators want more control. But those feature requests has been said to be redundant now that group public instances exist. See: [moderation-tools-for-world-creators](https://vrchat.canny.io/feature-requests/p/moderation-tools-for-world-creators), and: [allow-world-creators-to-prevent-groups-of-creating-group-instances-on-their-worl](https://vrchat.canny.io/feature-requests/p/allow-world-creators-to-prevent-groups-of-creating-group-instances-on-their-worl)",
@@ -1459,14 +1455,20 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/658afbe62bf38653cf5434b3/726686281.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/658afbe62bf38653cf5434b3/1020152821.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 31,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-12-26T16:14:30.693Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "moderation.safety-system",
+    "social.instances"
+  ],
   "title": "Remove World Creator Moderation Powers",
   "trendingScore": 2968.3113458558855,
   "updatedBy": "610d538d5303a82960a415b4",

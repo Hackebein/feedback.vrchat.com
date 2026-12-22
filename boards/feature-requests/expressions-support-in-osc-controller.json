@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "643c9792e70b3808fd783966",
-  "aiCategories": [
-    "loc.in-world",
-    "client.osc",
-    "avatars.expressions"
-  ],
   "aiTaggedAt": "2026-06-13T07:20:56.153970Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -35,6 +30,7 @@
   "comments": [],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-04-17T00:49:22.582Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "The current supported endpoints in https://docs.vrchat.com/docs/osc-as-input-controller currently describe gamepad-like inputs, but also happen to cover a reasonable amount of the keyboard+mouse inputs, with the exception of driving left and right hand gestures, and consequently, facial expressions.\n\nConcretely, the ask is to add left-hand and right-hand gestures analogous to {l,r}shift-f1 through {l,r}shift-f8.\n\nThere are a couple of reasons to do this:\n\n  1 Simplifying input handling\n\nVRChat's support of legacy SteamVR input won't last forever, and updating will very likely carry the baggage of an overhaul of the input action bindings. VR controls as a whole have moved towards what can roughly described as a Oculus Touch-compatible model. \n\nVive Controllers are still supported by HTC yet also very difficult to support, but even so, are also useful for having the only reliable expression selector.\n\nAdding OSC Expressions support will allow the input system to reduce its support surface significantly without significant loss of functionality, especially if the creator community can provide their own emulation to support and fill in a loss of native Vive Controller expression support as it currently exists.\n\n  2 Accessibility\n\nFor the same reasons that the rest of the OSC input controls help with accessibility, this would help achieve parity with other inputs.\n\n  3 Scriptability\n\nWho wouldn't want a program to assist them in triggering ninjutsu hand seals before they do a Naruto run animation?",
   "error": null,
@@ -52,11 +48,17 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 15,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2023-04-17T00:49:22.582Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "client.osc",
+    "avatars.expressions"
+  ],
   "title": "Expressions support in OSC controller",
   "trendingScore": 2951.4712684275796,
   "urlName": "expressions-support-in-osc-controller",

@@ -1,11 +1,6 @@
 {
   "__v": 0,
   "_id": "615da0ae91c12d5637a4819a",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.desktop",
-    "client.camera"
-  ],
   "aiTaggedAt": "2026-06-13T02:34:31.018007Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -121,6 +116,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2021-10-06T13:12:14.705Z",
+  "customPostFields": [],
   "deletedAt": null,
   "details": "Since the DST Root CA X3 root certificate that Let's Encrypt uses expired on September 30th 2021 (see https://letsencrypt.org/docs/dst-root-ca-x3-expiration-september-2021/), video URLs hosted on servers that use Let's Encrypt SSL certificates will fail with the following error.  I was able to work around it by manually installing the ISRG Root X1 root certificate from https://letsencrypt.org/certs/isrgrootx1.der\n2021.10.06 13:27:46 Log        -  NativeProcess.Start: started process id [4552]: C:/Users/XXXXX/AppData/LocalLow/VRChat/VRChat\\Tools/youtube-dl.exe (...)\n2021.10.06 13:27:47 Log        -  NativeProcess.HasExited: process exited with code 1, took 998 ms. Command line: C:/Users/XXXXX/AppData/LocalLow/VRChat/VRChat\\Tools/youtube-dl.exe (...)\n2021.10.06 13:27:47 Error      -  [Behaviour] ERROR: Unable to download webpage: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1076)> (caused by URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1076)')))\n2021.10.06 13:27:47 Log        -  User XXXXX added URL https://xxxxxxxxxx.xxx/path/to/video.mp4\n2021.10.06 13:27:52 Error      -  [Behaviour] Can't play movie []",
   "error": null,
@@ -139,11 +135,17 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/615da0ae91c12d5637a4819a/1798605138.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 18,
   "sourceFeatureExtractionItem": null,
   "status": "complete",
   "statusChanged": "2021-10-13T22:12:35.164Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.desktop",
+    "client.camera"
+  ],
   "title": "Update youtube-dl CA root trust store for Let's Encrypt",
   "trendingScore": 2951.60282469246,
   "urlName": "update-youtube-dl-ca-root-trust-store-for-lets-encrypt",

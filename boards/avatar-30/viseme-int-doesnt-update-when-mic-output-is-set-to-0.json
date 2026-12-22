@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "65cf7385c19a348747090d35",
-  "aiCategories": [
-    "loc.in-world",
-    "avatars.tracking"
-  ],
   "aiTaggedAt": "2026-06-10T14:10:01.078933Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -150,6 +146,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-02-16T14:39:01.222Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "Local viseme int was used for additional avatar animation information, and latest update (2024.1.1) no longer updates viseme data locally when mic is on and output is set to 0%. Some sort of toggle option or restoration of previous function would be preferred.",
@@ -169,11 +166,16 @@
   "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/65cf7385c19a348747090d35/346172621.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 6,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-02-26T19:23:56.574Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "avatars.tracking"
+  ],
   "title": "Viseme int doesn't update when mic output is set to 0",
   "trendingScore": 2951.405958204365,
   "updatedBy": null,

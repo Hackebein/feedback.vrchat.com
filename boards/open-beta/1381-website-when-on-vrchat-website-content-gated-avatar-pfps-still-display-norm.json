@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "6554267003c5f74bb0beaeaf",
-  "aiCategories": [
-    "loc.pc-client",
-    "platforms.pc.steam"
-  ],
   "aiTaggedAt": "2026-06-10T16:34:03.241228Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -128,6 +124,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2023-11-15T02:01:20.995Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "This is a bit of a mouthful!\n\nIn the VRChat client, when content gating is on, users wearing an avatar that contains an affecting content gate will display a lock in place of the profile picture. This is intended behavior.\n\nHowever, if you go on the VRChat website, and look up the name of the user still wearing a content gated avatar, the profile picture shows up, as if there is no content gate in place; does not display a profile picture lock.",
@@ -146,11 +143,16 @@
   "notFound": false,
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 5,
   "sourceFeatureExtractionItem": null,
   "status": "tracked",
   "statusChanged": "2023-11-15T16:51:19.674Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.pc-client",
+    "platforms.pc.steam"
+  ],
   "title": "[1381] [Website] When on VRChat website, content gated avatar pfps still display normally",
   "trendingScore": 2951.42473708664,
   "updatedBy": null,

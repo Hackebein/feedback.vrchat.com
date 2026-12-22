@@ -1,10 +1,6 @@
 {
   "__v": 0,
   "_id": "66b28687e31f4ec54ecc2b9c",
-  "aiCategories": [
-    "loc.in-world",
-    "worlds.video"
-  ],
   "aiTaggedAt": "2026-06-16T00:42:04.696997Z",
   "aiTaxonomyVersion": 3,
   "author": {
@@ -868,6 +864,7 @@
   ],
   "companyID": "58c62e995865713647a7115d",
   "created": "2024-08-06T20:24:39.030Z",
+  "customPostFields": [],
   "deletedAt": null,
   "deletedBy": null,
   "details": "YT-DLP Recently changed the default extractor client, this breaks 1080p m3u8 link grabbing for avpro.\n\nTo restore this --extractor-args \"youtube:player_client=web\", Needs to be added to the avpro calling code in the client or patched directly in the vrchat fork of yt-dlp",
@@ -884,14 +881,19 @@
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66b28687e31f4ec54ecc2b9c/379319262.jpeg",
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/66b28687e31f4ec54ecc2b9c/1993945590.jpeg",
   "opportunities": [],
   "pinnedComment": null,
+  "portalFields": [],
   "score": 41,
   "sourceFeatureExtractionItem": null,
   "status": "available in future release",
   "statusChanged": "2024-08-23T21:58:53.375Z",
   "subCategoryID": null,
+  "tags": [
+    "loc.in-world",
+    "worlds.video"
+  ],
   "title": "YT-DLP Argument change required to restore 1080P YT",
   "trendingScore": 2951.20794463459,
   "updatedBy": null,
