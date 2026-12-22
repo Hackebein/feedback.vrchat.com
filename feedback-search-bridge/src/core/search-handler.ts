@@ -4,6 +4,8 @@ import {
   buildViewerVoteMap,
   hydrateViewerVotes,
   viewerId,
+  viewerLoggedIn,
+  viewerScoreDelta,
 } from "./viewer-votes";
 import {
   mapCannyToGateway,
@@ -12,17 +14,9 @@ import {
   readHitsPerPage,
   readPageIndex,
 } from "./mapping";
-import {
-  additionalFacetCounts,
-  facetsFromPosts,
-  filterPrivatePosts,
-  mergeFacetCounts,
-  mergeSearchFacets,
-  mergeSearchHits,
-  paginateMergedHits,
-  readSortKey,
-} from "./private-search";
-import { getAllPrivatePosts, type StoredPrivatePost } from "./private-store";
+import { mergeFacetCounts, mergeSearchFacets } from "./private-search";
+import { searchLocalIndex } from "./search-worker-client";
+import type { LocalResult } from "./local-search";
 import type {
   BridgeOptions,
   BridgeSettings,
@@ -272,6 +266,7 @@ function extractFacets(gateway: GatewaySearchResponse): SearchFacets {
 let lastAdditional: FacetCounts = {};
 /** In-result facet counts from the last completed search. */
 let lastShownFacets: FacetCounts = {};
+let facetViewer = "";
 
 function gatewayAdditional(
   response: GatewaySearchResponse,
@@ -321,100 +316,83 @@ function emptyGateway(): GatewaySearchResponse {
   return { results: [{ hits: [], facets: {}, page: 0, nbPages: 0, nbHits: 0 }] };
 }
 
-async function loadLocalPosts(
-  target?: Window & typeof globalThis,
-): Promise<StoredPrivatePost[]> {
-  if (!target) {
-    return [];
-  }
-  return getAllPrivatePosts(viewerId(target), target);
-}
-
 export async function handleCannySearch(
   options: BridgeOptions,
   cannyBody: CannySearchBody,
   target?: Window & typeof globalThis,
 ): Promise<CannySearchResponse> {
   const epoch = ++searchEpoch;
-  const current = await ensureSettings(options.storage);
+  const activeViewer = () => viewerLoggedIn(target) ? viewerId(target) : "";
+  const viewer = activeViewer();
+  const { luceneMode } = await ensureSettings(options.storage);
   const textSearch =
     typeof cannyBody.textSearch === "string" ? cannyBody.textSearch : "";
   const body: CannySearchBody = {
     ...cannyBody,
+    textSearch,
     filters: { ...getFilterState(), sort: getEffectiveSort(textSearch) },
   };
-  const allLocal = await loadLocalPosts(target);
-  const matches = filterPrivatePosts(allLocal, body, { luceneMode: current.luceneMode });
   const pageSize = readHitsPerPage(body);
   const page = readPageIndex(body);
-  const paging =
-    matches.length > 0
-      ? {
-          page: 0,
-          hitsPerPage: Math.min(500, Math.max(pageSize, (page + 1) * pageSize)),
-        }
+  // Page zero is identical for mixed and gateway-only results. Start it while
+  // the worker scans IndexedDB. Later pages need a prefix only for a mixed list.
+  const fetchGateway = (mixed: boolean) => {
+    const paging = mixed && page > 0
+      ? { page: 0, hitsPerPage: Math.min(500, (page + 1) * pageSize) }
       : undefined;
-
-  let gatewayResponse: GatewaySearchResponse;
-  try {
-    gatewayResponse = await performEnumSearch(
-      options.transport,
-      body,
-      current.luceneMode,
-      paging,
+    return performEnumSearch(options.transport, body, luceneMode, paging).then(
+      (gateway) => ({ gateway }),
+      (error: unknown) => ({ error }),
     );
-  } catch (error) {
-    if (matches.length === 0) {
-      throw error;
-    }
-    console.warn("[vrcfb] gateway search failed; using private-board index", error);
-    gatewayResponse = emptyGateway();
-  }
+  };
+  let request = page === 0 ? fetchGateway(false) : undefined;
+  const getGateway = async (mixed: boolean) => {
+    const response = await (request ??= fetchGateway(mixed));
+    if ("gateway" in response) return response.gateway;
+    if (!mixed) throw response.error;
+    console.warn("[vrcfb] gateway search failed; using private-board index", response.error);
+    return emptyGateway();
+  };
 
-  const gatewayHits = Array.isArray(gatewayResponse.results?.[0]?.hits)
-    ? (gatewayResponse.results[0].hits as Record<string, unknown>[])
-    : [];
-  const voteSource = [
-    ...gatewayHits,
-    ...matches.map((post) => post.payload),
-  ];
-  if (target) {
-    await hydrateViewerVotes(options.storage, target);
-  }
-  const viewerVotes = target
-    ? buildViewerVoteMap(target, voteSource)
-    : new Map<string, number>();
-
-  let cannyResponse: CannySearchResponse;
-  if (matches.length === 0) {
-    cannyResponse = mapGatewayToCanny(gatewayResponse, viewerVotes);
-  } else {
-    const normalizedGateway = gatewayHits.map((hit) =>
-      normalizeGatewayHit(
-        hit && typeof hit === "object" && !Array.isArray(hit) ? hit : {},
-        viewerVotes,
-      ),
-    );
-    const normalizedLocal = matches.map((post) => ({
-      ...post,
-      payload: normalizeGatewayHit(post.payload, viewerVotes, {
-        restoreScraperVote: false,
-      }),
-    }));
-    const merged = mergeSearchHits(
-      normalizedGateway,
-      normalizedLocal,
-      readSortKey(body),
-      typeof body.textSearch === "string" ? body.textSearch : "",
-      current.luceneMode,
-    );
-    const paged = paginateMergedHits(merged, page, pageSize);
-    cannyResponse = {
-      result: {
-        posts: paged.posts,
-        hasNextPage: paged.hasNextPage,
-      },
+  if (target) await hydrateViewerVotes(options.storage, target);
+  let gatewayResponse: GatewaySearchResponse | undefined;
+  let local: LocalResult = { facets: { facets: {}, stats: {} } };
+  if (target && viewer) {
+    const query = {
+      viewer,
+      body: { textSearch, filters: body.filters, page, pages: body.pages },
+      luceneMode,
     };
+    local = await searchLocalIndex(target, query, async (votes) => {
+      gatewayResponse ??= await getGateway(true);
+      if (activeViewer() !== viewer) {
+        return { gatewayHits: [], viewerVotes: new Map(), scoreDeltas: new Map() };
+      }
+      const rawHits = gatewayResponse.results?.[0]?.hits;
+      const hits = Array.isArray(rawHits) ? rawHits : [];
+      const viewerVotes = buildViewerVoteMap(target, hits, votes);
+      const scoreDeltas = new Map<string, number>();
+      for (const { postId } of votes) {
+        const delta = viewerScoreDelta(postId);
+        if (delta) scoreDeltas.set(postId, delta);
+      }
+      return {
+        gatewayHits: hits.map((hit) => normalizeGatewayHit(hit ?? {}, viewerVotes)),
+        viewerVotes,
+        scoreDeltas,
+      };
+    });
+  }
+  gatewayResponse ??= await getGateway(false);
+  if (viewer && activeViewer() !== viewer) {
+    return { result: { posts: [], hasNextPage: false }, stale: true };
+  }
+  let cannyResponse: CannySearchResponse;
+  if (local.page) {
+    cannyResponse = { result: local.page };
+  } else {
+    const votes = target ? buildViewerVoteMap(target, gatewayResponse.results?.[0]?.hits) : undefined;
+    cannyResponse = mapGatewayToCanny(gatewayResponse, votes);
   }
 
   // Canny can display these posts even when a newer request owns the filters.
@@ -431,9 +409,14 @@ export async function handleCannySearch(
     return { ...cannyResponse, stale: true };
   }
 
+  if (viewer !== facetViewer) {
+    lastAdditional = {};
+    lastShownFacets = {};
+    facetViewer = viewer;
+  }
   const gatewayFacets = extractFacets(gatewayResponse);
-  const baseFacets = mergeSearchFacets(gatewayFacets, facetsFromPosts(matches));
-  const selected = current.luceneMode ? [] : selectedEnumFacets(body);
+  const baseFacets = mergeSearchFacets(gatewayFacets, local.facets);
+  const selected = luceneMode ? [] : selectedEnumFacets(body);
   const fromGateway = gatewayAdditional(gatewayResponse, selected);
   const additional =
     selected.length === 0
@@ -442,7 +425,7 @@ export async function handleCannySearch(
           selected,
           fromGateway.counts,
           fromGateway.seen,
-          additionalFacetCounts(allLocal, body, current.luceneMode),
+          local.facets.additional ?? {},
         );
   const nextFacets: SearchFacets = {
     facets: baseFacets.facets,
