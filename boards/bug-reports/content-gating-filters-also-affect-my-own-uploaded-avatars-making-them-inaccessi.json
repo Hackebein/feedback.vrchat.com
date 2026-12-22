@@ -167,7 +167,7 @@
       "sourceLink": null,
       "spam": false,
       "statusChangeID": null,
-      "value": "追加で検証したところ、UnityのVRCSDKからも該当するアバターを取得できないことを確認しました。\n\nつまり、誤ってタグを設定してアップロードしてしまった場合、Unityからアバターを取得して変更・削除することもできず、Webサイトからのみ変更が可能な状態となっています。\n\nこのような状況は、ユーザーが誤ったタグ設定を修正するうえで大きな制約になるため、改善が必要ではないかと考えています。\n\n--\n\nAdditionally, after further testing, I confirmed that the affected avatars cannot be retrieved through the Unity VRCSDK either.\n\nThis means that if a user accidentally assigns incorrect tags to an avatar, they cannot retrieve, modify, or delete that avatar through Unity. The only way to make changes is through the VRChat website.\n\nI believe this is a significant limitation when it comes to correcting accidental tag assignments, and that this behavior should be addressed.",
+      "value": "Additionally, after further testing, I confirmed that the affected avatars cannot be retrieved through the Unity VRCSDK either.\n\nThis means that if a user accidentally assigns incorrect tags to an avatar, they cannot retrieve, modify, or delete that avatar through Unity. The only way to make changes is through the VRChat website.\n\nI believe this is a significant limitation when it comes to correcting accidental tag assignments, and that this behavior should be addressed.\n\n--\n\n追加で検証したところ、UnityのVRCSDKからも該当するアバターを取得できないことを確認しました。\n\nつまり、誤ってタグを設定してアップロードしてしまった場合、Unityからアバターを取得して変更・削除することもできず、Webサイトからのみ変更が可能な状態となっています。\n\nこのような状況は、ユーザーが誤ったタグ設定を修正するうえで大きな制約になるため、改善が必要ではないかと考えています。",
       "viewerReactions": null,
       "voteID": null
     },
