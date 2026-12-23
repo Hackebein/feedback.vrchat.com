@@ -1,6 +1,6 @@
 {
   "_id": "6b2c1eac2def3de4559dd012",
-  "aiTaggedAt": "2026-12-23T19:24:49.473297Z",
+  "aiTaggedAt": "2026-12-23T19:39:48.962005Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68c034a0ce2ca2b52099ffb2",
@@ -39,7 +39,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "I'd love to see more support for automated world testing on the standalone Quest client, particularly as AI coding agents are becoming increasingly capable of handling longer development tasks.\n\nWith the existing [Android Build & Test](https://creators.vrchat.com/platforms/android/build-test-mobile/) functionality and [OSC Input API](https://docs.vrchat.com/docs/osc-as-input-controller), quite a bit of the deployment and testing process can already be automated. However, there are still limitations when it comes to reproducing certain interactions, verifying their results and diagnosing performance issues on the headset itself.\n\nThere are also community projects such as [UdonSharp-specific agent skills](https://github.com/niaka3dayo/agent-skills-vrc-udon) and [UnityMCP](https://github.com/isuzu-shiranui/UnityMCP) that help tools like Claude Code, Codex and Gemini work with UdonSharp scripts, modify scenes, investigate errors and perform tests within the Unity Editor.\n\nIt would be really useful if more of that workflow could extend into the actual VRChat client.\n\nSome features I'd particularly love to see are:\n\n- **World readiness:** A documented way for external tools to determine whether a world has successfully loaded or reloaded, including a way for world scripts to indicate that initialization is complete.\n\n- **Repeatable interactions:** Additional input or testing controls for reproducing head and controller poses, player viewpoints and interactions that aren't currently covered by OSC.\n\n- **Test results and diagnostics:** A supported way for world scripts to report test results to external development tools, ideally alongside runtime errors and performance measurements associated with each test run.\n\n- **Udon performance profiling:** A way to identify which Udon behaviours, events and, where possible, individual UdonSharp functions consume the most execution time on the headset. Information such as invocation counts, caller/callee relationships and time spent within a function versus its child calls would be particularly helpful when tracking down performance bottlenecks.\n\nOne of the things I'm particularly interested in is being able to leave an AI agent working on a world for an extended period of time, allowing it to repeatedly build, deploy, test, debug and optimize the world based on feedback from the actual headset, rather than having to manually put on the headset and perform the same interactions after every revision.\n\nFor example, an agent tasked with optimizing a particular UdonSharp system could deploy a build, reproduce a specific interaction, identify expensive functions, make changes and repeat the test to determine whether performance has improved without breaking the intended functionality.\n\nWhile ClientSim is incredibly useful, being able to perform these tests on physical Quest hardware would be especially valuable given the differences in rendering, performance and runtime behaviour between the editor and the standalone client.\n\nI understand that some of these features, particularly function-level Udon profiling, may be considerably more involved than others. Even incremental improvements in these areas would be greatly appreciated.\n\nThese features could also be restricted to explicitly enabled local Build & Test sessions if there are concerns about exposing additional automation capabilities in regular VRChat instances.\n\nI'm not particularly concerned with how this is implemented, whether through extensions to OSC, the SDK or another supported interface. I'd just love to see more opportunities to close the development and testing loop on physical hardware, both for conventional CI/CD workflows and increasingly autonomous development tools.\n\nRelated feedback: [Allow Unity Profiling for Udon Behaviors](https://feedback.vrchat.com/sdk-bug-reports/p/allow-unity-profiling-for-udon-behaviors).",
+  "details": "I'd love to see the existing [Android Build & Test](https://creators.vrchat.com/platforms/android/build-test-mobile/) and [OSC Input API](https://docs.vrchat.com/docs/osc-as-input-controller) expanded to better support automated world testing, particularly on Quest.\n\nSome features that would be particularly useful:\n\n- **World readiness:** Machine-readable status indicating whether a world has successfully loaded and initialized.\n\n- **Input simulation:** Additional controls for reproducing player viewpoints, head and controller poses, and interactions beyond what OSC currently supports.\n\n- **Runtime diagnostics:** A supported way for external tools to retrieve structured test results and runtime errors.\n\n- **Udon profiling:** Execution timings, invocation counts and, where feasible, UdonSharp function-level profiling with caller/callee relationships to help identify performance bottlenecks.\n\nWith AI agents increasingly being used for world development, these features would allow them to carry out extended development and testing cycles, repeatedly building, deploying, debugging and optimizing worlds without requiring manual intervention between every iteration.\n\nThis would be especially useful for UdonSharp optimization, where agents could identify expensive functions, make targeted changes and verify performance improvements on actual Quest hardware rather than relying solely on editor-side testing.\n\nThese capabilities could be opt-in and restricted to local Build & Test sessions. Even incremental improvements in these areas would be greatly appreciated!\n\nRelated feedback: [Allow Unity Profiling for Udon Behaviors](https://feedback.vrchat.com/sdk-bug-reports/p/allow-unity-profiling-for-udon-behaviors).",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -49,7 +49,7 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 3,
+  "maxScore": 4,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
@@ -57,22 +57,20 @@
   "opportunities": [],
   "pinnedComment": null,
   "portalFields": [],
-  "score": 3,
+  "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-12-23T19:19:08.495Z",
   "subCategoryID": null,
   "tags": [
     "loc.unity-sdk",
-    "loc.standalone-vr",
+    "sdk.vrcsdk",
     "sdk.udon",
-    "sdk.clientsim",
-    "platforms.standalone-vr.quest",
-    "client.osc"
+    "platforms.standalone-vr.quest"
   ],
   "title": "Automated On-Device World Testing on Quest Standalone",
-  "trendingScore": 2974.358734654531,
-  "updatedBy": null,
+  "trendingScore": 2974.5821418151336,
+  "updatedBy": "68c034a0ce2ca2b52099ffb2",
   "urlName": "automated-on-device-world-testing-on-quest-standalone",
   "viewerIsAuthor": false,
   "viewerVote": 0,
@@ -84,6 +82,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6a810fad523ad161332f4189",
+      "alias": "Influential Narwhal",
+      "aliasID": "6a810fad523ad161332f418f",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/dcf1833e796c54cbc2d0afcbb208ae34.png",
+      "companies": [],
+      "name": "Nana Nemu",
+      "urlName": null,
+      "voteID": "6b2c228087d4f29171dd51ce"
+    },
     {
       "_id": "6a5f9e9bd4058d953b392a6f",
       "alias": "Intimate Otter",
