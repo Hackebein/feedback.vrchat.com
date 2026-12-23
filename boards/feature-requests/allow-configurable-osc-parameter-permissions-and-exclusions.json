@@ -1,6 +1,6 @@
 {
   "_id": "6b2ab89a22e27104becbaa0b",
-  "aiTaggedAt": "2026-12-22T17:55:35.216656Z",
+  "aiTaggedAt": "2026-12-23T18:12:23.551726Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "698ae2714e32484d290639f5",
@@ -33,7 +33,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "I'd like to suggest adding more control over which avatar parameters are exposed through OSC, ideally configurable individually by avatar creators.\n\nIt would be useful to have four access modes:\n\n- **ReadOnly** – OSC can receive parameter updates, but cannot modify the parameter.\n\n- **WriteOnly** – OSC can modify the parameter, but does not receive its value.\n\n- **Read & Write** – OSC can both receive and modify the parameter.\n\n- **Excluded** – The parameter is completely excluded from OSC, in either direction.\n\nSome practical examples:\n\n- **PhysBone parameters:** These should ideally be read-only, since they represent PhysBone state and cannot meaningfully be controlled by writing to them.\n\n- **VRCFury-generated parameters:** Some avatars can have a considerable number of automatically generated parameters. Many of these don't need to be exposed through OSC at all. Being able to exclude them would reduce unnecessary data flow.\n\n- **External integrations:** Some parameters are only intended to be controlled externally, while others are only intended to provide information to external applications. Having separate permissions would make these integrations cleaner and help prevent unwanted feedback loops.\n\n### Implementation\n\nLooking at the avatar OSC JSON configuration files, input and output access can already be configured independently for each parameter simply by omitting the corresponding `input` or `output` section.\n\nHopefully, these parameter access modes could simply be applied during the generation of that file, with the configuration being managed through a proper, persistent creator-facing interface rather than requiring manual edits that get overwritten whenever an avatar receives any minor update.\n\n### Related existing requests\n\n- [Allow OSC to manipulate local only parameters](https://feedback.vrchat.com/feature-requests/p/allow-osc-to-manipulate-local-only-parameters)\n\n- [OSC offline parameters](https://feedback.vrchat.com/feature-requests/p/osc-offline-parameters)\n\n- [Unsynced parameters Don't send via OSC (During Initial load)](https://feedback.vrchat.com/feature-requests/p/unsynced-parameters-dont-send-vai-osc-during-inital-load)\n\n- [ParameterDriver-caused OSC notifications can be dropped when OSC traffic is high](https://feedback.vrchat.com/bug-reports/p/parameterdriver-caused-osc-notifications-can-be-dropped-when-osc-traffic-is-high)\n\nI believe this would provide better control over OSC data flow, reduce unnecessary traffic, and make OSC integrations more flexible and reliable for both avatar creators and users.",
+  "details": "I'd like to suggest adding more control over which avatar parameters are exposed through OSC, ideally configurable individually by avatar creators.\n\nIt would be useful to have four access modes:\n\n- **ReadOnly** – OSC can receive parameter updates, but cannot modify the parameter.\n\n- **WriteOnly** – OSC can modify the parameter, but does not receive its value.\n\n- **Read & Write** – OSC can both receive and modify the parameter.\n\n- **Excluded** – The parameter is completely excluded from OSC, in either direction.\n\nSome practical examples:\n\n- **PhysBone parameters:** These should ideally be read-only, since they represent PhysBone state and cannot meaningfully be controlled by writing to them.\n\n- **VRCFury-generated parameters:** Some avatars can have a considerable number of automatically generated parameters. Many of these don't need to be exposed through OSC at all. Being able to exclude them would reduce unnecessary data flow.\n\n- **External integrations:** Some parameters are only intended to be controlled externally, while others are only intended to provide information to external applications. Having separate permissions would make these integrations cleaner and help prevent unwanted feedback loops.\n\nImplementation\n\nLooking at the avatar OSC JSON configuration files, input and output access can already be configured independently for each parameter simply by omitting the corresponding `input` or `output` section.\n\nHopefully, these parameter access modes could simply be applied during the generation of that file, with the configuration being managed through a proper, persistent creator-facing interface rather than requiring manual edits that get overwritten whenever an avatar receives any minor update.\n\nRelated existing requests\n\n- [Allow OSC to manipulate local only parameters](https://feedback.vrchat.com/feature-requests/p/allow-osc-to-manipulate-local-only-parameters)\n\n- [OSC offline parameters](https://feedback.vrchat.com/feature-requests/p/osc-offline-parameters)\n\n- [Unsynced parameters Don't send via OSC (During Initial load)](https://feedback.vrchat.com/feature-requests/p/unsynced-parameters-dont-send-vai-osc-during-inital-load)\n\n- [ParameterDriver-caused OSC notifications can be dropped when OSC traffic is high](https://feedback.vrchat.com/bug-reports/p/parameterdriver-caused-osc-notifications-can-be-dropped-when-osc-traffic-is-high)\n\nI believe this would provide better control over OSC data flow, reduce unnecessary traffic, and make OSC integrations more flexible and reliable for both avatar creators and users.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -43,7 +43,7 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 3,
+  "maxScore": 4,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
@@ -51,19 +51,18 @@
   "opportunities": [],
   "pinnedComment": null,
   "portalFields": [],
-  "score": 3,
+  "score": 4,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-12-22T17:51:22.038Z",
   "subCategoryID": null,
   "tags": [
     "loc.unity-sdk",
-    "client.osc",
-    "avatars.descriptor"
+    "client.osc"
   ],
   "title": "Allow configurable OSC parameter permissions and exclusions",
-  "trendingScore": 2974.210834069324,
-  "updatedBy": null,
+  "trendingScore": 2974.463698761287,
+  "updatedBy": "698ae2714e32484d290639f5",
   "urlName": "allow-configurable-osc-parameter-permissions-and-exclusions",
   "viewerIsAuthor": false,
   "viewerVote": 0,
@@ -75,6 +74,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6b2c0dddec21d1803503faba",
+      "alias": "Compatible Krill",
+      "aliasID": "6b2c0ddd87d4f29171dcfb1b",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/dfc6175a4c4a5d79b777dd998a796093.png",
+      "companies": [],
+      "name": "Dobly~",
+      "urlName": null,
+      "voteID": "6b2c0de187d4f29171dcfb44"
+    },
     {
       "_id": "6a4ce455f51f79a5dbf1e635",
       "alias": "Positive Flamingo",
