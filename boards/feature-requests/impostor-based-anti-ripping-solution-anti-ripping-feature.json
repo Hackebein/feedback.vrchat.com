@@ -1,6 +1,6 @@
 {
   "_id": "6b2bb44df1604b5f59048194",
-  "aiTaggedAt": "2026-12-23T15:11:31.056376Z",
+  "aiTaggedAt": "2026-12-23T16:29:15.984099Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b2bb22a7a72c914da3ba102",
@@ -24,7 +24,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -70,6 +70,50 @@
       "value": "Automatically generating a visually faithful representation of an arbitrary avatar sounds like a pretty substantial engineering challenge, and at a certain point your high-fidelity impostor is still rippable and potentially just as valuable to someone as the original avatar.\n\nYou could offload that work to the creator, let them build and upload their own high-fidelity impostor locally, and display that until someone is granted access to the original avatar, but that's basically reinventing fallback avatars, which VRChat has all but phased out.\n\nRealistically, if the goal is to prevent unauthorized users from downloading your avatar, you could just extend the existing visibility controls in the opposite direction.\n\nCurrently, VRChat treats avatar visibility primarily as a consent decision for the recipient. I have control over whose avatars I'm willing to download and render, but very little control over who's allowed to download and render mine.\n\nIf you extended that same agency to the avatar owner and let them decide who can download their avatar (everyone, friends, selected users, nobody), you could effectively prevent strangers from downloading and ripping the highest-fidelity version of your avatar, independently of any improvements to the existing impostor system.\n\nPersonally, though, I think this would absolutely kill the game socially.\n\nYou're now introducing a two-sided consent model for avatar visibility. Depending on how restrictive everyone's settings are, you could end up in a social game where everyone's a blob to everyone else until you've both explicitly given each other permission to see and be seen.\n\nA considerable amount of spontaneous interaction on this platform comes from people seeing and appreciating each other's avatars before they've established any sort of relationship.\n\nWe already have an entire instance system built around controlling who we share a space with, from invite-only instances to Friends, Friends+ and Public.\n\nThere's something almost inherently contradictory about a social platform where everyone enters a public space while individually restricting their primary means of self-expression to people they already know.\n\nIf everyone individually makes the perfectly reasonable decision to restrict their avatar to friends, what does that collectively do to the experience of meeting strangers in public instances?",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b2bf55e25b12a84fedcd9b0",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b2bb22a7a72c914da3ba102",
+        "alias": "Western Marmoset",
+        "aliasID": "6b2bb22b87d4f29171dbb0f4",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/ee5221b4d6a8e6cdc827141aebf56873.png",
+        "created": "2026-12-23T11:36:10.710Z",
+        "name": "Potss",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-23T16:22:54.183Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": "6b2be262289bd0db9163342e",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b2bb44df1604b5f59048194",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "I'm not asking VRChat to create a completely new algorithm that magically solves all ripping problems. We already have an impostor system, and I'm suggesting using it as a basis for a less aggressively optimized version. It just needs to retain enough detail to keep avatars recognizable without exposing their original assets.\n\nCreating custom fallbacks was not easily approachable for the general userbase due to the skillset required. They're being phased out in favor of automatically generated impostors.\n\nRippers could still rip these impostors, but they would obtain an inferior copy rather than the full avatar assets, and that's the whole point. As a side effect, it could reduce the value of these copies and make them more noticeable.\n\nAvatars don't need to turn into the pixelated blobs that the current impostor system sometimes produces. What I'm proposing is a slightly degraded representation generated server-side, displayed until the owner grants permission to access the full avatar.\n\nAvatar scrambling, passwords, and encryption attempts on the user end can already be bypassed. We're essentially at the point of \"well, at least it's a little bit more inconvenient for rippers.\" But the cost of that inconvenience falls on users themselves, as these protections can bloat avatars and negatively affect other people's FPS.\n\nThe people with interesting avatars you mentioned are often already avoiding populated public instances because of ripping.\n\nEven among those of us who frequent public instances because we like meeting strangers, we tend to treat the avatars we use there as shark bait. We know they could get ripped regardless of our efforts to protect them, because the current system is essentially equivalent to handing a safe to a safecracker.\n\nA lot of people don't venture outside Friends+ because of the risk of bots indiscriminately ripping avatars.\n\nThe existing instance system lets us control who we share a space with, but not who receives our avatar assets once we enter that space.\n\nThere would be no need for mutual consent to see each other. The owner's permission would only determine whether someone can access the full avatar or its impostor.\n\nRather than killing social interaction, this could give people who are reluctant to wear their personal avatars in public for fear of seeing them end up in a ripper's database a reason to give public instances another chance.",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -104,7 +148,7 @@
   "tags": [
     "loc.in-world",
     "avatars.impostors",
-    "avatars.accessories"
+    "avatars.upload-performance"
   ],
   "title": "Impostor-Based Anti-Ripping Solution (Anti-Ripping Feature)",
   "trendingScore": 2974.316539675392,
