@@ -1,6 +1,6 @@
 {
   "_id": "6b2c81e483c59a3e6955ccce",
-  "aiTaggedAt": "2026-12-24T02:29:25.193445Z",
+  "aiTaggedAt": "2026-12-24T03:11:55.870009Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "602111f81b69e46e6163af3d",
@@ -33,7 +33,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "1. Open VRChat\n\n2. Go to a world that uses ProTV for its video player. It can be an older world or a new one. All the versions I've tested so far have the same issue.\n\n3. Put on a video and set the video to repeat in the ProTV settings menu.\n\n4. Watch your memory usage rise after the video loops for the first time.\n\nOther video players like Vizvid are fine, but worlds that use ProTV suddenly have this massive issue. This seems to be have popped up in a recent client update.",
+  "details": "1. Open VRChat\n\n2. Go to a world that uses ProTV for its video player. It can be an older world or a new one. These three of these worlds can be used to trigger the memory leak:\n\nCyber Loft By Djoneb - https://vrchat.com/home/world/wrld_cf5ad0b7-52e2-4f38-9f84-dc11faa6456f/info\n\nSnowfall Cabin By ˖Vera˖ - https://vrchat.com/home/world/wrld_73924737-be09-42bb-8195-5a55012b34d5/info\n\nEkso's Rooftop by me - https://vrchat.com/home/world/wrld_31cdae2f-7a47-4dbd-9791-cb0a931abad4/info\n\n3. Put on a video and set the video to repeat in the ProTV settings menu.\n\n4. Watch your memory usage rise after the video loops for the first time.\n\nOther video players like Vizvid are fine, but worlds that use ProTV suddenly have this issue. This seems to be have popped up in a recent client update.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -58,9 +58,8 @@
   "subCategoryID": null,
   "tags": [
     "loc.in-world",
-    "loc.standalone-vr",
-    "platforms.standalone-vr.quest",
-    "worlds.video"
+    "worlds.video",
+    "avatars.upload-performance"
   ],
   "title": "Memory leak in worlds using ProTV that loop a video",
   "trendingScore": 2974.624456558294,
