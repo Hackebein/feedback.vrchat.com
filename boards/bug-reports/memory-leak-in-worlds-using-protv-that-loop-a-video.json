@@ -106,7 +106,7 @@
       "postID": "6b2c81e483c59a3e6955ccce",
       "private": false,
       "reactions": {
-        "like": 1
+        "like": 2
       },
       "restoredAt": null,
       "sourceFeatureExtractionItemID": null,
@@ -215,7 +215,7 @@
       "sourceLink": null,
       "spam": false,
       "statusChangeID": null,
-      "value": "I can confirm this bug.\n\nI've received quite a few reports of a pretty serious memory leak in one of my VRChat worlds that I haven't updated in a while. VRChat's memory usage would keep increasing until the game eventually crashed.\n\nSurprisingly, I wasn't able to reproduce that issue on my end, but yesterday we did a few tests with those who experienced that issue, and removing the video player did seem to have fixed that issue.\n\nThe bug does seem to be related to a client update as it only seems to start happening quite recently.\n\nI got the first bug report the 11th of December, so the bug is probably even older than that.\n\nExample world : https://vrchat.com/home/world/wrld_f175167a-f8db-48c0-90f3-08e7270befe4/info\n\nStay in that world for more than 5 minutes, then the memory usage should increase until crash",
+      "value": "I can confirm this bug.\n\nI've received quite a few reports of a pretty serious memory leak in one of my VRChat worlds that I haven't updated in a while. VRChat's memory usage would keep increasing until the game eventually crashed.\n\nSurprisingly, I wasn't able to reproduce that issue on my end, but at the start of the week, we did a few tests with those who experienced that issue, and removing the video player did seem to have fixed that issue, my world uses a looping video for the in-game music. \n\nThe bug does seem to be related to a client update as it only seems to start happening quite recently. I got the first bug report the 11th of December, so the bug is probably even older than that.\n\nExample world : https://vrchat.com/home/world/wrld_f175167a-f8db-48c0-90f3-08e7270befe4/info Stay in that world for more than 5 minutes, then the memory usage should increase until crash.",
       "viewerReactions": null,
       "voteID": null
     }
@@ -236,7 +236,7 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 15,
+  "maxScore": 16,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
@@ -244,7 +244,7 @@
   "opportunities": [],
   "pinnedComment": null,
   "portalFields": [],
-  "score": 15,
+  "score": 16,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-12-24T02:22:28.401Z",
@@ -254,7 +254,7 @@
     "worlds.video"
   ],
   "title": "Memory leak in worlds using ProTV that loop a video",
-  "trendingScore": 2975.8057764210985,
+  "trendingScore": 2975.8682761821206,
   "updatedBy": "602111f81b69e46e6163af3d",
   "urlName": "memory-leak-in-worlds-using-protv-that-loop-a-video",
   "viewerIsAuthor": false,
@@ -267,6 +267,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "68098a4626271974ef4d2775",
+      "alias": "Extraordinary Peacock",
+      "aliasID": "68098a468ccc1d8b3bb09eda",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/6b53d4e19d48732ad3206f7609054558.png",
+      "companies": [],
+      "name": "WubTheCaptain",
+      "urlName": null,
+      "voteID": "6b2cf91b87d4f29171df60d9"
+    },
     {
       "_id": "6219f63f55639e536dc83162",
       "alias": "Imaginative Sloth",
