@@ -1,6 +1,6 @@
 {
   "_id": "6b2c81e483c59a3e6955ccce",
-  "aiTaggedAt": "2026-12-24T03:44:31.800381Z",
+  "aiTaggedAt": "2026-12-24T03:51:46.776094Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "602111f81b69e46e6163af3d",
@@ -24,7 +24,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -68,6 +68,50 @@
       "spam": false,
       "statusChangeID": null,
       "value": "This doesn't seem like it belongs on the VRChat feedback forum, rather reported to the ProTV creator directly.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b2c953ea674cd304ac9a10a",
+      "aiGenerated": false,
+      "author": {
+        "_id": "5f6be62b15f9fa5364f1834c",
+        "alias": "Damask Impala",
+        "aliasID": "65c29078ed6eefce4cc86046",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/deaece895cc354a576b91b593b0fcd7e.png",
+        "created": "2020-09-24T00:19:55.786Z",
+        "name": "techanon",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-24T03:45:02.793Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b2c81e483c59a3e6955ccce",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "I have not yet looking into this on a technical level yet, but for some posterity context:\n\nProtv loops by detecting video end internally, then seeks the playback time to the start. The decision to handle looping this way was made years ago due to the unreliability of OnVideoEnd for previous versions of AVPro on certain videos that werent encoded correctly at the video end.\n\nBased on my read of the issue, this memory leak appears to not be caused explicitly by protv, but rather is exposed by the mechanism that protv uses for looping.\n\nAt this point I dont think this is an incorrect place to raise this memory leak issue.\n\nSome thinking out loud: is this just on looping videos, or is it also an issue with very long running videos? Hmm...",
       "viewerReactions": null,
       "voteID": null
     }
