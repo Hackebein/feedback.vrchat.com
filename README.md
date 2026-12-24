@@ -1,8 +1,8 @@
 # VRChat Feedback Board Data
 
-Collected: **40,573** posts.<br>
+Collected: **40,575** posts.<br>
 Freshness: From **2026-07-21 15:34 UTC (156d ago)** to now.<br>
-Scrape horizon: **2026-12-03 15:32 UTC (21d ago)**.
+Scrape horizon: **2026-12-03 20:59 UTC (21d ago)**.
 
 ## Boards
 
@@ -13,7 +13,7 @@ Scrape horizon: **2026-12-03 15:32 UTC (21d ago)**.
 | `avatar-30` | 909 / 909 (100.0%) |
 | `avatar-accessories` | 12 / 12 (100.0%) |
 | `avatar-marketplace` | 82 / 82 (100.0%) |
-| `bug-reports` | 14,177 / 14,177 (100.0%) |
+| `bug-reports` | 14,178 / 14,178 (100.0%) |
 | `client-bug-reporting` | 179 |
 | `creator-companion` | 291 / 291 (100.0%) |
 | `creator-economy` | 88 / 88 (100.0%) |
@@ -26,14 +26,14 @@ Scrape horizon: **2026-12-03 15:32 UTC (21d ago)**.
 | `noise-beta` | 6 / 6 (100.0%) |
 | `open-beta` | 3,448 / 3,448 (100.0%) |
 | `persistence` | 74 / 74 (100.0%) |
-| `sdk-bug-reports` | 1,510 / 1,510 (100.0%) |
+| `sdk-bug-reports` | 1,511 / 1,511 (100.0%) |
 | `third-person-view` | 85 / 85 (100.0%) |
 | `udon` | 1,913 / 1,913 (100.0%) |
 | `unity-6-sdk` | 18 / 25 (72.0%) |
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 141 / 141 (100.0%) |
 | `website` | 945 / 945 (100.0%) |
-| **Total** | **40,573** / **40,402** (99.98%) |
+| **Total** | **40,575** / **40,404** (99.98%) |
 
 ## OpenSearch
 
