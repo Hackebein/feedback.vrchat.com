@@ -1,6 +1,6 @@
 {
   "_id": "6b2c81e483c59a3e6955ccce",
-  "aiTaggedAt": "2026-12-24T10:32:32.415464Z",
+  "aiTaggedAt": "2026-12-25T21:11:13.526832Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "602111f81b69e46e6163af3d",
@@ -24,7 +24,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 4,
+  "commentCount": 5,
   "commentingDisabled": false,
   "comments": [
     {
@@ -218,6 +218,50 @@
       "spam": false,
       "statusChangeID": null,
       "value": "I can confirm this bug.\n\nI've received quite a few reports of a pretty serious memory leak in one of my VRChat worlds that I haven't updated in a while. VRChat's memory usage would keep increasing until the game eventually crashed.\n\nSurprisingly, I wasn't able to reproduce that issue on my end, but at the start of the week, we did a few tests with those who experienced that issue, and removing the video player did seem to have fixed that issue, my world uses a looping video for the in-game music. \n\nThe bug does seem to be related to a client update as it only seems to start happening quite recently. I got the first bug report the 11th of December, so the bug is probably even older than that.\n\nExample world : https://vrchat.com/home/world/wrld_f175167a-f8db-48c0-90f3-08e7270befe4/info Stay in that world for more than 5 minutes, then the memory usage should increase until crash.",
+      "viewerReactions": null,
+      "voteID": null
+    },
+    {
+      "_id": "6b2eda616d858eeefe70afb4",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b2ece53848ec53b81a141ae",
+        "alias": "Swift Leopard",
+        "aliasID": "6b2ece5387d4f29171e4b2b6",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/1ae7652f3e969bcbd13886c4cfeaf227.png",
+        "created": "2026-12-25T20:13:07.417Z",
+        "name": "TiānYǔ",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-25T21:04:33.708Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b2c81e483c59a3e6955ccce",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "我也遇到了同样的问题。Windows 11，VRChat 2026.4.2p3-1956-4ccf3f0a26-Release。在使用 ProTV v3.0.0-beta.31 的世界里长时间播放视频后，物理内存从约 28GB 持续涨到 66GB，VRChat 提交内存达到约 64.2GB，约 23 分钟内以 ~27MB/s 增长，随后 Windows 报虚拟内存耗尽，VRChat 在 UnityPlayer.dll 崩溃（0xc0000005，偏移 0x1a1bd53）。日志多次出现 [TextureManagement] Over cache size but failed to find any textures to remove。",
       "viewerReactions": null,
       "voteID": null
     }
