@@ -1,6 +1,6 @@
 {
   "_id": "690cca0cf7f938ffc3fcf403",
-  "aiTaggedAt": "2026-12-03T15:38:51.362359Z",
+  "aiTaggedAt": "2026-12-25T16:32:29.391594Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "5f3df2f75af9f322b0f66e1b",
@@ -24,57 +24,9 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 16,
+  "commentCount": 17,
   "commentingDisabled": false,
   "comments": [
-    {
-      "_id": "6919ccd8fe2d87c75f2d7dc1",
-      "aiGenerated": false,
-      "author": {
-        "_id": "60bc6d5b80af9e6f191344f8",
-        "alias": "Ultra pink Mongoose",
-        "aliasID": "663b65b6d36452c179b84120",
-        "anonymized": false,
-        "avatarURL": "https://canny-assets.io/images/c8c5d9965362cb138e47821a84a50b5c.png",
-        "created": "2021-06-06T06:38:19.889Z",
-        "name": "Boppr․",
-        "serviceAccount": false,
-        "urlName": null
-      },
-      "authorID": null,
-      "boardID": "58c62efae9868f3662e9d9a1",
-      "companyID": "58c62e995865713647a7115d",
-      "created": "2025-11-16T13:08:40.731Z",
-      "deleted": false,
-      "deletedAt": null,
-      "fileURLs": [],
-      "files": [],
-      "imageURLs": [
-        "https://canny-assets.io/images/f60756c08f105bdd8235c1b7782d27de.png"
-      ],
-      "integrationSourceType": null,
-      "internal": false,
-      "itemSourceType": null,
-      "mentionedUserIDs": null,
-      "mentionedUsers": [],
-      "mergeID": "6a3099983d083fd7b9fea765",
-      "mergedPostDetails": "This is why text looks wrong in parts of the game and on the website.\n\nMany years ago, VRChat discovered bugs in their user interfaces, but something went wrong and those bugs were never comprehensively fixed. As a workaround, the input sanitization filter was intentionally set up to replace individual characters with full-width or lookalike characters. This affects user statuses, bios, personal notes, world descriptions, group descriptions, group rules, group announcements, and maybe other places.\n\nOver the years, feedback threads have been made about this:\n\nhttps://feedback.vrchat.com/bug-reports/p/text-is-converted-to-incorrect-symbols-on-upload was marked complete, with Tupper adding \"This is intentional and is typical string sanitization. It is done to avoid odd style bugs with UI in the app or on the website.\"\n\nhttps://feedback.vrchat.com/website/p/slash-in-a-world-description-turns-to-an-invalid-symbol was marked as tracked as a bug report, but that's the wrong bug to investigate.\n\nSome other similar or dead duplicate threads:\n\nhttps://feedback.vrchat.com/website/p/text-storage-bug\n\nhttps://feedback.vrchat.com/website/p/dont-do-unnecessary-sanitization-of-personal-notes-note\n\nhttps://feedback.vrchat.com/website/p/urls-in-the-website-are-displayed-with-non-ascii-characters (marked as needs more information)\n\nhttps://feedback.vrchat.com/feature-requests/p/create-a-supported-unicode-list\n\nhttps://www.reddit.com/r/VRchat/comments/1kwxk6z/comment/mul91f0\n\nI think it's worth it to investigate and address the original issue(s). Please reconsider giving this more development time, and please consider making the filter less obtrusive for players that have not done anything wrong. Thank you very much!",
-      "mergedPostTitle": "Allocate development time to the UI bug(s) that VRC tries to work around with input sanitization",
-      "parentID": null,
-      "pinned": false,
-      "postDeleted": false,
-      "postID": "690cca0cf7f938ffc3fcf403",
-      "private": false,
-      "reactions": null,
-      "restoredAt": null,
-      "sourceFeatureExtractionItemID": null,
-      "sourceLink": null,
-      "spam": false,
-      "statusChangeID": null,
-      "value": "I don't know if they still apply this to display names but they used to.\n\nDue to that I can't even sign in using my display name because they changed the period (U+002E) to an alternative (U+2024).\n\nTrying to change my name back to what I originally wanted with the period  (U+002E) just results in me being told I can't use the character.\n\nPreferably, I would like to just have my name without any unique symbols but that's a different issue.",
-      "viewerReactions": null,
-      "voteID": null
-    },
     {
       "_id": "6a24feb020c14f60622784ab",
       "aiGenerated": false,
@@ -122,6 +74,37 @@
       "value": "Similarly, filtering \"group moderator\" to \"group librarian\" in my notes is bothersome. I have to resort to using a workaround such as \"group mod\".",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6a3099983d083fd7b9fea765",
+      "author": {
+        "_id": "6849cfb15cd9b29f83429c7b",
+        "alias": "Carmine Porcupine",
+        "aliasID": "6849cfb25cd9b29f8342cb16",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/0104e3f3bacacd6dfbf101b546c78af0.jpeg",
+        "created": "2025-06-11T18:49:21.514Z",
+        "name": "Ticky",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-06-16T00:32:24.790Z",
+      "deleted": false,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "internal": false,
+      "mergeID": "6a3099983d083fd7b9fea765",
+      "mergedPostDetails": "This is why text looks wrong in parts of the game and on the website.\n\nMany years ago, VRChat discovered bugs in their user interfaces, but something went wrong and those bugs were never comprehensively fixed. As a workaround, the input sanitization filter was intentionally set up to replace individual characters with full-width or lookalike characters. This affects user statuses, bios, personal notes, world descriptions, group descriptions, group rules, group announcements, and maybe other places.\n\nOver the years, feedback threads have been made about this:\n\nhttps://feedback.vrchat.com/bug-reports/p/text-is-converted-to-incorrect-symbols-on-upload was marked complete, with Tupper adding \"This is intentional and is typical string sanitization. It is done to avoid odd style bugs with UI in the app or on the website.\"\n\nhttps://feedback.vrchat.com/website/p/slash-in-a-world-description-turns-to-an-invalid-symbol was marked as tracked as a bug report, but that's the wrong bug to investigate.\n\nSome other similar or dead duplicate threads:\n\nhttps://feedback.vrchat.com/website/p/text-storage-bug\n\nhttps://feedback.vrchat.com/website/p/dont-do-unnecessary-sanitization-of-personal-notes-note\n\nhttps://feedback.vrchat.com/website/p/urls-in-the-website-are-displayed-with-non-ascii-characters (marked as needs more information)\n\nhttps://feedback.vrchat.com/feature-requests/p/create-a-supported-unicode-list\n\nhttps://www.reddit.com/r/VRchat/comments/1kwxk6z/comment/mul91f0\n\nI think it's worth it to investigate and address the original issue(s). Please reconsider giving this more development time, and please consider making the filter less obtrusive for players that have not done anything wrong. Thank you very much!",
+      "mergedPostTitle": "Allocate development time to the UI bug(s) that VRC tries to work around with input sanitization",
+      "pinned": false,
+      "postID": "690cca0cf7f938ffc3fcf403",
+      "private": false,
+      "spam": false,
+      "synthetic": true,
+      "value": ""
     },
     {
       "_id": "6a3099b124582e1a4de97d02",
@@ -316,6 +299,50 @@
       "value": "Duplicate of: https://feedback.vrchat.com/feature-requests/p/sanitization-is-unnecessary-please-allow-free-text-entry-in-bios-world-descripti",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b2e35e6e54ba83b9f6d70ba",
+      "aiGenerated": false,
+      "author": {
+        "_id": "5fe4c3ff5ac75218f97a43a7",
+        "alias": "Few Weasel",
+        "aliasID": "65f378e276937e5248563c2d",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/48b4e22d3685ced5fc48b264f5cc16b5.png",
+        "created": "2020-12-24T16:38:23.548Z",
+        "name": "Macil",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-25T09:22:46.668Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "690cca0cf7f938ffc3fcf403",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "The most minor but often annoying consequence of this is that parentheses and quotation marks in world descriptions and many other places have weird spacing added around them. It makes punctuation look very sloppily done.\n\nAlso it completely drops curly quotation marks (“ ”) from descriptions. (I promise I can be trusted with quotation marks!)",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -333,7 +360,7 @@
   "imageURLs": [],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 205,
+  "maxScore": 206,
   "mergeCount": 6,
   "notAuthorized": false,
   "notFound": false,
@@ -341,7 +368,7 @@
   "opportunities": [],
   "pinnedComment": null,
   "portalFields": [],
-  "score": 205,
+  "score": 206,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2025-11-06T16:17:16.327Z",
@@ -352,7 +379,7 @@
     "web.worlds"
   ],
   "title": "Sanitization is unnecessary — please allow free text entry in bios, world descriptions, and notes.",
-  "trendingScore": 2972.700278223156,
+  "trendingScore": 2973.6730553500324,
   "updatedBy": "5f3df2f75af9f322b0f66e1b",
   "urlName": "sanitization-is-unnecessary-please-allow-free-text-entry-in-bios-world-descripti",
   "viewerIsAuthor": false,
@@ -365,6 +392,17 @@
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "5fe4c3ff5ac75218f97a43a7",
+      "alias": "Few Weasel",
+      "aliasID": "65f378e276937e5248563c2d",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/48b4e22d3685ced5fc48b264f5cc16b5.png",
+      "companies": [],
+      "name": "Macil",
+      "urlName": null,
+      "voteID": "6b2e34b887d4f29171e1f0f2"
+    },
     {
       "_id": "6b190e7c3a7aefdb0eee3020",
       "alias": "Yolk Caterpillar",
@@ -903,17 +941,6 @@
       "name": "プラナリア_Planaria",
       "urlName": null,
       "voteID": "6a0ef2b25a52cb2df0431852"
-    },
-    {
-      "_id": "67c4a26aa41f3c50eba10d2d",
-      "alias": "Alloy Condor",
-      "aliasID": "6a0ef00b5a52cb2df043069f",
-      "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/23036890749d72235225f010dbd945d2.png",
-      "companies": [],
-      "name": "Rubiconas",
-      "urlName": null,
-      "voteID": "6a0ef0305a52cb2df0430743"
     }
   ]
 }
