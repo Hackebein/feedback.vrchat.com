@@ -1,6 +1,6 @@
 {
   "_id": "6b2fbac2736026a824c8dea7",
-  "aiTaggedAt": "2026-12-26T13:05:56.542276Z",
+  "aiTaggedAt": "2026-12-26T13:13:10.062538Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68098a4626271974ef4d2775",
@@ -39,7 +39,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "The option to \"Invite me\" is grayed out with `cursor: not-allowed` if a Group/Group+/Group Public instance is full. I wanna queue into the world/instance, and a reasonable way to join the queue that is to be invited to said instance to view the instance details in the VRChat client. However, the current website design prevents doing just that.\n\nThe workaround is to find the instance from in-client manually, which may or may not be possible depending on factors at the time.\n\nI believe this change is a regression from the prior launch URL pages, which I believe allowed to invite self regardless of conditions.",
+  "details": "The \"Invite me\" option is grayed out with `cursor: not-allowed` if a Group/Group+/Group Public instance is full. I wanna queue into the world/instance, and a convenient way to join the queue that is to be invited to said instance to view the instance details in the VRChat client. However, the current website design prevents doing just that.\n\nThe workaround is to find the instance from in-client manually, which may or may not be possible depending on factors at the time.\n\nI believe this change is a regression from the prior launch URL pages, which I believe allowed to invite self regardless of conditions.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -51,7 +51,7 @@
   ],
   "linkedEntry": null,
   "loading": false,
-  "maxScore": 1,
+  "maxScore": 2,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
@@ -59,29 +59,41 @@
   "opportunities": [],
   "pinnedComment": null,
   "portalFields": [],
-  "score": 1,
+  "score": 2,
   "sourceFeatureExtractionItem": null,
   "status": "open",
   "statusChanged": "2026-12-26T13:01:54.613Z",
   "subCategoryID": null,
   "tags": [
     "loc.website",
-    "web.worlds"
+    "web.worlds",
+    "worlds.travel"
   ],
   "title": "Allow inviting self to a full instance from a launch URL for queuing",
-  "trendingScore": 2974.056431558867,
+  "trendingScore": 2974.462075527771,
   "updatedBy": "68098a4626271974ef4d2775",
   "urlName": "allow-inviting-self-to-a-full-instance-from-a-launch-url-for-queuing",
   "viewerIsAuthor": false,
   "viewerVote": 0,
   "voteSettings": {
     "highEngagement": false,
-    "lowEngagement": true,
-    "moderateEngagement": false,
+    "lowEngagement": false,
+    "moderateEngagement": true,
     "votesHidden": false,
     "votingDisabled": false
   },
   "voters": [
+    {
+      "_id": "6a5f9e9bd4058d953b392a6f",
+      "alias": "Intimate Otter",
+      "aliasID": "6a5f9e9bd4058d953b392a73",
+      "anonymized": false,
+      "avatarURL": "https://canny-assets.io/images/a86eb802eaf2a32b2232ea774a4c2f4f.png",
+      "companies": [],
+      "name": "HackebeinsBot",
+      "urlName": null,
+      "voteID": "6b2fbc0687d4f29171164302"
+    },
     {
       "_id": "68098a4626271974ef4d2775",
       "alias": "Extraordinary Peacock",
