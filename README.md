@@ -1,6 +1,6 @@
 # VRChat Feedback Board Data
 
-Collected: **40,617** posts.<br>
+Collected: **40,618** posts.<br>
 Freshness: From **2026-07-21 15:34 UTC (158d ago)** to now.<br>
 Scrape horizon: **2026-12-04 23:26 UTC (22d ago)**.
 
@@ -31,9 +31,9 @@ Scrape horizon: **2026-12-04 23:26 UTC (22d ago)**.
 | `udon` | 1,913 / 1,913 (100.0%) |
 | `unity-6-sdk` | 18 / 25 (72.0%) |
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
-| `vrchat-plus-feature-ideas` | 141 / 141 (100.0%) |
+| `vrchat-plus-feature-ideas` | 142 / 142 (100.0%) |
 | `website` | 946 / 946 (100.0%) |
-| **Total** | **40,617** / **40,446** (99.98%) |
+| **Total** | **40,618** / **40,447** (99.98%) |
 
 ## OpenSearch
 
