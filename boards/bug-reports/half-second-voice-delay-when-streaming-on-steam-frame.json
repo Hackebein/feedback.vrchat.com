@@ -1,6 +1,6 @@
 {
   "_id": "6b0bcebd9bfebfd060cf54cd",
-  "aiTaggedAt": "2026-12-25T00:47:14.382999Z",
+  "aiTaggedAt": "2026-12-27T19:58:49.157882Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b0bceb0dbeb497f0a2b82b7",
@@ -24,7 +24,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -72,6 +72,50 @@
       "value": "I have just got my Steam Frame and I am having the same issue. If I find a solution I'll post it here.",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b316ba57aeb80d43a753046",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b2d28c9daf1c479284d4664",
+        "alias": "Nougat Emu",
+        "aliasID": "6b2d28ca87d4f29171dfda49",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/9347e71af2b423ae0356887f71b55c19.png",
+        "created": "2026-12-24T14:14:33.853Z",
+        "name": "HiǃYeen",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62f2b3cf8f8367753b2f0",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-27T19:48:53.368Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [],
+      "mergeID": null,
+      "parentID": null,
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b0bcebd9bfebfd060cf54cd",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "Hi Accueil. I think I might have found a fix, or at the least something that makes it better.\n\nWhen I checked the Steam Streaming Microphone's properties, I found that it was set to something like \"2 Channels, 24 bit, 48000Hz (Studio Quality)\". After playing around with it I was able to remove a significant amount of the delay by setting it to \"1 Channel, 16 bit, 48000 Hz (DVD Quality)\". It's still not 100% of the Index or in stand-alone mode. But it's a massive improvement, like 90-95%. Or maybe I'm just being paranoid lol.\n\nYou can access these settings by:\n\n- Right Click the Windows icon and select the Settings option.\n\n- Select System and then Sound.\n\n- Under the Input section select the Steam Streaming Microphone.\n\n- Then under Input settings experiment with the Format setting.\n\nPlease note that when I changed this, my microphone stopped working until I restarted the headset. Please keep that in mind. Hope this helps!",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -104,10 +148,10 @@
   "statusChanged": "2026-11-29T07:05:33.902Z",
   "subCategoryID": null,
   "tags": [
-    "loc.pc-client",
     "loc.standalone-vr",
-    "platforms.pc.steam",
+    "loc.pc-client",
     "platforms.standalone-vr.quest",
+    "platforms.pc.steam",
     "audio.voice"
   ],
   "title": "half second voice delay when streaming on steam frame",
