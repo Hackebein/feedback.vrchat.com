@@ -31,9 +31,9 @@ Scrape horizon: **2026-12-05 04:17 UTC (23d ago)**.
 | `udon` | 1,913 / 1,913 (100.0%) |
 | `unity-6-sdk` | 18 / 25 (72.0%) |
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
-| `vrchat-plus-feature-ideas` | 142 / 142 (100.0%) |
+| `vrchat-plus-feature-ideas` | 142 / 143 (99.3%) |
 | `website` | 946 / 946 (100.0%) |
-| **Total** | **40,654** / **40,483** (99.98%) |
+| **Total** | **40,654** / **40,484** (99.98%) |
 
 ## OpenSearch
 
