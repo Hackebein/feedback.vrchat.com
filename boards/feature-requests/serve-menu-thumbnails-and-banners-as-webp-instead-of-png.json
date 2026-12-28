@@ -1,6 +1,6 @@
 {
   "_id": "6b32699a736026a824ea186b",
-  "aiTaggedAt": "2026-12-28T13:59:43.960835Z",
+  "aiTaggedAt": "2026-12-28T14:12:01.870983Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b3268ebc1ef9775833c9b2f",
@@ -33,7 +33,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "Almost all static images in my local menu image cache are PNG, while the animated ones are already WebP. Most thumbnails are photo-like, which PNG compresses poorly.\n\nI re-encoded a sample of 156 cached PNGs (thumbnails, icons, banners) and compared total size and decode time:\n\n- PNG (current): 26,259 KB, 539 ms\n\n- WebP, quality 80: 2,498 KB (about 10%), 542 ms\n\n- WebP, lossless: 16,831 KB (about 64%), 582 ms\n\nA typical 256x192 thumbnail went from 78 KB to 9 KB.\n\nBenefits:\n\n- Much less data to download, which helps most on slow or mobile connections.\n\n- Lower bandwidth cost for VRChat.\n\n- Many more images fit in the same local cache.\n\nConverting once at upload would keep viewing independent of any conversion service, and older images could stay PNG until they are converted.\n\nNotes: Decode times were measured outside VRChat (Python/Pillow), so only the relative numbers matter. WebP did not decode faster than PNG, so this request is about size, not menu hitching. I did not do a visual quality comparison.\n\nRelated, but about screenshots and Udon rather than menu images: https://feedback.vrchat.com/feature-requests/p/webp-support-screenshots-udon",
+  "details": "Almost all static images in my local menu image cache are PNG, while the animated ones are already WebP. Most thumbnails are photo-like, which PNG compresses poorly.\n\nI re-encoded a sample of 156 cached PNGs (thumbnails, icons, banners) and compared total size and decode time:\n\n- PNG (current): 26,259 KB, 539 ms\n\n- WebP, quality 80: 2,498 KB (about 10%), 542 ms\n\n- WebP, lossless: 16,831 KB (about 64%), 582 ms\n\nA typical 256x192 thumbnail went from 78 KB to 9 KB.\n\nBenefits:\n\n- Much less data to download, which helps most on slow or mobile connections.\n\n- Lower bandwidth cost for VRChat.\n\n- Many more images fit in the same local cache.\n\nConverting once at upload would keep viewing independent of any conversion service, and older images could stay PNG until they are converted.\n\nNotes: Decode times were measured outside VRChat (Python/Pillow), so only the relative numbers matter. WebP did not decode faster than PNG, so this request is about size, not menu hitching.\n\nUpdate: I also compared quality on a similar sample of 163 images. At quality 95, the total was 19% of the PNG size, and luma SSIM averaged 0.996 (lowest 0.987). At quality 90 it was 14% (average 0.993, lowest 0.978). The remaining error is mostly in color rather than brightness. I have not done a side-by-side visual check.\n\nRelated, but about screenshots and Udon rather than menu images: https://feedback.vrchat.com/feature-requests/p/webp-support-screenshots-udon",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -62,7 +62,7 @@
   ],
   "title": "Serve menu thumbnails and banners as WebP instead of PNG",
   "trendingScore": 2974.752914534229,
-  "updatedBy": null,
+  "updatedBy": "6b3268ebc1ef9775833c9b2f",
   "urlName": "serve-menu-thumbnails-and-banners-as-webp-instead-of-png",
   "viewerIsAuthor": false,
   "viewerVote": 0,
