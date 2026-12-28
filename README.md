@@ -10,7 +10,7 @@ Scrape horizon: **2026-12-05 05:05 UTC (23d ago)**.
 |-------|------:|
 | `age-verification` | 227 / 227 (100.0%) |
 | `android` | 363 / 363 (100.0%) |
-| `avatar-30` | 911 / 911 (100.0%) |
+| `avatar-30` | 911 / 912 (99.9%) |
 | `avatar-accessories` | 12 / 12 (100.0%) |
 | `avatar-marketplace` | 82 / 82 (100.0%) |
 | `bug-reports` | 14,237 / 14,237 (100.0%) |
@@ -33,7 +33,7 @@ Scrape horizon: **2026-12-05 05:05 UTC (23d ago)**.
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 143 / 143 (100.0%) |
 | `website` | 946 / 946 (100.0%) |
-| **Total** | **40,661** / **40,490** (99.98%) |
+| **Total** | **40,661** / **40,491** (99.98%) |
 
 ## OpenSearch
 
