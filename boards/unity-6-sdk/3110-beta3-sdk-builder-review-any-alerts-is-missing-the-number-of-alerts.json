@@ -1,6 +1,6 @@
 {
   "_id": "6b32776c6d858eeefe9b7619",
-  "aiTaggedAt": "2026-12-28T14:56:29.151741Z",
+  "aiTaggedAt": "2026-12-29T11:50:00.834778Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68098a4626271974ef4d2775",
@@ -33,7 +33,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "The number of alerts are listed only in Unity 2022 (SDK 3.10.7), and the number is missing in Unity 6 (SDK 3.11.0-beta.3).\n\nExpected result: Review Any Alerts (11)\n\nActual result: Review Any Alerts\n\nIssue found in versions 3.11.0-beta.1 through 3.11.0-beta.3.",
+  "details": "The number of alerts are listed only in Unity 2022 (SDK 3.10.7), and the number is missing in Unity 6 (SDK 3.11.0-beta.3).\n\nSteps to reproduce:\n\n1. Create new projects in Unity 2022 (SDK 3.10.7) and Unity 6 (SDK 3.11.0-beta.3).\n\n2. Login to VRChat in the SDK on both.\n\n3. Import any avatar into the scene.\n\n4. Check the Review Any Alerts.\n\nExpected result: Review Any Alerts (11)\n\nActual result: Review Any Alerts\n\nIssue found in versions 3.11.0-beta.1 through 3.11.0-beta.3 in new projects.",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -67,7 +67,7 @@
   ],
   "title": "[3.11.0-beta.3] SDK builder \"Review Any Alerts\" is missing the number of alerts",
   "trendingScore": 2974.7586729591167,
-  "updatedBy": null,
+  "updatedBy": "68098a4626271974ef4d2775",
   "urlName": "3110-beta3-sdk-builder-review-any-alerts-is-missing-the-number-of-alerts",
   "viewerIsAuthor": false,
   "viewerVote": 0,
