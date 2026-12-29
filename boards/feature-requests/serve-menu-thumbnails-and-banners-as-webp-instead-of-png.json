@@ -1,13 +1,13 @@
 {
   "_id": "6b32699a736026a824ea186b",
-  "aiTaggedAt": "2026-12-28T17:59:13.902499Z",
+  "aiTaggedAt": "2026-12-29T06:31:21.535658Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "6b3268ebc1ef9775833c9b2f",
     "alias": "Straight Goldfish",
     "aliasID": "6b3268eb87d4f291719e246f",
     "anonymized": false,
-    "avatarURL": "https://canny-assets.io/images/7984e89227a993c361bc617e9e8bfb5f.png",
+    "avatarURL": "https://canny-assets.io/images/305bf8f76fb3e895b8b872338f3a36dc.png",
     "created": "2026-12-28T13:49:31.563Z",
     "name": "D01Y",
     "serviceAccount": false,
@@ -24,7 +24,7 @@
   "byID": null,
   "category": null,
   "categoryID": null,
-  "commentCount": 1,
+  "commentCount": 2,
   "commentingDisabled": false,
   "comments": [
     {
@@ -70,6 +70,62 @@
       "value": "It's odd to request WebP support these days, given the developments in the AV1 Image File Format (AVIF).",
       "viewerReactions": null,
       "voteID": null
+    },
+    {
+      "_id": "6b335146385b1217390897ca",
+      "aiGenerated": false,
+      "author": {
+        "_id": "6b3268ebc1ef9775833c9b2f",
+        "alias": "Straight Goldfish",
+        "aliasID": "6b3268eb87d4f291719e246f",
+        "anonymized": false,
+        "avatarURL": "https://canny-assets.io/images/305bf8f76fb3e895b8b872338f3a36dc.png",
+        "created": "2026-12-28T13:49:31.563Z",
+        "name": "D01Y",
+        "serviceAccount": false,
+        "urlName": null
+      },
+      "authorID": null,
+      "boardID": "58c62efae9868f3662e9d9a1",
+      "companyID": "58c62e995865713647a7115d",
+      "created": "2026-12-29T06:20:54.817Z",
+      "deleted": false,
+      "deletedAt": null,
+      "fileURLs": [],
+      "files": [],
+      "imageURLs": [],
+      "integrationSourceType": null,
+      "internal": false,
+      "itemSourceType": null,
+      "mentionedUserIDs": null,
+      "mentionedUsers": [
+        {
+          "_id": "68098a4626271974ef4d2775",
+          "alias": "Extraordinary Peacock",
+          "aliasID": "68098a468ccc1d8b3bb09eda",
+          "anonymized": false,
+          "avatarURL": "https://canny-assets.io/images/6b53d4e19d48732ad3206f7609054558.png",
+          "created": "2025-04-24T00:48:06.176Z",
+          "name": "WubTheCaptain",
+          "serviceAccount": false,
+          "urlName": null
+        }
+      ],
+      "mergeID": null,
+      "parentID": "6b32a08b1daab37291bb7cbe",
+      "pinned": false,
+      "postDeleted": false,
+      "postID": "6b32699a736026a824ea186b",
+      "private": false,
+      "reactions": null,
+      "restoredAt": null,
+      "sourceFeatureExtractionItemID": null,
+      "sourceLink": null,
+      "spam": false,
+      "statusChangeID": null,
+      "value": "@{68098a4626271974ef4d2775|full_name} Fair point, AVIF does compress better. On 199 of my cached images, AVIF came out at 13–18% of the PNG size, versus 20% for WebP at similar quality. Decode time was roughly similar on my PC, but I haven't tested Quest or phones.\n\nI suggested WebP because the client already receives animated images as WebP, and Android's built-in AVIF decoding starts at Android 12 while VRChat Mobile supports Android 10+. Most of the savings come from moving away from PNG, so I'd be happy with either.",
+      "viewerReactions": null,
+      "voteID": null
     }
   ],
   "companyID": "58c62e995865713647a7115d",
@@ -102,9 +158,9 @@
   "statusChanged": "2026-12-28T13:52:26.370Z",
   "subCategoryID": null,
   "tags": [
-    "loc.main-menu",
+    "loc.in-world",
     "loc.quick-menu",
-    "client.settings"
+    "avatars.upload-performance"
   ],
   "title": "Serve menu thumbnails and banners as WebP instead of PNG",
   "trendingScore": 2974.752914534229,
@@ -136,7 +192,7 @@
       "alias": "Straight Goldfish",
       "aliasID": "6b3268eb87d4f291719e246f",
       "anonymized": false,
-      "avatarURL": "https://canny-assets.io/images/7984e89227a993c361bc617e9e8bfb5f.png",
+      "avatarURL": "https://canny-assets.io/images/305bf8f76fb3e895b8b872338f3a36dc.png",
       "companies": [],
       "name": "D01Y",
       "urlName": null,
