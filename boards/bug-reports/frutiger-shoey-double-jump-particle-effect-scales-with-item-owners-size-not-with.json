@@ -1,6 +1,6 @@
 {
   "_id": "6b3698797e7ad831034dabe5",
-  "aiTaggedAt": "2026-12-31T18:14:06.968196Z",
+  "aiTaggedAt": "2026-12-31T18:24:04.040017Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "68098a4626271974ef4d2775",
@@ -33,21 +33,23 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "The Frutiger Shoey item grants a double jump when drank. Others users can drink from the potion. I believe the double jump height is a fixed scale, but the particle emitter is scaled to the item owner's size.\n\nReproduction steps:\n\n1. User A sets their avatar height to 5.00 m (or larger) and spawns Frutiger Shoey.\n\n2. User B (1.10 m avatar height) takes the Frutiger Shoye from user A and drinks it.\n\n3. User B double jumps. Observe the results.\n\n4. User A puts away the Frutiger Shoey to stop the effects.\n\n5. User B spawns their own Frutiger Shoey and drinks from their smaller Frutiger Shoey.\n\n6. User B double jumps. Observe the results to be wildly different.\n\n7. Optionally repeat steps 1-3 where User B is 0.20 m tall or smaller for a humorous effect with huge particles on double jump.\n\nExpected result: Scale the jump particle with the drinker's (User B) avatar height.\n\nActual result: The jump particle scales with the item owner's avatar height (User A), which may not be the same height as the user drinking the potion.\n\nVideo: (to be done)",
+  "details": "The Frutiger Shoey item grants a double jump when drank. Others users can drink from the potion. I believe the double jump height is a fixed scale, but the particle emitter is scaled to the item owner's size.\n\nReproduction steps:\n\n1. User A sets their avatar height to 5.00 m (or larger) and spawns a Frutiger Shoey (acquired from the New Year's Eve 2027 world by VRChat during the NYE 2027).\n\n2. User B (1.10 m avatar height) takes the Frutiger Shoye from user A and drinks it.\n\n3. User B double jumps. Observe the results.\n\n4. User A puts away the Frutiger Shoey to stop the effects.\n\n5. User B spawns their own Frutiger Shoey and drinks from their smaller Frutiger Shoey.\n\n6. User B double jumps. Observe the results to be wildly different.\n\n7. Optionally repeat steps 1-3 where User B is 0.20 m tall or smaller for a humorous effect with huge particles on double jump.\n\nExpected result: Scale the jump particle with the drinker's (User B) avatar height.\n\nActual result: The jump particle scales with the item owner's avatar height (User A), which may not be the same height as the user drinking the potion.\n\nVideo: (to be done)",
   "error": null,
   "eta": null,
   "etaPublic": true,
   "fileURLs": [],
   "files": [],
   "ideaID": "6b3698797e7ad831034dabd5",
-  "imageURLs": [],
+  "imageURLs": [
+    "https://canny-assets.io/images/30e1fbb94fb983b41ccc3d9449379500.png"
+  ],
   "linkedEntry": null,
   "loading": false,
   "maxScore": 2,
   "mergeCount": 0,
   "notAuthorized": false,
   "notFound": false,
-  "ogImageURL": null,
+  "ogImageURL": "https://canny-assets.io/images/og/58c62e995865713647a7115d/posts/6b3698797e7ad831034dabe5/1103072439.jpeg",
   "opportunities": [],
   "pinnedComment": null,
   "portalFields": [],
@@ -58,7 +60,7 @@
   "subCategoryID": null,
   "tags": [
     "loc.in-world",
-    "avatars.accessories"
+    "client.inventory"
   ],
   "title": "Frutiger Shoey double jump particle effect scales with item owner's size, not with the size of the actual user drinking the potion",
   "trendingScore": 2975.2061525377444,
