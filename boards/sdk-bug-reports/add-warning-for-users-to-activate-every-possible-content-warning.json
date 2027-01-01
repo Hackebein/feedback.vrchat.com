@@ -1,6 +1,6 @@
 {
   "_id": "6b00b13ad697d34261743ae3",
-  "aiTaggedAt": "2026-12-30T03:25:16.118153Z",
+  "aiTaggedAt": "2027-01-01T11:30:13.046071Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "61665e3e7448d57ed9eb49da",
@@ -308,7 +308,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "I've seen innocuous content with every possible content warning enabled as a joke, not realizing that it actually negatively impacts their content.\n\nA simple SDK alert like \"Adding Content Warnings prevents certain users from seeing your Avatar/World/Item/etc, are you sure you want ALL of them?\" would go a long way to remind people that those checkboxes mean something",
+  "details": "I've seen innocuous content with every possible content warning enabled as a joke, not realizing that it actually negatively impacts their content.\n\nA simple SDK info alert like \"users with the content filters selected above will not be able to see your avatar\"\n\nand a warning alert like \"Every content filter is selected, many people will not be able to see your avatar.\" \n\nwould go a long way to remind users that these toggles actually do something\n\nvisual feedback is always important imo",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -337,7 +337,7 @@
   ],
   "title": "Add Warning for users to activate every possible Content Warning",
   "trendingScore": 2973.9115170403606,
-  "updatedBy": null,
+  "updatedBy": "61665e3e7448d57ed9eb49da",
   "urlName": "add-warning-for-users-to-activate-every-possible-content-warning",
   "viewerIsAuthor": false,
   "viewerVote": 0,
