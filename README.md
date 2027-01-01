@@ -18,7 +18,7 @@ Scrape horizon: **2026-12-06 23:34 UTC (25d ago)**.
 | `creator-companion` | 292 / 292 (100.0%) |
 | `creator-economy` | 88 / 88 (100.0%) |
 | `example-central` | 7 / 7 (100.0%) |
-| `feature-requests` | 14,771 / 14,772 (99.99%) |
+| `feature-requests` | 14,771 / 14,773 (99.99%) |
 | `impostors` | 93 / 93 (100.0%) |
 | `ios-mobile-beta` | 279 / 279 (100.0%) |
 | `localization` | 673 / 673 (100.0%) |
@@ -33,7 +33,7 @@ Scrape horizon: **2026-12-06 23:34 UTC (25d ago)**.
 | `vrchat-ik-20` | 287 / 287 (100.0%) |
 | `vrchat-plus-feature-ideas` | 143 / 143 (100.0%) |
 | `website` | 947 / 947 (100.0%) |
-| **Total** | **40,775** / **40,604** (99.98%) |
+| **Total** | **40,775** / **40,605** (99.98%) |
 
 ## OpenSearch
 
