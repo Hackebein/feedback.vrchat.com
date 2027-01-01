@@ -1,6 +1,6 @@
 {
   "_id": "6aac992db1bb7cabe1e323e7",
-  "aiTaggedAt": "2026-09-18T01:54:17.610137Z",
+  "aiTaggedAt": "2027-01-01T17:40:01.360514Z",
   "aiTaxonomyVersion": 3,
   "author": {
     "_id": "61665e3e7448d57ed9eb49da",
@@ -33,7 +33,7 @@
   "deleteID": null,
   "deletedAt": null,
   "deletedBy": null,
-  "details": "Description\n\nMy world has doublejump, and it does not register register if I was grounded and my initial jump was me being launched by the trampoline\n\nReproduction Steps\n\n1. world with doublejump 2. be grounded 3. launch with trampoline 4. try to double jump 5. hit 100 character minimum for reproduction steps 6. apologize for not having line breaks because the keyboard doesn't have Enter Key\n\nDetails\n\n- Category: Other\n\n- Frequency: Sometimes\n\n---\n\nplatform: PC (platform: Windows, store: Steam, headset: None)\n\nrawPlatform: WindowsPlayer\n\nclientVersion: 2026.3.2p2-1903-5de5614b49-Release\n\nunityVersion: 2022.3.22f2-DWR\n\nIn-Client Report\n\n---\n\n**Log file:** [output_log_2026-09-17_19-16-49.txt](https://api.vrchat.cloud/api/1/file/file_781ab747-835e-4c30-b122-218ea898fb23/1/file)",
+  "details": "Description\n\nMy world has doublejump, and it does not register register if I was grounded and my initial jump was me being launched by the trampoline\n\nReproduction Steps\n\n1. world with doublejump \n\n2. be grounded \n\n3. launch with trampoline \n\n4. try to double jump \n\n(thats it)\n\n5. hit 100 character minimum for reproduction steps \n\n6. apologize for not having line breaks because the keyboard doesn't have Enter Key\n\n7. edit this on the website so it's readable\n\nDetails\n\n- Category: Other\n\n- Frequency: Sometimes\n\n---\n\nplatform: PC (platform: Windows, store: Steam, headset: None)\n\nrawPlatform: WindowsPlayer\n\nclientVersion: 2026.3.2p2-1903-5de5614b49-Release\n\nunityVersion: 2022.3.22f2-DWR\n\nIn-Client Report\n\n---\n\n**Log file:** [output_log_2026-09-17_19-16-49.txt](https://api.vrchat.cloud/api/1/file/file_781ab747-835e-4c30-b122-218ea898fb23/1/file)",
   "error": null,
   "eta": null,
   "etaPublic": true,
@@ -58,13 +58,11 @@
   "subCategoryID": null,
   "tags": [
     "loc.in-world",
-    "loc.pc-client",
-    "platforms.pc.steam",
-    "worlds.travel"
+    "sdk.udon"
   ],
   "title": "Trampoline bounce causes movement state edgecase",
   "trendingScore": 2960.2527073824317,
-  "updatedBy": null,
+  "updatedBy": "61665e3e7448d57ed9eb49da",
   "urlName": "trampoline-bounce-causes-movement-state-edgecase",
   "viewerIsAuthor": false,
   "viewerVote": 0,
